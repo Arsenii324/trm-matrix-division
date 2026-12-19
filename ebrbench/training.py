@@ -37,11 +37,11 @@ class Trainer:
                 params = [{'params':[p for p in params if p.ndim>=2], 'weight_decay':.7},
                           {'params':[p for p in params if p.ndim<2], 'weight_decay':0.}]
             return torch.optim.AdamW(params, lr=.0004, weight_decay=.1, betas=(.9,.95)), .0004
-        lr = .0014 if r.task=='xor' else .0012
+        lr = .0014 if r.variant == 'compact' else .0012
         return torch.optim.AdamW(params, lr=lr, weight_decay=.01), lr
 
     def rate(self, i):
-        if self.recipe.task=='xor':
+        if self.recipe.variant == 'compact':
             return self.peak*(.2+.8*(.5+.5*math.cos(math.pi*(i-1)/960)))
         if self.recipe.full_batch:
             return self.peak*.5*(1+math.cos(math.pi*(i-1)/64))
@@ -67,7 +67,7 @@ class Trainer:
 
     def update(self):
         r = self.recipe
-        if self.step >= (960 if r.task=='xor' else 64 if r.full_batch else 1200):
+        if self.step >= (960 if r.variant == 'compact' else 64 if r.full_batch else 1200):
             raise ValueError('past the registered training horizon')
         self.model.train()
         self.opt.zero_grad(set_to_none=True)

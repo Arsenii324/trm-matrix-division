@@ -1,1 +1,1 @@
-"""Reproducible adapters for the two frozen 16-variable studies."""
+"""SAPFIR adapters for the frozen SAT, XOR, and GRAM coloring panels."""

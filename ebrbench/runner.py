@@ -24,6 +24,8 @@ def predict(net, inputs, seed, setting, calibration=None):
     sat = inputs.task == 'sat'
     if sat:
         valid = ['tau:0.35','cap:0.35','tau:2.0','cap:2.0'] if model=='cram' else ['native']
+    elif model == 'trm':
+        valid = [net.cycles]
     else:
         valid = [32,96,192] if model=='cram' else [4,8]
     if setting not in valid:
@@ -51,5 +53,5 @@ def predict(net, inputs, seed, setting, calibration=None):
                 work.append(costs.numpy())
     finally:
         net.train(was_training)
-    unit = dict(strm='recurrent calls', ebr='energy gradients', cram='site proposals')[model]
+    unit = dict(strm='recurrent calls', trm='block calls', ebr='energy gradients', cram='site proposals')[model]
     return Result(np.concatenate(predictions), np.concatenate(work), unit)
