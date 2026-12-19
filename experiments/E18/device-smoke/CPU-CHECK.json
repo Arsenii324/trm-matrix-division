@@ -1,0 +1,51 @@
+{
+  "label": "SYNTHETIC HARDWARE SMOKE ONLY; NOT MODEL ACCURACY OR REPRODUCTION",
+  "torch": "2.8.0",
+  "torch_cuda_build": null,
+  "width": 32,
+  "heads": 2,
+  "dtype": "float32",
+  "sdpa": "math",
+  "cuda_exercised": false,
+  "rtol": 0.0003,
+  "atol": 3e-06,
+  "checked": [
+    {
+      "path_H": 12,
+      "vars": 14,
+      "factors": 12,
+      "batch": 2,
+      "window": 2,
+      "max_abs_by_workload": {
+        "strm_mask": 0.0,
+        "energy_grad": 0.0,
+        "energy_grad_hvp": 0.0
+      }
+    },
+    {
+      "path_H": 24,
+      "vars": 26,
+      "factors": 24,
+      "batch": 2,
+      "window": 2,
+      "max_abs_by_workload": {
+        "strm_mask": 0.0,
+        "energy_grad": 0.0,
+        "energy_grad_hvp": 0.0
+      }
+    },
+    {
+      "path_H": 64,
+      "vars": 66,
+      "factors": 64,
+      "batch": 2,
+      "window": 2,
+      "max_abs_by_workload": {
+        "strm_mask": 0.0,
+        "energy_grad": 0.0,
+        "energy_grad_hvp": 0.0
+      }
+    }
+  ],
+  "status": "CPU_FUNCTIONAL_PASS_ONLY"
+}

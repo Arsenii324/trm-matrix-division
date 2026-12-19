@@ -1,0 +1,97 @@
+{
+  "approved_scope": "Finite pinned noiseless single paths H=12/24/64; no raw identifiers",
+  "files_from_repo_root": {
+    "experiments/E18/bench_bank.py": {
+      "bytes": 7534,
+      "sha256": "d14af7527c308f01404901377df7703b8284309aca1635a274de88a01b3ec1fd"
+    },
+    "experiments/E18/clock_prefix_gate.py": {
+      "bytes": 1930,
+      "sha256": "444ac9ffd3d35c2007a4a3a7be2473bcc79ee0b985361d39aa50f855a848312c"
+    },
+    "experiments/E18/companion.md": {
+      "bytes": 1362,
+      "sha256": "f01fc5a2c5548b5f2a46ba518c051027e2a30e475306cc8ba2cc261781d95db5"
+    },
+    "experiments/E18/device-smoke/CPU-CHECK.json": {
+      "bytes": 1020,
+      "sha256": "321a64c8231bb67042da7ad52d0b1d8e6689eaeaa5c38c4871e266d3cb4ce677"
+    },
+    "experiments/E18/device-smoke/E18-synthetic-CUDA-smoke.ipynb": {
+      "bytes": 11060,
+      "sha256": "0406a1faaa136b0628099a26bae98d4b81ec546566f32dc195900d71320cefba"
+    },
+    "experiments/E18/device-smoke/README.md": {
+      "bytes": 1036,
+      "sha256": "9df408beb61edf6deeffddb19a59e48a1aa2d9e637ae3c21b233b589f7b686e0"
+    },
+    "experiments/E18/device-smoke/e18_synthetic_device_smoke.py": {
+      "bytes": 8179,
+      "sha256": "e8916d2c0c75f5037362b9f056fa0d9425e41bb70bcc34644c0bbfada2481d15"
+    },
+    "experiments/E18/exposure192.md": {
+      "bytes": 1227,
+      "sha256": "5b75c5662ed2bd7fdd71b0cf680e5a9895c4ec4d81bdf1e90277578a522898c1"
+    },
+    "experiments/E18/exposure192.py": {
+      "bytes": 5304,
+      "sha256": "4fc2a3214ebc1367cc344bb6fc2dd1503f940310be52d2cb828debee3c797bc2"
+    },
+    "experiments/E18/frozen_scale_diagnostic.py": {
+      "bytes": 2519,
+      "sha256": "a98156230ed307322ab74368c55ca4e2958bd4d7c9b770829ae8cf7260bc93d6"
+    },
+    "experiments/E18/optimizer_identity.py": {
+      "bytes": 3875,
+      "sha256": "479fab6df09da6fe43931d457322a09dbcafea1c6fa26b1965fdc43552ba4dd5"
+    },
+    "experiments/E18/plan.md": {
+      "bytes": 6735,
+      "sha256": "5469a6fe6c5bef14daf02dfe95fb0065100bf70e15d3651d7fe129b300759ec7"
+    },
+    "experiments/E18/ramp-prelock.md": {
+      "bytes": 2641,
+      "sha256": "e059729da0bd35f87d49277419dfc35ac7c77829a0cc17492d5c5ac5d279b0dd"
+    },
+    "experiments/E18/ramp.py": {
+      "bytes": 3997,
+      "sha256": "d501deaba82cb083c32d68d99a85fb1b8ac7b73ebcbc0f2dd05530f7fc4fde2c"
+    },
+    "experiments/E18/train.py": {
+      "bytes": 24981,
+      "sha256": "7b69a14b946a8c60624c287d7c18f46ae4e63124b80c3bf799e37943239bbf39"
+    },
+    "repro/2026-12-19/e18-pinned/README.md": {
+      "bytes": 1713,
+      "sha256": "7b8fc1fc91013a38c79ac97d2e5c8259abf056d24554dfac093b48e8f5292c23"
+    },
+    "repro/2026-12-19/e18-pinned/cpu-common-budget.json": {
+      "bytes": 2880,
+      "sha256": "30b033ca7aadae4ab3023017fdf3798fef1b14b6eb27aa689d297bbfe6474d9f"
+    },
+    "repro/2026-12-19/e18-pinned/cpu-timing.csv": {
+      "bytes": 13530,
+      "sha256": "5e32f6d0cd3b77a7ec2c8fc0a919edd0130521323fcf90a8f6240e4d0f4f5210"
+    },
+    "repro/2026-12-19/e18-pinned/h64-anonymous-fit-ranges.csv": {
+      "bytes": 1696,
+      "sha256": "17d3ef5766876d72c82c7355cb506d1972858365c43c60b3cf7a391db89f09c1"
+    },
+    "repro/2026-12-19/e18-pinned/held-curves.png": {
+      "bytes": 152500,
+      "sha256": "aeb0179f390fbd394411727328fba9c22d515901d33545e8d2180f9fe83524f7"
+    },
+    "repro/2026-12-19/e18-pinned/held-pooled.csv": {
+      "bytes": 6972,
+      "sha256": "bf33d4a94f711c30cfba822d2d8818f97049c90526641f9ec4ac7e8913308546"
+    },
+    "repro/2026-12-19/e18-pinned/plot_and_check.py": {
+      "bytes": 2714,
+      "sha256": "0042d718fd2296f0497e58d168ac99738f0260b35cdecc7e1c9fcf5b934fdc87"
+    },
+    "repro/2026-12-19/e18-pinned/report.ru.md": {
+      "bytes": 13853,
+      "sha256": "4b1b1a05358c30e1bfd621c0602290cea1f82af29b34ed69150a87ac79242cde"
+    }
+  }
+}

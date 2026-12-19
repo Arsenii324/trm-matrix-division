@@ -1,0 +1,110 @@
+{
+  "backend": "Darwin CPU; one timed fitted weight per actor",
+  "common_budget": {
+    "12": {
+      "128": {
+        "measured_cap_per_actor": {
+          "frozen-attention": 32,
+          "frozen-pairs": 128,
+          "frozen-strm": 96,
+          "tuned-attention": 32,
+          "tuned-pairs": 128,
+          "tuned-strm": 128
+        },
+        "target_ms_per_return": 8.424125000000004
+      },
+      "32": {
+        "measured_cap_per_actor": {
+          "frozen-attention": 8,
+          "frozen-pairs": 48,
+          "frozen-strm": 24,
+          "tuned-attention": 8,
+          "tuned-pairs": 48,
+          "tuned-strm": 32
+        },
+        "target_ms_per_return": 2.1500000000000963
+      },
+      "64": {
+        "measured_cap_per_actor": {
+          "frozen-attention": 16,
+          "frozen-pairs": 96,
+          "frozen-strm": 64,
+          "tuned-attention": 16,
+          "tuned-pairs": 96,
+          "tuned-strm": 64
+        },
+        "target_ms_per_return": 4.195625000000036
+      }
+    },
+    "24": {
+      "128": {
+        "measured_cap_per_actor": {
+          "frozen-attention": 32,
+          "frozen-pairs": 128,
+          "frozen-strm": 96,
+          "tuned-attention": 32,
+          "tuned-pairs": 128,
+          "tuned-strm": 128
+        },
+        "target_ms_per_return": 12.346125000000097
+      },
+      "32": {
+        "measured_cap_per_actor": {
+          "frozen-attention": 8,
+          "frozen-pairs": 64,
+          "frozen-strm": 32,
+          "tuned-attention": 8,
+          "tuned-pairs": 64,
+          "tuned-strm": 32
+        },
+        "target_ms_per_return": 3.1223750000000106
+      },
+      "64": {
+        "measured_cap_per_actor": {
+          "frozen-attention": 16,
+          "frozen-pairs": 128,
+          "frozen-strm": 48,
+          "tuned-attention": 16,
+          "tuned-pairs": 128,
+          "tuned-strm": 64
+        },
+        "target_ms_per_return": 6.241500000000011
+      }
+    },
+    "64": {
+      "128": {
+        "measured_cap_per_actor": {
+          "frozen-attention": 48,
+          "frozen-pairs": 128,
+          "frozen-strm": 128,
+          "tuned-attention": 48,
+          "tuned-pairs": 128,
+          "tuned-strm": 128
+        },
+        "target_ms_per_return": 37.122562500000015
+      },
+      "32": {
+        "measured_cap_per_actor": {
+          "frozen-attention": 8,
+          "frozen-pairs": 128,
+          "frozen-strm": 32,
+          "tuned-attention": 8,
+          "tuned-pairs": 128,
+          "tuned-strm": 32
+        },
+        "target_ms_per_return": 9.471687499999604
+      },
+      "64": {
+        "measured_cap_per_actor": {
+          "frozen-attention": 24,
+          "frozen-pairs": 128,
+          "frozen-strm": 64,
+          "tuned-attention": 24,
+          "tuned-pairs": 128,
+          "tuned-strm": 64
+        },
+        "target_ms_per_return": 18.579562499999813
+      }
+    }
+  }
+}
