@@ -1,0 +1,126 @@
+{
+  "actual_same_mac_physical_cpu_metrics": {
+    "29-conditional-snapshot-token-rms": {
+      "actual_update_count": 2048,
+      "elapsed_update_plus_embedding": 33.81625799999992,
+      "extra_energy_reading": 1.3794789999999946,
+      "extra_scoring_not_in_cumulative_level_CPU": true,
+      "measured_level_process_CPU_same_physical_rows_by_visit": {
+        "16": 8.495089999999996,
+        "32": 16.814471000000022,
+        "4": 2.1423540000000107,
+        "64": 33.76699500000005,
+        "8": 4.272557000000016
+      },
+      "n_active_width_groups": 192,
+      "no_refits": true,
+      "total_process_s": 35.288547
+    },
+    "29-stock-dense": {
+      "actual_update_count": 2048,
+      "elapsed_update_plus_embedding": 26.645608999999922,
+      "extra_energy_reading": 0.9480480000000213,
+      "extra_scoring_not_in_cumulative_level_CPU": true,
+      "measured_level_process_CPU_same_physical_rows_by_visit": {
+        "16": 6.659457000000032,
+        "32": 13.326233999999971,
+        "4": 1.6715689999999839,
+        "64": 26.60534300000004,
+        "8": 3.3364139999999836
+      },
+      "n_active_width_groups": 192,
+      "no_refits": true,
+      "total_process_s": 27.688423999999998
+    },
+    "53-conditional-snapshot-token-rms": {
+      "actual_update_count": 2048,
+      "elapsed_update_plus_embedding": 30.221562999999833,
+      "extra_energy_reading": 1.2841899999998816,
+      "extra_scoring_not_in_cumulative_level_CPU": true,
+      "measured_level_process_CPU_same_physical_rows_by_visit": {
+        "16": 7.536499999999776,
+        "32": 15.089431999999604,
+        "4": 1.901743000000053,
+        "64": 30.183516999999256,
+        "8": 3.7849819999998857
+      },
+      "n_active_width_groups": 192,
+      "no_refits": true,
+      "total_process_s": 31.586432000000002
+    },
+    "53-stock-dense": {
+      "actual_update_count": 2048,
+      "elapsed_update_plus_embedding": 25.285049999999814,
+      "extra_energy_reading": 0.9035730000000086,
+      "extra_scoring_not_in_cumulative_level_CPU": true,
+      "measured_level_process_CPU_same_physical_rows_by_visit": {
+        "16": 6.240546999999836,
+        "32": 12.429320999999817,
+        "4": 1.570802999999941,
+        "64": 25.249509999999617,
+        "8": 3.142502999999877
+      },
+      "n_active_width_groups": 192,
+      "no_refits": true,
+      "total_process_s": 26.267578999999998
+    }
+  },
+  "bound_prior_input_sha": "3d0b51e6e35d7a24b2bbe9887e0d3b1b57ab05789331b7927033c1a2bec7f5f6",
+  "branches": {
+    "29-conditional-snapshot-token-rms": {
+      "earlier_state_exact_in_native_proof": true,
+      "measured_update_taps": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "original_full_raw_sha": "f562fc8bda34901bd56a6f0fdb9fb9d923f99ca4a58e3c02a8fa36286915e4ce",
+      "prior_32_full_raw_sha": "454c159fd7f8d9976ef7851b5704fb9b46bb6f3f651af0e54f53e09b6ebfeb73"
+    },
+    "29-stock-dense": {
+      "earlier_state_exact_in_native_proof": true,
+      "measured_update_taps": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "original_full_raw_sha": "fb10be07041aec355cb4867a0b21d0c6d98de05fa66f4048ffafbdc94a39ede9",
+      "prior_32_full_raw_sha": "88d00bdd2c79fe2464280c285ca45cea06712df88555f07768cc113c68a5f81d"
+    },
+    "53-conditional-snapshot-token-rms": {
+      "earlier_state_exact_in_native_proof": true,
+      "measured_update_taps": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "original_full_raw_sha": "ce6d5bc2162dd4bb3833d5416999ef2060376f43ec2c00d4d0f635090aa138f6",
+      "prior_32_full_raw_sha": "43010401d514428267b53bfbc30580c245feda232a98d947d40806abf73085b8"
+    },
+    "53-stock-dense": {
+      "earlier_state_exact_in_native_proof": true,
+      "measured_update_taps": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "original_full_raw_sha": "8b2b0163e11b47a3518f7b67cd531a50c37196eda438de64f0f526967c1a4ce3",
+      "prior_32_full_raw_sha": "c145e1dc4ae54b13e38b620e2151e368f93b4fbba8746bfcd8929ed0692fef55"
+    }
+  },
+  "native_independent_cold_record_sha": "04d75f1844301c85d44ff07850993ec781e70fa9b337b826cd13556447815a9e",
+  "native_sealed_producer_finish_sha": "5e40e97fc010d63f3cf8ced3d8f7d2499a2aa8edf47d95a66f22cb6b8eab5370",
+  "original_independent_cold_source_sha": "839d35eb13ca68c95e0465a0251ff86015bf8051050d1854ac12210abc9c6456",
+  "original_positional_runtime_sha": "081f31d80a450efe9c4773cb3e4b792398b9bbe78f8e0c59976368c1abbe0414",
+  "release_projection_fields": "exact raw discrete words and scalar scores; omit full hidden latents and weights",
+  "scope": "Historical finite deterministic RESET/PARITY F34 only; no generalized constraint, no fit",
+  "source_protocol_sha": "c5204c1e6f8c5962ae24beb2a619b94299411cd48d60723881b0efbdf048362c"
+}

@@ -1,0 +1,38 @@
+{
+  "README.md": {
+    "bytes": 3737,
+    "sha256": "40fa393b197e474ea0d052ebedb7dd4fd5d3666c41cb42a48469307e1939d738"
+  },
+  "counts.csv": {
+    "bytes": 3201,
+    "sha256": "aba945a8885bf416e588ff49cbca3a546b6c6222cf593331b148c161ba681fb4"
+  },
+  "inputs.npz": {
+    "bytes": 32434,
+    "sha256": "e0965ee5b96bdec59b26c9b768807e73cfa94a035b3928128c570feec0cda80a"
+  },
+  "provenance.json": {
+    "bytes": 4787,
+    "sha256": "6585f398f7372123a9ed881ee90ac7564bb2434fb3780a2b6f20128875cdbbf7"
+  },
+  "raw/29-conditional-snapshot-token-rms.npz": {
+    "bytes": 137853,
+    "sha256": "39bb64d82fced110fc6a091e8e152cbb83e8fe3ced8f66f835e9a446469d4f9b"
+  },
+  "raw/29-stock-dense.npz": {
+    "bytes": 165710,
+    "sha256": "f245c0639f7d7016abcb1be25a9d1d39f5ff7108cba123fb789ab00126137b81"
+  },
+  "raw/53-conditional-snapshot-token-rms.npz": {
+    "bytes": 127212,
+    "sha256": "259508c84eb941ea35f366e89a09fd7d70473469e353a4f43827a14e65f9efdb"
+  },
+  "raw/53-stock-dense.npz": {
+    "bytes": 177527,
+    "sha256": "afe4d21b2f7957d7802751198bb9f1d4d19a192dde8d337cc2975609dcce2943"
+  },
+  "verify_words.py": {
+    "bytes": 2882,
+    "sha256": "0fe0e09b9bac12cd6e63e60b6b63a79e81c49bcf5ef0c0d30234f7d36afa1175"
+  }
+}
