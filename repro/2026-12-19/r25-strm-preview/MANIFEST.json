@@ -1,0 +1,106 @@
+{
+  "files": {
+    "evidence/H12-grade-only.npz": {
+      "bytes": 7799,
+      "sha256": "3f64683dd30a790a8b49d47bfe623cf72cb2dd9a219da4318d94d045de592a70",
+      "type": "native exact leaf"
+    },
+    "evidence/H12-input-proof.json": {
+      "bytes": 388,
+      "sha256": "9a42e54f709d42e308ebbad469e1f0b4fd1360b5d301df9bd0abf3869b8d15e3",
+      "type": "native exact leaf"
+    },
+    "evidence/H12-model-input.npz": {
+      "bytes": 10925,
+      "sha256": "7d6addb304358a046f3ba63d818be9079e80db5a22938d2d084f630fdd632cbf",
+      "type": "native exact leaf"
+    },
+    "evidence/H12-raw-proof.json": {
+      "bytes": 1536,
+      "sha256": "1c4a13090f38d5dba2c31597f98f8755c81bb257af2b7a067224c1adc3f437b0",
+      "type": "native exact leaf"
+    },
+    "evidence/H12-raw-returns.npz": {
+      "bytes": 10554,
+      "sha256": "6e0826d0a30554f213a24ce298518c4305f08836c2740f2f51b7262ea72dad38",
+      "type": "native exact leaf"
+    },
+    "evidence/H24-grade-only.npz": {
+      "bytes": 9586,
+      "sha256": "4d99ad778633a049aa83073714850df176867f777759602a5b4c4931d68d9f55",
+      "type": "native exact leaf"
+    },
+    "evidence/H24-input-proof.json": {
+      "bytes": 388,
+      "sha256": "7676ac26193336216ab5f9be9ef11e5dbcded1e266f55999377b375a2d775772",
+      "type": "native exact leaf"
+    },
+    "evidence/H24-model-input.npz": {
+      "bytes": 16179,
+      "sha256": "1bdcd23d46f3a66d538b00df2c7a3c13d23e4f45fc1f2436bbabc6233fc6e164",
+      "type": "native exact leaf"
+    },
+    "evidence/H24-raw-proof.json": {
+      "bytes": 1529,
+      "sha256": "522e5398a171599d3afa607dc29d834fa30105ce31e1b9d05dc2b05c37db82ac",
+      "type": "native exact leaf"
+    },
+    "evidence/H24-raw-returns.npz": {
+      "bytes": 12846,
+      "sha256": "ab8df283d9332f2cb221ddc0ddd8468cdabfbcd0a827d00fe89e0cd0ebf651c9",
+      "type": "native exact leaf"
+    },
+    "evidence/H36-grade-only.npz": {
+      "bytes": 10975,
+      "sha256": "2d724dfe3967d58e17df84e62c92a785c8b34cd7b3674d7adfebf3f0009b3632",
+      "type": "native exact leaf"
+    },
+    "evidence/H36-input-proof.json": {
+      "bytes": 388,
+      "sha256": "cdecf4d830c00704c6ad27705edffa1bf898373b71685757911a7efc206d47b4",
+      "type": "native exact leaf"
+    },
+    "evidence/H36-model-input.npz": {
+      "bytes": 21210,
+      "sha256": "2f84b0ec9b915a2919e14ecde610a5b63cebd21e61c23514791967837c2686e3",
+      "type": "native exact leaf"
+    },
+    "evidence/H36-raw-proof.json": {
+      "bytes": 1539,
+      "sha256": "e59a53e4bd58891e930a0269749e4e24d8af13c288e153baf4efb5f9f0c319ac",
+      "type": "native exact leaf"
+    },
+    "evidence/H36-raw-returns.npz": {
+      "bytes": 14576,
+      "sha256": "2c5747bba82f06cdc6a1680ef4084da3e4481a3354ac535873dbcd5d66a8594c",
+      "type": "native exact leaf"
+    },
+    "evidence/preview-results.json": {
+      "bytes": 16549,
+      "sha256": "6a94babf882fcc7a64a213ff043150dc3fc642529fd41ec65c06329c5612543a",
+      "type": "native exact leaf"
+    },
+    "evidence/protocol.json": {
+      "bytes": 1609,
+      "sha256": "9485aed4323cbfc34ef17939974b6ae621e64f4069ba59f6f7060a74e5121534",
+      "type": "curated public evidence"
+    },
+    "frozen_actor_excerpt.py": {
+      "bytes": 1382,
+      "sha256": "b94e76a16f355b57181763358db73ee789628d444b1b32d066c1f4de60d24333",
+      "type": "curated public evidence"
+    },
+    "steps.csv": {
+      "bytes": 681,
+      "sha256": "76ae4daaf9990dec40b99bd54a2ff8b0d52b4f8cc5b4f3fba38c8ad5c2509602",
+      "type": "curated public evidence"
+    }
+  },
+  "native_custody_archive_sha256": "a745ccf64b90f24640847ba73923e770e9ac1beba31e104362b089bd39bd953c",
+  "no_release_of": [
+    "training weights",
+    "host logs",
+    "future evaluation identities or authorization",
+    "private transcripts"
+  ]
+}

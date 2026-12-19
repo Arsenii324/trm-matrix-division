@@ -1,0 +1,637 @@
+{
+  "registered_scope": "one Linux fit seed29 step640, existing random DEV only; rank effects are conditional on fixed pool, not training or generalization",
+  "geometry_count": 32,
+  "visibility": "8/24 active variables observed; 16 free",
+  "primary_diagnostic_k": 128,
+  "other_diagnostic_K": [
+    32,
+    64
+  ],
+  "model_receipt_sha": "d87db71574cb6b203f1988f6a35edcf01a8197f7e1d77c761f41c1d793e7a666",
+  "raw_sha": "b28913ead326d57e608340e8aadda3c25291c40aa4ba2908c1a7c671be958ae3",
+  "proof_source_sha": "269aadd148fb286f2a56ad00f0be44745457f2f32fa7a3e1c4314cc3db1851ba",
+  "panel_sha": "471ee4c3861de24c77e26cd6d77ba7e6f809a1ee6b0c133ec833134ffa956c60",
+  "caps": [
+    8,
+    16,
+    24,
+    28,
+    32,
+    36,
+    48,
+    64,
+    96,
+    128
+  ],
+  "one_start": [
+    18,
+    16,
+    15,
+    15,
+    15,
+    15,
+    15,
+    14,
+    15,
+    15
+  ],
+  "one_start_ever_visited": 21,
+  "first_observed_return_counts": [
+    18,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+  ],
+  "no_observed_correct": 11,
+  "loss": [
+    2,
+    2,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0
+  ],
+  "repair": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+  ],
+  "loss_despite_native_normalized_E_drop": 7,
+  "repair_despite_native_normalized_E_increase": 0,
+  "first_path_E_norm_vs_raw_direction_disagreements": 46,
+  "one_start_energy_changes_norm": [
+    263,
+    7,
+    18
+  ],
+  "projection_free_near_tie_signs": 0,
+  "projection_free_stable_signs": 0,
+  "max_normalization_positive_scale_abs_residual": 6.103515625e-05,
+  "pair_energy_mixed_pool_regression_controls": [
+    "minimum vs maximum fixed selector complement to all normalized-valid pairs including ties",
+    "any valid output above original fixed choice is bounded by the checker-only fixed-pool oracle",
+    "flipping actual free bit in valid positive witness causes exact rejection despite valid fixed pins"
+  ],
+  "correlations_comparator_order": [
+    "E normalized",
+    "E raw",
+    "native q",
+    "unit free motion",
+    "worst confidence"
+  ],
+  "pearson_k128_pool_candidates": [
+    [
+      1.0,
+      0.9214518527180334,
+      -0.916338221590564,
+      0.9037703326787736,
+      0.09547892061296734
+    ],
+    [
+      0.9214518527180335,
+      1.0,
+      -0.8197536881752024,
+      0.800636317280599,
+      0.24558017523946224
+    ],
+    [
+      -0.9163382215905642,
+      -0.8197536881752026,
+      0.9999999999999998,
+      -0.9967742859647916,
+      -0.135665405701172
+    ],
+    [
+      0.9037703326787736,
+      0.800636317280599,
+      -0.9967742859647916,
+      1.0,
+      0.158201823293552
+    ],
+    [
+      0.09547892061296734,
+      0.24558017523946224,
+      -0.13566540570117203,
+      0.158201823293552,
+      1.0
+    ]
+  ],
+  "by_k": {
+    "32": {
+      "first": 15,
+      "covered": 23,
+      "empty": 9,
+      "mixed": 14,
+      "all_four_valid": 9,
+      "before_pool_random_expectation": 14.5,
+      "unique_words_distribution": [
+        0,
+        17,
+        9,
+        5,
+        1
+      ],
+      "eligible_rank": true,
+      "sharpness_pre_board_rms_percentiles": [
+        5.3400654792785645,
+        6.467512607574463,
+        8.186548233032227
+      ],
+      "selectors": {
+        "min_normalized_E": {
+          "selected": 16,
+          "gain_over_first": 5,
+          "loss_from_first": 4,
+          "changed_selected_index": 24,
+          "tie_cases": 0,
+          "ties_valid_limit": [
+            16,
+            16
+          ],
+          "conditional_on_covered": [
+            16,
+            23
+          ],
+          "valid_invalid_pair_wins": 25,
+          "valid_invalid_pair_ties": 0,
+          "pair_comparisons": 44,
+          "pair_auc": 0.5681818181818182,
+          "macro_case_auc": 0.5892857142857143,
+          "ci95_pp_paired_fixed_fit_geometry_bootstrap": [
+            -15.625,
+            21.875
+          ]
+        },
+        "max_normalized_E": {
+          "selected": 13,
+          "gain_over_first": 1,
+          "loss_from_first": 3,
+          "changed_selected_index": 19,
+          "tie_cases": 0,
+          "ties_valid_limit": [
+            13,
+            13
+          ],
+          "conditional_on_covered": [
+            13,
+            23
+          ],
+          "valid_invalid_pair_wins": 19,
+          "valid_invalid_pair_ties": 0,
+          "pair_comparisons": 44,
+          "pair_auc": 0.4318181818181818,
+          "macro_case_auc": 0.4107142857142857,
+          "ci95_pp_paired_fixed_fit_geometry_bootstrap": [
+            -18.75,
+            6.25
+          ]
+        },
+        "min_raw_E": {
+          "selected": 18,
+          "gain_over_first": 5,
+          "loss_from_first": 2,
+          "changed_selected_index": 23,
+          "tie_cases": 0,
+          "ties_valid_limit": [
+            18,
+            18
+          ],
+          "conditional_on_covered": [
+            18,
+            23
+          ],
+          "valid_invalid_pair_wins": 27,
+          "valid_invalid_pair_ties": 0,
+          "pair_comparisons": 44,
+          "pair_auc": 0.6136363636363636,
+          "macro_case_auc": 0.630952380952381,
+          "ci95_pp_paired_fixed_fit_geometry_bootstrap": [
+            -6.25,
+            25.0
+          ]
+        },
+        "max_native_q": {
+          "selected": 15,
+          "gain_over_first": 4,
+          "loss_from_first": 4,
+          "changed_selected_index": 24,
+          "tie_cases": 0,
+          "ties_valid_limit": [
+            15,
+            15
+          ],
+          "conditional_on_covered": [
+            15,
+            23
+          ],
+          "valid_invalid_pair_wins": 22,
+          "valid_invalid_pair_ties": 0,
+          "pair_comparisons": 44,
+          "pair_auc": 0.5,
+          "macro_case_auc": 0.5178571428571428,
+          "ci95_pp_paired_fixed_fit_geometry_bootstrap": [
+            -15.625,
+            18.75
+          ]
+        },
+        "min_free_unit_move": {
+          "selected": 14,
+          "gain_over_first": 3,
+          "loss_from_first": 4,
+          "changed_selected_index": 23,
+          "tie_cases": 0,
+          "ties_valid_limit": [
+            14,
+            14
+          ],
+          "conditional_on_covered": [
+            14,
+            23
+          ],
+          "valid_invalid_pair_wins": 21,
+          "valid_invalid_pair_ties": 0,
+          "pair_comparisons": 44,
+          "pair_auc": 0.4772727272727273,
+          "macro_case_auc": 0.494047619047619,
+          "ci95_pp_paired_fixed_fit_geometry_bootstrap": [
+            -18.75,
+            12.5
+          ]
+        },
+        "max_worst_margin": {
+          "selected": 19,
+          "gain_over_first": 6,
+          "loss_from_first": 2,
+          "changed_selected_index": 26,
+          "tie_cases": 0,
+          "ties_valid_limit": [
+            19,
+            19
+          ],
+          "conditional_on_covered": [
+            19,
+            23
+          ],
+          "valid_invalid_pair_wins": 33,
+          "valid_invalid_pair_ties": 0,
+          "pair_comparisons": 44,
+          "pair_auc": 0.75,
+          "macro_case_auc": 0.744047619047619,
+          "ci95_pp_paired_fixed_fit_geometry_bootstrap": [
+            -3.125,
+            28.125
+          ]
+        }
+      }
+    },
+    "64": {
+      "first": 14,
+      "covered": 20,
+      "empty": 12,
+      "mixed": 9,
+      "all_four_valid": 11,
+      "before_pool_random_expectation": 14.75,
+      "unique_words_distribution": [
+        0,
+        22,
+        7,
+        3,
+        0
+      ],
+      "eligible_rank": true,
+      "sharpness_pre_board_rms_percentiles": [
+        5.356756210327148,
+        6.520152807235718,
+        8.186173439025879
+      ],
+      "selectors": {
+        "min_normalized_E": {
+          "selected": 17,
+          "gain_over_first": 4,
+          "loss_from_first": 1,
+          "changed_selected_index": 24,
+          "tie_cases": 2,
+          "ties_valid_limit": [
+            17,
+            17
+          ],
+          "conditional_on_covered": [
+            17,
+            20
+          ],
+          "valid_invalid_pair_wins": 18,
+          "valid_invalid_pair_ties": 0,
+          "pair_comparisons": 27,
+          "pair_auc": 0.6666666666666666,
+          "macro_case_auc": 0.6666666666666666,
+          "ci95_pp_paired_fixed_fit_geometry_bootstrap": [
+            -3.125,
+            21.875
+          ]
+        },
+        "max_normalized_E": {
+          "selected": 14,
+          "gain_over_first": 1,
+          "loss_from_first": 1,
+          "changed_selected_index": 22,
+          "tie_cases": 0,
+          "ties_valid_limit": [
+            14,
+            14
+          ],
+          "conditional_on_covered": [
+            14,
+            20
+          ],
+          "valid_invalid_pair_wins": 9,
+          "valid_invalid_pair_ties": 0,
+          "pair_comparisons": 27,
+          "pair_auc": 0.3333333333333333,
+          "macro_case_auc": 0.3333333333333333,
+          "ci95_pp_paired_fixed_fit_geometry_bootstrap": [
+            -9.375,
+            9.375
+          ]
+        },
+        "min_raw_E": {
+          "selected": 18,
+          "gain_over_first": 4,
+          "loss_from_first": 0,
+          "changed_selected_index": 23,
+          "tie_cases": 0,
+          "ties_valid_limit": [
+            18,
+            18
+          ],
+          "conditional_on_covered": [
+            18,
+            20
+          ],
+          "valid_invalid_pair_wins": 20,
+          "valid_invalid_pair_ties": 0,
+          "pair_comparisons": 27,
+          "pair_auc": 0.7407407407407407,
+          "macro_case_auc": 0.7407407407407407,
+          "ci95_pp_paired_fixed_fit_geometry_bootstrap": [
+            3.125,
+            25.0
+          ]
+        },
+        "max_native_q": {
+          "selected": 16,
+          "gain_over_first": 3,
+          "loss_from_first": 1,
+          "changed_selected_index": 25,
+          "tie_cases": 0,
+          "ties_valid_limit": [
+            16,
+            16
+          ],
+          "conditional_on_covered": [
+            16,
+            20
+          ],
+          "valid_invalid_pair_wins": 15,
+          "valid_invalid_pair_ties": 0,
+          "pair_comparisons": 27,
+          "pair_auc": 0.5555555555555556,
+          "macro_case_auc": 0.5555555555555555,
+          "ci95_pp_paired_fixed_fit_geometry_bootstrap": [
+            -6.25,
+            18.75
+          ]
+        },
+        "min_free_unit_move": {
+          "selected": 15,
+          "gain_over_first": 2,
+          "loss_from_first": 1,
+          "changed_selected_index": 25,
+          "tie_cases": 0,
+          "ties_valid_limit": [
+            15,
+            15
+          ],
+          "conditional_on_covered": [
+            15,
+            20
+          ],
+          "valid_invalid_pair_wins": 15,
+          "valid_invalid_pair_ties": 0,
+          "pair_comparisons": 27,
+          "pair_auc": 0.5555555555555556,
+          "macro_case_auc": 0.5555555555555555,
+          "ci95_pp_paired_fixed_fit_geometry_bootstrap": [
+            -6.25,
+            12.5
+          ]
+        },
+        "max_worst_margin": {
+          "selected": 18,
+          "gain_over_first": 4,
+          "loss_from_first": 0,
+          "changed_selected_index": 24,
+          "tie_cases": 0,
+          "ties_valid_limit": [
+            18,
+            18
+          ],
+          "conditional_on_covered": [
+            18,
+            20
+          ],
+          "valid_invalid_pair_wins": 21,
+          "valid_invalid_pair_ties": 0,
+          "pair_comparisons": 27,
+          "pair_auc": 0.7777777777777778,
+          "macro_case_auc": 0.7777777777777778,
+          "ci95_pp_paired_fixed_fit_geometry_bootstrap": [
+            3.125,
+            25.0
+          ]
+        }
+      }
+    },
+    "128": {
+      "first": 15,
+      "covered": 17,
+      "empty": 15,
+      "mixed": 5,
+      "all_four_valid": 12,
+      "before_pool_random_expectation": 14.25,
+      "unique_words_distribution": [
+        0,
+        25,
+        6,
+        1,
+        0
+      ],
+      "eligible_rank": false,
+      "sharpness_pre_board_rms_percentiles": [
+        5.357367515563965,
+        6.528285264968872,
+        8.18617057800293
+      ],
+      "selectors": {
+        "min_normalized_E": {
+          "selected": 16,
+          "gain_over_first": 2,
+          "loss_from_first": 1,
+          "changed_selected_index": 24,
+          "tie_cases": 9,
+          "ties_valid_limit": [
+            16,
+            16
+          ],
+          "conditional_on_covered": [
+            16,
+            17
+          ],
+          "valid_invalid_pair_wins": 11,
+          "valid_invalid_pair_ties": 0,
+          "pair_comparisons": 15,
+          "pair_auc": 0.7333333333333333,
+          "macro_case_auc": 0.7333333333333333,
+          "ci95_pp_paired_fixed_fit_geometry_bootstrap": [
+            -6.25,
+            12.5
+          ]
+        },
+        "max_normalized_E": {
+          "selected": 14,
+          "gain_over_first": 0,
+          "loss_from_first": 1,
+          "changed_selected_index": 17,
+          "tie_cases": 8,
+          "ties_valid_limit": [
+            14,
+            14
+          ],
+          "conditional_on_covered": [
+            14,
+            17
+          ],
+          "valid_invalid_pair_wins": 4,
+          "valid_invalid_pair_ties": 0,
+          "pair_comparisons": 15,
+          "pair_auc": 0.26666666666666666,
+          "macro_case_auc": 0.26666666666666666,
+          "ci95_pp_paired_fixed_fit_geometry_bootstrap": [
+            -9.375,
+            0.0
+          ]
+        },
+        "min_raw_E": {
+          "selected": 17,
+          "gain_over_first": 2,
+          "loss_from_first": 0,
+          "changed_selected_index": 26,
+          "tie_cases": 0,
+          "ties_valid_limit": [
+            17,
+            17
+          ],
+          "conditional_on_covered": [
+            17,
+            17
+          ],
+          "valid_invalid_pair_wins": 13,
+          "valid_invalid_pair_ties": 0,
+          "pair_comparisons": 15,
+          "pair_auc": 0.8666666666666667,
+          "macro_case_auc": 0.8666666666666666,
+          "ci95_pp_paired_fixed_fit_geometry_bootstrap": [
+            0.0,
+            15.625
+          ]
+        },
+        "max_native_q": {
+          "selected": 15,
+          "gain_over_first": 1,
+          "loss_from_first": 1,
+          "changed_selected_index": 27,
+          "tie_cases": 0,
+          "ties_valid_limit": [
+            15,
+            15
+          ],
+          "conditional_on_covered": [
+            15,
+            17
+          ],
+          "valid_invalid_pair_wins": 12,
+          "valid_invalid_pair_ties": 0,
+          "pair_comparisons": 15,
+          "pair_auc": 0.8,
+          "macro_case_auc": 0.7999999999999999,
+          "ci95_pp_paired_fixed_fit_geometry_bootstrap": [
+            -9.375,
+            9.375
+          ]
+        },
+        "min_free_unit_move": {
+          "selected": 15,
+          "gain_over_first": 1,
+          "loss_from_first": 1,
+          "changed_selected_index": 26,
+          "tie_cases": 0,
+          "ties_valid_limit": [
+            15,
+            15
+          ],
+          "conditional_on_covered": [
+            15,
+            17
+          ],
+          "valid_invalid_pair_wins": 13,
+          "valid_invalid_pair_ties": 0,
+          "pair_comparisons": 15,
+          "pair_auc": 0.8666666666666667,
+          "macro_case_auc": 0.8666666666666666,
+          "ci95_pp_paired_fixed_fit_geometry_bootstrap": [
+            -9.375,
+            9.375
+          ]
+        },
+        "max_worst_margin": {
+          "selected": 17,
+          "gain_over_first": 2,
+          "loss_from_first": 0,
+          "changed_selected_index": 25,
+          "tie_cases": 0,
+          "ties_valid_limit": [
+            17,
+            17
+          ],
+          "conditional_on_covered": [
+            17,
+            17
+          ],
+          "valid_invalid_pair_wins": 14,
+          "valid_invalid_pair_ties": 0,
+          "pair_comparisons": 15,
+          "pair_auc": 0.9333333333333333,
+          "macro_case_auc": 0.9333333333333333,
+          "ci95_pp_paired_fixed_fit_geometry_bootstrap": [
+            0.0,
+            15.625
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "K": [
+    1,
+    2,
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64,
+    96,
+    128,
+    160
+  ],
+  "frozen_weight_sha256": "3caa4fd5019658feea59c2244e9acd9f75b06c6d8bde6cdbf67c4a3e33cb12dc",
+  "historical_private_prelock_sha256": "0fbbfc677caf7bfd8157d8416f3c7696e57d49ab332cac901405f50ec1480b41",
+  "lengths": [
+    12,
+    24,
+    36
+  ],
+  "native_source_sha256": {
+    "experiments/E18/bench_bank.py": "3f82fba5c6606202187ff039f2ee29a5e17b9622412e506e18473c200f37680f",
+    "experiments/L19/l19_data.py": "59e094b62ca44ad93f216fd8ea49458b7f054a3ba69123ddf2682f6b7c885810",
+    "experiments/R25-mixed-random-scratch/emit_held.py": "c8c6d182d3ea52ca00fdd76ea1b0157838ac498ddab306fc020a6c35a253ea83",
+    "experiments/R25-mixed-random-scratch/fit_native.py": "6f9f83cc1a68f596de99e9793f73ebcb3939aa4372a46c4effbef1f593997141",
+    "experiments/R25-mixed-random-scratch/grade_dev.py": "35b0105410d53ddc27b86c3e44bf57da3e57de6de9b0bbb644212950548ed2ae"
+  },
+  "not_for_tuning": true,
+  "optimizer_updates": 1280,
+  "original_native_script_sha256": "bf9c29296c319cc27ed65f3e99b1ff84664f536022158040a7c3d3f6d9783356",
+  "pairs_per_length": 96,
+  "prior_replay_scope": "known local prior named fixtures only; no isomorphism disjointness claim",
+  "scope": "historical fixed STRM preview, not the later final hold",
+  "seed": 29,
+  "solve_rule": "both expected legal words; far and every distance graded separately",
+  "source_stage_sha256": "cd14e49d774b50887b50f5d3b2e9b817b369f043c660054e3c79f425fdbd0691",
+  "training": "R25 true random n24 long, fresh init, native Linux",
+  "width": 81
+}

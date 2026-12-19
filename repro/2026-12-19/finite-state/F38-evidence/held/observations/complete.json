@@ -1,0 +1,16 @@
+{
+  "plan": "ea841ea58b25ffdeb71f084b4003915cf01a4015890ba645b07470385e342152",
+  "all_native_returns": {
+    "29": "781c7236d97a6de863380e8aa7bce513f2e4392afa1402a3cec210189e0129a4",
+    "53": "75d6e49e71c5e503e79524a9b0c8901afc942211e4bfa3895b086d3ec51faadb"
+  },
+  "host": {
+    "workspace_free_bytes": 25470701568,
+    "idle": 79.42,
+    "memory_free_pct": 71,
+    "therm": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+    "epoch": 1797662730.052174
+  },
+  "no_fixture_reuse": true,
+  "no_new_fit": true
+}

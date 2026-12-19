@@ -1,0 +1,87 @@
+{
+  "exact_raw": "45df692dfaa303744a0e572bbb4e5e1ca9ff552be52ed4f8d6c35dab7408cb94",
+  "existing_metadata_only": {
+    "artifacts/REG1/conditional-all-site-transfer/inputs.npz": {
+      "literal_sha_only_count": 1920,
+      "sha": "82e037ed0ba5d4e9b194cef73c81f568cac580c9c85c1fab54b8dfeaaf5a24a6"
+    },
+    "artifacts/REG1/conditional-objective-fresh/inputs.npz": {
+      "literal_sha_only_count": 2304,
+      "sha": "b68c86d74ef7b456aac6837a7277dbf6f5426467a09cc54e92daabc1546f72b3"
+    },
+    "artifacts/REG1/conditional-width-transfer/inputs.npz": {
+      "literal_sha_only_count": 1152,
+      "sha": "3d0b51e6e35d7a24b2bbe9887e0d3b1b57ab05789331b7927033c1a2bec7f5f6"
+    },
+    "artifacts/REG1/prefix-query-exposure-fresh/inputs.npz": {
+      "literal_sha_only_count": 1200,
+      "sha": "5307ae1be80421185a1d1c734abaa636109ed992b0eeeb4639eba729d1db7d4e"
+    },
+    "artifacts/REG1/prefix-structural-transfer-registered/inputs.npz": {
+      "literal_sha_only_count": 1200,
+      "sha": "253c5bccc0c6a53eb5f96baa5febc67dcd0986af3f9c354b80c0d236f866a5f7"
+    },
+    "dev": {
+      "literal_sha_only_count": 364,
+      "sha": "fc64dd55d1270e3fb141e7ac612ef3100ff4902f3c58d564a787ca73386308d0"
+    },
+    "train": {
+      "literal_sha_only_count": 1600,
+      "sha": "2e384682d45ded236c121c63f3f2e68f77bdc04a762f848c4e647341996e91ef"
+    }
+  },
+  "forecasts_run_by_input_generator": false,
+  "gate": {
+    "passed_fixed32_same_contrast": {
+      "29:PARITY": {
+        "paired_full_gain_pp": 30.09259259259259,
+        "paired_whole_family_ci95": [
+          25.462962962962965,
+          34.72222222222222
+        ]
+      },
+      "29:RESET": {
+        "paired_full_gain_pp": 26.171875,
+        "paired_whole_family_ci95": [
+          22.65625,
+          29.6875
+        ]
+      },
+      "53:PARITY": {
+        "paired_full_gain_pp": 34.25925925925926,
+        "paired_whole_family_ci95": [
+          30.09259259259259,
+          38.425925925925924
+        ]
+      },
+      "53:RESET": {
+        "paired_full_gain_pp": 23.6328125,
+        "paired_whole_family_ci95": [
+          20.8984375,
+          26.3671875
+        ]
+      }
+    },
+    "phase_cmp_SHA": "7ffdf4b26bb9f9bc0009cee0a7b8e1a62954e6448955e0664a0b38e91560776b",
+    "prenamed_gate_SHA": "09c598fa3bcdfb0529b11d59871d0a2258297987e43b2ec37e0873e7dafc60f1"
+  },
+  "input_seed": 20261219094411,
+  "proof": {
+    "all_complete_literal_tapes": 1536,
+    "independent_truth_both_queries_and_variants": true,
+    "parity": 192,
+    "physical_start_variants": 3072,
+    "reset": 192,
+    "total_program_families": 384
+  },
+  "protocol": "223e2254ad7e117bfbff448905bb190df1bfb7fdbcfa56eeaed54d7dee222ec8",
+  "rejected_literal_draws": 0,
+  "source": "0cb7d054ee776781755d923b894ea99788246ceb4e9fd719e4db9f214f45dd8f",
+  "source_roles": [
+    "base",
+    "early_KEEP_to_FLIP",
+    "late_KEEP_to_FLIP",
+    "strictly_after_both_order"
+  ],
+  "width": 65
+}

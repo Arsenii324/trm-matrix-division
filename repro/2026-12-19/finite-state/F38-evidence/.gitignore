@@ -1,0 +1,8 @@
+# Exact frozen input and output arrays for this one finite-state study.
+!held/inputs.npz
+!held/observations/29-long_endpoint_K8.npz
+!held/observations/29-long_spread_K8.npz
+!held/observations/29-short_spread_K8.npz
+!held/observations/53-long_endpoint_K8.npz
+!held/observations/53-long_spread_K8.npz
+!held/observations/53-short_spread_K8.npz

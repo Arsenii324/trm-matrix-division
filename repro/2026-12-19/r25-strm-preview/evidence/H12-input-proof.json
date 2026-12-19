@@ -1,0 +1,11 @@
+{
+  "distinct_in_role": 96,
+  "grade_sha": "3f64683dd30a790a8b49d47bfe623cf72cb2dd9a219da4318d94d045de592a70",
+  "h": 12,
+  "model_sha": "7d6addb304358a046f3ba63d818be9079e80db5a22938d2d084f630fdd632cbf",
+  "n_active": 25,
+  "named_geometry_ids_sha": "97e571ec13c67d5081e84a8201167741e508b73e446ba45634a83936bddadbca",
+  "prior_inputs": [],
+  "rows": 96,
+  "seed": 18234065757991653352
+}

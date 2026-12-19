@@ -1,0 +1,56 @@
+{
+  "clock": [
+    {
+      "active_start_sha": {},
+      "actual_alpha": 0.0,
+      "batch": 8,
+      "compact": false,
+      "cpu_s": 2.8761115150000034,
+      "mean_cpu_ms": 29.9594949479167,
+      "microsteps": 160,
+      "n_chains": 1,
+      "physical_module_calls": 1920,
+      "physical_site_width": 81,
+      "recorded_output_ties": 0,
+      "start_sha": {},
+      "timing_kind": "one continued max-cap trace, instrumentation included",
+      "wall_s": 2.877633194992086
+    },
+    {
+      "active_start_sha": {},
+      "actual_alpha": 0.0,
+      "batch": 8,
+      "compact": false,
+      "cpu_s": 3.126170235,
+      "mean_cpu_ms": 32.56427328125,
+      "microsteps": 160,
+      "n_chains": 1,
+      "physical_module_calls": 1920,
+      "physical_site_width": 81,
+      "recorded_output_ties": 0,
+      "start_sha": {},
+      "timing_kind": "one continued max-cap trace, instrumentation included",
+      "wall_s": 3.127166710983147
+    }
+  ],
+  "direct_prefix": [
+    {
+      "K": 96,
+      "boards": 8,
+      "physical_calls": 96
+    },
+    {
+      "K": 96,
+      "boards": 8,
+      "physical_calls": 96
+    }
+  ],
+  "fit_seed": 29,
+  "locked_input": "7676ac26193336216ab5f9be9ef11e5dbcded1e266f55999377b375a2d775772",
+  "n_chains": 1,
+  "no_train_or_choice": true,
+  "raw": "ab8df283d9332f2cb221ddc0ddd8468cdabfbcd0a827d00fe89e0cd0ebf651c9",
+  "stage": "cd14e49d774b50887b50f5d3b2e9b817b369f043c660054e3c79f425fdbd0691",
+  "updates": 160,
+  "weight": "3caa4fd5019658feea59c2244e9acd9f75b06c6d8bde6cdbf67c4a3e33cb12dc"
+}

@@ -1,0 +1,20 @@
+{
+  "frozen_data": "45df692dfaa303744a0e572bbb4e5e1ca9ff552be52ed4f8d6c35dab7408cb94",
+  "bank_meta": "57b982f5eca04a467682e03da4129ca55a8040f4d6951ba1e5bbf1a83caa8a02",
+  "gate": "223e2254ad7e117bfbff448905bb190df1bfb7fdbcfa56eeaed54d7dee222ec8",
+  "fits": "2ca1a8d1991facdb5221a884abe15441f7d6dcd35e5361080b6039d63630737f",
+  "writer": "5d211b28075409d873536d0c95c26d6eec2a18d0c1ac2ed7613de00423353c01",
+  "paired_arch_forecast_code": "ded4d502d3615ef0badd467d85ed0a6612ee96f08b15b1d0056343abb4c34283",
+  "equal_actual_updates": 640,
+  "held_input_families": 384,
+  "caps": [
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "weight_read_selection": "everything original terminal",
+  "one_exact_initializer_per_family": true,
+  "no_final_age_choice": true
+}

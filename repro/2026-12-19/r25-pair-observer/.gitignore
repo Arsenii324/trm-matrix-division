@@ -1,0 +1,3 @@
+# Exact archived diagnostics and the only 32 previously used synthetic DEV rows.
+!evidence/traces.npz
+!evidence/selected-development-inputs.npz

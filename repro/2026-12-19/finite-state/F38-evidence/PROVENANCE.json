@@ -1,0 +1,9 @@
+{
+  "existing_public_grader_sha256": "24f09497ac5b73641303103d00fd4f1eaefb07848e619d4e6882b082d97ec6de",
+  "intact_release_records": 27,
+  "kept_scope": "finite RESET/PARITY only, six frozen replicas",
+  "numeric_and_source_replay_manifest_sha256": "0ea17743b4e9196cb6590d59083ccdbcd11b937059bdb97c3e6d165490b6a6be",
+  "old_native_manifest_sha256": "2f42ecac93f27f18f1ba1c607c46395a496f39f5a4ada227871f21a4cc1baaa6",
+  "source_private_archive_sha256": "b15c6912a4ae09c332b0c7d26499026a275e8609686419f36854bf4cc06b3d10",
+  "why_subset": "One already-published grader is reused. Original private framing/plan notes are not copied; exact raw words, positional data, receipts, and source code remain."
+}

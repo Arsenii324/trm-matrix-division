@@ -1,0 +1,45 @@
+{
+  "already_exposed_DEV_subset_sha256": "68f58a1a42190b1e1a2ea53856d5259f2b97146e98f168584a1c547185087694",
+  "exact_frozen_weight_sha256": "979d5de367b49826efa5ef3493c64c21a0fb0800aa41f5f84f62ac4895ecd7dd",
+  "exclusions": [
+    "trained weights and optimizer, larger DEV fixtures, private prelock instructions, older host logs, later held or evaluation authorities"
+  ],
+  "files": {
+    "evidence/capture-public.json": {
+      "bytes": 3376,
+      "sha256": "92364b0c18a3c80f53baef585ee108de47d20489f89bfd6f4736ea067ed32db8"
+    },
+    "evidence/native-exact-cold.json": {
+      "bytes": 16116,
+      "sha256": "84b0c3a9297579299db0f060b837abb76a6af36f4b5481b22c0395fc659f115b"
+    },
+    "evidence/selected-development-inputs.npz": {
+      "bytes": 7878,
+      "sha256": "68f58a1a42190b1e1a2ea53856d5259f2b97146e98f168584a1c547185087694"
+    },
+    "evidence/traces.npz": {
+      "bytes": 460586,
+      "sha256": "b28913ead326d57e608340e8aadda3c25291c40aa4ba2908c1a7c671be958ae3"
+    },
+    "observe_frozen.reference.py": {
+      "bytes": 10534,
+      "sha256": "e33c8e1ea635a50a80e71b61b4b77213db97735974e587b6a6edbe7cd749ae2e"
+    },
+    "report.ru.md": {
+      "bytes": 6058,
+      "sha256": "55c0f3a34aed383928c1f38c22e028e8782188f63a40e336843b3976db912ab5"
+    },
+    "verify.py": {
+      "bytes": 8625,
+      "sha256": "821a139797f3778f9696eab5c5bf398b761107d88f488e15e1ea5aa16f12a945"
+    }
+  },
+  "limit": "The exact original predeclared subset is fixed; this public pack does not independently reconstruct its selection from the private full bank.",
+  "native_custody_archive_sha256": "dddfbd62b9570ef514b1d88770fba24332f4d98ca0b6dd403613ad34e179bae3",
+  "original_capture_sha256": "d87db71574cb6b203f1988f6a35edcf01a8197f7e1d77c761f41c1d793e7a666",
+  "original_cold_grader_sha256": "269aadd148fb286f2a56ad00f0be44745457f2f32fa7a3e1c4314cc3db1851ba",
+  "original_exact_numeric_proof_sha256": "84b0c3a9297579299db0f060b837abb76a6af36f4b5481b22c0395fc659f115b",
+  "original_native_observer_sha256": "51e6917caba1b49385fd796ad2b54e7df674232325c18a922b36b7e144255b9c",
+  "private_full_DEV_panel_sha256": "471ee4c3861de24c77e26cd6d77ba7e6f809a1ee6b0c133ec833134ffa956c60",
+  "scope": "finite already-exposed DEV observer for one frozen Pair EBR checkpoint, no later held or fit choices"
+}

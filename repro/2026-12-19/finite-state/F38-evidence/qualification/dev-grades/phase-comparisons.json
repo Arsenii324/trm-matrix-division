@@ -1,0 +1,4523 @@
+{
+  "summary": {
+    "29": {
+      "4": {
+        "RESET": {
+          "short": {
+            "table": {
+              "short_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 288,
+                  "endpoint": 405,
+                  "oracle_complete": 288,
+                  "min_energy_complete": 288,
+                  "first_wrong_or_H_plus_one": 5316,
+                  "wrong_given_right_prior": 284,
+                  "wrong_but_locally_consistent": 231,
+                  "exact_output_bits": 5405
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 278,
+                  "endpoint": 419,
+                  "oracle_complete": 278,
+                  "min_energy_complete": 278,
+                  "first_wrong_or_H_plus_one": 5099,
+                  "wrong_given_right_prior": 308,
+                  "wrong_but_locally_consistent": 273,
+                  "exact_output_bits": 5339
+                }
+              },
+              "long_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 297,
+                  "endpoint": 409,
+                  "oracle_complete": 297,
+                  "min_energy_complete": 297,
+                  "first_wrong_or_H_plus_one": 5295,
+                  "wrong_given_right_prior": 284,
+                  "wrong_but_locally_consistent": 212,
+                  "exact_output_bits": 5424
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  -1.953125,
+                  2.734375,
+                  -1.953125,
+                  -1.953125
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -6.4453125,
+                    -1.5625,
+                    -6.4453125,
+                    -6.4453125
+                  ],
+                  [
+                    2.5390625,
+                    7.03125,
+                    2.5390625,
+                    2.5390625
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  1.7578125,
+                  0.78125,
+                  1.7578125,
+                  1.7578125
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -2.734375,
+                    -4.6875,
+                    -2.734375,
+                    -2.734375
+                  ],
+                  [
+                    6.25,
+                    6.1767578125,
+                    6.25,
+                    6.25
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  3.7109375,
+                  -1.953125,
+                  3.7109375,
+                  3.7109375
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -0.5859375,
+                    -6.25,
+                    -0.5859375,
+                    -0.5859375
+                  ],
+                  [
+                    7.8125,
+                    2.1484375,
+                    7.8125,
+                    7.8125
+                  ]
+                ]
+              }
+            }
+          },
+          "long": {
+            "table": {
+              "short_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 23,
+                  "endpoint": 408,
+                  "oracle_complete": 23,
+                  "min_energy_complete": 23,
+                  "first_wrong_or_H_plus_one": 6843,
+                  "wrong_given_right_prior": 2067,
+                  "wrong_but_locally_consistent": 2674,
+                  "exact_output_bits": 13179
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 18,
+                  "endpoint": 431,
+                  "oracle_complete": 18,
+                  "min_energy_complete": 18,
+                  "first_wrong_or_H_plus_one": 6418,
+                  "wrong_given_right_prior": 2040,
+                  "wrong_but_locally_consistent": 2811,
+                  "exact_output_bits": 13069
+                }
+              },
+              "long_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 36,
+                  "endpoint": 398,
+                  "oracle_complete": 36,
+                  "min_energy_complete": 36,
+                  "first_wrong_or_H_plus_one": 7227,
+                  "wrong_given_right_prior": 1954,
+                  "wrong_but_locally_consistent": 2630,
+                  "exact_output_bits": 13336
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  -0.9765625,
+                  4.4921875,
+                  -0.9765625,
+                  -0.9765625
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -3.125,
+                    0.78125,
+                    -3.125,
+                    -3.125
+                  ],
+                  [
+                    1.171875,
+                    8.203125,
+                    1.171875,
+                    1.171875
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  2.5390625,
+                  -1.953125,
+                  2.5390625,
+                  2.5390625
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -0.5859375,
+                    -7.03125,
+                    -0.5859375,
+                    -0.5859375
+                  ],
+                  [
+                    5.859375,
+                    3.0517578125,
+                    5.859375,
+                    5.859375
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  3.515625,
+                  -6.4453125,
+                  3.515625,
+                  3.515625
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    0.78125,
+                    -11.328125,
+                    0.78125,
+                    0.78125
+                  ],
+                  [
+                    6.25,
+                    -1.7578125,
+                    6.25,
+                    6.25
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        "PARITY": {
+          "short": {
+            "table": {
+              "short_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 58,
+                  "endpoint": 123,
+                  "oracle_complete": 58,
+                  "min_energy_complete": 58,
+                  "first_wrong_or_H_plus_one": 1857,
+                  "wrong_given_right_prior": 251,
+                  "wrong_but_locally_consistent": 260,
+                  "exact_output_bits": 1937
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 40,
+                  "endpoint": 121,
+                  "oracle_complete": 40,
+                  "min_energy_complete": 40,
+                  "first_wrong_or_H_plus_one": 1710,
+                  "wrong_given_right_prior": 293,
+                  "wrong_but_locally_consistent": 295,
+                  "exact_output_bits": 1860
+                }
+              },
+              "long_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 67,
+                  "endpoint": 129,
+                  "oracle_complete": 67,
+                  "min_energy_complete": 67,
+                  "first_wrong_or_H_plus_one": 1867,
+                  "wrong_given_right_prior": 263,
+                  "wrong_but_locally_consistent": 241,
+                  "exact_output_bits": 1944
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  -8.333333333333332,
+                  -0.9259259259259258,
+                  -8.333333333333332,
+                  -8.333333333333332
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -12.5,
+                    -4.62962962962963,
+                    -12.5,
+                    -12.5
+                  ],
+                  [
+                    -4.166666666666666,
+                    2.7777777777777777,
+                    -4.166666666666666,
+                    -4.166666666666666
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  4.166666666666666,
+                  2.7777777777777777,
+                  4.166666666666666,
+                  4.166666666666666
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -0.4629629629629629,
+                    -2.7777777777777777,
+                    -0.4629629629629629,
+                    -0.4629629629629629
+                  ],
+                  [
+                    9.25925925925926,
+                    7.87037037037037,
+                    9.25925925925926,
+                    9.25925925925926
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  12.5,
+                  3.7037037037037033,
+                  12.5,
+                  12.5
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    7.4074074074074066,
+                    -1.8518518518518516,
+                    7.4074074074074066,
+                    7.4074074074074066
+                  ],
+                  [
+                    17.59259259259259,
+                    9.722222222222223,
+                    17.59259259259259,
+                    17.59259259259259
+                  ]
+                ]
+              }
+            }
+          },
+          "long": {
+            "table": {
+              "short_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 2,
+                  "endpoint": 105,
+                  "oracle_complete": 2,
+                  "min_energy_complete": 2,
+                  "first_wrong_or_H_plus_one": 2092,
+                  "wrong_given_right_prior": 1236,
+                  "wrong_but_locally_consistent": 1758,
+                  "exact_output_bits": 4494
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 0,
+                  "endpoint": 111,
+                  "oracle_complete": 0,
+                  "min_energy_complete": 0,
+                  "first_wrong_or_H_plus_one": 1847,
+                  "wrong_given_right_prior": 1260,
+                  "wrong_but_locally_consistent": 1834,
+                  "exact_output_bits": 4394
+                }
+              },
+              "long_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 1,
+                  "endpoint": 104,
+                  "oracle_complete": 1,
+                  "min_energy_complete": 1,
+                  "first_wrong_or_H_plus_one": 2220,
+                  "wrong_given_right_prior": 1260,
+                  "wrong_but_locally_consistent": 1671,
+                  "exact_output_bits": 4557
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  -0.9259259259259258,
+                  2.7777777777777777,
+                  -0.9259259259259258,
+                  -0.9259259259259258
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -2.314814814814815,
+                    -1.3888888888888888,
+                    -2.314814814814815,
+                    -2.314814814814815
+                  ],
+                  [
+                    0.0,
+                    6.944444444444445,
+                    0.0,
+                    0.0
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  -0.4629629629629629,
+                  -0.4629629629629629,
+                  -0.4629629629629629,
+                  -0.4629629629629629
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -1.8518518518518516,
+                    -4.62962962962963,
+                    -1.8518518518518516,
+                    -1.8518518518518516
+                  ],
+                  [
+                    0.9259259259259258,
+                    3.7037037037037033,
+                    0.9259259259259258,
+                    0.9259259259259258
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  0.4629629629629629,
+                  -3.2407407407407405,
+                  0.4629629629629629,
+                  0.4629629629629629
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    0.0,
+                    -6.481481481481481,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    1.3888888888888888,
+                    -0.4629629629629629,
+                    1.3888888888888888,
+                    1.3888888888888888
+                  ]
+                ]
+              }
+            }
+          }
+        }
+      },
+      "8": {
+        "RESET": {
+          "short": {
+            "table": {
+              "short_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 502,
+                  "endpoint": 505,
+                  "oracle_complete": 503,
+                  "min_energy_complete": 305,
+                  "first_wrong_or_H_plus_one": 6407,
+                  "wrong_given_right_prior": 10,
+                  "wrong_but_locally_consistent": 5,
+                  "exact_output_bits": 5905
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 511,
+                  "endpoint": 512,
+                  "oracle_complete": 511,
+                  "min_energy_complete": 344,
+                  "first_wrong_or_H_plus_one": 6427,
+                  "wrong_given_right_prior": 1,
+                  "wrong_but_locally_consistent": 1,
+                  "exact_output_bits": 5918
+                }
+              },
+              "long_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 504,
+                  "endpoint": 510,
+                  "oracle_complete": 505,
+                  "min_energy_complete": 415,
+                  "first_wrong_or_H_plus_one": 6404,
+                  "wrong_given_right_prior": 8,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 5912
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  1.7578125,
+                  1.3671875,
+                  1.5625,
+                  7.6171875
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    0.5859375,
+                    0.390625,
+                    0.390625,
+                    2.9296875
+                  ],
+                  [
+                    3.125,
+                    2.5390625,
+                    2.734375,
+                    12.3046875
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  0.390625,
+                  0.9765625,
+                  0.390625,
+                  21.484375
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -1.171875,
+                    -0.1953125,
+                    -0.9765625,
+                    17.1875
+                  ],
+                  [
+                    1.953125,
+                    2.1484375,
+                    1.953125,
+                    25.9765625
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  -1.3671875,
+                  -0.390625,
+                  -1.171875,
+                  13.8671875
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -2.34375,
+                    -0.9765625,
+                    -1.953125,
+                    9.5703125
+                  ],
+                  [
+                    -0.5859375,
+                    0.0,
+                    -0.390625,
+                    18.1640625
+                  ]
+                ]
+              }
+            }
+          },
+          "long": {
+            "table": {
+              "short_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 155,
+                  "endpoint": 435,
+                  "oracle_complete": 156,
+                  "min_energy_complete": 46,
+                  "first_wrong_or_H_plus_one": 12415,
+                  "wrong_given_right_prior": 1176,
+                  "wrong_but_locally_consistent": 1264,
+                  "exact_output_bits": 15480
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 159,
+                  "endpoint": 511,
+                  "oracle_complete": 159,
+                  "min_energy_complete": 75,
+                  "first_wrong_or_H_plus_one": 12360,
+                  "wrong_given_right_prior": 1039,
+                  "wrong_but_locally_consistent": 1203,
+                  "exact_output_bits": 15678
+                }
+              },
+              "long_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 209,
+                  "endpoint": 494,
+                  "oracle_complete": 209,
+                  "min_energy_complete": 158,
+                  "first_wrong_or_H_plus_one": 13473,
+                  "wrong_given_right_prior": 946,
+                  "wrong_but_locally_consistent": 875,
+                  "exact_output_bits": 16099
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  0.78125,
+                  14.84375,
+                  0.5859375,
+                  5.6640625
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -2.9296875,
+                    11.5234375,
+                    -3.125,
+                    2.5390625
+                  ],
+                  [
+                    4.4921875,
+                    18.1640625,
+                    4.296875,
+                    8.7890625
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  10.546875,
+                  11.5234375,
+                  10.3515625,
+                  21.875
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    6.4453125,
+                    7.8125,
+                    6.0546875,
+                    17.3828125
+                  ],
+                  [
+                    14.84375,
+                    15.234375,
+                    14.7705078125,
+                    26.3671875
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  9.765625,
+                  -3.3203125,
+                  9.765625,
+                  16.2109375
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    5.2734375,
+                    -5.46875,
+                    5.2734375,
+                    11.71875
+                  ],
+                  [
+                    14.0625,
+                    -1.3671875,
+                    14.0625,
+                    20.703125
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        "PARITY": {
+          "short": {
+            "table": {
+              "short_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 193,
+                  "endpoint": 200,
+                  "oracle_complete": 193,
+                  "min_energy_complete": 82,
+                  "first_wrong_or_H_plus_one": 2614,
+                  "wrong_given_right_prior": 27,
+                  "wrong_but_locally_consistent": 10,
+                  "exact_output_bits": 2411
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 198,
+                  "endpoint": 205,
+                  "oracle_complete": 198,
+                  "min_energy_complete": 68,
+                  "first_wrong_or_H_plus_one": 2622,
+                  "wrong_given_right_prior": 19,
+                  "wrong_but_locally_consistent": 13,
+                  "exact_output_bits": 2416
+                }
+              },
+              "long_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 202,
+                  "endpoint": 207,
+                  "oracle_complete": 202,
+                  "min_energy_complete": 106,
+                  "first_wrong_or_H_plus_one": 2622,
+                  "wrong_given_right_prior": 20,
+                  "wrong_but_locally_consistent": 7,
+                  "exact_output_bits": 2421
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  2.314814814814815,
+                  2.314814814814815,
+                  2.314814814814815,
+                  -6.481481481481481
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -1.3888888888888888,
+                    -0.4629629629629629,
+                    -1.3888888888888888,
+                    -12.037037037037036
+                  ],
+                  [
+                    6.018518518518518,
+                    5.092592592592593,
+                    6.018518518518518,
+                    -1.3888888888888888
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  4.166666666666666,
+                  3.2407407407407405,
+                  4.166666666666666,
+                  11.11111111111111
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    0.9259259259259258,
+                    0.4629629629629629,
+                    0.9259259259259258,
+                    5.555555555555555
+                  ],
+                  [
+                    7.4074074074074066,
+                    6.018518518518518,
+                    7.4074074074074066,
+                    16.666666666666664
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  1.8518518518518516,
+                  0.9259259259259258,
+                  1.8518518518518516,
+                  17.59259259259259
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -0.4629629629629629,
+                    -0.9259259259259258,
+                    -0.4629629629629629,
+                    12.037037037037036
+                  ],
+                  [
+                    4.166666666666666,
+                    3.2407407407407405,
+                    4.166666666666666,
+                    23.61111111111111
+                  ]
+                ]
+              }
+            }
+          },
+          "long": {
+            "table": {
+              "short_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 12,
+                  "endpoint": 115,
+                  "oracle_complete": 12,
+                  "min_energy_complete": 4,
+                  "first_wrong_or_H_plus_one": 4101,
+                  "wrong_given_right_prior": 893,
+                  "wrong_but_locally_consistent": 1003,
+                  "exact_output_bits": 5592
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 11,
+                  "endpoint": 110,
+                  "oracle_complete": 11,
+                  "min_energy_complete": 2,
+                  "first_wrong_or_H_plus_one": 3870,
+                  "wrong_given_right_prior": 923,
+                  "wrong_but_locally_consistent": 1124,
+                  "exact_output_bits": 5441
+                }
+              },
+              "long_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 24,
+                  "endpoint": 116,
+                  "oracle_complete": 24,
+                  "min_energy_complete": 19,
+                  "first_wrong_or_H_plus_one": 4649,
+                  "wrong_given_right_prior": 849,
+                  "wrong_but_locally_consistent": 803,
+                  "exact_output_bits": 5836
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  -0.4629629629629629,
+                  -2.314814814814815,
+                  -0.4629629629629629,
+                  -0.9259259259259258
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -3.7037037037037033,
+                    -6.481481481481481,
+                    -3.7037037037037033,
+                    -3.2407407407407405
+                  ],
+                  [
+                    2.314814814814815,
+                    1.3888888888888888,
+                    2.314814814814815,
+                    0.9259259259259258
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  5.555555555555555,
+                  0.4629629629629629,
+                  5.555555555555555,
+                  6.944444444444445
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    2.314814814814815,
+                    -3.7037037037037033,
+                    2.314814814814815,
+                    3.2407407407407405
+                  ],
+                  [
+                    8.796296296296296,
+                    4.62962962962963,
+                    8.796296296296296,
+                    10.648148148148149
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  6.018518518518518,
+                  2.7777777777777777,
+                  6.018518518518518,
+                  7.87037037037037
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    2.314814814814815,
+                    -0.9259259259259258,
+                    2.314814814814815,
+                    4.62962962962963
+                  ],
+                  [
+                    10.185185185185185,
+                    6.944444444444445,
+                    10.185185185185185,
+                    11.400462962962962
+                  ]
+                ]
+              }
+            }
+          }
+        }
+      },
+      "16": {
+        "RESET": {
+          "short": {
+            "table": {
+              "short_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 511,
+                  "endpoint": 511,
+                  "oracle_complete": 512,
+                  "min_energy_complete": 305,
+                  "first_wrong_or_H_plus_one": 6431,
+                  "wrong_given_right_prior": 1,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 5919
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 512,
+                  "endpoint": 512,
+                  "oracle_complete": 512,
+                  "min_energy_complete": 347,
+                  "first_wrong_or_H_plus_one": 6432,
+                  "wrong_given_right_prior": 0,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 5920
+                }
+              },
+              "long_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 508,
+                  "endpoint": 511,
+                  "oracle_complete": 511,
+                  "min_energy_complete": 449,
+                  "first_wrong_or_H_plus_one": 6411,
+                  "wrong_given_right_prior": 4,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 5915
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  0.1953125,
+                  0.1953125,
+                  0.0,
+                  8.203125
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    3.1982421875
+                  ],
+                  [
+                    0.5859375,
+                    0.5859375,
+                    0.0,
+                    13.28125
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  -0.5859375,
+                  0.0,
+                  -0.1953125,
+                  28.125
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -1.3671875,
+                    -0.390625,
+                    -0.5859375,
+                    23.4375
+                  ],
+                  [
+                    0.1953125,
+                    0.5859375,
+                    0.0,
+                    33.0078125
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  -0.78125,
+                  -0.1953125,
+                  -0.1953125,
+                  19.921875
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -1.5625,
+                    -0.5859375,
+                    -0.5859375,
+                    15.625
+                  ],
+                  [
+                    -0.1953125,
+                    0.0,
+                    0.0,
+                    24.4140625
+                  ]
+                ]
+              }
+            }
+          },
+          "long": {
+            "table": {
+              "short_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 338,
+                  "endpoint": 448,
+                  "oracle_complete": 341,
+                  "min_energy_complete": 54,
+                  "first_wrong_or_H_plus_one": 16951,
+                  "wrong_given_right_prior": 300,
+                  "wrong_but_locally_consistent": 266,
+                  "exact_output_bits": 17353
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 440,
+                  "endpoint": 510,
+                  "oracle_complete": 440,
+                  "min_energy_complete": 102,
+                  "first_wrong_or_H_plus_one": 17668,
+                  "wrong_given_right_prior": 104,
+                  "wrong_but_locally_consistent": 108,
+                  "exact_output_bits": 17708
+                }
+              },
+              "long_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 478,
+                  "endpoint": 506,
+                  "oracle_complete": 481,
+                  "min_energy_complete": 309,
+                  "first_wrong_or_H_plus_one": 17887,
+                  "wrong_given_right_prior": 65,
+                  "wrong_but_locally_consistent": 128,
+                  "exact_output_bits": 17726
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  19.921875,
+                  12.109375,
+                  19.3359375,
+                  9.375
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    15.625,
+                    8.984375,
+                    15.1123046875,
+                    5.859375
+                  ],
+                  [
+                    24.21875,
+                    15.0390625,
+                    23.6328125,
+                    13.0859375
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  27.34375,
+                  11.328125,
+                  27.34375,
+                  49.8046875
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    23.7060546875,
+                    8.59375,
+                    23.828125,
+                    44.53125
+                  ],
+                  [
+                    30.9814453125,
+                    14.0625,
+                    30.859375,
+                    55.078125
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  7.421875,
+                  -0.78125,
+                  8.0078125,
+                  40.4296875
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    3.7109375,
+                    -2.1484375,
+                    4.296875,
+                    34.765625
+                  ],
+                  [
+                    11.1328125,
+                    0.390625,
+                    11.5234375,
+                    45.8984375
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        "PARITY": {
+          "short": {
+            "table": {
+              "short_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 216,
+                  "endpoint": 216,
+                  "oracle_complete": 216,
+                  "min_energy_complete": 82,
+                  "first_wrong_or_H_plus_one": 2664,
+                  "wrong_given_right_prior": 0,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 2448
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 216,
+                  "endpoint": 216,
+                  "oracle_complete": 216,
+                  "min_energy_complete": 70,
+                  "first_wrong_or_H_plus_one": 2664,
+                  "wrong_given_right_prior": 0,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 2448
+                }
+              },
+              "long_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 216,
+                  "endpoint": 216,
+                  "oracle_complete": 216,
+                  "min_energy_complete": 119,
+                  "first_wrong_or_H_plus_one": 2664,
+                  "wrong_given_right_prior": 0,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 2448
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  -5.555555555555555
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    -10.648148148148149
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    -0.4629629629629629
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  17.12962962962963
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    11.11111111111111
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    23.14814814814815
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  22.685185185185187
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    17.12962962962963
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    28.703703703703702
+                  ]
+                ]
+              }
+            }
+          },
+          "long": {
+            "table": {
+              "short_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 98,
+                  "endpoint": 154,
+                  "oracle_complete": 98,
+                  "min_energy_complete": 5,
+                  "first_wrong_or_H_plus_one": 6790,
+                  "wrong_given_right_prior": 252,
+                  "wrong_but_locally_consistent": 254,
+                  "exact_output_bits": 6982
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 105,
+                  "endpoint": 158,
+                  "oracle_complete": 105,
+                  "min_energy_complete": 7,
+                  "first_wrong_or_H_plus_one": 6693,
+                  "wrong_given_right_prior": 289,
+                  "wrong_but_locally_consistent": 293,
+                  "exact_output_bits": 6906
+                }
+              },
+              "long_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 156,
+                  "endpoint": 186,
+                  "oracle_complete": 156,
+                  "min_energy_complete": 68,
+                  "first_wrong_or_H_plus_one": 7233,
+                  "wrong_given_right_prior": 143,
+                  "wrong_but_locally_consistent": 122,
+                  "exact_output_bits": 7223
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  3.2407407407407405,
+                  1.8518518518518516,
+                  3.2407407407407405,
+                  0.9259259259259258
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -1.8518518518518516,
+                    -2.314814814814815,
+                    -1.8518518518518516,
+                    -1.3888888888888888
+                  ],
+                  [
+                    8.333333333333332,
+                    6.018518518518518,
+                    8.333333333333332,
+                    3.7037037037037033
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  26.851851851851855,
+                  14.814814814814813,
+                  26.851851851851855,
+                  29.166666666666668
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    20.833333333333336,
+                    9.722222222222223,
+                    20.833333333333336,
+                    23.14814814814815
+                  ],
+                  [
+                    32.870370370370374,
+                    19.90740740740741,
+                    32.870370370370374,
+                    35.648148148148145
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  23.61111111111111,
+                  12.962962962962962,
+                  23.61111111111111,
+                  28.240740740740737
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    17.12962962962963,
+                    7.87037037037037,
+                    17.12962962962963,
+                    21.75925925925926
+                  ],
+                  [
+                    30.09259259259259,
+                    17.59259259259259,
+                    30.09259259259259,
+                    34.72222222222222
+                  ]
+                ]
+              }
+            }
+          }
+        }
+      },
+      "32": {
+        "RESET": {
+          "short": {
+            "table": {
+              "short_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 512,
+                  "endpoint": 512,
+                  "oracle_complete": 512,
+                  "min_energy_complete": 305,
+                  "first_wrong_or_H_plus_one": 6432,
+                  "wrong_given_right_prior": 0,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 5920
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 512,
+                  "endpoint": 512,
+                  "oracle_complete": 512,
+                  "min_energy_complete": 347,
+                  "first_wrong_or_H_plus_one": 6432,
+                  "wrong_given_right_prior": 0,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 5920
+                }
+              },
+              "long_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 508,
+                  "endpoint": 511,
+                  "oracle_complete": 511,
+                  "min_energy_complete": 452,
+                  "first_wrong_or_H_plus_one": 6414,
+                  "wrong_given_right_prior": 4,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 5915
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  8.203125
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    3.3935546875
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    13.0859375
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  -0.78125,
+                  -0.1953125,
+                  -0.1953125,
+                  28.7109375
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -1.5625,
+                    -0.5859375,
+                    -0.5859375,
+                    24.0234375
+                  ],
+                  [
+                    -0.1953125,
+                    0.0,
+                    0.0,
+                    33.203125
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  -0.78125,
+                  -0.1953125,
+                  -0.1953125,
+                  20.5078125
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -1.5625,
+                    -0.5859375,
+                    -0.5859375,
+                    16.2109375
+                  ],
+                  [
+                    -0.1953125,
+                    0.0,
+                    0.0,
+                    24.8046875
+                  ]
+                ]
+              }
+            }
+          },
+          "long": {
+            "table": {
+              "short_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 370,
+                  "endpoint": 452,
+                  "oracle_complete": 383,
+                  "min_energy_complete": 54,
+                  "first_wrong_or_H_plus_one": 17311,
+                  "wrong_given_right_prior": 231,
+                  "wrong_but_locally_consistent": 185,
+                  "exact_output_bits": 17504
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 504,
+                  "endpoint": 509,
+                  "oracle_complete": 507,
+                  "min_energy_complete": 107,
+                  "first_wrong_or_H_plus_one": 18337,
+                  "wrong_given_right_prior": 16,
+                  "wrong_but_locally_consistent": 5,
+                  "exact_output_bits": 17899
+                }
+              },
+              "long_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 466,
+                  "endpoint": 507,
+                  "oracle_complete": 499,
+                  "min_energy_complete": 326,
+                  "first_wrong_or_H_plus_one": 17640,
+                  "wrong_given_right_prior": 76,
+                  "wrong_but_locally_consistent": 190,
+                  "exact_output_bits": 17653
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  26.171875,
+                  11.1328125,
+                  24.21875,
+                  10.3515625
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    22.65625,
+                    8.3984375,
+                    20.7763671875,
+                    6.640625
+                  ],
+                  [
+                    29.6875,
+                    13.8671875,
+                    27.34375,
+                    14.2578125
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  18.75,
+                  10.7421875,
+                  22.65625,
+                  53.125
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    14.7216796875,
+                    8.3984375,
+                    19.53125,
+                    48.046875
+                  ],
+                  [
+                    22.4609375,
+                    13.0859375,
+                    25.78125,
+                    58.3984375
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  -7.421875,
+                  -0.390625,
+                  -1.5625,
+                  42.7734375
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -10.546875,
+                    -1.5625,
+                    -3.3203125,
+                    37.3046875
+                  ],
+                  [
+                    -4.4921875,
+                    0.78125,
+                    0.1953125,
+                    48.2421875
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        "PARITY": {
+          "short": {
+            "table": {
+              "short_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 216,
+                  "endpoint": 216,
+                  "oracle_complete": 216,
+                  "min_energy_complete": 82,
+                  "first_wrong_or_H_plus_one": 2664,
+                  "wrong_given_right_prior": 0,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 2448
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 216,
+                  "endpoint": 216,
+                  "oracle_complete": 216,
+                  "min_energy_complete": 70,
+                  "first_wrong_or_H_plus_one": 2664,
+                  "wrong_given_right_prior": 0,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 2448
+                }
+              },
+              "long_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 213,
+                  "endpoint": 213,
+                  "oracle_complete": 216,
+                  "min_energy_complete": 122,
+                  "first_wrong_or_H_plus_one": 2655,
+                  "wrong_given_right_prior": 3,
+                  "wrong_but_locally_consistent": 6,
+                  "exact_output_bits": 2439
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  -5.555555555555555
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    -10.648148148148149
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    -0.4629629629629629
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  -1.3888888888888888,
+                  -1.3888888888888888,
+                  0.0,
+                  18.51851851851852
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -2.7777777777777777,
+                    -2.7777777777777777,
+                    0.0,
+                    12.962962962962962
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    24.537037037037038
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  -1.3888888888888888,
+                  -1.3888888888888888,
+                  0.0,
+                  24.074074074074073
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -2.7777777777777777,
+                    -2.7777777777777777,
+                    0.0,
+                    18.51851851851852
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    29.629629629629626
+                  ]
+                ]
+              }
+            }
+          },
+          "long": {
+            "table": {
+              "short_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 144,
+                  "endpoint": 181,
+                  "oracle_complete": 147,
+                  "min_energy_complete": 5,
+                  "first_wrong_or_H_plus_one": 7254,
+                  "wrong_given_right_prior": 101,
+                  "wrong_but_locally_consistent": 112,
+                  "exact_output_bits": 7275
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 209,
+                  "endpoint": 214,
+                  "oracle_complete": 211,
+                  "min_energy_complete": 8,
+                  "first_wrong_or_H_plus_one": 7629,
+                  "wrong_given_right_prior": 14,
+                  "wrong_but_locally_consistent": 22,
+                  "exact_output_bits": 7452
+                }
+              },
+              "long_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 203,
+                  "endpoint": 210,
+                  "oracle_complete": 211,
+                  "min_energy_complete": 79,
+                  "first_wrong_or_H_plus_one": 7507,
+                  "wrong_given_right_prior": 22,
+                  "wrong_but_locally_consistent": 95,
+                  "exact_output_bits": 7371
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  30.09259259259259,
+                  15.277777777777779,
+                  29.629629629629626,
+                  1.3888888888888888
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    25.462962962962965,
+                    10.648148148148149,
+                    25.0,
+                    -1.3888888888888888
+                  ],
+                  [
+                    34.72222222222222,
+                    19.90740740740741,
+                    34.25925925925926,
+                    4.166666666666666
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  27.314814814814813,
+                  13.425925925925927,
+                  29.629629629629626,
+                  34.25925925925926
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    21.75925925925926,
+                    8.333333333333332,
+                    25.462962962962965,
+                    27.77777777777778
+                  ],
+                  [
+                    32.870370370370374,
+                    18.51851851851852,
+                    34.25925925925926,
+                    40.74074074074074
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  -2.7777777777777777,
+                  -1.8518518518518516,
+                  0.0,
+                  32.870370370370374
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -6.018518518518518,
+                    -4.166666666666666,
+                    -2.7777777777777777,
+                    26.38888888888889
+                  ],
+                  [
+                    0.4629629629629629,
+                    0.4629629629629629,
+                    2.7777777777777777,
+                    39.351851851851855
+                  ]
+                ]
+              }
+            }
+          }
+        }
+      },
+      "64": {
+        "RESET": {
+          "short": {
+            "table": {
+              "short_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 512,
+                  "endpoint": 512,
+                  "oracle_complete": 512,
+                  "min_energy_complete": 305,
+                  "first_wrong_or_H_plus_one": 6432,
+                  "wrong_given_right_prior": 0,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 5920
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 512,
+                  "endpoint": 512,
+                  "oracle_complete": 512,
+                  "min_energy_complete": 347,
+                  "first_wrong_or_H_plus_one": 6432,
+                  "wrong_given_right_prior": 0,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 5920
+                }
+              },
+              "long_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 506,
+                  "endpoint": 511,
+                  "oracle_complete": 511,
+                  "min_energy_complete": 450,
+                  "first_wrong_or_H_plus_one": 6395,
+                  "wrong_given_right_prior": 6,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 5912
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  8.203125
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    3.515625
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    13.28125
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  -1.171875,
+                  -0.1953125,
+                  -0.1953125,
+                  28.3203125
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -2.1484375,
+                    -0.5859375,
+                    -0.5859375,
+                    23.828125
+                  ],
+                  [
+                    -0.390625,
+                    0.0,
+                    0.0,
+                    33.0078125
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  -1.171875,
+                  -0.1953125,
+                  -0.1953125,
+                  20.1171875
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -2.1484375,
+                    -0.5859375,
+                    -0.5859375,
+                    15.8203125
+                  ],
+                  [
+                    -0.390625,
+                    0.0,
+                    0.0,
+                    24.4140625
+                  ]
+                ]
+              }
+            }
+          },
+          "long": {
+            "table": {
+              "short_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 367,
+                  "endpoint": 448,
+                  "oracle_complete": 385,
+                  "min_energy_complete": 54,
+                  "first_wrong_or_H_plus_one": 17316,
+                  "wrong_given_right_prior": 237,
+                  "wrong_but_locally_consistent": 177,
+                  "exact_output_bits": 17506
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 502,
+                  "endpoint": 509,
+                  "oracle_complete": 507,
+                  "min_energy_complete": 109,
+                  "first_wrong_or_H_plus_one": 18309,
+                  "wrong_given_right_prior": 24,
+                  "wrong_but_locally_consistent": 16,
+                  "exact_output_bits": 17880
+                }
+              },
+              "long_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 458,
+                  "endpoint": 508,
+                  "oracle_complete": 499,
+                  "min_energy_complete": 329,
+                  "first_wrong_or_H_plus_one": 17507,
+                  "wrong_given_right_prior": 81,
+                  "wrong_but_locally_consistent": 255,
+                  "exact_output_bits": 17582
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  26.3671875,
+                  11.9140625,
+                  23.828125,
+                  10.7421875
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    22.8515625,
+                    9.1796875,
+                    20.5078125,
+                    7.03125
+                  ],
+                  [
+                    29.8828125,
+                    14.6484375,
+                    26.953125,
+                    14.453125
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  17.7734375,
+                  11.71875,
+                  22.265625,
+                  53.7109375
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    13.5498046875,
+                    9.375,
+                    19.140625,
+                    48.6328125
+                  ],
+                  [
+                    21.6796875,
+                    14.2578125,
+                    25.390625,
+                    58.984375
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  -8.59375,
+                  -0.1953125,
+                  -1.5625,
+                  42.96875
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -12.109375,
+                    -1.171875,
+                    -3.3203125,
+                    37.6953125
+                  ],
+                  [
+                    -5.2734375,
+                    0.78125,
+                    0.1953125,
+                    48.3642578125
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        "PARITY": {
+          "short": {
+            "table": {
+              "short_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 216,
+                  "endpoint": 216,
+                  "oracle_complete": 216,
+                  "min_energy_complete": 82,
+                  "first_wrong_or_H_plus_one": 2664,
+                  "wrong_given_right_prior": 0,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 2448
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 216,
+                  "endpoint": 216,
+                  "oracle_complete": 216,
+                  "min_energy_complete": 70,
+                  "first_wrong_or_H_plus_one": 2664,
+                  "wrong_given_right_prior": 0,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 2448
+                }
+              },
+              "long_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 213,
+                  "endpoint": 213,
+                  "oracle_complete": 216,
+                  "min_energy_complete": 123,
+                  "first_wrong_or_H_plus_one": 2655,
+                  "wrong_given_right_prior": 3,
+                  "wrong_but_locally_consistent": 6,
+                  "exact_output_bits": 2439
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  -5.555555555555555
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    -10.648148148148149
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    -0.9259259259259258
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  -1.3888888888888888,
+                  -1.3888888888888888,
+                  0.0,
+                  18.98148148148148
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -3.2407407407407405,
+                    -3.2407407407407405,
+                    0.0,
+                    13.425925925925927
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    24.537037037037038
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  -1.3888888888888888,
+                  -1.3888888888888888,
+                  0.0,
+                  24.537037037037038
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -3.2407407407407405,
+                    -3.2407407407407405,
+                    0.0,
+                    18.98148148148148
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    30.09259259259259
+                  ]
+                ]
+              }
+            }
+          },
+          "long": {
+            "table": {
+              "short_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 143,
+                  "endpoint": 182,
+                  "oracle_complete": 148,
+                  "min_energy_complete": 5,
+                  "first_wrong_or_H_plus_one": 7211,
+                  "wrong_given_right_prior": 108,
+                  "wrong_but_locally_consistent": 108,
+                  "exact_output_bits": 7272
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 209,
+                  "endpoint": 214,
+                  "oracle_complete": 212,
+                  "min_energy_complete": 8,
+                  "first_wrong_or_H_plus_one": 7626,
+                  "wrong_given_right_prior": 14,
+                  "wrong_but_locally_consistent": 20,
+                  "exact_output_bits": 7454
+                }
+              },
+              "long_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 202,
+                  "endpoint": 209,
+                  "oracle_complete": 212,
+                  "min_energy_complete": 79,
+                  "first_wrong_or_H_plus_one": 7459,
+                  "wrong_given_right_prior": 21,
+                  "wrong_but_locally_consistent": 174,
+                  "exact_output_bits": 7293
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  30.555555555555557,
+                  14.814814814814813,
+                  29.629629629629626,
+                  1.3888888888888888
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    25.925925925925924,
+                    10.185185185185185,
+                    25.462962962962965,
+                    -0.9259259259259258
+                  ],
+                  [
+                    35.18518518518518,
+                    19.444444444444446,
+                    34.25925925925926,
+                    4.166666666666666
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  27.314814814814813,
+                  12.5,
+                  29.629629629629626,
+                  34.25925925925926
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    21.296296296296298,
+                    7.4074074074074066,
+                    25.0,
+                    28.240740740740737
+                  ],
+                  [
+                    32.870370370370374,
+                    17.59259259259259,
+                    34.25925925925926,
+                    40.27777777777778
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  -3.2407407407407405,
+                  -2.314814814814815,
+                  0.0,
+                  32.870370370370374
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -6.944444444444445,
+                    -5.092592592592593,
+                    -2.314814814814815,
+                    26.851851851851855
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    2.314814814814815,
+                    38.88888888888889
+                  ]
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "53": {
+      "4": {
+        "RESET": {
+          "short": {
+            "table": {
+              "short_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 289,
+                  "endpoint": 440,
+                  "oracle_complete": 289,
+                  "min_energy_complete": 289,
+                  "first_wrong_or_H_plus_one": 5083,
+                  "wrong_given_right_prior": 305,
+                  "wrong_but_locally_consistent": 240,
+                  "exact_output_bits": 5375
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 292,
+                  "endpoint": 437,
+                  "oracle_complete": 292,
+                  "min_energy_complete": 292,
+                  "first_wrong_or_H_plus_one": 5270,
+                  "wrong_given_right_prior": 282,
+                  "wrong_but_locally_consistent": 185,
+                  "exact_output_bits": 5453
+                }
+              },
+              "long_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 337,
+                  "endpoint": 448,
+                  "oracle_complete": 337,
+                  "min_energy_complete": 337,
+                  "first_wrong_or_H_plus_one": 5453,
+                  "wrong_given_right_prior": 209,
+                  "wrong_but_locally_consistent": 172,
+                  "exact_output_bits": 5539
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  0.5859375,
+                  -0.5859375,
+                  0.5859375,
+                  0.5859375
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -2.9296875,
+                    -4.4921875,
+                    -2.9296875,
+                    -2.9296875
+                  ],
+                  [
+                    4.296875,
+                    3.515625,
+                    4.296875,
+                    4.296875
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  9.375,
+                  1.5625,
+                  9.375,
+                  9.375
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    4.7607421875,
+                    -2.5390625,
+                    4.7607421875,
+                    4.7607421875
+                  ],
+                  [
+                    13.8671875,
+                    5.6640625,
+                    13.8671875,
+                    13.8671875
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  8.7890625,
+                  2.1484375,
+                  8.7890625,
+                  8.7890625
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    4.6875,
+                    -1.7578125,
+                    4.6875,
+                    4.6875
+                  ],
+                  [
+                    13.0859375,
+                    6.0546875,
+                    13.0859375,
+                    13.0859375
+                  ]
+                ]
+              }
+            }
+          },
+          "long": {
+            "table": {
+              "short_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 19,
+                  "endpoint": 415,
+                  "oracle_complete": 19,
+                  "min_energy_complete": 19,
+                  "first_wrong_or_H_plus_one": 6485,
+                  "wrong_given_right_prior": 1975,
+                  "wrong_but_locally_consistent": 2752,
+                  "exact_output_bits": 13192
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 13,
+                  "endpoint": 440,
+                  "oracle_complete": 13,
+                  "min_energy_complete": 13,
+                  "first_wrong_or_H_plus_one": 6594,
+                  "wrong_given_right_prior": 2103,
+                  "wrong_but_locally_consistent": 2585,
+                  "exact_output_bits": 13232
+                }
+              },
+              "long_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 26,
+                  "endpoint": 457,
+                  "oracle_complete": 26,
+                  "min_energy_complete": 26,
+                  "first_wrong_or_H_plus_one": 7343,
+                  "wrong_given_right_prior": 1560,
+                  "wrong_but_locally_consistent": 2792,
+                  "exact_output_bits": 13568
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  -1.171875,
+                  4.8828125,
+                  -1.171875,
+                  -1.171875
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -3.3203125,
+                    1.171875,
+                    -3.3203125,
+                    -3.3203125
+                  ],
+                  [
+                    0.9765625,
+                    8.59375,
+                    0.9765625,
+                    0.9765625
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  1.3671875,
+                  8.203125,
+                  1.3671875,
+                  1.3671875
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -0.9033203125,
+                    4.1015625,
+                    -0.9033203125,
+                    -0.9033203125
+                  ],
+                  [
+                    3.515625,
+                    12.3046875,
+                    3.515625,
+                    3.515625
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  2.5390625,
+                  3.3203125,
+                  2.5390625,
+                  2.5390625
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    0.0,
+                    -0.5859375,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    4.8828125,
+                    7.2265625,
+                    4.8828125,
+                    4.8828125
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        "PARITY": {
+          "short": {
+            "table": {
+              "short_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 55,
+                  "endpoint": 127,
+                  "oracle_complete": 55,
+                  "min_energy_complete": 55,
+                  "first_wrong_or_H_plus_one": 1798,
+                  "wrong_given_right_prior": 269,
+                  "wrong_but_locally_consistent": 282,
+                  "exact_output_bits": 1897
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 49,
+                  "endpoint": 123,
+                  "oracle_complete": 49,
+                  "min_energy_complete": 49,
+                  "first_wrong_or_H_plus_one": 1789,
+                  "wrong_given_right_prior": 282,
+                  "wrong_but_locally_consistent": 252,
+                  "exact_output_bits": 1914
+                }
+              },
+              "long_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 52,
+                  "endpoint": 123,
+                  "oracle_complete": 52,
+                  "min_energy_complete": 52,
+                  "first_wrong_or_H_plus_one": 1850,
+                  "wrong_given_right_prior": 239,
+                  "wrong_but_locally_consistent": 269,
+                  "exact_output_bits": 1940
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  -2.7777777777777777,
+                  -1.8518518518518516,
+                  -2.7777777777777777,
+                  -2.7777777777777777
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -7.4074074074074066,
+                    -5.555555555555555,
+                    -7.4074074074074066,
+                    -7.4074074074074066
+                  ],
+                  [
+                    2.314814814814815,
+                    1.8518518518518516,
+                    2.314814814814815,
+                    2.314814814814815
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  -1.3888888888888888,
+                  -1.8518518518518516,
+                  -1.3888888888888888,
+                  -1.3888888888888888
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -6.944444444444445,
+                    -6.018518518518518,
+                    -6.944444444444445,
+                    -6.944444444444445
+                  ],
+                  [
+                    4.62962962962963,
+                    2.314814814814815,
+                    4.62962962962963,
+                    4.62962962962963
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  1.3888888888888888,
+                  0.0,
+                  1.3888888888888888,
+                  1.3888888888888888
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -3.7037037037037033,
+                    -3.7037037037037033,
+                    -3.7037037037037033,
+                    -3.7037037037037033
+                  ],
+                  [
+                    6.481481481481481,
+                    3.7037037037037033,
+                    6.481481481481481,
+                    6.481481481481481
+                  ]
+                ]
+              }
+            }
+          },
+          "long": {
+            "table": {
+              "short_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 1,
+                  "endpoint": 98,
+                  "oracle_complete": 1,
+                  "min_energy_complete": 1,
+                  "first_wrong_or_H_plus_one": 1965,
+                  "wrong_given_right_prior": 1149,
+                  "wrong_but_locally_consistent": 1910,
+                  "exact_output_bits": 4428
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 0,
+                  "endpoint": 108,
+                  "oracle_complete": 0,
+                  "min_energy_complete": 0,
+                  "first_wrong_or_H_plus_one": 1906,
+                  "wrong_given_right_prior": 1271,
+                  "wrong_but_locally_consistent": 1769,
+                  "exact_output_bits": 4448
+                }
+              },
+              "long_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 1,
+                  "endpoint": 105,
+                  "oracle_complete": 1,
+                  "min_energy_complete": 1,
+                  "first_wrong_or_H_plus_one": 2025,
+                  "wrong_given_right_prior": 1011,
+                  "wrong_but_locally_consistent": 1980,
+                  "exact_output_bits": 4497
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  -0.4629629629629629,
+                  4.62962962962963,
+                  -0.4629629629629629,
+                  -0.4629629629629629
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -1.3888888888888888,
+                    0.0,
+                    -1.3888888888888888,
+                    -1.3888888888888888
+                  ],
+                  [
+                    0.0,
+                    9.25925925925926,
+                    0.0,
+                    0.0
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  0.0,
+                  3.2407407407407405,
+                  0.0,
+                  0.0
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -1.3888888888888888,
+                    -1.3888888888888888,
+                    -1.3888888888888888,
+                    -1.3888888888888888
+                  ],
+                  [
+                    1.3888888888888888,
+                    7.87037037037037,
+                    1.3888888888888888,
+                    1.3888888888888888
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  0.4629629629629629,
+                  -1.3888888888888888,
+                  0.4629629629629629,
+                  0.4629629629629629
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    0.0,
+                    -3.7037037037037033,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    1.3888888888888888,
+                    0.9259259259259258,
+                    1.3888888888888888,
+                    1.3888888888888888
+                  ]
+                ]
+              }
+            }
+          }
+        }
+      },
+      "8": {
+        "RESET": {
+          "short": {
+            "table": {
+              "short_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 506,
+                  "endpoint": 511,
+                  "oracle_complete": 506,
+                  "min_energy_complete": 499,
+                  "first_wrong_or_H_plus_one": 6407,
+                  "wrong_given_right_prior": 6,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 5914
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 509,
+                  "endpoint": 511,
+                  "oracle_complete": 509,
+                  "min_energy_complete": 509,
+                  "first_wrong_or_H_plus_one": 6423,
+                  "wrong_given_right_prior": 3,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 5917
+                }
+              },
+              "long_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 505,
+                  "endpoint": 511,
+                  "oracle_complete": 508,
+                  "min_energy_complete": 507,
+                  "first_wrong_or_H_plus_one": 6400,
+                  "wrong_given_right_prior": 8,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 5912
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  0.5859375,
+                  0.0,
+                  0.5859375,
+                  1.953125
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -0.390625,
+                    -0.5126953125,
+                    -0.390625,
+                    0.78125
+                  ],
+                  [
+                    1.5625,
+                    0.5859375,
+                    1.5625,
+                    3.125
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  -0.1953125,
+                  0.0,
+                  0.390625,
+                  1.5625
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -1.5625,
+                    -0.5859375,
+                    -0.78125,
+                    0.0
+                  ],
+                  [
+                    1.171875,
+                    0.5859375,
+                    1.5625,
+                    3.125
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  -0.78125,
+                  0.0,
+                  -0.1953125,
+                  -0.390625
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -1.953125,
+                    -0.5859375,
+                    -1.171875,
+                    -1.3671875
+                  ],
+                  [
+                    0.1953125,
+                    0.5859375,
+                    0.5859375,
+                    0.5859375
+                  ]
+                ]
+              }
+            }
+          },
+          "long": {
+            "table": {
+              "short_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 148,
+                  "endpoint": 449,
+                  "oracle_complete": 148,
+                  "min_energy_complete": 147,
+                  "first_wrong_or_H_plus_one": 12057,
+                  "wrong_given_right_prior": 1150,
+                  "wrong_but_locally_consistent": 1391,
+                  "exact_output_bits": 15378
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 141,
+                  "endpoint": 512,
+                  "oracle_complete": 145,
+                  "min_energy_complete": 141,
+                  "first_wrong_or_H_plus_one": 11763,
+                  "wrong_given_right_prior": 1200,
+                  "wrong_but_locally_consistent": 1223,
+                  "exact_output_bits": 15497
+                }
+              },
+              "long_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 192,
+                  "endpoint": 509,
+                  "oracle_complete": 192,
+                  "min_energy_complete": 191,
+                  "first_wrong_or_H_plus_one": 13294,
+                  "wrong_given_right_prior": 694,
+                  "wrong_but_locally_consistent": 1057,
+                  "exact_output_bits": 16169
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  -1.3671875,
+                  12.3046875,
+                  -0.5859375,
+                  -1.171875
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -4.6875,
+                    10.3515625,
+                    -4.1015625,
+                    -4.4921875
+                  ],
+                  [
+                    1.953125,
+                    14.3798828125,
+                    2.9296875,
+                    2.1484375
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  8.59375,
+                  11.71875,
+                  8.59375,
+                  8.59375
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    4.1015625,
+                    9.765625,
+                    4.1015625,
+                    4.1015625
+                  ],
+                  [
+                    13.0859375,
+                    13.671875,
+                    13.0859375,
+                    13.0859375
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  9.9609375,
+                  -0.5859375,
+                  9.1796875,
+                  9.765625
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    6.25,
+                    -1.3671875,
+                    5.2734375,
+                    5.9326171875
+                  ],
+                  [
+                    13.8671875,
+                    0.0,
+                    13.0859375,
+                    13.671875
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        "PARITY": {
+          "short": {
+            "table": {
+              "short_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 188,
+                  "endpoint": 196,
+                  "oracle_complete": 188,
+                  "min_energy_complete": 184,
+                  "first_wrong_or_H_plus_one": 2599,
+                  "wrong_given_right_prior": 30,
+                  "wrong_but_locally_consistent": 18,
+                  "exact_output_bits": 2400
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 186,
+                  "endpoint": 195,
+                  "oracle_complete": 186,
+                  "min_energy_complete": 183,
+                  "first_wrong_or_H_plus_one": 2601,
+                  "wrong_given_right_prior": 33,
+                  "wrong_but_locally_consistent": 15,
+                  "exact_output_bits": 2400
+                }
+              },
+              "long_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 206,
+                  "endpoint": 208,
+                  "oracle_complete": 206,
+                  "min_energy_complete": 200,
+                  "first_wrong_or_H_plus_one": 2648,
+                  "wrong_given_right_prior": 10,
+                  "wrong_but_locally_consistent": 4,
+                  "exact_output_bits": 2434
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  -0.9259259259259258,
+                  -0.4629629629629629,
+                  -0.9259259259259258,
+                  -0.4629629629629629
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -6.018518518518518,
+                    -4.62962962962963,
+                    -6.018518518518518,
+                    -5.555555555555555
+                  ],
+                  [
+                    3.7037037037037033,
+                    3.7037037037037033,
+                    3.7037037037037033,
+                    5.092592592592593
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  8.333333333333332,
+                  5.555555555555555,
+                  8.333333333333332,
+                  7.4074074074074066
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    3.7037037037037033,
+                    1.8518518518518516,
+                    3.7037037037037033,
+                    2.314814814814815
+                  ],
+                  [
+                    13.425925925925927,
+                    9.722222222222223,
+                    13.425925925925927,
+                    12.962962962962962
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  9.25925925925926,
+                  6.018518518518518,
+                  9.25925925925926,
+                  7.87037037037037
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    4.62962962962963,
+                    1.8518518518518516,
+                    4.62962962962963,
+                    1.8518518518518516
+                  ],
+                  [
+                    14.351851851851851,
+                    10.648148148148149,
+                    14.351851851851851,
+                    13.425925925925927
+                  ]
+                ]
+              }
+            }
+          },
+          "long": {
+            "table": {
+              "short_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 9,
+                  "endpoint": 107,
+                  "oracle_complete": 9,
+                  "min_energy_complete": 9,
+                  "first_wrong_or_H_plus_one": 3967,
+                  "wrong_given_right_prior": 849,
+                  "wrong_but_locally_consistent": 1210,
+                  "exact_output_bits": 5428
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 3,
+                  "endpoint": 107,
+                  "oracle_complete": 3,
+                  "min_energy_complete": 3,
+                  "first_wrong_or_H_plus_one": 3555,
+                  "wrong_given_right_prior": 1039,
+                  "wrong_but_locally_consistent": 1163,
+                  "exact_output_bits": 5286
+                }
+              },
+              "long_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 11,
+                  "endpoint": 117,
+                  "oracle_complete": 11,
+                  "min_energy_complete": 10,
+                  "first_wrong_or_H_plus_one": 4166,
+                  "wrong_given_right_prior": 670,
+                  "wrong_but_locally_consistent": 1249,
+                  "exact_output_bits": 5569
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  -2.7777777777777777,
+                  0.0,
+                  -2.7777777777777777,
+                  -2.7777777777777777
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -5.092592592592593,
+                    -4.166666666666666,
+                    -5.092592592592593,
+                    -5.092592592592593
+                  ],
+                  [
+                    -0.9259259259259258,
+                    4.166666666666666,
+                    -0.9259259259259258,
+                    -0.9259259259259258
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  0.9259259259259258,
+                  4.62962962962963,
+                  0.9259259259259258,
+                  0.4629629629629629
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -1.3888888888888888,
+                    0.0,
+                    -1.3888888888888888,
+                    -1.8518518518518516
+                  ],
+                  [
+                    3.2407407407407405,
+                    9.25925925925926,
+                    3.2407407407407405,
+                    2.7777777777777777
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  3.7037037037037033,
+                  4.62962962962963,
+                  3.7037037037037033,
+                  3.2407407407407405
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    1.8518518518518516,
+                    2.314814814814815,
+                    1.8518518518518516,
+                    1.3888888888888888
+                  ],
+                  [
+                    6.018518518518518,
+                    7.4074074074074066,
+                    6.018518518518518,
+                    5.555555555555555
+                  ]
+                ]
+              }
+            }
+          }
+        }
+      },
+      "16": {
+        "RESET": {
+          "short": {
+            "table": {
+              "short_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 512,
+                  "endpoint": 512,
+                  "oracle_complete": 512,
+                  "min_energy_complete": 512,
+                  "first_wrong_or_H_plus_one": 6432,
+                  "wrong_given_right_prior": 0,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 5920
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 512,
+                  "endpoint": 512,
+                  "oracle_complete": 512,
+                  "min_energy_complete": 512,
+                  "first_wrong_or_H_plus_one": 6432,
+                  "wrong_given_right_prior": 0,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 5920
+                }
+              },
+              "long_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 502,
+                  "endpoint": 508,
+                  "oracle_complete": 510,
+                  "min_energy_complete": 509,
+                  "first_wrong_or_H_plus_one": 6399,
+                  "wrong_given_right_prior": 11,
+                  "wrong_but_locally_consistent": 2,
+                  "exact_output_bits": 5907
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  -1.953125,
+                  -0.78125,
+                  -0.390625,
+                  -0.5859375
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -3.2470703125,
+                    -1.7578125,
+                    -0.9765625,
+                    -1.171875
+                  ],
+                  [
+                    -0.78125,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  -1.953125,
+                  -0.78125,
+                  -0.390625,
+                  -0.5859375
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -3.2470703125,
+                    -1.7578125,
+                    -0.9765625,
+                    -1.171875
+                  ],
+                  [
+                    -0.78125,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                ]
+              }
+            }
+          },
+          "long": {
+            "table": {
+              "short_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 349,
+                  "endpoint": 451,
+                  "oracle_complete": 349,
+                  "min_energy_complete": 343,
+                  "first_wrong_or_H_plus_one": 17073,
+                  "wrong_given_right_prior": 292,
+                  "wrong_but_locally_consistent": 236,
+                  "exact_output_bits": 17392
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 412,
+                  "endpoint": 512,
+                  "oracle_complete": 412,
+                  "min_energy_complete": 411,
+                  "first_wrong_or_H_plus_one": 17385,
+                  "wrong_given_right_prior": 168,
+                  "wrong_but_locally_consistent": 113,
+                  "exact_output_bits": 17639
+                }
+              },
+              "long_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 432,
+                  "endpoint": 508,
+                  "oracle_complete": 439,
+                  "min_energy_complete": 427,
+                  "first_wrong_or_H_plus_one": 17243,
+                  "wrong_given_right_prior": 152,
+                  "wrong_but_locally_consistent": 90,
+                  "exact_output_bits": 17678
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  12.3046875,
+                  11.9140625,
+                  12.3046875,
+                  13.28125
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    8.0078125,
+                    9.765625,
+                    8.0078125,
+                    8.7890625
+                  ],
+                  [
+                    16.6015625,
+                    14.0625,
+                    16.6015625,
+                    17.578125
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  16.2109375,
+                  11.1328125,
+                  17.578125,
+                  16.40625
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    11.9140625,
+                    8.984375,
+                    13.4765625,
+                    12.109375
+                  ],
+                  [
+                    20.5078125,
+                    13.28125,
+                    21.875,
+                    20.8984375
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  3.90625,
+                  -0.78125,
+                  5.2734375,
+                  3.125
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -0.9765625,
+                    -1.7578125,
+                    0.5859375,
+                    -1.7578125
+                  ],
+                  [
+                    8.7890625,
+                    0.0,
+                    10.15625,
+                    8.203125
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        "PARITY": {
+          "short": {
+            "table": {
+              "short_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 216,
+                  "endpoint": 216,
+                  "oracle_complete": 216,
+                  "min_energy_complete": 214,
+                  "first_wrong_or_H_plus_one": 2664,
+                  "wrong_given_right_prior": 0,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 2448
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 216,
+                  "endpoint": 216,
+                  "oracle_complete": 216,
+                  "min_energy_complete": 216,
+                  "first_wrong_or_H_plus_one": 2664,
+                  "wrong_given_right_prior": 0,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 2448
+                }
+              },
+              "long_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 214,
+                  "endpoint": 215,
+                  "oracle_complete": 216,
+                  "min_energy_complete": 216,
+                  "first_wrong_or_H_plus_one": 2660,
+                  "wrong_given_right_prior": 2,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 2446
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.9259259259259258
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    2.314814814814815
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  -0.9259259259259258,
+                  -0.4629629629629629,
+                  0.0,
+                  0.9259259259259258
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -2.314814814814815,
+                    -1.3888888888888888,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    2.314814814814815
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  -0.9259259259259258,
+                  -0.4629629629629629,
+                  0.0,
+                  0.0
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -2.314814814814815,
+                    -1.3888888888888888,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                ]
+              }
+            }
+          },
+          "long": {
+            "table": {
+              "short_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 95,
+                  "endpoint": 145,
+                  "oracle_complete": 95,
+                  "min_energy_complete": 95,
+                  "first_wrong_or_H_plus_one": 6589,
+                  "wrong_given_right_prior": 303,
+                  "wrong_but_locally_consistent": 322,
+                  "exact_output_bits": 6863
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 87,
+                  "endpoint": 147,
+                  "oracle_complete": 87,
+                  "min_energy_complete": 87,
+                  "first_wrong_or_H_plus_one": 6424,
+                  "wrong_given_right_prior": 379,
+                  "wrong_but_locally_consistent": 342,
+                  "exact_output_bits": 6767
+                }
+              },
+              "long_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 120,
+                  "endpoint": 167,
+                  "oracle_complete": 121,
+                  "min_energy_complete": 115,
+                  "first_wrong_or_H_plus_one": 6816,
+                  "wrong_given_right_prior": 199,
+                  "wrong_but_locally_consistent": 236,
+                  "exact_output_bits": 7053
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  -3.7037037037037033,
+                  0.9259259259259258,
+                  -3.7037037037037033,
+                  -3.7037037037037033
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -7.4074074074074066,
+                    -4.166666666666666,
+                    -7.4074074074074066,
+                    -7.4074074074074066
+                  ],
+                  [
+                    0.0,
+                    6.018518518518518,
+                    0.0,
+                    0.0
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  11.574074074074074,
+                  10.185185185185185,
+                  12.037037037037036,
+                  9.25925925925926
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    6.018518518518518,
+                    4.62962962962963,
+                    6.481481481481481,
+                    3.7037037037037033
+                  ],
+                  [
+                    17.12962962962963,
+                    16.203703703703702,
+                    17.59259259259259,
+                    14.814814814814813
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  15.277777777777779,
+                  9.25925925925926,
+                  15.74074074074074,
+                  12.962962962962962
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    10.185185185185185,
+                    5.555555555555555,
+                    10.648148148148149,
+                    7.87037037037037
+                  ],
+                  [
+                    20.833333333333336,
+                    13.425925925925927,
+                    21.122685185185187,
+                    18.51851851851852
+                  ]
+                ]
+              }
+            }
+          }
+        }
+      },
+      "32": {
+        "RESET": {
+          "short": {
+            "table": {
+              "short_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 512,
+                  "endpoint": 512,
+                  "oracle_complete": 512,
+                  "min_energy_complete": 512,
+                  "first_wrong_or_H_plus_one": 6432,
+                  "wrong_given_right_prior": 0,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 5920
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 512,
+                  "endpoint": 512,
+                  "oracle_complete": 512,
+                  "min_energy_complete": 512,
+                  "first_wrong_or_H_plus_one": 6432,
+                  "wrong_given_right_prior": 0,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 5920
+                }
+              },
+              "long_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 502,
+                  "endpoint": 508,
+                  "oracle_complete": 510,
+                  "min_energy_complete": 509,
+                  "first_wrong_or_H_plus_one": 6401,
+                  "wrong_given_right_prior": 11,
+                  "wrong_but_locally_consistent": 1,
+                  "exact_output_bits": 5908
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  -1.953125,
+                  -0.78125,
+                  -0.390625,
+                  -0.5859375
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -3.3203125,
+                    -1.7578125,
+                    -0.9765625,
+                    -1.171875
+                  ],
+                  [
+                    -0.78125,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  -1.953125,
+                  -0.78125,
+                  -0.390625,
+                  -0.5859375
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -3.3203125,
+                    -1.7578125,
+                    -0.9765625,
+                    -1.171875
+                  ],
+                  [
+                    -0.78125,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                ]
+              }
+            }
+          },
+          "long": {
+            "table": {
+              "short_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 391,
+                  "endpoint": 453,
+                  "oracle_complete": 397,
+                  "min_energy_complete": 384,
+                  "first_wrong_or_H_plus_one": 17670,
+                  "wrong_given_right_prior": 170,
+                  "wrong_but_locally_consistent": 140,
+                  "exact_output_bits": 17609
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 512,
+                  "endpoint": 512,
+                  "oracle_complete": 512,
+                  "min_energy_complete": 511,
+                  "first_wrong_or_H_plus_one": 18432,
+                  "wrong_given_right_prior": 0,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 17920
+                }
+              },
+              "long_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 466,
+                  "endpoint": 512,
+                  "oracle_complete": 478,
+                  "min_energy_complete": 470,
+                  "first_wrong_or_H_plus_one": 17660,
+                  "wrong_given_right_prior": 108,
+                  "wrong_but_locally_consistent": 105,
+                  "exact_output_bits": 17707
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  23.6328125,
+                  11.5234375,
+                  22.4609375,
+                  24.8046875
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    20.8984375,
+                    9.375,
+                    19.7998046875,
+                    21.7529296875
+                  ],
+                  [
+                    26.3671875,
+                    13.671875,
+                    25.1953125,
+                    27.734375
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  14.6484375,
+                  11.5234375,
+                  15.8203125,
+                  16.796875
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    10.546875,
+                    9.375,
+                    12.3046875,
+                    13.0859375
+                  ],
+                  [
+                    18.75,
+                    13.671875,
+                    19.53125,
+                    20.3125
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  -8.984375,
+                  0.0,
+                  -6.640625,
+                  -8.0078125
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -11.9140625,
+                    0.0,
+                    -9.1796875,
+                    -10.7421875
+                  ],
+                  [
+                    -6.25,
+                    0.0,
+                    -4.296875,
+                    -5.46875
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        "PARITY": {
+          "short": {
+            "table": {
+              "short_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 216,
+                  "endpoint": 216,
+                  "oracle_complete": 216,
+                  "min_energy_complete": 215,
+                  "first_wrong_or_H_plus_one": 2664,
+                  "wrong_given_right_prior": 0,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 2448
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 216,
+                  "endpoint": 216,
+                  "oracle_complete": 216,
+                  "min_energy_complete": 216,
+                  "first_wrong_or_H_plus_one": 2664,
+                  "wrong_given_right_prior": 0,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 2448
+                }
+              },
+              "long_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 215,
+                  "endpoint": 216,
+                  "oracle_complete": 216,
+                  "min_energy_complete": 216,
+                  "first_wrong_or_H_plus_one": 2661,
+                  "wrong_given_right_prior": 1,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 2447
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.4629629629629629
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.3888888888888888
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  -0.4629629629629629,
+                  0.0,
+                  0.0,
+                  0.4629629629629629
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -1.3888888888888888,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.3888888888888888
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  -0.4629629629629629,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -1.3888888888888888,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                ]
+              }
+            }
+          },
+          "long": {
+            "table": {
+              "short_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 142,
+                  "endpoint": 165,
+                  "oracle_complete": 148,
+                  "min_energy_complete": 144,
+                  "first_wrong_or_H_plus_one": 7151,
+                  "wrong_given_right_prior": 127,
+                  "wrong_but_locally_consistent": 164,
+                  "exact_output_bits": 7194
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 216,
+                  "endpoint": 216,
+                  "oracle_complete": 216,
+                  "min_energy_complete": 216,
+                  "first_wrong_or_H_plus_one": 7704,
+                  "wrong_given_right_prior": 0,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 7488
+                }
+              },
+              "long_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 202,
+                  "endpoint": 208,
+                  "oracle_complete": 203,
+                  "min_energy_complete": 194,
+                  "first_wrong_or_H_plus_one": 7501,
+                  "wrong_given_right_prior": 36,
+                  "wrong_but_locally_consistent": 45,
+                  "exact_output_bits": 7407
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  34.25925925925926,
+                  23.61111111111111,
+                  31.48148148148148,
+                  33.33333333333333
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    30.09259259259259,
+                    18.98148148148148,
+                    27.77777777777778,
+                    29.629629629629626
+                  ],
+                  [
+                    38.425925925925924,
+                    28.240740740740737,
+                    35.18518518518518,
+                    37.03703703703704
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  27.77777777777778,
+                  19.90740740740741,
+                  25.462962962962965,
+                  23.14814814814815
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    22.22222222222222,
+                    14.351851851851851,
+                    20.37037037037037,
+                    17.59259259259259
+                  ],
+                  [
+                    33.33333333333333,
+                    25.0,
+                    30.555555555555557,
+                    28.703703703703702
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  -6.481481481481481,
+                  -3.7037037037037033,
+                  -6.018518518518518,
+                  -10.185185185185185
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -10.185185185185185,
+                    -6.018518518518518,
+                    -9.25925925925926,
+                    -13.88888888888889
+                  ],
+                  [
+                    -3.2407407407407405,
+                    -1.3888888888888888,
+                    -3.2407407407407405,
+                    -6.481481481481481
+                  ]
+                ]
+              }
+            }
+          }
+        }
+      },
+      "64": {
+        "RESET": {
+          "short": {
+            "table": {
+              "short_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 512,
+                  "endpoint": 512,
+                  "oracle_complete": 512,
+                  "min_energy_complete": 512,
+                  "first_wrong_or_H_plus_one": 6432,
+                  "wrong_given_right_prior": 0,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 5920
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 512,
+                  "endpoint": 512,
+                  "oracle_complete": 512,
+                  "min_energy_complete": 512,
+                  "first_wrong_or_H_plus_one": 6432,
+                  "wrong_given_right_prior": 0,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 5920
+                }
+              },
+              "long_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 501,
+                  "endpoint": 508,
+                  "oracle_complete": 510,
+                  "min_energy_complete": 509,
+                  "first_wrong_or_H_plus_one": 6399,
+                  "wrong_given_right_prior": 12,
+                  "wrong_but_locally_consistent": 1,
+                  "exact_output_bits": 5907
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  -2.1484375,
+                  -0.78125,
+                  -0.390625,
+                  -0.5859375
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -3.515625,
+                    -1.7578125,
+                    -0.9765625,
+                    -1.3671875
+                  ],
+                  [
+                    -0.9765625,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  -2.1484375,
+                  -0.78125,
+                  -0.390625,
+                  -0.5859375
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -3.515625,
+                    -1.7578125,
+                    -0.9765625,
+                    -1.3671875
+                  ],
+                  [
+                    -0.9765625,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                ]
+              }
+            }
+          },
+          "long": {
+            "table": {
+              "short_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 385,
+                  "endpoint": 452,
+                  "oracle_complete": 399,
+                  "min_energy_complete": 384,
+                  "first_wrong_or_H_plus_one": 17575,
+                  "wrong_given_right_prior": 185,
+                  "wrong_but_locally_consistent": 149,
+                  "exact_output_bits": 17583
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 512,
+                  "endpoint": 512,
+                  "oracle_complete": 512,
+                  "min_energy_complete": 512,
+                  "first_wrong_or_H_plus_one": 18432,
+                  "wrong_given_right_prior": 0,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 17920
+                }
+              },
+              "long_spread_K8": {
+                "n": 512,
+                "counts": {
+                  "complete_prefix": 465,
+                  "endpoint": 512,
+                  "oracle_complete": 479,
+                  "min_energy_complete": 473,
+                  "first_wrong_or_H_plus_one": 17621,
+                  "wrong_given_right_prior": 115,
+                  "wrong_but_locally_consistent": 111,
+                  "exact_output_bits": 17694
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  24.8046875,
+                  11.71875,
+                  22.0703125,
+                  25.0
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    21.875,
+                    9.5703125,
+                    19.3359375,
+                    22.265625
+                  ],
+                  [
+                    27.734375,
+                    13.8671875,
+                    24.8046875,
+                    27.9296875
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  15.625,
+                  11.71875,
+                  15.625,
+                  17.3828125
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    11.5234375,
+                    9.5703125,
+                    12.3046875,
+                    13.8671875
+                  ],
+                  [
+                    19.7265625,
+                    13.8671875,
+                    18.9453125,
+                    20.8984375
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  -9.1796875,
+                  0.0,
+                  -6.4453125,
+                  -7.6171875
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -12.109375,
+                    0.0,
+                    -8.984375,
+                    -10.15625
+                  ],
+                  [
+                    -6.4453125,
+                    0.0,
+                    -4.296875,
+                    -5.2734375
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        "PARITY": {
+          "short": {
+            "table": {
+              "short_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 216,
+                  "endpoint": 216,
+                  "oracle_complete": 216,
+                  "min_energy_complete": 215,
+                  "first_wrong_or_H_plus_one": 2664,
+                  "wrong_given_right_prior": 0,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 2448
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 216,
+                  "endpoint": 216,
+                  "oracle_complete": 216,
+                  "min_energy_complete": 216,
+                  "first_wrong_or_H_plus_one": 2664,
+                  "wrong_given_right_prior": 0,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 2448
+                }
+              },
+              "long_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 215,
+                  "endpoint": 216,
+                  "oracle_complete": 216,
+                  "min_energy_complete": 216,
+                  "first_wrong_or_H_plus_one": 2661,
+                  "wrong_given_right_prior": 1,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 2447
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.4629629629629629
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.3888888888888888
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  -0.4629629629629629,
+                  0.0,
+                  0.0,
+                  0.4629629629629629
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -1.3888888888888888,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.3888888888888888
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  -0.4629629629629629,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -1.3888888888888888,
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                ]
+              }
+            }
+          },
+          "long": {
+            "table": {
+              "short_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 138,
+                  "endpoint": 173,
+                  "oracle_complete": 151,
+                  "min_energy_complete": 145,
+                  "first_wrong_or_H_plus_one": 7030,
+                  "wrong_given_right_prior": 140,
+                  "wrong_but_locally_consistent": 168,
+                  "exact_output_bits": 7176
+                }
+              },
+              "long_endpoint_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 216,
+                  "endpoint": 216,
+                  "oracle_complete": 216,
+                  "min_energy_complete": 216,
+                  "first_wrong_or_H_plus_one": 7704,
+                  "wrong_given_right_prior": 0,
+                  "wrong_but_locally_consistent": 0,
+                  "exact_output_bits": 7488
+                }
+              },
+              "long_spread_K8": {
+                "n": 216,
+                "counts": {
+                  "complete_prefix": 207,
+                  "endpoint": 211,
+                  "oracle_complete": 208,
+                  "min_energy_complete": 201,
+                  "first_wrong_or_H_plus_one": 7531,
+                  "wrong_given_right_prior": 32,
+                  "wrong_but_locally_consistent": 51,
+                  "exact_output_bits": 7405
+                }
+              }
+            },
+            "paired_same_geometries": {
+              "long_endpoint_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  36.11111111111111,
+                  19.90740740740741,
+                  30.09259259259259,
+                  32.870370370370374
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    31.48148148148148,
+                    15.74074074074074,
+                    26.38888888888889,
+                    29.166666666666668
+                  ],
+                  [
+                    40.74074074074074,
+                    24.074074074074073,
+                    34.25925925925926,
+                    37.03703703703704
+                  ]
+                ]
+              },
+              "long_spread_K8 minus short_spread_K8": {
+                "effect_pp": [
+                  31.944444444444443,
+                  17.59259259259259,
+                  26.38888888888889,
+                  25.925925925925924
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    26.851851851851855,
+                    12.962962962962962,
+                    21.75925925925926,
+                    20.833333333333336
+                  ],
+                  [
+                    37.03703703703704,
+                    22.22222222222222,
+                    31.01851851851852,
+                    31.48148148148148
+                  ]
+                ]
+              },
+              "long_spread_K8 minus long_endpoint_K8": {
+                "effect_pp": [
+                  -4.166666666666666,
+                  -2.314814814814815,
+                  -3.7037037037037033,
+                  -6.944444444444445
+                ],
+                "paired_program_bootstrap95_pp": [
+                  [
+                    -6.944444444444445,
+                    -4.166666666666666,
+                    -6.018518518518518,
+                    -10.185185185185185
+                  ],
+                  [
+                    -1.8518518518518516,
+                    -0.4629629629629629,
+                    -1.3888888888888888,
+                    -3.7037037037037033
+                  ]
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "train_capped_secondary": {},
+  "independent_seed_fit_count": 2,
+  "raw_gated_packet": "e9a665be706ee5500ce1e50669fe9653ec09d623db1ff1d831651ed85d41c580",
+  "native_learned_grade_only": true,
+  "no_holdout_data": true,
+  "metric_order": [
+    "complete_prefix",
+    "endpoint",
+    "oracle_complete",
+    "min_energy_complete"
+  ],
+  "frozen_per_checkpoint_cells_verified": {
+    "29": 3,
+    "53": 3
+  }
+}

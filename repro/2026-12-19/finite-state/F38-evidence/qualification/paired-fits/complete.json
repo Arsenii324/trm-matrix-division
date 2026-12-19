@@ -1,0 +1,12 @@
+{
+  "seeds": {
+    "29": "f31622b9baf1aabf38286442fb7252b988fb51b829aff66783f64cd41481f83b",
+    "53": "1af048e362a88d644484257011c201e82816588e7ebea65ebe48592caa97a131"
+  },
+  "qualification": "132a143f6b9f2c7354ba6352ea1c6138e2f86d06d67fe580d57af8d052a64de3",
+  "scope": "paired exact TRAIN, no grades",
+  "runtime": "native Mac target all 640",
+  "writer": "e322ba9da7438855482ddec1305972125dd633c7321328f659e8140711ceee05",
+  "bank": "2e384682d45ded236c121c63f3f2e68f77bdc04a762f848c4e647341996e91ef",
+  "actual_fits": 6
+}

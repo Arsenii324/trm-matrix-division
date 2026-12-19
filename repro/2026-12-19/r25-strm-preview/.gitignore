@@ -1,0 +1,10 @@
+# Exact fixed historical fixtures and raw numerical returns.
+!evidence/H12-grade-only.npz
+!evidence/H12-model-input.npz
+!evidence/H12-raw-returns.npz
+!evidence/H24-grade-only.npz
+!evidence/H24-model-input.npz
+!evidence/H24-raw-returns.npz
+!evidence/H36-grade-only.npz
+!evidence/H36-model-input.npz
+!evidence/H36-raw-returns.npz
