@@ -1,0 +1,24 @@
+{
+  "chain": {
+    "file": "fixtures/chain.npz",
+    "labels": "fixtures/chain-labels.npz",
+    "Q": 1536,
+    "input_sha256": "eb6e5d5eb4f7b943d0d1c6537197f1894b2366143e9a94dc56afd3d3c5a1fa38",
+    "truth_sha256": "df9d88100476df1cfe4f0e6d2c00e53a48dcecaa0383dd542d121efc3cced0db",
+    "physical_sites": 16,
+    "real_rows": 6,
+    "observed_true_bits": 10,
+    "unknown_bits": 6
+  },
+  "random": {
+    "file": "fixtures/random.npz",
+    "labels": "fixtures/random-labels.npz",
+    "Q": 1536,
+    "input_sha256": "791b55d39c713881cc8888f757d43b29fdd44fafc50684d160fb45877beafee3",
+    "truth_sha256": "3fbeb6160e7436bb86702645bd981f3e80704e0d109df441abbdb56473c4f113",
+    "physical_sites": 16,
+    "real_rows": 6,
+    "observed_true_bits": 10,
+    "unknown_bits": 6
+  }
+}

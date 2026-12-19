@@ -1,0 +1,65 @@
+{
+  "question": "data-only, finite educational matched replication",
+  "source": {
+    "source_commit": "563b42c5b1d4eef7cc82c81f3da2c56347b115b4",
+    "file": "repro/2026-12-19/e11-steps/evidence/data/train-E07.npz",
+    "source_blob": "699dde1539443d71dbe9eee52cd4cd46c3c64ef4",
+    "sha256": "d27874a2aaba0c360fcae297942b5596de012996ce7b8ac0c1891c35acabe34f",
+    "upstream_sources": {
+      "E07-bank.py": "201d291dc5e72e44e7a51f2e35ea30557a4187b6accd056da0433c385963919c",
+      "E09-fingerprint.py": "dfa29af2be07dae1242304cfdea625989f3045e16dd1ea59e6c23a7a431850e7",
+      "E09-graph-net.py": "002461b38541f1c9e814b932fbb0e095a73a7eab9e3d77179173604b55044898",
+      "E09-original-fit.py": "e441145eb9f8db54737c8dc46599c4306f282b6285aa2f870488893e9e3d101f",
+      "E09-raw-receipts.py": "2d215a7878ba497b60123c113735132f56c77e5616e141d0db0854ab54d5756d",
+      "E11-public-run.py": "3474b5d16d7d8edc6877019ec2c7bf8db4d520c779f431691ab86852c1519775",
+      "PUBLIC-SOURCE-MANIFEST.json": "4a3456b4f2bea82d69783bd493efcf6211ca3937a08c7ccdd4b6e4ccb6db7ed8"
+    }
+  },
+  "task": {
+    "physical_sites": 16,
+    "real_rows": 6,
+    "observed_true_bits": 10,
+    "unknown_bits": 6,
+    "unique_completion": true,
+    "ordered_train_rows_per_fit": 7680
+  },
+  "both_fits": {
+    "chain": {
+      "optimizer_updates": 12800,
+      "state_sha256": "e10bc8d8eb1b1bca6317042f39f7d3a35d5c8ae3ee0e469f758075e8bfe54d89",
+      "initialization_sha256": "e9eca65cd9c1e5787de3fd84d6b7bf3f1d7d94f33e87e7a867f831e3fc8731bb",
+      "batch_index_tape_sha256": "fa046b3cb173e00cd0b2ffcd3ef6082381819ccb044c56bd1d759bd009bbd0e5",
+      "measured_active_fit_seconds": 410.5780011429888
+    },
+    "random": {
+      "optimizer_updates": 12800,
+      "state_sha256": "29def1ddce1d8bf66805e5c8c04b601de9b95e9fb610900e75932c941f2a048a",
+      "initialization_sha256": "e9eca65cd9c1e5787de3fd84d6b7bf3f1d7d94f33e87e7a867f831e3fc8731bb",
+      "batch_index_tape_sha256": "fa046b3cb173e00cd0b2ffcd3ef6082381819ccb044c56bd1d759bd009bbd0e5",
+      "measured_active_fit_seconds": 409.8344716080901
+    }
+  },
+  "training": {
+    "model": "E09/E11 GraphSTRM hard incidence routing, exact E09 training code",
+    "hidden_width": 32,
+    "parameters": 16601,
+    "init_seed": 11,
+    "draw_tape_numpy_seed": 349111,
+    "batch": 48,
+    "train_recurrences": 8,
+    "backpropagated_recurrences": 4,
+    "objective": "Stablemax CE over six unseen sites + 0.25 halt BCE",
+    "optimizer": "AdamW",
+    "wd": 0.01,
+    "gradient_clip": 1.0,
+    "lr": 0.0014,
+    "lr_schedule": "0.0014*(0.2+0.4*(1+cos(pi*(i-1)/12800)))",
+    "precision": "FP32 CPU"
+  },
+  "primary_K": 8,
+  "selected_age": 12800,
+  "test_outputs_are_model_words": true,
+  "independent_cold_case_words": 135168,
+  "cold_proof_sha256": "14e246915071b39882d1e1e04bfa89ac3a102f70e3b9deca0f9c9b0240fda135",
+  "labels_loaded_only_by_grader": true
+}

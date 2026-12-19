@@ -1,0 +1,66 @@
+{
+  "README.md": {
+    "bytes": 3371,
+    "sha256": "74ea48313385dcb63573420b510a0fceeca6f305ee6e48c0d2bf0cdec41aa684"
+  },
+  "configuration.json": {
+    "bytes": 2877,
+    "sha256": "55cc95364186f0557a80224e7470a2f16d3cb3ef5d6b64179205ed850d389819"
+  },
+  "fixtures.json": {
+    "bytes": 774,
+    "sha256": "c9f947f3597bee644aca33e8a1615abd24a759ae133c695ff0fbcdc713409370"
+  },
+  "fixtures/chain-labels.npz": {
+    "bytes": 78043,
+    "sha256": "df9d88100476df1cfe4f0e6d2c00e53a48dcecaa0383dd542d121efc3cced0db"
+  },
+  "fixtures/chain.npz": {
+    "bytes": 112914,
+    "sha256": "eb6e5d5eb4f7b943d0d1c6537197f1894b2366143e9a94dc56afd3d3c5a1fa38"
+  },
+  "fixtures/random-labels.npz": {
+    "bytes": 78149,
+    "sha256": "3fbeb6160e7436bb86702645bd981f3e80704e0d109df441abbdb56473c4f113"
+  },
+  "fixtures/random.npz": {
+    "bytes": 113047,
+    "sha256": "791b55d39c713881cc8888f757d43b29fdd44fafc50684d160fb45877beafee3"
+  },
+  "results/curves.svg": {
+    "bytes": 8602,
+    "sha256": "6281dfcf641b4ce27409588d77dcf2eb597fcdf5eb77c271a31a25b0f824fbc6"
+  },
+  "results/descriptive_support.json": {
+    "bytes": 7188,
+    "sha256": "fd592069988ebe343d310d36bf374f056a92b44dab8405eed144c311f7bfcdbd"
+  },
+  "results/exact_by_K.csv": {
+    "bytes": 716,
+    "sha256": "ba342044b14a3d92533b44cabfccfe8d9dac4b7d45ad1a51ed25e2b87e9c85b9"
+  },
+  "results/monitor_K8.csv": {
+    "bytes": 5820,
+    "sha256": "59eb5782ad54db4dd84147f23f26f69c3cbd7d8ea7bfa4ae07e9f6dac752e75d"
+  },
+  "traces/chain-fit__chain-test.npz": {
+    "bytes": 93519,
+    "sha256": "a60ce709b03a3dc277dd652cfadc1a6814f1c835a2fda24b0d5bb00658a30b58"
+  },
+  "traces/chain-fit__random-test.npz": {
+    "bytes": 94866,
+    "sha256": "f4b1723d87e78eaf599122a3e8a595fc3bd971f523039ff5636dfd80954815d9"
+  },
+  "traces/random-fit__chain-test.npz": {
+    "bytes": 92662,
+    "sha256": "9ec2c814733e50135a0d6e4f044bb3236f302c9eea8c79d2a4d90d61053cd839"
+  },
+  "traces/random-fit__random-test.npz": {
+    "bytes": 91911,
+    "sha256": "79b1182011af00c7f76c770cd965931aea254e784e4c8e71970d6d707ee14ee5"
+  },
+  "verify_fixed_public.py": {
+    "bytes": 2715,
+    "sha256": "0f660350c8718652dac71878220e71597788492fdc599fc52be983eff7f69194"
+  }
+}

@@ -1,0 +1,375 @@
+{
+  "primary_cold_receipt_sha": "14e246915071b39882d1e1e04bfa89ac3a102f70e3b9deca0f9c9b0240fda135",
+  "caps": [
+    8,
+    16,
+    32,
+    64,
+    96,
+    128
+  ],
+  "results": {
+    "chain": {
+      "N": 1536,
+      "initial_singleton_count_hist": [
+        0,
+        512,
+        512,
+        0,
+        0,
+        0,
+        512
+      ],
+      "residual_unknown_count_hist": [
+        1536,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "groups": {
+        "all": {
+          "n": 1536,
+          "exact_for_each_fit": {
+            "chain": [
+              1533,
+              1536,
+              1536,
+              1533,
+              1340,
+              1121
+            ],
+            "random": [
+              1489,
+              1536,
+              1526,
+              1455,
+              1374,
+              1328
+            ]
+          }
+        },
+        "at_least_one_initial_singleton": {
+          "n": 1536,
+          "exact_for_each_fit": {
+            "chain": [
+              1533,
+              1536,
+              1536,
+              1533,
+              1340,
+              1121
+            ],
+            "random": [
+              1489,
+              1536,
+              1526,
+              1455,
+              1374,
+              1328
+            ]
+          }
+        },
+        "no_initial_singletons": {
+          "n": 0,
+          "exact_for_each_fit": {
+            "chain": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "random": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "pure_support_only_access_all_six": {
+          "n": 1536,
+          "exact_for_each_fit": {
+            "chain": [
+              1533,
+              1536,
+              1536,
+              1533,
+              1340,
+              1121
+            ],
+            "random": [
+              1489,
+              1536,
+              1526,
+              1455,
+              1374,
+              1328
+            ]
+          }
+        },
+        "nonempty_residual_after_six_structural_rounds": {
+          "n": 0,
+          "exact_for_each_fit": {
+            "chain": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "random": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "starts_then_stops_before_all_six": {
+          "n": 0,
+          "exact_for_each_fit": {
+            "chain": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "random": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "source_depth_1": {
+          "n": 512,
+          "exact_for_each_fit": {
+            "chain": [
+              512,
+              512,
+              512,
+              512,
+              512,
+              512
+            ],
+            "random": [
+              512,
+              512,
+              512,
+              512,
+              512,
+              509
+            ]
+          }
+        },
+        "source_depth_3": {
+          "n": 512,
+          "exact_for_each_fit": {
+            "chain": [
+              512,
+              512,
+              512,
+              511,
+              408,
+              282
+            ],
+            "random": [
+              512,
+              512,
+              512,
+              493,
+              444,
+              424
+            ]
+          }
+        },
+        "source_depth_6": {
+          "n": 512,
+          "exact_for_each_fit": {
+            "chain": [
+              509,
+              512,
+              512,
+              510,
+              420,
+              327
+            ],
+            "random": [
+              465,
+              512,
+              502,
+              450,
+              418,
+              395
+            ]
+          }
+        }
+      }
+    },
+    "random": {
+      "N": 1536,
+      "initial_singleton_count_hist": [
+        7,
+        110,
+        413,
+        548,
+        326,
+        120,
+        12
+      ],
+      "residual_unknown_count_hist": [
+        1508,
+        0,
+        0,
+        2,
+        13,
+        6,
+        7
+      ],
+      "groups": {
+        "all": {
+          "n": 1536,
+          "exact_for_each_fit": {
+            "chain": [
+              1241,
+              1231,
+              1270,
+              1263,
+              1097,
+              846
+            ],
+            "random": [
+              1522,
+              1526,
+              1515,
+              1409,
+              1313,
+              1273
+            ]
+          }
+        },
+        "at_least_one_initial_singleton": {
+          "n": 1529,
+          "exact_for_each_fit": {
+            "chain": [
+              1241,
+              1231,
+              1270,
+              1263,
+              1097,
+              845
+            ],
+            "random": [
+              1520,
+              1523,
+              1512,
+              1407,
+              1312,
+              1271
+            ]
+          }
+        },
+        "no_initial_singletons": {
+          "n": 7,
+          "exact_for_each_fit": {
+            "chain": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "random": [
+              2,
+              3,
+              3,
+              2,
+              1,
+              2
+            ]
+          }
+        },
+        "pure_support_only_access_all_six": {
+          "n": 1508,
+          "exact_for_each_fit": {
+            "chain": [
+              1241,
+              1231,
+              1270,
+              1263,
+              1097,
+              845
+            ],
+            "random": [
+              1505,
+              1508,
+              1499,
+              1398,
+              1303,
+              1262
+            ]
+          }
+        },
+        "nonempty_residual_after_six_structural_rounds": {
+          "n": 28,
+          "exact_for_each_fit": {
+            "chain": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "random": [
+              17,
+              18,
+              16,
+              11,
+              10,
+              11
+            ]
+          }
+        },
+        "starts_then_stops_before_all_six": {
+          "n": 21,
+          "exact_for_each_fit": {
+            "chain": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "random": [
+              15,
+              15,
+              13,
+              9,
+              9,
+              9
+            ]
+          }
+        }
+      }
+    }
+  },
+  "analysis_class": "descriptive after sealed primary, not used to select K/cases/fit; fixed input structure only; ignores RHS and never computes assignments"
+}

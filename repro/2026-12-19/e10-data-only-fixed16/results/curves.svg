@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="490" viewBox="0 0 840 490"><rect width="100%" height="100%" fill="white"/><g font-family="sans-serif" fill="#222" font-size="12">
+<text x="80" y="23" font-size="16" font-weight="bold">E10 data-only · GraphSTRM s11 i12,800 · exact full word</text>
+<path d="M 80 385.00 H 750" fill="none" stroke="#ddd"/><text x="43" y="389.00">0%</text>
+<path d="M 80 315.00 H 750" fill="none" stroke="#ddd"/><text x="43" y="319.00">20%</text>
+<path d="M 80 245.00 H 750" fill="none" stroke="#ddd"/><text x="43" y="249.00">40%</text>
+<path d="M 80 175.00 H 750" fill="none" stroke="#ddd"/><text x="43" y="179.00">60%</text>
+<path d="M 80 105.00 H 750" fill="none" stroke="#ddd"/><text x="43" y="109.00">80%</text>
+<path d="M 80 35.00 H 750" fill="none" stroke="#ddd"/><text x="43" y="39.00">100%</text>
+<path d="M 80.00 35 V 385" fill="none" stroke="#eee"/><text text-anchor="middle" x="80.00" y="402">1</text>
+<path d="M 175.71 35 V 385" fill="none" stroke="#eee"/><text text-anchor="middle" x="175.71" y="402">2</text>
+<path d="M 271.43 35 V 385" fill="none" stroke="#eee"/><text text-anchor="middle" x="271.43" y="402">4</text>
+<path d="M 367.14 35 V 385" fill="none" stroke="#eee"/><text text-anchor="middle" x="367.14" y="402">8</text>
+<path d="M 462.86 35 V 385" fill="none" stroke="#eee"/><text text-anchor="middle" x="462.86" y="402">16</text>
+<path d="M 558.57 35 V 385" fill="none" stroke="#eee"/><text text-anchor="middle" x="558.57" y="402">32</text>
+<path d="M 654.29 35 V 385" fill="none" stroke="#eee"/><text text-anchor="middle" x="654.29" y="402">64</text>
+<path d="M 750.00 35 V 385" fill="none" stroke="#eee"/><text text-anchor="middle" x="750.00" y="402">128</text>
+<path d="M 367.14 35 V 385" fill="none" stroke="#666" stroke-dasharray="4,4"/>
+<polyline points="80.00,355.15 175.71,258.76 231.70,228.91 271.43,162.60 302.24,124.10 327.42,98.57 348.70,51.63 367.14,35.68 383.41,35.46 397.96,35.00 411.12,35.00 423.13,35.00 434.18,35.23 444.42,35.23 453.95,35.00 462.86,35.00 518.85,35.00 558.57,35.00 614.56,35.23 654.29,35.68 710.27,79.66 750.00,129.56" fill="none" stroke="#264f90" stroke-width="2.2"/>
+<circle cx="80.00" cy="355.15" r="2" fill="#264f90"/>
+<circle cx="175.71" cy="258.76" r="2" fill="#264f90"/>
+<circle cx="231.70" cy="228.91" r="2" fill="#264f90"/>
+<circle cx="271.43" cy="162.60" r="2" fill="#264f90"/>
+<circle cx="302.24" cy="124.10" r="2" fill="#264f90"/>
+<circle cx="327.42" cy="98.57" r="2" fill="#264f90"/>
+<circle cx="348.70" cy="51.63" r="2" fill="#264f90"/>
+<circle cx="367.14" cy="35.68" r="2" fill="#264f90"/>
+<circle cx="383.41" cy="35.46" r="2" fill="#264f90"/>
+<circle cx="397.96" cy="35.00" r="2" fill="#264f90"/>
+<circle cx="411.12" cy="35.00" r="2" fill="#264f90"/>
+<circle cx="423.13" cy="35.00" r="2" fill="#264f90"/>
+<circle cx="434.18" cy="35.23" r="2" fill="#264f90"/>
+<circle cx="444.42" cy="35.23" r="2" fill="#264f90"/>
+<circle cx="453.95" cy="35.00" r="2" fill="#264f90"/>
+<circle cx="462.86" cy="35.00" r="2" fill="#264f90"/>
+<circle cx="518.85" cy="35.00" r="2" fill="#264f90"/>
+<circle cx="558.57" cy="35.00" r="2" fill="#264f90"/>
+<circle cx="614.56" cy="35.23" r="2" fill="#264f90"/>
+<circle cx="654.29" cy="35.68" r="2" fill="#264f90"/>
+<circle cx="710.27" cy="79.66" r="2" fill="#264f90"/>
+<circle cx="750.00" cy="129.56" r="2" fill="#264f90"/>
+<text x="80" y="445" fill="#264f90">chain fit → chain test</text>
+<polyline points="80.00,363.58 175.71,323.02 231.70,261.04 271.43,166.93 302.24,120.45 327.42,104.50 348.70,102.68 367.14,102.22 383.41,101.08 397.96,102.90 411.12,104.50 423.13,103.82 434.18,104.50 444.42,104.73 453.95,104.50 462.86,104.50 518.85,101.76 558.57,95.61 614.56,95.38 654.29,97.21 710.27,135.03 750.00,192.23" fill="none" stroke="#5498d2" stroke-width="2.2"/>
+<circle cx="80.00" cy="363.58" r="2" fill="#5498d2"/>
+<circle cx="175.71" cy="323.02" r="2" fill="#5498d2"/>
+<circle cx="231.70" cy="261.04" r="2" fill="#5498d2"/>
+<circle cx="271.43" cy="166.93" r="2" fill="#5498d2"/>
+<circle cx="302.24" cy="120.45" r="2" fill="#5498d2"/>
+<circle cx="327.42" cy="104.50" r="2" fill="#5498d2"/>
+<circle cx="348.70" cy="102.68" r="2" fill="#5498d2"/>
+<circle cx="367.14" cy="102.22" r="2" fill="#5498d2"/>
+<circle cx="383.41" cy="101.08" r="2" fill="#5498d2"/>
+<circle cx="397.96" cy="102.90" r="2" fill="#5498d2"/>
+<circle cx="411.12" cy="104.50" r="2" fill="#5498d2"/>
+<circle cx="423.13" cy="103.82" r="2" fill="#5498d2"/>
+<circle cx="434.18" cy="104.50" r="2" fill="#5498d2"/>
+<circle cx="444.42" cy="104.73" r="2" fill="#5498d2"/>
+<circle cx="453.95" cy="104.50" r="2" fill="#5498d2"/>
+<circle cx="462.86" cy="104.50" r="2" fill="#5498d2"/>
+<circle cx="518.85" cy="101.76" r="2" fill="#5498d2"/>
+<circle cx="558.57" cy="95.61" r="2" fill="#5498d2"/>
+<circle cx="614.56" cy="95.38" r="2" fill="#5498d2"/>
+<circle cx="654.29" cy="97.21" r="2" fill="#5498d2"/>
+<circle cx="710.27" cy="135.03" r="2" fill="#5498d2"/>
+<circle cx="750.00" cy="192.23" r="2" fill="#5498d2"/>
+<text x="264" y="445" fill="#5498d2">chain fit → random test</text>
+<polyline points="80.00,264.69 175.71,235.52 231.70,214.10 271.43,148.02 302.24,118.63 327.42,87.18 348.70,59.15 367.14,45.71 383.41,37.96 397.96,36.14 411.12,35.46 423.13,35.23 434.18,35.46 444.42,35.23 453.95,35.00 462.86,35.00 518.85,35.68 558.57,37.28 614.56,42.75 654.29,53.46 710.27,71.91 750.00,82.40" fill="none" stroke="#aa4b31" stroke-width="2.2"/>
+<circle cx="80.00" cy="264.69" r="2" fill="#aa4b31"/>
+<circle cx="175.71" cy="235.52" r="2" fill="#aa4b31"/>
+<circle cx="231.70" cy="214.10" r="2" fill="#aa4b31"/>
+<circle cx="271.43" cy="148.02" r="2" fill="#aa4b31"/>
+<circle cx="302.24" cy="118.63" r="2" fill="#aa4b31"/>
+<circle cx="327.42" cy="87.18" r="2" fill="#aa4b31"/>
+<circle cx="348.70" cy="59.15" r="2" fill="#aa4b31"/>
+<circle cx="367.14" cy="45.71" r="2" fill="#aa4b31"/>
+<circle cx="383.41" cy="37.96" r="2" fill="#aa4b31"/>
+<circle cx="397.96" cy="36.14" r="2" fill="#aa4b31"/>
+<circle cx="411.12" cy="35.46" r="2" fill="#aa4b31"/>
+<circle cx="423.13" cy="35.23" r="2" fill="#aa4b31"/>
+<circle cx="434.18" cy="35.46" r="2" fill="#aa4b31"/>
+<circle cx="444.42" cy="35.23" r="2" fill="#aa4b31"/>
+<circle cx="453.95" cy="35.00" r="2" fill="#aa4b31"/>
+<circle cx="462.86" cy="35.00" r="2" fill="#aa4b31"/>
+<circle cx="518.85" cy="35.68" r="2" fill="#aa4b31"/>
+<circle cx="558.57" cy="37.28" r="2" fill="#aa4b31"/>
+<circle cx="614.56" cy="42.75" r="2" fill="#aa4b31"/>
+<circle cx="654.29" cy="53.46" r="2" fill="#aa4b31"/>
+<circle cx="710.27" cy="71.91" r="2" fill="#aa4b31"/>
+<circle cx="750.00" cy="82.40" r="2" fill="#aa4b31"/>
+<text x="448" y="445" fill="#aa4b31">random fit → chain test</text>
+<polyline points="80.00,333.73 175.71,287.25 231.70,185.62 271.43,107.23 302.24,64.62 327.42,46.62 348.70,40.47 367.14,38.19 383.41,37.73 397.96,36.60 411.12,36.37 423.13,36.60 434.18,37.05 444.42,37.05 453.95,36.82 462.86,37.28 518.85,38.87 558.57,39.79 614.56,50.04 654.29,63.94 710.27,85.81 750.00,94.93" fill="none" stroke="#1c805d" stroke-width="2.2"/>
+<circle cx="80.00" cy="333.73" r="2" fill="#1c805d"/>
+<circle cx="175.71" cy="287.25" r="2" fill="#1c805d"/>
+<circle cx="231.70" cy="185.62" r="2" fill="#1c805d"/>
+<circle cx="271.43" cy="107.23" r="2" fill="#1c805d"/>
+<circle cx="302.24" cy="64.62" r="2" fill="#1c805d"/>
+<circle cx="327.42" cy="46.62" r="2" fill="#1c805d"/>
+<circle cx="348.70" cy="40.47" r="2" fill="#1c805d"/>
+<circle cx="367.14" cy="38.19" r="2" fill="#1c805d"/>
+<circle cx="383.41" cy="37.73" r="2" fill="#1c805d"/>
+<circle cx="397.96" cy="36.60" r="2" fill="#1c805d"/>
+<circle cx="411.12" cy="36.37" r="2" fill="#1c805d"/>
+<circle cx="423.13" cy="36.60" r="2" fill="#1c805d"/>
+<circle cx="434.18" cy="37.05" r="2" fill="#1c805d"/>
+<circle cx="444.42" cy="37.05" r="2" fill="#1c805d"/>
+<circle cx="453.95" cy="36.82" r="2" fill="#1c805d"/>
+<circle cx="462.86" cy="37.28" r="2" fill="#1c805d"/>
+<circle cx="518.85" cy="38.87" r="2" fill="#1c805d"/>
+<circle cx="558.57" cy="39.79" r="2" fill="#1c805d"/>
+<circle cx="614.56" cy="50.04" r="2" fill="#1c805d"/>
+<circle cx="654.29" cy="63.94" r="2" fill="#1c805d"/>
+<circle cx="710.27" cy="85.81" r="2" fill="#1c805d"/>
+<circle cx="750.00" cy="94.93" r="2" fill="#1c805d"/>
+<text x="632" y="445" fill="#1c805d">random fit → random test</text>
+<text x="415" y="421" text-anchor="middle">Actual recurrent passes K (log scale; dashed line = fixed training/eval cap 8)</text>
+<text x="80" y="470">Same backend and seed; 1,536 independently held inputs per domain, paired across fits. All 10 observed bits fixed.</text></g></svg>
