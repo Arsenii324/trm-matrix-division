@@ -1,5 +1,7 @@
 # E11: one pinned noiseless 3-XOR path, actual K64 and K128
-The six original aggregate plots and their exact table inputs are included. No model checkpoints, physical case rows or raw instrument records are needed to reproduce these plots.
+[Полный паспорт эксперимента на русском: обучение, входы, методы, проверка и повторение](EVIDENCE.ru.md).
+
+The six original plots, exact table inputs, frozen synthetic banks, binary returns and nine state-only fits are included. The figures alone only need the table inputs. The [NumPy-only auditor](evidence/verify.py) grades the saved returns, and the [CPU replay](evidence/run.py) executes the frozen models. Original instrument margin archives are not in Git; the receipt has their sizes and hashes.
 
 | H (equations) | Original K64 | Extended K128 |
 |---:|:---|:---|
@@ -10,7 +12,7 @@ The six original aggregate plots and their exact table inputs are included. No m
 - [K64 table](whole-by-step-64.ru.md) and [per-distance counts](propagation-by-distance-64.csv).
 - [K128 table](whole-by-step-128.ru.md), [1,152 aggregate whole/far rows](whole-far-steps-128.csv), and [interpretation](K128-notes.ru.md).
 - [STRM initialization correction](STRM-initialization-erratum.ru.md).
-- [Native K64 driver](../../../experiments/E11/wider_chain_every_update.py), [native K128 driver](../../../experiments/E11/wider_K128_native.py), [K64 grader](../../../experiments/E11/wider_chain_propagation_cold.py), [K128 grader](../../../experiments/E11/wider_K128_cold.py). Native source references require the original weight/trace inputs, not included. Historical private fit identifiers are supplied separately if applicable.
+- [Native K64 driver](../../../experiments/E11/wider_chain_every_update.py), [native K128 driver](../../../experiments/E11/wider_K128_native.py), [K64 grader](../../../experiments/E11/wider_chain_propagation_cold.py), [K128 grader](../../../experiments/E11/wider_K128_cold.py). Historical native drivers retain their original archival layout. For a fresh clone use the portable public entry points above.
 
 To regenerate the SVG and PNG plots, install Python 3 and librsvg (rsvg-convert); from here:
 

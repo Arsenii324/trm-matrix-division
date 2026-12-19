@@ -211,4 +211,4 @@
 | 63 | 0,00% (0/192) | 0,00% (0/192) | 0,00% (0/192) |
 | 64 | 0,00% (0/192) | 0,00% (0/192) | 0,00% (0/192) |
 
-[Протокол измерения](../experiments/E11/wider-H12-H24-H64-every-update.md) · [Независимый пересчёт](../artifacts/E11/wider-H12-H24-H64/every-update/independent-propagation-cold.json).
+[Протокол измерения](../../../experiments/E11/wider-H12-H24-H64-every-update.md) · [Независимый пересчёт](evidence/verify.py).

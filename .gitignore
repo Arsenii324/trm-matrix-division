@@ -69,3 +69,26 @@ frozen/
 !/repro/2026-12-19/xor-local/U23/grade-66.npz
 !/repro/2026-12-19/xor-local/U23/train-draws.npz
 !/repro/2026-12-19/xor-local/U23/train-inputs.npz
+
+# E11 reproducibility: only state-only tensors, synthetic input banks and packed signs
+!/repro/2026-12-19/e11-steps/evidence/data/H12.npz
+!/repro/2026-12-19/e11-steps/evidence/data/H24.npz
+!/repro/2026-12-19/e11-steps/evidence/data/H64.npz
+!/repro/2026-12-19/e11-steps/evidence/data/dev-E09.npz
+!/repro/2026-12-19/e11-steps/evidence/data/old-E11-length-matched.npz
+!/repro/2026-12-19/e11-steps/evidence/data/old-E11-n16.npz
+!/repro/2026-12-19/e11-steps/evidence/data/test-E10.npz
+!/repro/2026-12-19/e11-steps/evidence/data/train-E07.npz
+!/repro/2026-12-19/e11-steps/evidence/models/attention-11.npz
+!/repro/2026-12-19/e11-steps/evidence/models/attention-29.npz
+!/repro/2026-12-19/e11-steps/evidence/models/attention-53.npz
+!/repro/2026-12-19/e11-steps/evidence/models/pairs-11.npz
+!/repro/2026-12-19/e11-steps/evidence/models/pairs-29.npz
+!/repro/2026-12-19/e11-steps/evidence/models/pairs-53.npz
+!/repro/2026-12-19/e11-steps/evidence/models/strm-11.npz
+!/repro/2026-12-19/e11-steps/evidence/models/strm-29.npz
+!/repro/2026-12-19/e11-steps/evidence/models/strm-53.npz
+!/repro/2026-12-19/e11-steps/evidence/returns/E10-neural-test-words.npz
+!/repro/2026-12-19/e11-steps/evidence/returns/H12-K1-128-sign-bits.npz
+!/repro/2026-12-19/e11-steps/evidence/returns/H24-K1-128-sign-bits.npz
+!/repro/2026-12-19/e11-steps/evidence/returns/H64-K1-128-sign-bits.npz
