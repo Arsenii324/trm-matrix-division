@@ -1,0 +1,656 @@
+{
+  "ages": [
+    640,
+    1280,
+    2560
+  ],
+  "bootstrap": "Geometry resampling within fixed m strata, report conditional on one original learning path; all K paired, not independent",
+  "held_opened": false,
+  "roles": {
+    "pairs-dev": [
+      {
+        "K": [
+          16
+        ],
+        "cluster_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 144,
+        "diff_pp": 0.0,
+        "visibility": "none"
+      },
+      {
+        "K": [
+          32,
+          64,
+          128
+        ],
+        "cluster_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 432,
+        "diff_pp": 0.0,
+        "visibility": "none"
+      },
+      {
+        "K": [
+          128
+        ],
+        "cluster_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 144,
+        "diff_pp": 0.0,
+        "visibility": "none"
+      },
+      {
+        "K": [
+          16
+        ],
+        "cluster_ci_pp": [
+          -9.027777777777779,
+          0.6944444444444444
+        ],
+        "counts": [
+          106,
+          115,
+          109
+        ],
+        "denominator": 144,
+        "diff_pp": -4.166666666666666,
+        "visibility": "one-third"
+      },
+      {
+        "K": [
+          32,
+          64,
+          128
+        ],
+        "cluster_ci_pp": [
+          -5.555555555555556,
+          4.629629629629631
+        ],
+        "counts": [
+          318,
+          333,
+          331
+        ],
+        "denominator": 432,
+        "diff_pp": -0.4629629629629627,
+        "visibility": "one-third"
+      },
+      {
+        "K": [
+          128
+        ],
+        "cluster_ci_pp": [
+          -6.25,
+          4.861111111111112
+        ],
+        "counts": [
+          107,
+          111,
+          110
+        ],
+        "denominator": 144,
+        "diff_pp": -0.6944444444444444,
+        "visibility": "one-third"
+      },
+      {
+        "K": [
+          16
+        ],
+        "cluster_ci_pp": [
+          -3.472222222222222,
+          0.0
+        ],
+        "counts": [
+          142,
+          143,
+          141
+        ],
+        "denominator": 144,
+        "diff_pp": -1.3888888888888888,
+        "visibility": "two-thirds"
+      },
+      {
+        "K": [
+          32,
+          64,
+          128
+        ],
+        "cluster_ci_pp": [
+          -3.472222222222222,
+          0.0
+        ],
+        "counts": [
+          426,
+          429,
+          423
+        ],
+        "denominator": 432,
+        "diff_pp": -1.3888888888888888,
+        "visibility": "two-thirds"
+      },
+      {
+        "K": [
+          128
+        ],
+        "cluster_ci_pp": [
+          -3.472222222222222,
+          0.0
+        ],
+        "counts": [
+          142,
+          143,
+          141
+        ],
+        "denominator": 144,
+        "diff_pp": -1.3888888888888888,
+        "visibility": "two-thirds"
+      }
+    ],
+    "pairs-train": [
+      {
+        "K": [
+          16
+        ],
+        "cluster_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 144,
+        "diff_pp": 0.0,
+        "visibility": "none"
+      },
+      {
+        "K": [
+          32,
+          64,
+          128
+        ],
+        "cluster_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 432,
+        "diff_pp": 0.0,
+        "visibility": "none"
+      },
+      {
+        "K": [
+          128
+        ],
+        "cluster_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 144,
+        "diff_pp": 0.0,
+        "visibility": "none"
+      },
+      {
+        "K": [
+          16
+        ],
+        "cluster_ci_pp": [
+          -4.861111111111111,
+          4.861111111111112
+        ],
+        "counts": [
+          107,
+          113,
+          113
+        ],
+        "denominator": 144,
+        "diff_pp": 0.0,
+        "visibility": "one-third"
+      },
+      {
+        "K": [
+          32,
+          64,
+          128
+        ],
+        "cluster_ci_pp": [
+          -5.555555555555555,
+          4.166666666666666
+        ],
+        "counts": [
+          326,
+          330,
+          327
+        ],
+        "denominator": 432,
+        "diff_pp": -0.6944444444444443,
+        "visibility": "one-third"
+      },
+      {
+        "K": [
+          128
+        ],
+        "cluster_ci_pp": [
+          -6.944444444444445,
+          4.166666666666666
+        ],
+        "counts": [
+          110,
+          110,
+          108
+        ],
+        "denominator": 144,
+        "diff_pp": -1.3888888888888888,
+        "visibility": "one-third"
+      },
+      {
+        "K": [
+          16
+        ],
+        "cluster_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "counts": [
+          144,
+          144,
+          144
+        ],
+        "denominator": 144,
+        "diff_pp": 0.0,
+        "visibility": "two-thirds"
+      },
+      {
+        "K": [
+          32,
+          64,
+          128
+        ],
+        "cluster_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "counts": [
+          432,
+          432,
+          432
+        ],
+        "denominator": 432,
+        "diff_pp": 0.0,
+        "visibility": "two-thirds"
+      },
+      {
+        "K": [
+          128
+        ],
+        "cluster_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "counts": [
+          144,
+          144,
+          144
+        ],
+        "denominator": 144,
+        "diff_pp": 0.0,
+        "visibility": "two-thirds"
+      }
+    ],
+    "strm-dev": [
+      {
+        "K": [
+          16
+        ],
+        "cluster_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 144,
+        "diff_pp": 0.0,
+        "visibility": "none"
+      },
+      {
+        "K": [
+          32,
+          64,
+          128
+        ],
+        "cluster_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 432,
+        "diff_pp": 0.0,
+        "visibility": "none"
+      },
+      {
+        "K": [
+          128
+        ],
+        "cluster_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 144,
+        "diff_pp": 0.0,
+        "visibility": "none"
+      },
+      {
+        "K": [
+          16
+        ],
+        "cluster_ci_pp": [
+          30.555555555555554,
+          45.83333333333333
+        ],
+        "counts": [
+          0,
+          22,
+          77
+        ],
+        "denominator": 144,
+        "diff_pp": 38.19444444444444,
+        "visibility": "one-third"
+      },
+      {
+        "K": [
+          32,
+          64,
+          128
+        ],
+        "cluster_ci_pp": [
+          20.833333333333336,
+          34.72222222222223
+        ],
+        "counts": [
+          0,
+          118,
+          238
+        ],
+        "denominator": 432,
+        "diff_pp": 27.77777777777778,
+        "visibility": "one-third"
+      },
+      {
+        "K": [
+          128
+        ],
+        "cluster_ci_pp": [
+          18.055555555555554,
+          34.722222222222214
+        ],
+        "counts": [
+          0,
+          33,
+          71
+        ],
+        "denominator": 144,
+        "diff_pp": 26.38888888888889,
+        "visibility": "one-third"
+      },
+      {
+        "K": [
+          16
+        ],
+        "cluster_ci_pp": [
+          4.861111111111112,
+          14.583333333333334
+        ],
+        "counts": [
+          0,
+          117,
+          131
+        ],
+        "denominator": 144,
+        "diff_pp": 9.722222222222223,
+        "visibility": "two-thirds"
+      },
+      {
+        "K": [
+          32,
+          64,
+          128
+        ],
+        "cluster_ci_pp": [
+          6.01851851851852,
+          15.046296296296296
+        ],
+        "counts": [
+          0,
+          339,
+          384
+        ],
+        "denominator": 432,
+        "diff_pp": 10.416666666666668,
+        "visibility": "two-thirds"
+      },
+      {
+        "K": [
+          128
+        ],
+        "cluster_ci_pp": [
+          3.4722222222222223,
+          14.583333333333334
+        ],
+        "counts": [
+          0,
+          112,
+          125
+        ],
+        "denominator": 144,
+        "diff_pp": 9.027777777777777,
+        "visibility": "two-thirds"
+      }
+    ],
+    "strm-train": [
+      {
+        "K": [
+          16
+        ],
+        "cluster_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 144,
+        "diff_pp": 0.0,
+        "visibility": "none"
+      },
+      {
+        "K": [
+          32,
+          64,
+          128
+        ],
+        "cluster_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 432,
+        "diff_pp": 0.0,
+        "visibility": "none"
+      },
+      {
+        "K": [
+          128
+        ],
+        "cluster_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 144,
+        "diff_pp": 0.0,
+        "visibility": "none"
+      },
+      {
+        "K": [
+          16
+        ],
+        "cluster_ci_pp": [
+          22.916666666666664,
+          37.5
+        ],
+        "counts": [
+          0,
+          31,
+          74
+        ],
+        "denominator": 144,
+        "diff_pp": 29.86111111111111,
+        "visibility": "one-third"
+      },
+      {
+        "K": [
+          32,
+          64,
+          128
+        ],
+        "cluster_ci_pp": [
+          19.212962962962965,
+          31.48148148148148
+        ],
+        "counts": [
+          0,
+          125,
+          234
+        ],
+        "denominator": 432,
+        "diff_pp": 25.231481481481477,
+        "visibility": "one-third"
+      },
+      {
+        "K": [
+          128
+        ],
+        "cluster_ci_pp": [
+          17.361111111111114,
+          31.25
+        ],
+        "counts": [
+          0,
+          37,
+          72
+        ],
+        "denominator": 144,
+        "diff_pp": 24.305555555555554,
+        "visibility": "one-third"
+      },
+      {
+        "K": [
+          16
+        ],
+        "cluster_ci_pp": [
+          -0.6944444444444444,
+          7.638888888888889
+        ],
+        "counts": [
+          1,
+          116,
+          121
+        ],
+        "denominator": 144,
+        "diff_pp": 3.4722222222222223,
+        "visibility": "two-thirds"
+      },
+      {
+        "K": [
+          32,
+          64,
+          128
+        ],
+        "cluster_ci_pp": [
+          5.0925925925925934,
+          13.888888888888888
+        ],
+        "counts": [
+          3,
+          319,
+          359
+        ],
+        "denominator": 432,
+        "diff_pp": 9.259259259259261,
+        "visibility": "two-thirds"
+      },
+      {
+        "K": [
+          128
+        ],
+        "cluster_ci_pp": [
+          6.944444444444445,
+          18.75
+        ],
+        "counts": [
+          1,
+          102,
+          120
+        ],
+        "denominator": 144,
+        "diff_pp": 12.5,
+        "visibility": "two-thirds"
+      }
+    ]
+  },
+  "source_cold_sha": "8166b5ee71668fbb31ecb72f9d1e4c3847ee3d60b24e8d4c37f1e23f7bbe7676"
+}

@@ -1,0 +1,334 @@
+{
+  "ages": [
+    640,
+    1280,
+    2560
+  ],
+  "bootstrap": "Geometry resampling within fixed m strata, report conditional on one original learning path; all K paired, not independent",
+  "held_opened": false,
+  "roles": {
+    "attention-dev": [
+      {
+        "K": [
+          16
+        ],
+        "cluster_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 144,
+        "diff_pp": 0.0,
+        "visibility": "none"
+      },
+      {
+        "K": [
+          32,
+          64,
+          128
+        ],
+        "cluster_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 432,
+        "diff_pp": 0.0,
+        "visibility": "none"
+      },
+      {
+        "K": [
+          128
+        ],
+        "cluster_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 144,
+        "diff_pp": 0.0,
+        "visibility": "none"
+      },
+      {
+        "K": [
+          16
+        ],
+        "cluster_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 144,
+        "diff_pp": 0.0,
+        "visibility": "one-third"
+      },
+      {
+        "K": [
+          32,
+          64,
+          128
+        ],
+        "cluster_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 432,
+        "diff_pp": 0.0,
+        "visibility": "one-third"
+      },
+      {
+        "K": [
+          128
+        ],
+        "cluster_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 144,
+        "diff_pp": 0.0,
+        "visibility": "one-third"
+      },
+      {
+        "K": [
+          16
+        ],
+        "cluster_ci_pp": [
+          0.6944444444444444,
+          6.944444444444444
+        ],
+        "counts": [
+          0,
+          1,
+          6
+        ],
+        "denominator": 144,
+        "diff_pp": 3.4722222222222223,
+        "visibility": "two-thirds"
+      },
+      {
+        "K": [
+          32,
+          64,
+          128
+        ],
+        "cluster_ci_pp": [
+          0.4629629629629629,
+          5.555555555555556
+        ],
+        "counts": [
+          1,
+          2,
+          14
+        ],
+        "denominator": 432,
+        "diff_pp": 2.7777777777777777,
+        "visibility": "two-thirds"
+      },
+      {
+        "K": [
+          128
+        ],
+        "cluster_ci_pp": [
+          0.6944444444444444,
+          6.944444444444444
+        ],
+        "counts": [
+          1,
+          0,
+          5
+        ],
+        "denominator": 144,
+        "diff_pp": 3.4722222222222223,
+        "visibility": "two-thirds"
+      }
+    ],
+    "attention-train": [
+      {
+        "K": [
+          16
+        ],
+        "cluster_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 144,
+        "diff_pp": 0.0,
+        "visibility": "none"
+      },
+      {
+        "K": [
+          32,
+          64,
+          128
+        ],
+        "cluster_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 432,
+        "diff_pp": 0.0,
+        "visibility": "none"
+      },
+      {
+        "K": [
+          128
+        ],
+        "cluster_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 144,
+        "diff_pp": 0.0,
+        "visibility": "none"
+      },
+      {
+        "K": [
+          16
+        ],
+        "cluster_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 144,
+        "diff_pp": 0.0,
+        "visibility": "one-third"
+      },
+      {
+        "K": [
+          32,
+          64,
+          128
+        ],
+        "cluster_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 432,
+        "diff_pp": 0.0,
+        "visibility": "one-third"
+      },
+      {
+        "K": [
+          128
+        ],
+        "cluster_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "counts": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 144,
+        "diff_pp": 0.0,
+        "visibility": "one-third"
+      },
+      {
+        "K": [
+          16
+        ],
+        "cluster_ci_pp": [
+          0.6944444444444444,
+          5.555555555555556
+        ],
+        "counts": [
+          0,
+          0,
+          4
+        ],
+        "denominator": 144,
+        "diff_pp": 2.7777777777777777,
+        "visibility": "two-thirds"
+      },
+      {
+        "K": [
+          32,
+          64,
+          128
+        ],
+        "cluster_ci_pp": [
+          -0.4629629629629629,
+          2.7777777777777777
+        ],
+        "counts": [
+          1,
+          2,
+          6
+        ],
+        "denominator": 432,
+        "diff_pp": 0.9259259259259258,
+        "visibility": "two-thirds"
+      },
+      {
+        "K": [
+          128
+        ],
+        "cluster_ci_pp": [
+          0.0,
+          3.472222222222222
+        ],
+        "counts": [
+          0,
+          0,
+          2
+        ],
+        "denominator": 144,
+        "diff_pp": 1.3888888888888888,
+        "visibility": "two-thirds"
+      }
+    ]
+  },
+  "source_cold_sha": "9d002936787586e63c4250f78308559e0a6be1cd1f1542ebfbddae038956eb3c"
+}

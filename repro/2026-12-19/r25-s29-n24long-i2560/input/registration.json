@@ -1,0 +1,643 @@
+{
+  "R25_exposure_contract": {
+    "m_low_mid_high_percent": [
+      20,
+      20,
+      60
+    ],
+    "observed_none_third_two_thirds_percent": [
+      50,
+      35,
+      15
+    ],
+    "optimizer_owned_by_runner": true,
+    "per_size_100_joint_batch_window": [
+      [
+        10,
+        7,
+        3
+      ],
+      [
+        10,
+        7,
+        3
+      ],
+      [
+        30,
+        21,
+        9
+      ]
+    ],
+    "shape_homogeneous_B": [
+      8,
+      16
+    ]
+  },
+  "admission": {
+    "filename": "DATA-ADMISSION.json",
+    "sha256": "eac60c0c5fce0a9f5ceaae4ca0bf74b753e059749dd9fe05e8492c616dad0abc"
+  },
+  "ambient": 81,
+  "cold_source_sha256": "1b2bae38c6ca5bb4dd38cf0974e91f93929abbb3fd1d91ed0d25abe808e84883",
+  "cold_verification": {
+    "filename": "COLD-TRAIN-DEV.json",
+    "sha256": "cb049c12cdc3c014d636b255a37b19e256b51a5d95d44d2ed418d8c9937d196c"
+  },
+  "data_scope": "finite random noiseless educational parity, train/dev only",
+  "dev": {
+    "n12-m18": {
+      "ambient": 81,
+      "bytes": 14679,
+      "filename": "dev-n12-m18.npz",
+      "geometry_count": 96,
+      "m": 18,
+      "n": 12,
+      "path": "dev-n12-m18.npz",
+      "registered_pairs": 96,
+      "sampler_rejections": {
+        "overlap_named": 0,
+        "overlap_order_compacted": 0,
+        "rank": 6
+      },
+      "sha": "3d47b7669f2e9cb98d44aa44bcf82c3295f2f60fb6a8393a9f742d373e1a4018",
+      "sha256": "3d47b7669f2e9cb98d44aa44bcf82c3295f2f60fb6a8393a9f742d373e1a4018",
+      "view_counts": [
+        0,
+        4,
+        8
+      ]
+    },
+    "n12-m21": {
+      "ambient": 81,
+      "bytes": 15653,
+      "filename": "dev-n12-m21.npz",
+      "geometry_count": 96,
+      "m": 21,
+      "n": 12,
+      "path": "dev-n12-m21.npz",
+      "registered_pairs": 96,
+      "sampler_rejections": {
+        "overlap_named": 0,
+        "overlap_order_compacted": 0,
+        "rank": 1
+      },
+      "sha": "73d77e373e685d2940999c2ac75bb3c20c24e14b0ff909b79c315837e931d1bf",
+      "sha256": "73d77e373e685d2940999c2ac75bb3c20c24e14b0ff909b79c315837e931d1bf",
+      "view_counts": [
+        0,
+        4,
+        8
+      ]
+    },
+    "n12-m24": {
+      "ambient": 81,
+      "bytes": 16590,
+      "filename": "dev-n12-m24.npz",
+      "geometry_count": 96,
+      "m": 24,
+      "n": 12,
+      "path": "dev-n12-m24.npz",
+      "registered_pairs": 96,
+      "sampler_rejections": {
+        "overlap_named": 0,
+        "overlap_order_compacted": 0,
+        "rank": 0
+      },
+      "sha": "e283b67842a528f0f45b4b5bdf232085b759b27aa0df2d9334e32c3309c3001e",
+      "sha256": "e283b67842a528f0f45b4b5bdf232085b759b27aa0df2d9334e32c3309c3001e",
+      "view_counts": [
+        0,
+        4,
+        8
+      ]
+    },
+    "n24-m36": {
+      "ambient": 81,
+      "bytes": 22709,
+      "filename": "dev-n24-m36.npz",
+      "geometry_count": 96,
+      "m": 36,
+      "n": 24,
+      "path": "dev-n24-m36.npz",
+      "registered_pairs": 96,
+      "sampler_rejections": {
+        "overlap_named": 0,
+        "overlap_order_compacted": 0,
+        "rank": 21
+      },
+      "sha": "471ee4c3861de24c77e26cd6d77ba7e6f809a1ee6b0c133ec833134ffa956c60",
+      "sha256": "471ee4c3861de24c77e26cd6d77ba7e6f809a1ee6b0c133ec833134ffa956c60",
+      "view_counts": [
+        0,
+        8,
+        16
+      ]
+    },
+    "n24-m42": {
+      "ambient": 81,
+      "bytes": 24715,
+      "filename": "dev-n24-m42.npz",
+      "geometry_count": 96,
+      "m": 42,
+      "n": 24,
+      "path": "dev-n24-m42.npz",
+      "registered_pairs": 96,
+      "sampler_rejections": {
+        "overlap_named": 0,
+        "overlap_order_compacted": 0,
+        "rank": 6
+      },
+      "sha": "824c0cb0361ee18f9377240e1ef5cf02185feb8642b22dbe3832871c89f2247a",
+      "sha256": "824c0cb0361ee18f9377240e1ef5cf02185feb8642b22dbe3832871c89f2247a",
+      "view_counts": [
+        0,
+        8,
+        16
+      ]
+    },
+    "n24-m48": {
+      "ambient": 81,
+      "bytes": 26897,
+      "filename": "dev-n24-m48.npz",
+      "geometry_count": 96,
+      "m": 48,
+      "n": 24,
+      "path": "dev-n24-m48.npz",
+      "registered_pairs": 96,
+      "sampler_rejections": {
+        "overlap_named": 0,
+        "overlap_order_compacted": 0,
+        "rank": 4
+      },
+      "sha": "48d6f2a3c50050a7eb00ef9de7602490e7dae252f0e645f1527f019317b3722c",
+      "sha256": "48d6f2a3c50050a7eb00ef9de7602490e7dae252f0e645f1527f019317b3722c",
+      "view_counts": [
+        0,
+        8,
+        16
+      ]
+    }
+  },
+  "frozen_rows_disjoint_before_model_fit": true,
+  "held_files_present": false,
+  "master_domain": "SAPFIR-R25-v1:9a1f2c08429762",
+  "numpy_version": "2.5.5",
+  "prior_coverage_limit": "Accessible old R20 TRAIN n12/n24 and carried R20 DEV n24 only. No local R21/R22 raw arrays; earlier held and any inaccessible roles not read or regenerated.",
+  "prior_geometry_digests_sha256": "cce85edd96185d007c434ab459a7b1f10024e14de7cc410d210baf4f2d5e84f8",
+  "prior_inputs": [
+    {
+      "geometries": 640,
+      "input_A_bytes_sha256": "3995098ef42b57353e113266b87070ed5a60556735f3e438d52b61d4e3a96472",
+      "input_active_bytes_sha256": "1f0a5c17bfdbd55abb03bbfbc068bbd8685bd1fe8373ea957b1f3f6ebce11746",
+      "numerical_members_read": [
+        "A",
+        "active"
+      ],
+      "origin": "R20 train",
+      "source_path": "r20-random-factorial-seed29/artifacts/R20/data/train-rand12.npz",
+      "whole_file_sha256": "463f93b5a16da14d66078346234a0298bbeb51567a8c91c1d53673e29ea86c1b"
+    },
+    {
+      "geometries": 640,
+      "input_A_bytes_sha256": "e522a0d0583b299309b487cd2b5842361a35d0da8fa51f325a2745d24a67cdd7",
+      "input_active_bytes_sha256": "c70b18fb50c5a18a3bb6c5c9d217c22798bf3de6b2190488b4ddb1f4b8e3b3d8",
+      "numerical_members_read": [
+        "A",
+        "active"
+      ],
+      "origin": "R20 train",
+      "source_path": "r20-random-factorial-seed29/artifacts/R20/data/train-rand24.npz",
+      "whole_file_sha256": "3cd4235dde90d42c796379abe4493005f4deba925fd7b653944f97061b409bb4"
+    },
+    {
+      "geometries": 80,
+      "input_A_bytes_sha256": "498b53c86467ee44195564e7892b11ad8f978af93387067aae27965ceaa29ef1",
+      "input_active_bytes_sha256": "507133e180a81f3ce6611c1bb85aa5586417e16618b2c2ec886403b51b623f1b",
+      "numerical_members_read": [
+        "A",
+        "active"
+      ],
+      "origin": "R20 prior DEV retained in R23 below",
+      "source_path": "r20-random-factorial-seed29/artifacts/R23-scratch-counterpart/DEV-only-capsule/dev-rand24.npz",
+      "whole_file_sha256": "918de344a154c1e24d15068a2d421657a51f305e7a00b106289bbe5f67da779a"
+    }
+  ],
+  "producer_sha256": "fe4ea6fa258ab6ac0cb0d0f3355550f6369456ff24f2c141df7daf5b758dece4",
+  "protocol_sha256": "3231b02af970595aec86b9372ed4c7fffca3a17a2a7c90fda556cb7d4dc7bb5f",
+  "role_SEAL": "Only build TRAIN+DEV; any protected phase requires distinct selector and materialization authorization",
+  "roles": {
+    "dev": {
+      "n12-m18": {
+        "ambient": 81,
+        "bytes": 14679,
+        "filename": "dev-n12-m18.npz",
+        "geometry_count": 96,
+        "m": 18,
+        "n": 12,
+        "path": "dev-n12-m18.npz",
+        "registered_pairs": 96,
+        "sampler_rejections": {
+          "overlap_named": 0,
+          "overlap_order_compacted": 0,
+          "rank": 6
+        },
+        "sha": "3d47b7669f2e9cb98d44aa44bcf82c3295f2f60fb6a8393a9f742d373e1a4018",
+        "sha256": "3d47b7669f2e9cb98d44aa44bcf82c3295f2f60fb6a8393a9f742d373e1a4018",
+        "view_counts": [
+          0,
+          4,
+          8
+        ]
+      },
+      "n12-m21": {
+        "ambient": 81,
+        "bytes": 15653,
+        "filename": "dev-n12-m21.npz",
+        "geometry_count": 96,
+        "m": 21,
+        "n": 12,
+        "path": "dev-n12-m21.npz",
+        "registered_pairs": 96,
+        "sampler_rejections": {
+          "overlap_named": 0,
+          "overlap_order_compacted": 0,
+          "rank": 1
+        },
+        "sha": "73d77e373e685d2940999c2ac75bb3c20c24e14b0ff909b79c315837e931d1bf",
+        "sha256": "73d77e373e685d2940999c2ac75bb3c20c24e14b0ff909b79c315837e931d1bf",
+        "view_counts": [
+          0,
+          4,
+          8
+        ]
+      },
+      "n12-m24": {
+        "ambient": 81,
+        "bytes": 16590,
+        "filename": "dev-n12-m24.npz",
+        "geometry_count": 96,
+        "m": 24,
+        "n": 12,
+        "path": "dev-n12-m24.npz",
+        "registered_pairs": 96,
+        "sampler_rejections": {
+          "overlap_named": 0,
+          "overlap_order_compacted": 0,
+          "rank": 0
+        },
+        "sha": "e283b67842a528f0f45b4b5bdf232085b759b27aa0df2d9334e32c3309c3001e",
+        "sha256": "e283b67842a528f0f45b4b5bdf232085b759b27aa0df2d9334e32c3309c3001e",
+        "view_counts": [
+          0,
+          4,
+          8
+        ]
+      },
+      "n24-m36": {
+        "ambient": 81,
+        "bytes": 22709,
+        "filename": "dev-n24-m36.npz",
+        "geometry_count": 96,
+        "m": 36,
+        "n": 24,
+        "path": "dev-n24-m36.npz",
+        "registered_pairs": 96,
+        "sampler_rejections": {
+          "overlap_named": 0,
+          "overlap_order_compacted": 0,
+          "rank": 21
+        },
+        "sha": "471ee4c3861de24c77e26cd6d77ba7e6f809a1ee6b0c133ec833134ffa956c60",
+        "sha256": "471ee4c3861de24c77e26cd6d77ba7e6f809a1ee6b0c133ec833134ffa956c60",
+        "view_counts": [
+          0,
+          8,
+          16
+        ]
+      },
+      "n24-m42": {
+        "ambient": 81,
+        "bytes": 24715,
+        "filename": "dev-n24-m42.npz",
+        "geometry_count": 96,
+        "m": 42,
+        "n": 24,
+        "path": "dev-n24-m42.npz",
+        "registered_pairs": 96,
+        "sampler_rejections": {
+          "overlap_named": 0,
+          "overlap_order_compacted": 0,
+          "rank": 6
+        },
+        "sha": "824c0cb0361ee18f9377240e1ef5cf02185feb8642b22dbe3832871c89f2247a",
+        "sha256": "824c0cb0361ee18f9377240e1ef5cf02185feb8642b22dbe3832871c89f2247a",
+        "view_counts": [
+          0,
+          8,
+          16
+        ]
+      },
+      "n24-m48": {
+        "ambient": 81,
+        "bytes": 26897,
+        "filename": "dev-n24-m48.npz",
+        "geometry_count": 96,
+        "m": 48,
+        "n": 24,
+        "path": "dev-n24-m48.npz",
+        "registered_pairs": 96,
+        "sampler_rejections": {
+          "overlap_named": 0,
+          "overlap_order_compacted": 0,
+          "rank": 4
+        },
+        "sha": "48d6f2a3c50050a7eb00ef9de7602490e7dae252f0e645f1527f019317b3722c",
+        "sha256": "48d6f2a3c50050a7eb00ef9de7602490e7dae252f0e645f1527f019317b3722c",
+        "view_counts": [
+          0,
+          8,
+          16
+        ]
+      }
+    },
+    "train": {
+      "n12-m18": {
+        "ambient": 81,
+        "bytes": 141994,
+        "filename": "train-n12-m18.npz",
+        "geometry_count": 1024,
+        "m": 18,
+        "n": 12,
+        "path": "train-n12-m18.npz",
+        "registered_pairs": 1024,
+        "sampler_rejections": {
+          "overlap_named": 0,
+          "overlap_order_compacted": 0,
+          "rank": 71
+        },
+        "sha": "1379ee80ebdd128f4aa941c770608cfa9a66e12bb43a271d4cef70214084e846",
+        "sha256": "1379ee80ebdd128f4aa941c770608cfa9a66e12bb43a271d4cef70214084e846",
+        "view_counts": [
+          0,
+          4,
+          8
+        ]
+      },
+      "n12-m21": {
+        "ambient": 81,
+        "bytes": 152300,
+        "filename": "train-n12-m21.npz",
+        "geometry_count": 1024,
+        "m": 21,
+        "n": 12,
+        "path": "train-n12-m21.npz",
+        "registered_pairs": 1024,
+        "sampler_rejections": {
+          "overlap_named": 0,
+          "overlap_order_compacted": 0,
+          "rank": 27
+        },
+        "sha": "8f88df4b775deae5d5837b4b61bdafd76966c2019aa0b04f0f6baaca29fe3a43",
+        "sha256": "8f88df4b775deae5d5837b4b61bdafd76966c2019aa0b04f0f6baaca29fe3a43",
+        "view_counts": [
+          0,
+          4,
+          8
+        ]
+      },
+      "n12-m24": {
+        "ambient": 81,
+        "bytes": 162770,
+        "filename": "train-n12-m24.npz",
+        "geometry_count": 1024,
+        "m": 24,
+        "n": 12,
+        "path": "train-n12-m24.npz",
+        "registered_pairs": 1024,
+        "sampler_rejections": {
+          "overlap_named": 0,
+          "overlap_order_compacted": 0,
+          "rank": 9
+        },
+        "sha": "b69883fe6a242c92c05c46b67b2abff4f6fe79f017d9c6b1d1a9ac50986be15f",
+        "sha256": "b69883fe6a242c92c05c46b67b2abff4f6fe79f017d9c6b1d1a9ac50986be15f",
+        "view_counts": [
+          0,
+          4,
+          8
+        ]
+      },
+      "n24-m36": {
+        "ambient": 81,
+        "bytes": 226228,
+        "filename": "train-n24-m36.npz",
+        "geometry_count": 1024,
+        "m": 36,
+        "n": 24,
+        "path": "train-n24-m36.npz",
+        "registered_pairs": 1024,
+        "sampler_rejections": {
+          "overlap_named": 0,
+          "overlap_order_compacted": 0,
+          "rank": 237
+        },
+        "sha": "15928e57b2a42459790f61f1d8886cbf56f4a65670cbb0f8b039ff23cacf6631",
+        "sha256": "15928e57b2a42459790f61f1d8886cbf56f4a65670cbb0f8b039ff23cacf6631",
+        "view_counts": [
+          0,
+          8,
+          16
+        ]
+      },
+      "n24-m42": {
+        "ambient": 81,
+        "bytes": 247816,
+        "filename": "train-n24-m42.npz",
+        "geometry_count": 1024,
+        "m": 42,
+        "n": 24,
+        "path": "train-n24-m42.npz",
+        "registered_pairs": 1024,
+        "sampler_rejections": {
+          "overlap_named": 0,
+          "overlap_order_compacted": 0,
+          "rank": 89
+        },
+        "sha": "bba66b478181a18dc2d8dac9b75e8afc06ddec2e9930947935ac2b0d43926565",
+        "sha256": "bba66b478181a18dc2d8dac9b75e8afc06ddec2e9930947935ac2b0d43926565",
+        "view_counts": [
+          0,
+          8,
+          16
+        ]
+      },
+      "n24-m48": {
+        "ambient": 81,
+        "bytes": 269405,
+        "filename": "train-n24-m48.npz",
+        "geometry_count": 1024,
+        "m": 48,
+        "n": 24,
+        "path": "train-n24-m48.npz",
+        "registered_pairs": 1024,
+        "sampler_rejections": {
+          "overlap_named": 0,
+          "overlap_order_compacted": 0,
+          "rank": 39
+        },
+        "sha": "4d91fcdeeb7f43f484a21175ba9a5ccafa242c3dca98150f6b723a1b9a95ba6c",
+        "sha256": "4d91fcdeeb7f43f484a21175ba9a5ccafa242c3dca98150f6b723a1b9a95ba6c",
+        "view_counts": [
+          0,
+          8,
+          16
+        ]
+      }
+    }
+  },
+  "source_sha256": "88fc7d13d000cd08c0ecfe72222f684991c2df35c8379732813b37213d46bbc5",
+  "train": {
+    "n12-m18": {
+      "ambient": 81,
+      "bytes": 141994,
+      "filename": "train-n12-m18.npz",
+      "geometry_count": 1024,
+      "m": 18,
+      "n": 12,
+      "path": "train-n12-m18.npz",
+      "registered_pairs": 1024,
+      "sampler_rejections": {
+        "overlap_named": 0,
+        "overlap_order_compacted": 0,
+        "rank": 71
+      },
+      "sha": "1379ee80ebdd128f4aa941c770608cfa9a66e12bb43a271d4cef70214084e846",
+      "sha256": "1379ee80ebdd128f4aa941c770608cfa9a66e12bb43a271d4cef70214084e846",
+      "view_counts": [
+        0,
+        4,
+        8
+      ]
+    },
+    "n12-m21": {
+      "ambient": 81,
+      "bytes": 152300,
+      "filename": "train-n12-m21.npz",
+      "geometry_count": 1024,
+      "m": 21,
+      "n": 12,
+      "path": "train-n12-m21.npz",
+      "registered_pairs": 1024,
+      "sampler_rejections": {
+        "overlap_named": 0,
+        "overlap_order_compacted": 0,
+        "rank": 27
+      },
+      "sha": "8f88df4b775deae5d5837b4b61bdafd76966c2019aa0b04f0f6baaca29fe3a43",
+      "sha256": "8f88df4b775deae5d5837b4b61bdafd76966c2019aa0b04f0f6baaca29fe3a43",
+      "view_counts": [
+        0,
+        4,
+        8
+      ]
+    },
+    "n12-m24": {
+      "ambient": 81,
+      "bytes": 162770,
+      "filename": "train-n12-m24.npz",
+      "geometry_count": 1024,
+      "m": 24,
+      "n": 12,
+      "path": "train-n12-m24.npz",
+      "registered_pairs": 1024,
+      "sampler_rejections": {
+        "overlap_named": 0,
+        "overlap_order_compacted": 0,
+        "rank": 9
+      },
+      "sha": "b69883fe6a242c92c05c46b67b2abff4f6fe79f017d9c6b1d1a9ac50986be15f",
+      "sha256": "b69883fe6a242c92c05c46b67b2abff4f6fe79f017d9c6b1d1a9ac50986be15f",
+      "view_counts": [
+        0,
+        4,
+        8
+      ]
+    },
+    "n24-m36": {
+      "ambient": 81,
+      "bytes": 226228,
+      "filename": "train-n24-m36.npz",
+      "geometry_count": 1024,
+      "m": 36,
+      "n": 24,
+      "path": "train-n24-m36.npz",
+      "registered_pairs": 1024,
+      "sampler_rejections": {
+        "overlap_named": 0,
+        "overlap_order_compacted": 0,
+        "rank": 237
+      },
+      "sha": "15928e57b2a42459790f61f1d8886cbf56f4a65670cbb0f8b039ff23cacf6631",
+      "sha256": "15928e57b2a42459790f61f1d8886cbf56f4a65670cbb0f8b039ff23cacf6631",
+      "view_counts": [
+        0,
+        8,
+        16
+      ]
+    },
+    "n24-m42": {
+      "ambient": 81,
+      "bytes": 247816,
+      "filename": "train-n24-m42.npz",
+      "geometry_count": 1024,
+      "m": 42,
+      "n": 24,
+      "path": "train-n24-m42.npz",
+      "registered_pairs": 1024,
+      "sampler_rejections": {
+        "overlap_named": 0,
+        "overlap_order_compacted": 0,
+        "rank": 89
+      },
+      "sha": "bba66b478181a18dc2d8dac9b75e8afc06ddec2e9930947935ac2b0d43926565",
+      "sha256": "bba66b478181a18dc2d8dac9b75e8afc06ddec2e9930947935ac2b0d43926565",
+      "view_counts": [
+        0,
+        8,
+        16
+      ]
+    },
+    "n24-m48": {
+      "ambient": 81,
+      "bytes": 269405,
+      "filename": "train-n24-m48.npz",
+      "geometry_count": 1024,
+      "m": 48,
+      "n": 24,
+      "path": "train-n24-m48.npz",
+      "registered_pairs": 1024,
+      "sampler_rejections": {
+        "overlap_named": 0,
+        "overlap_order_compacted": 0,
+        "rank": 39
+      },
+      "sha": "4d91fcdeeb7f43f484a21175ba9a5ccafa242c3dca98150f6b723a1b9a95ba6c",
+      "sha256": "4d91fcdeeb7f43f484a21175ba9a5ccafa242c3dca98150f6b723a1b9a95ba6c",
+      "view_counts": [
+        0,
+        8,
+        16
+      ]
+    }
+  },
+  "wire": {
+    "A": "uint8[Q,m,81]",
+    "active": "bool[Q,81]",
+    "b": "uint8[Q,m]",
+    "ids": "ASCII S64[Q]",
+    "inert_truth_and_known": 0,
+    "known": "int8[Q,3,81]",
+    "truth": "uint8[Q,81]",
+    "unknown_active": -1
+  }
+}

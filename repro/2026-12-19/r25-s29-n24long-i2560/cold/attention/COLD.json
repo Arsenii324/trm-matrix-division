@@ -1,0 +1,92 @@
+{
+  "algorithm": "three-address literal XOR; no model/label used during inference; post-hoc grading only",
+  "allowed_roles": [
+    "train",
+    "dev"
+  ],
+  "caps": [
+    8,
+    16,
+    24,
+    28,
+    32,
+    36,
+    48,
+    64,
+    96,
+    128
+  ],
+  "counts_sha": "c83c1dc1097e8e0f306ea219171dcd67845a38581d3ddad2474006c8e89d101a",
+  "data_registration": "b2aa19349b46996340231c03cc55a1c83c119ca52b753e69d758bda66f515c12",
+  "distinctness": {
+    "36": {
+      "literal_row_order_invariant_incidence_overlap": 0,
+      "named_overlap": 0
+    },
+    "42": {
+      "literal_row_order_invariant_incidence_overlap": 0,
+      "named_overlap": 0
+    },
+    "48": {
+      "literal_row_order_invariant_incidence_overlap": 0,
+      "named_overlap": 0
+    }
+  },
+  "draw_tape": "403a1c5faf434198760e4db9314785c1d4ba995d7825d59e7230d36bc2984b70",
+  "exposure_rows": 1080,
+  "exposure_sha": "fb243555596d0c248e599bf7d6182199f30ba355c61484d8c6d1bb53d2f8e815",
+  "literal_words": 25920,
+  "models": [
+    "attention"
+  ],
+  "phase_ages": [
+    640,
+    1280,
+    2560
+  ],
+  "raw_file_hashes": {
+    "attention:1280:dev": {
+      "dev-fixed-48.json": "bcc19eedce6377f88bd892fcded2346c47f93e64b20e9712f514cb5be6e1d554",
+      "dev-fixed-48.npz": "c7e58f74d01c44377f380605aa3a4fcd2ed5c76856167aefd92cf63955bb5a0f"
+    },
+    "attention:1280:train": {
+      "train-fixed-48.json": "160d418a4d9bcc1b0390798b141559f60f1256ebf4ca4afaa7194ff563fb85d6",
+      "train-fixed-48.npz": "b2dda942ea1ba534cce5065b504ed3b927db4a6949e3bf4c03f3c33342643d47"
+    },
+    "attention:2560:dev": {
+      "dev-fixed-48.json": "e1e0fcdafb39d44a6e483cb668932249333acae3637a915308fd9e8c734da9d4",
+      "dev-fixed-48.npz": "89a14c4e643e318d12596ac54c4527ee74bca602eea8a84845adc61c10964f2e"
+    },
+    "attention:2560:train": {
+      "train-fixed-48.json": "a1282afc77d1e8408269dba5e1b7bfe709b8e6bc7eeb1b8adfaf0a98e2c9264d",
+      "train-fixed-48.npz": "bddf38d87ce68dd1117f68fe273a2e5f88ea6d9a37a3a3f0b4ee5b6d1f11462d"
+    },
+    "attention:640:dev": {
+      "dev-fixed-48.json": "2682a788b77e682489faa2f88342cc4a4d5ad1fbb0017de78b0e66a61591ee49",
+      "dev-fixed-48.npz": "816e2b54b15efb483f3a058fdc4e504e099db458bc94df2cba4e26d02b38d4a8"
+    },
+    "attention:640:train": {
+      "train-fixed-48.json": "a2073b3481a7b853de207aba9cfc0b100bd57bfab1ab3a933a5d18b22be7cc81",
+      "train-fixed-48.npz": "4676afe0ff6f09cfac4d08bf2c2b380ea8ac603d8c148a671a1ab23296addfcf"
+    }
+  },
+  "retained_clocks": {
+    "attention:1280": {
+      "observer_wall_s": 88.67658380500507,
+      "stage_sha": "3939763fea13076ee843643cc3690b0fe047b6f6d91a95aa1d685069800a50c2",
+      "weights_sha": "734987ef4f713d010f0e585b05b139a50711d1ce12cbec56549f57c247271415"
+    },
+    "attention:2560": {
+      "observer_wall_s": 67.20709354500286,
+      "stage_sha": "30ea9c50f3e1791c9613ce0e97a3f936110142e19943838a7b730af41f5e43b8",
+      "weights_sha": "2cca72c021c320156c667419612ef71c2c316e5ba218481222e65753ac38f592"
+    },
+    "attention:640": {
+      "observer_wall_s": 75.92700950200378,
+      "stage_sha": "422e4d29bd444242c4e024bcd8fc568f8e5e5683866c26662de02b5091067f4b",
+      "weights_sha": "5f54dd0ade2b3a036926c15157734049e23246c2437fc1a665b8cd18a63e7072"
+    }
+  },
+  "rows": 540,
+  "status": "pass"
+}

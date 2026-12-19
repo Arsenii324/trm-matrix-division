@@ -1,0 +1,7 @@
+# R25: seed 29 long training, 640 → 1280 → 2560
+
+This package preserves the existing n24-long STRM, Pair EBR and Attention EBR random **TRAIN and DEV** observers, not a held benchmark. The three clause counts are 36/42/48; each count and visibility view uses 48 fixed geometries. Training uses the prior mixed count/visibility schedule. For each phase record there is one literal trajectory through K128. These are one physical training seed and exposed diagnostic banks; report TRAIN/DEV, visibility, and K separately. No current held inputs, checkpoint states, or administrative logs are included.
+
+`cold/light` contains original STRM and Pair tables; `cold/attention` contains original Attention tables. Each has exact counts by K, exposure strata, recorded CPU clocks, and paired-age summaries. `MANIFEST.json` binds all 18 raw observer–role pairs; byte-identical earlier STRM data are referenced, not copied. The six small synthetic inputs are the exact registered TRAIN/DEV copies. No source influence is added to the actor: the board grader only reads predicted bits.
+
+Run `python verify.py` for hashes and role coverage; `python verify.py --regrade` independently recovers the 77,760 decisions and 1,620 count rows from fixed data. The original, more extensive cold observer is retained for scientific audit; its native storage-only checkpoint/event receipts are intentionally not mirrored. The independently graded effect of training age is not a tuned optimum or a second-seed result.

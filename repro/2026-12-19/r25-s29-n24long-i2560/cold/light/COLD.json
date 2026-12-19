@@ -1,0 +1,132 @@
+{
+  "algorithm": "three-address literal XOR; no model/label used during inference; post-hoc grading only",
+  "allowed_roles": [
+    "train",
+    "dev"
+  ],
+  "caps": [
+    8,
+    16,
+    24,
+    28,
+    32,
+    36,
+    48,
+    64,
+    96,
+    128
+  ],
+  "counts_sha": "26f1c841387824aa86240f41a0dcacc423e97ac00e34e5b7b337ca6b70e41c07",
+  "data_registration": "b2aa19349b46996340231c03cc55a1c83c119ca52b753e69d758bda66f515c12",
+  "distinctness": {
+    "36": {
+      "literal_row_order_invariant_incidence_overlap": 0,
+      "named_overlap": 0
+    },
+    "42": {
+      "literal_row_order_invariant_incidence_overlap": 0,
+      "named_overlap": 0
+    },
+    "48": {
+      "literal_row_order_invariant_incidence_overlap": 0,
+      "named_overlap": 0
+    }
+  },
+  "draw_tape": "403a1c5faf434198760e4db9314785c1d4ba995d7825d59e7230d36bc2984b70",
+  "exposure_rows": 2160,
+  "exposure_sha": "02a33bea9ddc7912ab14f626af12ac41af56bceeb41dee99163d27fcc6e9c2f7",
+  "literal_words": 51840,
+  "models": [
+    "strm",
+    "pairs"
+  ],
+  "phase_ages": [
+    640,
+    1280,
+    2560
+  ],
+  "raw_file_hashes": {
+    "pairs:1280:dev": {
+      "dev-fixed-48.json": "60492aae6cc842ad70aa4dbbda01293ff676acc3dd01c2f5127c622672f81850",
+      "dev-fixed-48.npz": "33758740e497062db8e949590240e8dd7d07368119c7ca566c673958d11fe0df"
+    },
+    "pairs:1280:train": {
+      "train-fixed-48.json": "03dfe723dce57262fafa401d6501e86b31b9f826f48d2ece34d6a341ea681493",
+      "train-fixed-48.npz": "9e609bcab35f105cb2dcfd175afba254046bf35665d5892550bcf96bea9c64cc"
+    },
+    "pairs:2560:dev": {
+      "dev-fixed-48.json": "8f98f0b72f4bfa56fa8dfa3a440f069752a0a0b1623bc8dabfd3018b36b41550",
+      "dev-fixed-48.npz": "4101a53f2e580ad8766f4c04e7111c9eea6318c1d39e268e985416e3c558a2dc"
+    },
+    "pairs:2560:train": {
+      "train-fixed-48.json": "d9745cf23045f2f90885c0677ee501363503abfe1726197249bce4e605dac57f",
+      "train-fixed-48.npz": "1517fdf360ccc2dc56cfd718a45e8a56be32a9fdabe8670dd8803df2669f2039"
+    },
+    "pairs:640:dev": {
+      "dev-fixed-48.json": "d1c0bd98aff6026ea8e55ac845083b1f278560f44eeb4c6752f7dce78dd3a949",
+      "dev-fixed-48.npz": "867f2b193b3bcb695d6933a1dbe77feebe2ec0347f5d313580608da812a3c406"
+    },
+    "pairs:640:train": {
+      "train-fixed-48.json": "838215723a900b885e1823dae5c5ae87a887db73dcab96b0d7d84d8042bae0a6",
+      "train-fixed-48.npz": "bad07444ec10e559c253c16cb95fbfa32067a3d27a575072dcc094f1fd977392"
+    },
+    "strm:1280:dev": {
+      "dev-fixed-48.json": "fa9b27e1b94574521e7eac3c7c7806cc005a9a546e11b5224ae0a81aeaa9f87f",
+      "dev-fixed-48.npz": "14a79173c76b4dc8168e5285675e82227cb242f20e1d3c76af384f38bf619419"
+    },
+    "strm:1280:train": {
+      "train-fixed-48.json": "fb17442fa30c358a76192f38826702f33d9cb9bfd6c38bab766f1bee345cb829",
+      "train-fixed-48.npz": "347cd7438458ae99010f7ac4d5442835b67432033998a3c3c1a9aba6e4baa626"
+    },
+    "strm:2560:dev": {
+      "dev-fixed-48.json": "a65d2ba3ccb7aeace4c31c7af821d35b5ab019b204f7531fc00bf26df5aff15c",
+      "dev-fixed-48.npz": "82a6187ea0577b611ee28b9cb6202b9ab74d7af7eba2c7473ce24ca370f19986"
+    },
+    "strm:2560:train": {
+      "train-fixed-48.json": "b97c7ae20d2442d3817dd39df63d717981e8d1b35b8bcc69b25715a42039c0ae",
+      "train-fixed-48.npz": "6a088fc07ee18c0ee00f7b094dd6f50fc6711d9ce982264be6c82788a49fcc9a"
+    },
+    "strm:640:dev": {
+      "dev-fixed-48.json": "7fffa9e8c93cb12c6a2ba04c759fde442f3e60685111abed365c6fa833faa1ba",
+      "dev-fixed-48.npz": "94ea372461255a302888af877616e1ecb64c0904664d4982b4b656fa1aa30656"
+    },
+    "strm:640:train": {
+      "train-fixed-48.json": "82ae1e83df5b364f2a136aeef5a83063861db6ff8199b79b04f4d6093d399e49",
+      "train-fixed-48.npz": "119b329174791e5f2949432099ad897e8973d295b88ac6b2894cd6ec182ff9db"
+    }
+  },
+  "retained_clocks": {
+    "pairs:1280": {
+      "observer_wall_s": 15.733471555999131,
+      "stage_sha": "0e4e4006c4c8e99e74b30b01df61273aa0e8f0a1e5f4a0109fc799b210bdc8f8",
+      "weights_sha": "342ddd991564b7c5de3dd0a7a7a51aafcf3602083bd148e423b163f68016f3e8"
+    },
+    "pairs:2560": {
+      "observer_wall_s": 13.66909993000445,
+      "stage_sha": "54a058bdc34459c5382d656ebfd57acd0d7e108169f6ab892a53091a5fb2fe98",
+      "weights_sha": "cc44d7cbf522c334a86221787123b46f0d540fbee388acaea7282bb45bacd608"
+    },
+    "pairs:640": {
+      "observer_wall_s": 15.080331332996138,
+      "stage_sha": "5e07ccf383fe6f66669ab2fd230f4553a6b177d8d0c947d911db67e5b04a44f8",
+      "weights_sha": "979d5de367b49826efa5ef3493c64c21a0fb0800aa41f5f84f62ac4895ecd7dd"
+    },
+    "strm:1280": {
+      "observer_wall_s": 33.475029926004936,
+      "stage_sha": "cd14e49d774b50887b50f5d3b2e9b817b369f043c660054e3c79f425fdbd0691",
+      "weights_sha": "3caa4fd5019658feea59c2244e9acd9f75b06c6d8bde6cdbf67c4a3e33cb12dc"
+    },
+    "strm:2560": {
+      "observer_wall_s": 30.083291043003555,
+      "stage_sha": "4eb70c892b62104484c3170c0374f4b6e48ad3b4995545fef62fb155d88d3713",
+      "weights_sha": "3def8ae22dddda839548c1e0c73b917f2fc33ca12c579d3fedb0273e62487c20"
+    },
+    "strm:640": {
+      "observer_wall_s": 32.05121213301027,
+      "stage_sha": "dc4c9684ad47db340820f792ad60e6e44ede2d3e493c24a4440bbfbb36817696",
+      "weights_sha": "f06b330c02969c346ecb6d57d9cd3effb8d479989f227784a62cf34dc5c827b6"
+    }
+  },
+  "rows": 1080,
+  "status": "pass"
+}

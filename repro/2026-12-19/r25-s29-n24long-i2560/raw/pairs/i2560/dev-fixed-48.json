@@ -1,0 +1,1218 @@
+{
+  "K": [
+    8,
+    16,
+    24,
+    28,
+    32,
+    36,
+    48,
+    64,
+    96,
+    128
+  ],
+  "alpha": 48,
+  "cells": {
+    "36": {
+      "none": {
+        "clauses_hit": [
+          856,
+          803,
+          782,
+          776,
+          774,
+          774,
+          769,
+          770,
+          773,
+          776
+        ],
+        "clauses_total": 1728,
+        "depends_on_recorded_exposure": {},
+        "free_bits_hit": [
+          602,
+          618,
+          617,
+          609,
+          603,
+          605,
+          602,
+          603,
+          601,
+          602
+        ],
+        "free_bits_total": 1152,
+        "geometries": 48,
+        "last_to_next_gained": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "last_to_next_lost": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_clock": {
+          "active_start_sha": {
+            "0": "eef3b99f94535a3bcffcac7ab78e996ac560d5b0135822f09e34ae7727a89e71",
+            "1": "329d8c5a1e3a9c5ede69466ea95a4479997f5589118535bb979f47409b155cf7",
+            "2": "6af11605e0ad3bde209ae6c2fc2edb749dfc17bf3cc245619f1c92b909d8f100",
+            "3": "e91c8ac0a7941c40200d495a852b36943d3a73693fc867ab1aeaec17245df927",
+            "4": "dbd28c8518c178453e7dc23d6b362bc651dcbfcdf8558a4a7873dad88ac54b37",
+            "5": "879f26b195f616741e0572e6f845f2e6090311640fed55496f6ac4ecd824e9f7"
+          },
+          "actual_alpha": 48.0,
+          "batch": 8,
+          "compact": false,
+          "cpu_s": 0.6246432189999993,
+          "mean_cpu_ms": 13.01340039583332,
+          "microsteps": 128,
+          "n_chains": 1,
+          "physical_module_calls": 768,
+          "physical_site_width": 81,
+          "recorded_output_ties": 0,
+          "start_sha": {
+            "0": "eef3b99f94535a3bcffcac7ab78e996ac560d5b0135822f09e34ae7727a89e71",
+            "1": "329d8c5a1e3a9c5ede69466ea95a4479997f5589118535bb979f47409b155cf7",
+            "2": "6af11605e0ad3bde209ae6c2fc2edb749dfc17bf3cc245619f1c92b909d8f100",
+            "3": "e91c8ac0a7941c40200d495a852b36943d3a73693fc867ab1aeaec17245df927",
+            "4": "dbd28c8518c178453e7dc23d6b362bc651dcbfcdf8558a4a7873dad88ac54b37",
+            "5": "879f26b195f616741e0572e6f845f2e6090311640fed55496f6ac4ecd824e9f7"
+          },
+          "timing_kind": "one continued max-cap trace, instrumentation included",
+          "wall_s": 0.6250011469965102
+        },
+        "physical_train_count": 36,
+        "whole": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "one-third": {
+        "clauses_hit": [
+          1655,
+          1663,
+          1673,
+          1678,
+          1681,
+          1685,
+          1682,
+          1685,
+          1685,
+          1688
+        ],
+        "clauses_total": 1728,
+        "depends_on_recorded_exposure": {},
+        "free_bits_hit": [
+          731,
+          732,
+          737,
+          739,
+          740,
+          742,
+          741,
+          742,
+          742,
+          743
+        ],
+        "free_bits_total": 768,
+        "geometries": 48,
+        "last_to_next_gained": [
+          3,
+          2,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "last_to_next_lost": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "native_clock": {
+          "active_start_sha": {
+            "0": "eef3b99f94535a3bcffcac7ab78e996ac560d5b0135822f09e34ae7727a89e71",
+            "1": "329d8c5a1e3a9c5ede69466ea95a4479997f5589118535bb979f47409b155cf7",
+            "2": "6af11605e0ad3bde209ae6c2fc2edb749dfc17bf3cc245619f1c92b909d8f100",
+            "3": "e91c8ac0a7941c40200d495a852b36943d3a73693fc867ab1aeaec17245df927",
+            "4": "dbd28c8518c178453e7dc23d6b362bc651dcbfcdf8558a4a7873dad88ac54b37",
+            "5": "879f26b195f616741e0572e6f845f2e6090311640fed55496f6ac4ecd824e9f7"
+          },
+          "actual_alpha": 48.0,
+          "batch": 8,
+          "compact": false,
+          "cpu_s": 0.6202550619999982,
+          "mean_cpu_ms": 12.921980458333296,
+          "microsteps": 128,
+          "n_chains": 1,
+          "physical_module_calls": 768,
+          "physical_site_width": 81,
+          "recorded_output_ties": 0,
+          "start_sha": {
+            "0": "eef3b99f94535a3bcffcac7ab78e996ac560d5b0135822f09e34ae7727a89e71",
+            "1": "329d8c5a1e3a9c5ede69466ea95a4479997f5589118535bb979f47409b155cf7",
+            "2": "6af11605e0ad3bde209ae6c2fc2edb749dfc17bf3cc245619f1c92b909d8f100",
+            "3": "e91c8ac0a7941c40200d495a852b36943d3a73693fc867ab1aeaec17245df927",
+            "4": "dbd28c8518c178453e7dc23d6b362bc651dcbfcdf8558a4a7873dad88ac54b37",
+            "5": "879f26b195f616741e0572e6f845f2e6090311640fed55496f6ac4ecd824e9f7"
+          },
+          "timing_kind": "one continued max-cap trace, instrumentation included",
+          "wall_s": 0.6220406999927945
+        },
+        "physical_train_count": 36,
+        "whole": [
+          24,
+          26,
+          27,
+          28,
+          28,
+          29,
+          28,
+          28,
+          28,
+          28
+        ]
+      },
+      "two-thirds": {
+        "clauses_hit": [
+          1726,
+          1725,
+          1725,
+          1725,
+          1725,
+          1725,
+          1725,
+          1725,
+          1725,
+          1725
+        ],
+        "clauses_total": 1728,
+        "depends_on_recorded_exposure": {},
+        "free_bits_hit": [
+          383,
+          382,
+          382,
+          382,
+          382,
+          382,
+          382,
+          382,
+          382,
+          382
+        ],
+        "free_bits_total": 384,
+        "geometries": 48,
+        "last_to_next_gained": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "last_to_next_lost": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_clock": {
+          "active_start_sha": {
+            "0": "eef3b99f94535a3bcffcac7ab78e996ac560d5b0135822f09e34ae7727a89e71",
+            "1": "329d8c5a1e3a9c5ede69466ea95a4479997f5589118535bb979f47409b155cf7",
+            "2": "6af11605e0ad3bde209ae6c2fc2edb749dfc17bf3cc245619f1c92b909d8f100",
+            "3": "e91c8ac0a7941c40200d495a852b36943d3a73693fc867ab1aeaec17245df927",
+            "4": "dbd28c8518c178453e7dc23d6b362bc651dcbfcdf8558a4a7873dad88ac54b37",
+            "5": "879f26b195f616741e0572e6f845f2e6090311640fed55496f6ac4ecd824e9f7"
+          },
+          "actual_alpha": 48.0,
+          "batch": 8,
+          "compact": false,
+          "cpu_s": 0.581684525,
+          "mean_cpu_ms": 12.118427604166667,
+          "microsteps": 128,
+          "n_chains": 1,
+          "physical_module_calls": 768,
+          "physical_site_width": 81,
+          "recorded_output_ties": 0,
+          "start_sha": {
+            "0": "eef3b99f94535a3bcffcac7ab78e996ac560d5b0135822f09e34ae7727a89e71",
+            "1": "329d8c5a1e3a9c5ede69466ea95a4479997f5589118535bb979f47409b155cf7",
+            "2": "6af11605e0ad3bde209ae6c2fc2edb749dfc17bf3cc245619f1c92b909d8f100",
+            "3": "e91c8ac0a7941c40200d495a852b36943d3a73693fc867ab1aeaec17245df927",
+            "4": "dbd28c8518c178453e7dc23d6b362bc651dcbfcdf8558a4a7873dad88ac54b37",
+            "5": "879f26b195f616741e0572e6f845f2e6090311640fed55496f6ac4ecd824e9f7"
+          },
+          "timing_kind": "one continued max-cap trace, instrumentation included",
+          "wall_s": 0.5817183119506808
+        },
+        "physical_train_count": 36,
+        "whole": [
+          47,
+          46,
+          46,
+          46,
+          46,
+          46,
+          46,
+          46,
+          46,
+          46
+        ]
+      }
+    },
+    "42": {
+      "none": {
+        "clauses_hit": [
+          950,
+          873,
+          855,
+          861,
+          863,
+          866,
+          866,
+          866,
+          866,
+          866
+        ],
+        "clauses_total": 2016,
+        "depends_on_recorded_exposure": {},
+        "free_bits_hit": [
+          617,
+          619,
+          614,
+          610,
+          612,
+          611,
+          611,
+          611,
+          611,
+          611
+        ],
+        "free_bits_total": 1152,
+        "geometries": 48,
+        "last_to_next_gained": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "last_to_next_lost": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_clock": {
+          "active_start_sha": {
+            "0": "0e77e34152936eaa4cbbda01fe05f7453308a2674ca635f12fa3cbdd4d4ad1e4",
+            "1": "b8724d9e6c9872589fed14d28bb24eb095c3d79b5d015d9e40d7882513b97730",
+            "2": "1374c381c998ec281b66d128eda2e13c7f2c72eb04091ef57777102b4ab32447",
+            "3": "e46765680a338ce5bbbbf05fddee666af1f1ebd14df78556e3088dda1cc275dd",
+            "4": "e402690f8e54b31481ec4e3c9f3b03c55f3737967974bf2ef452c9b4e33b5c99",
+            "5": "331abae3cb0540557e8348aa382986c5052e29a5551840a204ab397261d5cd17"
+          },
+          "actual_alpha": 48.0,
+          "batch": 8,
+          "compact": false,
+          "cpu_s": 0.7323596059999993,
+          "mean_cpu_ms": 15.257491791666652,
+          "microsteps": 128,
+          "n_chains": 1,
+          "physical_module_calls": 768,
+          "physical_site_width": 81,
+          "recorded_output_ties": 0,
+          "start_sha": {
+            "0": "0e77e34152936eaa4cbbda01fe05f7453308a2674ca635f12fa3cbdd4d4ad1e4",
+            "1": "b8724d9e6c9872589fed14d28bb24eb095c3d79b5d015d9e40d7882513b97730",
+            "2": "1374c381c998ec281b66d128eda2e13c7f2c72eb04091ef57777102b4ab32447",
+            "3": "e46765680a338ce5bbbbf05fddee666af1f1ebd14df78556e3088dda1cc275dd",
+            "4": "e402690f8e54b31481ec4e3c9f3b03c55f3737967974bf2ef452c9b4e33b5c99",
+            "5": "331abae3cb0540557e8348aa382986c5052e29a5551840a204ab397261d5cd17"
+          },
+          "timing_kind": "one continued max-cap trace, instrumentation included",
+          "wall_s": 0.7323943029914517
+        },
+        "physical_train_count": 42,
+        "whole": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "one-third": {
+        "clauses_hit": [
+          1980,
+          1992,
+          1993,
+          1993,
+          1993,
+          1993,
+          1993,
+          1993,
+          1993,
+          1993
+        ],
+        "clauses_total": 2016,
+        "depends_on_recorded_exposure": {},
+        "free_bits_hit": [
+          755,
+          760,
+          761,
+          761,
+          761,
+          761,
+          761,
+          761,
+          761,
+          761
+        ],
+        "free_bits_total": 768,
+        "geometries": 48,
+        "last_to_next_gained": [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "last_to_next_lost": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_clock": {
+          "active_start_sha": {
+            "0": "0e77e34152936eaa4cbbda01fe05f7453308a2674ca635f12fa3cbdd4d4ad1e4",
+            "1": "b8724d9e6c9872589fed14d28bb24eb095c3d79b5d015d9e40d7882513b97730",
+            "2": "1374c381c998ec281b66d128eda2e13c7f2c72eb04091ef57777102b4ab32447",
+            "3": "e46765680a338ce5bbbbf05fddee666af1f1ebd14df78556e3088dda1cc275dd",
+            "4": "e402690f8e54b31481ec4e3c9f3b03c55f3737967974bf2ef452c9b4e33b5c99",
+            "5": "331abae3cb0540557e8348aa382986c5052e29a5551840a204ab397261d5cd17"
+          },
+          "actual_alpha": 48.0,
+          "batch": 8,
+          "compact": false,
+          "cpu_s": 0.8908900539999998,
+          "mean_cpu_ms": 18.56020945833333,
+          "microsteps": 128,
+          "n_chains": 1,
+          "physical_module_calls": 768,
+          "physical_site_width": 81,
+          "recorded_output_ties": 0,
+          "start_sha": {
+            "0": "0e77e34152936eaa4cbbda01fe05f7453308a2674ca635f12fa3cbdd4d4ad1e4",
+            "1": "b8724d9e6c9872589fed14d28bb24eb095c3d79b5d015d9e40d7882513b97730",
+            "2": "1374c381c998ec281b66d128eda2e13c7f2c72eb04091ef57777102b4ab32447",
+            "3": "e46765680a338ce5bbbbf05fddee666af1f1ebd14df78556e3088dda1cc275dd",
+            "4": "e402690f8e54b31481ec4e3c9f3b03c55f3737967974bf2ef452c9b4e33b5c99",
+            "5": "331abae3cb0540557e8348aa382986c5052e29a5551840a204ab397261d5cd17"
+          },
+          "timing_kind": "one continued max-cap trace, instrumentation included",
+          "wall_s": 0.9008672479831148
+        },
+        "physical_train_count": 42,
+        "whole": [
+          39,
+          42,
+          42,
+          42,
+          42,
+          42,
+          42,
+          42,
+          42,
+          42
+        ]
+      },
+      "two-thirds": {
+        "clauses_hit": [
+          2016,
+          2016,
+          2016,
+          2016,
+          2016,
+          2016,
+          2016,
+          2016,
+          2016,
+          2016
+        ],
+        "clauses_total": 2016,
+        "depends_on_recorded_exposure": {},
+        "free_bits_hit": [
+          384,
+          384,
+          384,
+          384,
+          384,
+          384,
+          384,
+          384,
+          384,
+          384
+        ],
+        "free_bits_total": 384,
+        "geometries": 48,
+        "last_to_next_gained": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "last_to_next_lost": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_clock": {
+          "active_start_sha": {
+            "0": "0e77e34152936eaa4cbbda01fe05f7453308a2674ca635f12fa3cbdd4d4ad1e4",
+            "1": "b8724d9e6c9872589fed14d28bb24eb095c3d79b5d015d9e40d7882513b97730",
+            "2": "1374c381c998ec281b66d128eda2e13c7f2c72eb04091ef57777102b4ab32447",
+            "3": "e46765680a338ce5bbbbf05fddee666af1f1ebd14df78556e3088dda1cc275dd",
+            "4": "e402690f8e54b31481ec4e3c9f3b03c55f3737967974bf2ef452c9b4e33b5c99",
+            "5": "331abae3cb0540557e8348aa382986c5052e29a5551840a204ab397261d5cd17"
+          },
+          "actual_alpha": 48.0,
+          "batch": 8,
+          "compact": false,
+          "cpu_s": 0.7060154090000008,
+          "mean_cpu_ms": 14.708654354166683,
+          "microsteps": 128,
+          "n_chains": 1,
+          "physical_module_calls": 768,
+          "physical_site_width": 81,
+          "recorded_output_ties": 0,
+          "start_sha": {
+            "0": "0e77e34152936eaa4cbbda01fe05f7453308a2674ca635f12fa3cbdd4d4ad1e4",
+            "1": "b8724d9e6c9872589fed14d28bb24eb095c3d79b5d015d9e40d7882513b97730",
+            "2": "1374c381c998ec281b66d128eda2e13c7f2c72eb04091ef57777102b4ab32447",
+            "3": "e46765680a338ce5bbbbf05fddee666af1f1ebd14df78556e3088dda1cc275dd",
+            "4": "e402690f8e54b31481ec4e3c9f3b03c55f3737967974bf2ef452c9b4e33b5c99",
+            "5": "331abae3cb0540557e8348aa382986c5052e29a5551840a204ab397261d5cd17"
+          },
+          "timing_kind": "one continued max-cap trace, instrumentation included",
+          "wall_s": 0.7104110399959609
+        },
+        "physical_train_count": 42,
+        "whole": [
+          48,
+          48,
+          48,
+          48,
+          48,
+          48,
+          48,
+          48,
+          48,
+          48
+        ]
+      }
+    },
+    "48": {
+      "none": {
+        "clauses_hit": [
+          1119,
+          1075,
+          1042,
+          1048,
+          1045,
+          1045,
+          1045,
+          1045,
+          1045,
+          1045
+        ],
+        "clauses_total": 2304,
+        "depends_on_recorded_exposure": {},
+        "free_bits_hit": [
+          547,
+          552,
+          572,
+          572,
+          571,
+          571,
+          571,
+          571,
+          571,
+          571
+        ],
+        "free_bits_total": 1152,
+        "geometries": 48,
+        "last_to_next_gained": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "last_to_next_lost": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_clock": {
+          "active_start_sha": {
+            "0": "09725b7f357ed8d8f1c9bacb8b7fe9a738122277c6773e9dacf8f27fa8c9197c",
+            "1": "48792a8906ead3fae514f0a4d12b64fac831966f03fbd49785a14cec79331638",
+            "2": "98fd4d1e4377f1cf0dfcebdbc05dcdbee1d7748f6e9a6674f06daf2304bb445f",
+            "3": "027c7d919ba1d367c6a12f8bf2a23270fff4684c78b7a7af851a05b9f30f0ebc",
+            "4": "707a3a1905e9e58714a0aa3066759d8377147ea7051b0f91b9856f35411d5390",
+            "5": "ae40871e6b3f10e0c9722d854161c7097caf2e45b88ca0cce42f65b76e91b028"
+          },
+          "actual_alpha": 48.0,
+          "batch": 8,
+          "compact": false,
+          "cpu_s": 0.6914914680000024,
+          "mean_cpu_ms": 14.40607225000005,
+          "microsteps": 128,
+          "n_chains": 1,
+          "physical_module_calls": 768,
+          "physical_site_width": 81,
+          "recorded_output_ties": 0,
+          "start_sha": {
+            "0": "09725b7f357ed8d8f1c9bacb8b7fe9a738122277c6773e9dacf8f27fa8c9197c",
+            "1": "48792a8906ead3fae514f0a4d12b64fac831966f03fbd49785a14cec79331638",
+            "2": "98fd4d1e4377f1cf0dfcebdbc05dcdbee1d7748f6e9a6674f06daf2304bb445f",
+            "3": "027c7d919ba1d367c6a12f8bf2a23270fff4684c78b7a7af851a05b9f30f0ebc",
+            "4": "707a3a1905e9e58714a0aa3066759d8377147ea7051b0f91b9856f35411d5390",
+            "5": "ae40871e6b3f10e0c9722d854161c7097caf2e45b88ca0cce42f65b76e91b028"
+          },
+          "timing_kind": "one continued max-cap trace, instrumentation included",
+          "wall_s": 0.6915138110052794
+        },
+        "physical_train_count": 48,
+        "whole": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "one-third": {
+        "clauses_hit": [
+          2277,
+          2290,
+          2290,
+          2290,
+          2290,
+          2290,
+          2290,
+          2281,
+          2281,
+          2281
+        ],
+        "clauses_total": 2304,
+        "depends_on_recorded_exposure": {},
+        "free_bits_hit": [
+          759,
+          761,
+          761,
+          761,
+          761,
+          761,
+          761,
+          758,
+          758,
+          758
+        ],
+        "free_bits_total": 768,
+        "geometries": 48,
+        "last_to_next_gained": [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "last_to_next_lost": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "native_clock": {
+          "active_start_sha": {
+            "0": "09725b7f357ed8d8f1c9bacb8b7fe9a738122277c6773e9dacf8f27fa8c9197c",
+            "1": "48792a8906ead3fae514f0a4d12b64fac831966f03fbd49785a14cec79331638",
+            "2": "98fd4d1e4377f1cf0dfcebdbc05dcdbee1d7748f6e9a6674f06daf2304bb445f",
+            "3": "027c7d919ba1d367c6a12f8bf2a23270fff4684c78b7a7af851a05b9f30f0ebc",
+            "4": "707a3a1905e9e58714a0aa3066759d8377147ea7051b0f91b9856f35411d5390",
+            "5": "ae40871e6b3f10e0c9722d854161c7097caf2e45b88ca0cce42f65b76e91b028"
+          },
+          "actual_alpha": 48.0,
+          "batch": 8,
+          "compact": false,
+          "cpu_s": 0.864613370999999,
+          "mean_cpu_ms": 18.012778562499978,
+          "microsteps": 128,
+          "n_chains": 1,
+          "physical_module_calls": 768,
+          "physical_site_width": 81,
+          "recorded_output_ties": 0,
+          "start_sha": {
+            "0": "09725b7f357ed8d8f1c9bacb8b7fe9a738122277c6773e9dacf8f27fa8c9197c",
+            "1": "48792a8906ead3fae514f0a4d12b64fac831966f03fbd49785a14cec79331638",
+            "2": "98fd4d1e4377f1cf0dfcebdbc05dcdbee1d7748f6e9a6674f06daf2304bb445f",
+            "3": "027c7d919ba1d367c6a12f8bf2a23270fff4684c78b7a7af851a05b9f30f0ebc",
+            "4": "707a3a1905e9e58714a0aa3066759d8377147ea7051b0f91b9856f35411d5390",
+            "5": "ae40871e6b3f10e0c9722d854161c7097caf2e45b88ca0cce42f65b76e91b028"
+          },
+          "timing_kind": "one continued max-cap trace, instrumentation included",
+          "wall_s": 0.8646178680064622
+        },
+        "physical_train_count": 48,
+        "whole": [
+          39,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          40,
+          40,
+          40
+        ]
+      },
+      "two-thirds": {
+        "clauses_hit": [
+          2303,
+          2303,
+          2303,
+          2303,
+          2303,
+          2303,
+          2303,
+          2303,
+          2303,
+          2303
+        ],
+        "clauses_total": 2304,
+        "depends_on_recorded_exposure": {},
+        "free_bits_hit": [
+          383,
+          383,
+          383,
+          383,
+          383,
+          383,
+          383,
+          383,
+          383,
+          383
+        ],
+        "free_bits_total": 384,
+        "geometries": 48,
+        "last_to_next_gained": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "last_to_next_lost": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_clock": {
+          "active_start_sha": {
+            "0": "09725b7f357ed8d8f1c9bacb8b7fe9a738122277c6773e9dacf8f27fa8c9197c",
+            "1": "48792a8906ead3fae514f0a4d12b64fac831966f03fbd49785a14cec79331638",
+            "2": "98fd4d1e4377f1cf0dfcebdbc05dcdbee1d7748f6e9a6674f06daf2304bb445f",
+            "3": "027c7d919ba1d367c6a12f8bf2a23270fff4684c78b7a7af851a05b9f30f0ebc",
+            "4": "707a3a1905e9e58714a0aa3066759d8377147ea7051b0f91b9856f35411d5390",
+            "5": "ae40871e6b3f10e0c9722d854161c7097caf2e45b88ca0cce42f65b76e91b028"
+          },
+          "actual_alpha": 48.0,
+          "batch": 8,
+          "compact": false,
+          "cpu_s": 0.7089362599999998,
+          "mean_cpu_ms": 14.76950541666666,
+          "microsteps": 128,
+          "n_chains": 1,
+          "physical_module_calls": 768,
+          "physical_site_width": 81,
+          "recorded_output_ties": 0,
+          "start_sha": {
+            "0": "09725b7f357ed8d8f1c9bacb8b7fe9a738122277c6773e9dacf8f27fa8c9197c",
+            "1": "48792a8906ead3fae514f0a4d12b64fac831966f03fbd49785a14cec79331638",
+            "2": "98fd4d1e4377f1cf0dfcebdbc05dcdbee1d7748f6e9a6674f06daf2304bb445f",
+            "3": "027c7d919ba1d367c6a12f8bf2a23270fff4684c78b7a7af851a05b9f30f0ebc",
+            "4": "707a3a1905e9e58714a0aa3066759d8377147ea7051b0f91b9856f35411d5390",
+            "5": "ae40871e6b3f10e0c9722d854161c7097caf2e45b88ca0cce42f65b76e91b028"
+          },
+          "timing_kind": "one continued max-cap trace, instrumentation included",
+          "wall_s": 0.7089639569894644
+        },
+        "physical_train_count": 48,
+        "whole": [
+          47,
+          47,
+          47,
+          47,
+          47,
+          47,
+          47,
+          47,
+          47,
+          47
+        ]
+      }
+    }
+  },
+  "data_output_only_after_prediction": true,
+  "first_optimizer_call": {
+    "K": 35,
+    "actual_module_invocations": 70,
+    "grad_norm": 28.756244659423828,
+    "hook_trace": [
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        16,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        true
+      ],
+      [
+        8,
+        true
+      ],
+      [
+        8,
+        true
+      ],
+      [
+        8,
+        true
+      ],
+      [
+        8,
+        true
+      ],
+      [
+        8,
+        true
+      ],
+      [
+        8,
+        true
+      ],
+      [
+        8,
+        true
+      ]
+    ],
+    "labels_seen": 168,
+    "loss": 1.9011753197458492,
+    "m": 42,
+    "optimizer_cpu_s": 0.17280234500000002,
+    "optimizer_wall_s": 0.17594504900625907,
+    "physical_updates": 840
+  },
+  "held_opened": false,
+  "method": "pairs",
+  "n": 24,
+  "native_stage_sha": "54a058bdc34459c5382d656ebfd57acd0d7e108169f6ab892a53091a5fb2fe98",
+  "opt_steps": 2560,
+  "optimizer_clock_counts": {
+    "K": 34,
+    "actual_module_invocations": 164230,
+    "clause_hist": {
+      "36": 4096,
+      "42": 4096,
+      "48": 12288
+    },
+    "current_sha": "7218d577c147cfa94bdf61d39f6abdb24d4cef5c4018523ec7652e68f5b33716",
+    "formulas": 20480,
+    "grad_norm": 1.2599456310272217,
+    "hook_trace": [],
+    "labels_seen": 385024,
+    "loss": 0.5544602940534575,
+    "m": 48,
+    "optimizer_cpu_s": 243.7539879969997,
+    "optimizer_wall_s": 244.27544776603463,
+    "physical_updates": 1970760,
+    "steps": 2560,
+    "view_hist": {
+      "0": 10240,
+      "1": 7168,
+      "2": 3072
+    }
+  },
+  "raw_sha": "4101a53f2e580ad8766f4c04e7111c9eea6318c1d39e268e985416e3c558a2dc",
+  "readout": "one fixed FP32 trajectory per view; anchor copied from given only; 48 named geometries per m",
+  "recipe": {
+    "EBR_direct_aux_labels": 3,
+    "SXM_in_train": 2,
+    "attn_scale": "anchored",
+    "gradient_steps": 8,
+    "lr_mult": 1.0,
+    "start_source": "fresh from pinned actor constructor"
+  },
+  "registration": "b2aa19349b46996340231c03cc55a1c83c119ca52b753e69d758bda66f515c12",
+  "role": "dev",
+  "seed": 29,
+  "shape_stage_manifest_sha": "403a1c5faf434198760e4db9314785c1d4ba995d7825d59e7230d36bc2984b70",
+  "trained_formula_draws": 20480,
+  "weight_sha": "cc44d7cbf522c334a86221787123b46f0d540fbee388acaea7282bb45bacd608"
+}
