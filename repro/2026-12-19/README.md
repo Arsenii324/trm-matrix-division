@@ -20,3 +20,5 @@ Python 3 + NumPy is enough for the standalone grading scripts. Run them from the
 - [R25 STRM: initialization, example presentation and recurrence controls](r25-strm-causal-controls/README.md)
 
 - [R25 from-scratch two-seed anchor: all plots, metrics, and raw predictions](r25-two-seed-anchor/README.md)
+
+- [GRAM three-coloring experiments, structure-disjoint splits, EBR carry and reset controls, and saved predictions](gram-coloring/README.md)

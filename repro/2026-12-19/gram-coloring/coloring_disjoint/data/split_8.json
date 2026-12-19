@@ -1,0 +1,125 @@
+{
+  "vertices": 8,
+  "train_rows": 7002,
+  "original_train": 2059,
+  "test": 255,
+  "test_structures": 39,
+  "test_seen_in_original": 251,
+  "standard": {
+    "train": 1853,
+    "dev": 206,
+    "test_seen": 250,
+    "train_structures": 69,
+    "dev_structures": 29
+  },
+  "disjoint": {
+    "train": 98,
+    "dev": 5,
+    "test_seen": 0,
+    "train_structures": 33,
+    "dev_structures": 4
+  },
+  "strict1": {
+    "train": 98,
+    "dev": 5,
+    "test_seen": 0,
+    "train_structures": 33,
+    "dev_structures": 4,
+    "draw": 1,
+    "split_seed": 20261106,
+    "attempts": 4
+  },
+  "strict2": {
+    "train": 98,
+    "dev": 5,
+    "test_seen": 0,
+    "train_structures": 33,
+    "dev_structures": 4,
+    "draw": 2,
+    "split_seed": 20261106,
+    "attempts": 4
+  },
+  "strict3": {
+    "train": 98,
+    "dev": 5,
+    "test_seen": 0,
+    "train_structures": 33,
+    "dev_structures": 4,
+    "draw": 3,
+    "split_seed": 20261106,
+    "attempts": 1
+  },
+  "strict4": {
+    "train": 98,
+    "dev": 5,
+    "test_seen": 0,
+    "train_structures": 33,
+    "dev_structures": 4,
+    "draw": 4,
+    "split_seed": 20261106,
+    "attempts": 6
+  },
+  "strict5": {
+    "train": 98,
+    "dev": 5,
+    "test_seen": 0,
+    "train_structures": 33,
+    "dev_structures": 4,
+    "draw": 5,
+    "split_seed": 20261106,
+    "attempts": 1
+  },
+  "matched": {
+    "train": 98,
+    "dev": 206,
+    "sample_seed": 20261219,
+    "test_seen": 227,
+    "train_structures": 21,
+    "dev_structures": 29
+  },
+  "draw1": {
+    "train": 98,
+    "dev": 206,
+    "sample_seed": 20261219,
+    "test_seen": 224,
+    "train_structures": 26,
+    "dev_structures": 29,
+    "draw": 1
+  },
+  "draw2": {
+    "train": 98,
+    "dev": 206,
+    "sample_seed": 20261219,
+    "test_seen": 237,
+    "train_structures": 29,
+    "dev_structures": 29,
+    "draw": 2
+  },
+  "draw3": {
+    "train": 98,
+    "dev": 206,
+    "sample_seed": 20261219,
+    "test_seen": 216,
+    "train_structures": 16,
+    "dev_structures": 29,
+    "draw": 3
+  },
+  "draw4": {
+    "train": 98,
+    "dev": 206,
+    "sample_seed": 20261219,
+    "test_seen": 224,
+    "train_structures": 26,
+    "dev_structures": 29,
+    "draw": 4
+  },
+  "draw5": {
+    "train": 98,
+    "dev": 206,
+    "sample_seed": 20261219,
+    "test_seen": 221,
+    "train_structures": 24,
+    "dev_structures": 29,
+    "draw": 5
+  }
+}

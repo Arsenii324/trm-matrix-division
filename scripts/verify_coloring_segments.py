@@ -172,7 +172,7 @@ def inspect_run(meta, paths, data, p, n, seed):
     }
 
 
-def inspect_predictions(ref, out, paths, data, meta, p, n, seed):
+def inspect_predictions(ref, out, paths, data, meta, p, n, seed, *, checkpoint_hashes=None):
     graph = data["test"]
     pred = {}
     for m in METHODS:
@@ -181,7 +181,11 @@ def inspect_predictions(ref, out, paths, data, meta, p, n, seed):
             np.testing.assert_array_equal(saved["depths"], DEPTHS)
             require(saved["test_sha256"].item() == sha256(graph.tobytes()).hexdigest(), "test order")
             for k in ("final", "dev"):
-                digest = sha256((paths[m] / f"{k}.pt").read_bytes()).hexdigest()
+                weights = paths[m] / f"{k}.pt"
+                # The public archive carries independently recorded file hashes. Local
+                # training runs always check the actual checkpoint bytes by default.
+                digest = (sha256(weights.read_bytes()).hexdigest() if checkpoint_hashes is None
+                          else checkpoint_hashes[weights])
                 require(digest == saved[k + "_sha256"].item(), "predictions refer to different weights")
                 pred[m, k] = saved[k]
                 require(pred[m, k].shape == (len(DEPTHS), len(graph), n), "prediction shape")
@@ -268,7 +272,7 @@ def summarize(rows, pieces):
     return result
 
 
-def verify(ref, out):
+def verify(ref, out, *, checkpoint_hashes=None):
     records, checks = [], []
     for n, (size, digest) in TEST.items():
         source = ref / "data" / f"gc{n}_test.npy"
@@ -293,9 +297,10 @@ def verify(ref, out):
                     meta = {m: json.loads((f / "train.json").read_text()) for m, f in paths.items()}
                     info = {"series": group, "regime": p, "vertices": n, "seed": seed}
                     checks.append({**info, **inspect_run(meta, paths, data, p, n, seed)})
-                    records.extend(
-                        {**info, **r} for r in inspect_predictions(ref, out, paths, data, meta, p, n, seed)
+                    predictions = inspect_predictions(
+                        ref, out, paths, data, meta, p, n, seed, checkpoint_hashes=checkpoint_hashes
                     )
+                    records.extend({**info, **r} for r in predictions)
     summary = summarize(records, GROUPS)
     panels = summarize(records, {p: [p] for g in GROUPS.values() for p in g})
     require(

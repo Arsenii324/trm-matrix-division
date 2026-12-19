@@ -1,0 +1,7 @@
+# Only the checked coloring evidence belongs in this folder.
+!/evidence.zip
+/coloring_original/ebr-*/
+/coloring_original/data/
+/coloring_original/weights/
+/coloring_original/replay/
+/coloring_original/published/

@@ -1,0 +1,270 @@
+{
+  "8": {
+    "test": 255,
+    "full_train": 2059,
+    "standard_train": 1853,
+    "small_train": 98,
+    "common_to_five": 83,
+    "draw_seen": [
+      224,
+      237,
+      216,
+      224,
+      221
+    ],
+    "full_train_unseen": [
+      24,
+      73,
+      237,
+      243
+    ],
+    "pretrained": {
+      "solved": [
+        255,
+        255,
+        255
+      ],
+      "per_segment": [
+        764,
+        765,
+        765,
+        765
+      ],
+      "unseen_solved": 12,
+      "answers": 765,
+      "mistakes": []
+    },
+    "compact": {
+      "EBR": {
+        "standard": 22.61437908496732,
+        "draw": 23.03267973856209,
+        "draw_sd": 0.9623614284604425,
+        "strict": 17.69934640522876,
+        "strict_sd": 0.9808277899243963,
+        "gap": 5.333333333333332,
+        "parameters": 30370
+      },
+      "TRM": {
+        "standard": 75.42483660130719,
+        "draw": 32.0,
+        "draw_sd": 3.4154939176280457,
+        "strict": 26.11764705882353,
+        "strict_sd": 1.7178480001045244,
+        "gap": 5.882352941176471,
+        "parameters": 29346
+      },
+      "STRM": {
+        "standard": 81.56862745098039,
+        "draw": 45.69934640522876,
+        "draw_sd": 5.583245105949615,
+        "strict": 33.150326797385624,
+        "strict_sd": 1.6704429856972431,
+        "gap": 12.549019607843135,
+        "parameters": 29251
+      }
+    },
+    "pilot": {
+      "parameters": 7085064,
+      "updates": 32,
+      "train_graphs_used": 44,
+      "train_graphs_available": 2059,
+      "segment_histogram": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "carried_and_verified": 384,
+      "training_seconds": 128.52
+    }
+  },
+  "10": {
+    "test": 192,
+    "full_train": 1542,
+    "standard_train": 1388,
+    "small_train": 319,
+    "common_to_five": 279,
+    "draw_seen": [
+      172,
+      161,
+      169,
+      163,
+      164
+    ],
+    "full_train_unseen": [
+      21,
+      37,
+      78,
+      86,
+      89,
+      91,
+      92,
+      135,
+      157,
+      161,
+      180
+    ],
+    "pretrained": {
+      "solved": [
+        192,
+        191,
+        191
+      ],
+      "per_segment": [
+        573,
+        574,
+        574,
+        574
+      ],
+      "unseen_solved": 31,
+      "answers": 576,
+      "mistakes": [
+        [
+          1,
+          135
+        ],
+        [
+          2,
+          135
+        ]
+      ]
+    },
+    "compact": {
+      "EBR": {
+        "standard": 14.756944444444445,
+        "draw": 14.409722222222221,
+        "draw_sd": 1.6378439465376042,
+        "strict": 12.847222222222221,
+        "strict_sd": 1.13180597312546,
+        "gap": 1.5625,
+        "parameters": 30498
+      },
+      "TRM": {
+        "standard": 48.4375,
+        "draw": 28.125,
+        "draw_sd": 1.6378439465376053,
+        "strict": 28.020833333333332,
+        "strict_sd": 2.0490524477528576,
+        "gap": 0.10416666666666785,
+        "parameters": 29474
+      },
+      "STRM": {
+        "standard": 45.3125,
+        "draw": 38.298611111111114,
+        "draw_sd": 2.9681915491643838,
+        "strict": 36.111111111111114,
+        "strict_sd": 2.2702598664274336,
+        "gap": 2.1875,
+        "parameters": 29379
+      }
+    },
+    "graph135": {
+      "edges": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "colors": [
+        [
+          0,
+          1,
+          1,
+          0,
+          2,
+          0,
+          1,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          2,
+          0,
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          2,
+          0,
+          1,
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "pilot": {
+      "parameters": 7085064,
+      "updates": 32,
+      "train_graphs_used": 31,
+      "train_graphs_available": 1542,
+      "segment_histogram": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "carried_and_verified": 384,
+      "training_seconds": 134.74
+    }
+  }
+}
