@@ -1,5 +1,7 @@
 # Only the checked coloring evidence belongs in this folder.
 !/evidence.zip
+!/weights/final.zip
+!/weights/dev.zip
 /coloring_original/ebr-*/
 /coloring_original/data/
 /coloring_original/weights/
