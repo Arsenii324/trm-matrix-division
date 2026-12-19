@@ -1,0 +1,2 @@
+# Finite-state scratch runs
+F38: synthetic KEEP, FLIP, SET transitions, measured on the fixed recorded banks. The F38 replay source is a reference for its grading convention: the full private archive it names is not included here, and it is not one of the standalone checks below. FG01 is the frozen finite group-composition scoreboard; its first, candidate-pool and selected-word columns are distinct. S3 records the named-state experiment. No model checkpoints, external provider records or raw machine logs are redistributed.

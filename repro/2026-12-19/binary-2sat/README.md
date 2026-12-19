@@ -1,0 +1,2 @@
+# Synthetic five-variable, ten-binary-clause cases
+Only 304 project-generated cases: 128 natural, 128 class-balanced, 48 matched signed-incidence cases. The original third-party benchmark formulas and weights are not included. Saved proposals and original selector indices expose first/any/returned and classification as separate metrics. Run python3 verify.py in this directory (NumPy). The verifier only grades this fixed 5-bit set.

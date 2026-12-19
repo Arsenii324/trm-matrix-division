@@ -10,7 +10,11 @@ python3 scripts/probe.py
 
 This standard-library check measures satisfiability in a tiny synthetic 3-CNF sample and checks whether shuffling permutation operators changes the requested state. It runs on CPU and does not train a model or report benchmark performance.
 
-`ebrbench/` contains the model, training, and decoding adapters for two research panels with 16 variables. The tensor code uses Python 3.11+, PyTorch 2.8, NumPy, PyYAML, and Pydantic 2. The original frozen banks, trained checkpoints, and run evidence are not part of this snapshot. Consequently, the frozen-panel loader and original experiment replays are not standalone. After installing the dependencies, run `python3 -m unittest discover -s tests` for a synthetic-tensor CPU check of the three adapters. Inference computes one candidate assignment per example; the evaluator checks constraints directly rather than matching an arbitrary reference assignment. Recurrent calls, energy gradients, and site proposals are distinct work units.
+`ebrbench/` contains the model, training, and decoding adapters for two research panels with 16 variables. The tensor code uses Python 3.11+, PyTorch 2.8, NumPy, PyYAML, and Pydantic 2. The original adapter banks and trained checkpoints are not included. Separately released evidence for the fixed, synthetic studies is linked below. Consequently, the frozen-panel loader and original experiment replays are not standalone. After installing the dependencies, run `python3 -m unittest discover -s tests` for a synthetic-tensor CPU check of the three adapters. Inference computes one candidate assignment per example; the evaluator checks constraints directly rather than matching an arbitrary reference assignment. Recurrent calls, energy gradients, and site proposals are distinct work units.
+
+## Verified finite research runs · 19 December 2026
+
+Start with [the experiment index](repro/2026-12-19/README.md) or the [Russian methods report](repro/2026-12-19/l01-methods.ru.md). The [counts and rates](repro/2026-12-19/l01-results.csv) keep denominators and seeds explicit. The scratch evidence includes fixed noiseless XOR, definite-Horn closure, strictly binary 2-SAT, and finite state/composition controls; saved raw outputs can be regraded without model weights. Team-internal operational files, credentials, machine logs, and non-redistributable data are not included.
 
 ## Upstream code
 

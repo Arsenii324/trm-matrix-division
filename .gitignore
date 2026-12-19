@@ -35,3 +35,37 @@ frozen/
 *.zip
 *.tar
 *.tar.gz
+
+# Local-only credentials and generated state (do not track)
+.envrc
+.secrets/
+*.ckpt
+*.sqlite3
+
+# Audited bounded research evidence; no blanket exception for scratch or data
+!/repro/2026-12-19/binary-2sat/returns.npz
+!/repro/2026-12-19/graph/raw-words.zip
+!/repro/2026-12-19/horn/returns.npz
+!/repro/2026-12-19/xor-literal-64/mac-s11.npz
+!/repro/2026-12-19/xor-literal-64/mac-s29.npz
+!/repro/2026-12-19/xor-literal-64/mac-s53.npz
+!/repro/2026-12-19/xor-literal-64/original/data/new.npz
+!/repro/2026-12-19/xor-literal-64/original/raw/new-11.npz
+!/repro/2026-12-19/xor-literal-64/original/raw/new-29.npz
+!/repro/2026-12-19/xor-literal-64/original/raw/new-53.npz
+!/repro/2026-12-19/xor-local/U23/coefficients.npz
+!/repro/2026-12-19/xor-local/U23/fresh-inputs.npz
+!/repro/2026-12-19/xor-local/U23/grade-00.npz
+!/repro/2026-12-19/xor-local/U23/grade-06.npz
+!/repro/2026-12-19/xor-local/U23/grade-12.npz
+!/repro/2026-12-19/xor-local/U23/grade-18.npz
+!/repro/2026-12-19/xor-local/U23/grade-24.npz
+!/repro/2026-12-19/xor-local/U23/grade-30.npz
+!/repro/2026-12-19/xor-local/U23/grade-36.npz
+!/repro/2026-12-19/xor-local/U23/grade-42.npz
+!/repro/2026-12-19/xor-local/U23/grade-48.npz
+!/repro/2026-12-19/xor-local/U23/grade-54.npz
+!/repro/2026-12-19/xor-local/U23/grade-60.npz
+!/repro/2026-12-19/xor-local/U23/grade-66.npz
+!/repro/2026-12-19/xor-local/U23/train-draws.npz
+!/repro/2026-12-19/xor-local/U23/train-inputs.npz

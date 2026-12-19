@@ -1,0 +1,126 @@
+{
+  "fresh_holdout_opened_for_selection": false,
+  "eval_depth": 16,
+  "trials": [
+    {
+      "arm": "A",
+      "lr": 0.00015,
+      "t": 768,
+      "exact": 3,
+      "constraints": 0.4944361772486773,
+      "src": "d3d68b14ac127c56d01b4fd3804df4626d2e51a7f039fcfa0d0a6fa67923fb17",
+      "weights": "300ecab8aece2cd1e97ff5b9c91b5382e379e738110b59138fb5237b614b3e52"
+    },
+    {
+      "arm": "A",
+      "lr": 0.00015,
+      "t": 1536,
+      "exact": 3,
+      "constraints": 0.4944361772486773,
+      "src": "d3d68b14ac127c56d01b4fd3804df4626d2e51a7f039fcfa0d0a6fa67923fb17",
+      "weights": "dee7df6b2d008c6733f12d6ab20fccfd8be32e936ccb8f07a8435aa28129bd5c"
+    },
+    {
+      "arm": "A",
+      "lr": 0.00015,
+      "t": 3072,
+      "exact": 3,
+      "constraints": 0.4944361772486773,
+      "src": "d3d68b14ac127c56d01b4fd3804df4626d2e51a7f039fcfa0d0a6fa67923fb17",
+      "weights": "407388bc6232ddf5ba089fd989ca28e00aa10afd9bcf2e15541a667636a18475"
+    },
+    {
+      "arm": "A",
+      "lr": 0.0014,
+      "t": 768,
+      "exact": 4,
+      "constraints": 0.5096395502645502,
+      "src": "8ebbb528f368db7dc982b000b37d1b184c69fabe16e958452f41580a1d39de20",
+      "weights": "6eec382d72c17755eeef6ce2c2e775b658ed66b36d086a27951463615a16e8af"
+    },
+    {
+      "arm": "A",
+      "lr": 0.0014,
+      "t": 1536,
+      "exact": 3,
+      "constraints": 0.49742063492063493,
+      "src": "8ebbb528f368db7dc982b000b37d1b184c69fabe16e958452f41580a1d39de20",
+      "weights": "459bc317cb2dfa7e63f23f2922edfcc2a50e2749b61007da6842d4842c1c138b"
+    },
+    {
+      "arm": "A",
+      "lr": 0.0014,
+      "t": 3072,
+      "exact": 3,
+      "constraints": 0.4944361772486773,
+      "src": "8ebbb528f368db7dc982b000b37d1b184c69fabe16e958452f41580a1d39de20",
+      "weights": "e0d8fe4c3ec09c5e65da7fedc718bb09df14c78f0dbcd8b1a84e181b0fd028d9"
+    },
+    {
+      "arm": "M",
+      "lr": 0.00015,
+      "t": 768,
+      "exact": 3,
+      "constraints": 0.49403935185185177,
+      "src": "689c1df0364487d4b3e0082960a220a1f3fdb4d137723a4336ed0a6373d1c2cd",
+      "weights": "c195b22fae53270d33493ab5080094cbe58873e77633a61f2d1876ffcb9a9b9b"
+    },
+    {
+      "arm": "M",
+      "lr": 0.00015,
+      "t": 1536,
+      "exact": 8,
+      "constraints": 0.5273478835978835,
+      "src": "689c1df0364487d4b3e0082960a220a1f3fdb4d137723a4336ed0a6373d1c2cd",
+      "weights": "6d1e4676d89a7cfef0af315d16fa84c3ecffe5d71d2ae6304689a3de27709173"
+    },
+    {
+      "arm": "M",
+      "lr": 0.00015,
+      "t": 3072,
+      "exact": 1,
+      "constraints": 0.4809275793650794,
+      "src": "689c1df0364487d4b3e0082960a220a1f3fdb4d137723a4336ed0a6373d1c2cd",
+      "weights": "e86e16f6918f37cb1ca341f2823769872e915aecd3a157280ae7603b220da66a"
+    },
+    {
+      "arm": "M",
+      "lr": 0.0014,
+      "t": 768,
+      "exact": 5,
+      "constraints": 0.5061673280423281,
+      "src": "8db136924e93efef133646ed59f2397d7fdcc6133cc70f831e12677c4ee76d45",
+      "weights": "b325fb320f17c53545079e9e02f277a94b876d7106a2b9d50582ac0ffcc77dba"
+    },
+    {
+      "arm": "M",
+      "lr": 0.0014,
+      "t": 1536,
+      "exact": 3,
+      "constraints": 0.5075727513227513,
+      "src": "8db136924e93efef133646ed59f2397d7fdcc6133cc70f831e12677c4ee76d45",
+      "weights": "32f09cdacd12954e681503e52e5fe34e83203e362ca6c4c587c5ccba47949d22"
+    },
+    {
+      "arm": "M",
+      "lr": 0.0014,
+      "t": 3072,
+      "exact": 3,
+      "constraints": 0.5269593253968254,
+      "src": "8db136924e93efef133646ed59f2397d7fdcc6133cc70f831e12677c4ee76d45",
+      "weights": "9a649b77f1ebb7ee9b42bdd2c81e220e77b9d056d05ac48abaec26c852eedc37"
+    }
+  ],
+  "chosen": {
+    "arm": "M",
+    "lr": 0.00015,
+    "t": 1536,
+    "exact": 8,
+    "constraints": 0.5273478835978835,
+    "src": "689c1df0364487d4b3e0082960a220a1f3fdb4d137723a4336ed0a6373d1c2cd",
+    "weights": "6d1e4676d89a7cfef0af315d16fa84c3ecffe5d71d2ae6304689a3de27709173"
+  },
+  "training_seed_select": 11,
+  "stage": "case set fixed; selected by 144 original separate dev only",
+  "lock": "55858455378b9d42b520c3fc899a148c96b8fe86c13bd4c8f5eadad92f7a5111"
+}

@@ -1,0 +1,2 @@
+# E09 / E16: fixed noiseless 16-bit binary systems
+The archive contains synthetic equation rows and stored model output words, not model parameters. E09: 1,536 boards, 512 per path length 1/3/6. E16: 1,152 boards, 384 per 8/14/20 equations. Run python3 verify.py . from this directory (NumPy). It checks the original signs and givens; no solver or new model run participates. The separate X05 in the method report is a different panel; X05 raw is not asserted to be in this archive.

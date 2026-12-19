@@ -1,0 +1,309 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 1196,
+      "provenance": "created or normalized public derivative",
+      "sha256": "a5e9af99420f11956d518cb7a0a131af540bde0073bbd8feb0d6f6a85136ead9"
+    },
+    "binary-2sat/README.md": {
+      "bytes": 435,
+      "provenance": "created or normalized public derivative",
+      "sha256": "31547409f2cc52ef6fbdebd6cd66c4be3a669fef82c52ce2b71f6ed3bab88430"
+    },
+    "binary-2sat/expected.json": {
+      "bytes": 9639,
+      "provenance": "created or normalized public derivative",
+      "sha256": "5e0f2c136039cf2293d578e221e1bf8b49724b1f143b8cb11f147e3aed45713f"
+    },
+    "binary-2sat/returns.npz": {
+      "bytes": 182894,
+      "provenance": "own synthetic 5 variables/10 binary clauses; author benchmark rows omitted",
+      "sha256": "3614e4ee07fe6c618d882438737879e2b8629e2d9009a929ff21b36053249241"
+    },
+    "binary-2sat/verify.py": {
+      "bytes": 1157,
+      "provenance": "created or normalized public derivative",
+      "sha256": "2068e2ff434d4036fee14f37cb5c2ed99ce515eee0a1149fbd749d80025f97ed"
+    },
+    "finite-state/F38-replay-reference.py": {
+      "bytes": 3749,
+      "provenance": "fixed KEEP/FLIP/SET method and observed counts; original private arrays withheld",
+      "sha256": "24f09497ac5b73641303103d00fd4f1eaefb07848e619d4e6882b082d97ec6de"
+    },
+    "finite-state/F38.ru.md": {
+      "bytes": 4112,
+      "provenance": "fixed KEEP/FLIP/SET method and observed counts; original private arrays withheld",
+      "sha256": "aae869a6dd14ee7cd14f8c7ccb3da8f786196e66d7337d715964a34ad08368e2"
+    },
+    "finite-state/FG01-scoreboard.csv": {
+      "bytes": 24715,
+      "provenance": "finite composition compact per-run numeric results",
+      "sha256": "43402c6f42bf4a7c1c15674263a3003634917d61f1ba2ea6f61ec1345437724a"
+    },
+    "finite-state/README.md": {
+      "bytes": 529,
+      "provenance": "created or normalized public derivative",
+      "sha256": "5bfd0f571cba13dcbc5fee5a3ab28543c87c38194a2da8508e0cc0efcaa4b141"
+    },
+    "finite-state/S3.ru.md": {
+      "bytes": 5805,
+      "provenance": "finite named-state report, raw multi-megabyte bundle withheld",
+      "sha256": "f23a6675557af736393eb1a0c4c2b37f56df8c8d2eb8c3239aaa3188bdcbc4b5"
+    },
+    "graph/README.md": {
+      "bytes": 483,
+      "provenance": "created or normalized public derivative",
+      "sha256": "10b0c3c85e6126e4cf6d3795158e7ebaf1bd5ba4f5f747ee75ebf415b19ee6d0"
+    },
+    "graph/expected.json": {
+      "bytes": 15514,
+      "provenance": "created or normalized public derivative",
+      "sha256": "24203a3c70c0a2563642c06174e2b7b92dca65bb63bb32f0f54530c154faf0e8"
+    },
+    "graph/raw-words.zip": {
+      "bytes": 1874359,
+      "provenance": "synthetic numeric rows, filtered metadata and all 44 raw array members",
+      "sha256": "2215ff289b61294deb610f5b54e5c08b9a7171f170d9636ba2150fb8b8c9559c"
+    },
+    "graph/verify.py": {
+      "bytes": 3410,
+      "provenance": "same fixed-n16 evaluator with public relative names",
+      "sha256": "d005a7c304f73453ae0c0889b81be653506180fb171492689f4717fccbe31b09"
+    },
+    "horn/README.md": {
+      "bytes": 377,
+      "provenance": "created or normalized public derivative",
+      "sha256": "746d667b2e399b5ae5639fc8f1dbde6bf19a0fd9df3f392322e630de26864eb6"
+    },
+    "horn/expected.json": {
+      "bytes": 506,
+      "provenance": "created or normalized public derivative",
+      "sha256": "c1571796a25362278a0c33600eb58e83493d9c29e1e7bcd635ac01a2f71cfede"
+    },
+    "horn/returns.npz": {
+      "bytes": 311677,
+      "provenance": "synthetic definite Horn only: all six old raw returns and five frozen rollout traces",
+      "sha256": "525b2c0c1e34fac6901b6d0f1e0510e4138d6f4ceb5a08b9a0f827776282b1af"
+    },
+    "horn/verify.py": {
+      "bytes": 1115,
+      "provenance": "created or normalized public derivative",
+      "sha256": "4e0180da85ff91b1a785f264c0ad9126f2a1825587135a647bc32e412bdfc9d2"
+    },
+    "l01-methods.ru.md": {
+      "bytes": 73775,
+      "provenance": "team-facing checkpoint, private download links replaced by local public documentation",
+      "sha256": "15db1bc7258638fbc83bfaf3e1d2f5e946f0c08a0ca990c8098040a903442537"
+    },
+    "l01-results.csv": {
+      "bytes": 3094791,
+      "provenance": "full 20,673 retained numeric rows, private locator column removed",
+      "sha256": "101da33b847488bd15c80f9f4c98190d278a2eded7be567aabfee1695ca8c8d1"
+    },
+    "xor-literal-64/COLD-L0-64.json": {
+      "bytes": 193396,
+      "provenance": "created or normalized public derivative",
+      "sha256": "ad480e4f81abf4aed198c3f4eebc96aa570aabf81476c114a1a2ce4c6e0dcac2"
+    },
+    "xor-literal-64/LOCK.json": {
+      "bytes": 4776,
+      "provenance": "created or normalized public derivative",
+      "sha256": "29753bf6d245f0d9b5192c9b99de68342a1ea975263570634c09ff59427b79bb"
+    },
+    "xor-literal-64/PLAN.md": {
+      "bytes": 1790,
+      "provenance": "research timing plan only, no machine scheduling/lease",
+      "sha256": "beb6dfbb8a2d74def23b309e21d536890cc4a0e385180ca92e3f256b8295221f"
+    },
+    "xor-literal-64/README.md": {
+      "bytes": 432,
+      "provenance": "created or normalized public derivative",
+      "sha256": "795788d3f965f20299644c824f64414ae60db387275a27608521b89dcbb723c2"
+    },
+    "xor-literal-64/grade_saved.py": {
+      "bytes": 9303,
+      "provenance": "matched source/receipt bits from fixed XOR bundle; explicit upstream MIT license",
+      "sha256": "4650d2de358b411cbc68ea908c51f2b942a1b155d057b66589da78d4d1b82445"
+    },
+    "xor-literal-64/mac-s11.json": {
+      "bytes": 3546,
+      "provenance": "numeric reproducibility receipt only; no host, process or scheduler records",
+      "sha256": "84a8fc619bcb6b0428483ad89720b4e48d83b582dae62bfe0407af2be02d116e"
+    },
+    "xor-literal-64/mac-s11.npz": {
+      "bytes": 30173,
+      "provenance": "matched source/receipt bits from fixed XOR bundle; explicit upstream MIT license",
+      "sha256": "0ae2d2619c4de444c15c52606c39326aa28df00aae99396191fcb9aa7080d8fb"
+    },
+    "xor-literal-64/mac-s29.json": {
+      "bytes": 3555,
+      "provenance": "numeric reproducibility receipt only; no host, process or scheduler records",
+      "sha256": "68d27e75213f57de657c2bd4e08575e660f02033bb0a5d80ad388ac47726fd25"
+    },
+    "xor-literal-64/mac-s29.npz": {
+      "bytes": 31027,
+      "provenance": "matched source/receipt bits from fixed XOR bundle; explicit upstream MIT license",
+      "sha256": "769339ae79ebc66a72d3d5e518a9395aec718e6af116ad901cbc2afa2526231e"
+    },
+    "xor-literal-64/mac-s53.json": {
+      "bytes": 3548,
+      "provenance": "numeric reproducibility receipt only; no host, process or scheduler records",
+      "sha256": "575e304266f3ff2beb861f4c74f1f581894372e406326fdd9b6c3daf45abe100"
+    },
+    "xor-literal-64/mac-s53.npz": {
+      "bytes": 30365,
+      "provenance": "matched source/receipt bits from fixed XOR bundle; explicit upstream MIT license",
+      "sha256": "fab258f07ba7501b492c9d6feb588203afa3e5b30a1e5bb3d44cabf1f074430e"
+    },
+    "xor-literal-64/original/data/new.npz": {
+      "bytes": 33039,
+      "provenance": "matched source/receipt bits from fixed XOR bundle; explicit upstream MIT license",
+      "sha256": "5f57534384a17b794f7fc8f867a2d5e9c6b9d7bc50fefd622f0422cf67a7020f"
+    },
+    "xor-literal-64/original/raw/new-11.npz": {
+      "bytes": 26043,
+      "provenance": "matched source/receipt bits from fixed XOR bundle; explicit upstream MIT license",
+      "sha256": "7f5e93a928a52bd127d54b50b140d76eeca1a879e143f718b1844ad4e99c9a99"
+    },
+    "xor-literal-64/original/raw/new-29.npz": {
+      "bytes": 26351,
+      "provenance": "matched source/receipt bits from fixed XOR bundle; explicit upstream MIT license",
+      "sha256": "0fb07efca22c20c46881f5e5e74bb53025b530bd6697c36e1ca4e8b0d29f442f"
+    },
+    "xor-literal-64/original/raw/new-53.npz": {
+      "bytes": 26092,
+      "provenance": "matched source/receipt bits from fixed XOR bundle; explicit upstream MIT license",
+      "sha256": "32b9ee989864d255cf193255b981cc0c9a7e0feada2de67a0bf17fd83115fab6"
+    },
+    "xor-literal-64/reference/REPLAY.py": {
+      "bytes": 4915,
+      "provenance": "matched source/receipt bits from fixed XOR bundle; explicit upstream MIT license",
+      "sha256": "7c039e77a7c9097d22f1d8a38dbcb0164a36079e5543d4aa245b84fb3dc0ac69"
+    },
+    "xor-literal-64/reference/protocol/selected.json": {
+      "bytes": 4062,
+      "provenance": "matched source/receipt bits from fixed XOR bundle; explicit upstream MIT license",
+      "sha256": "045a2e970f31804e54fe89cac30a78c262bfa38632bfce0dae6e2faa3dd09488"
+    },
+    "xor-literal-64/reference/source/LICENSE": {
+      "bytes": 1214,
+      "provenance": "matched source/receipt bits from fixed XOR bundle; explicit upstream MIT license",
+      "sha256": "7041f302662600e12198dc968db36c0426fcf4fe5af13fae9ad9dfe9b8e886ca"
+    },
+    "xor-literal-64/reference/source/train.py": {
+      "bytes": 29711,
+      "provenance": "matched source/receipt bits from fixed XOR bundle; explicit upstream MIT license",
+      "sha256": "e5dc1aaa4dd939f3f67467162a9cfaec83e84a4c48d431aa8b8862c692900e4c"
+    },
+    "xor-literal-64/render_ru.py": {
+      "bytes": 8470,
+      "provenance": "matched source/receipt bits from fixed XOR bundle; explicit upstream MIT license",
+      "sha256": "a6c747627de1a1a03808a4d8f1eaaed13626d48da8ad56b7263fef943565163e"
+    },
+    "xor-literal-64/run_native.py": {
+      "bytes": 10087,
+      "provenance": "matched source/receipt bits from fixed XOR bundle; explicit upstream MIT license",
+      "sha256": "68d029c10af3cbf155de14859977d32e75fc81f710e446ec5d01b246140cdfd3"
+    },
+    "xor-literal-64/Результат.md": {
+      "bytes": 8919,
+      "provenance": "matched source/receipt bits from fixed XOR bundle; explicit upstream MIT license",
+      "sha256": "086ac44bcaa6afd60dfeefcd0c4ea77dc09be436816f133e89a4f1de07c26efd"
+    },
+    "xor-local/README.md": {
+      "bytes": 350,
+      "provenance": "created or normalized public derivative",
+      "sha256": "f3939660b84716caf1afe7545d3ad701ccdd548097e9d3a283681f69218dbd2f"
+    },
+    "xor-local/U23/coefficients.npz": {
+      "bytes": 182669,
+      "provenance": "clean fixed 16-variable synthetic equation/candidate arrays",
+      "sha256": "de01d082ac021da51ff47e73989b131d03d587da65971eb8a847d041486215e3"
+    },
+    "xor-local/U23/fresh-inputs.npz": {
+      "bytes": 3638,
+      "provenance": "clean fixed 16-variable synthetic equation/candidate arrays",
+      "sha256": "c366a5973d021d5e7fa74231b9c29239a25b781818d98ecda2c743e689545291"
+    },
+    "xor-local/U23/grade-00.npz": {
+      "bytes": 16549,
+      "provenance": "clean fixed 16-variable synthetic equation/candidate arrays",
+      "sha256": "b6b981509ec42cf50d8a3e56e4fb2cc5ec5c62f3a90f008c2e8434ff6e3d47ab"
+    },
+    "xor-local/U23/grade-06.npz": {
+      "bytes": 17532,
+      "provenance": "clean fixed 16-variable synthetic equation/candidate arrays",
+      "sha256": "6810118e262b934db5cbb1dc4402299c9e8b2c07c5b893214c38019c203c4c91"
+    },
+    "xor-local/U23/grade-12.npz": {
+      "bytes": 17072,
+      "provenance": "clean fixed 16-variable synthetic equation/candidate arrays",
+      "sha256": "d85a91fce562303cd106eae09d3d99583654ee0ff528faf394d31603751951fe"
+    },
+    "xor-local/U23/grade-18.npz": {
+      "bytes": 16228,
+      "provenance": "clean fixed 16-variable synthetic equation/candidate arrays",
+      "sha256": "5b0f81e1701224b88fe8b808fab413a3cb804b4936013aa09317586c7dae765f"
+    },
+    "xor-local/U23/grade-24.npz": {
+      "bytes": 15747,
+      "provenance": "clean fixed 16-variable synthetic equation/candidate arrays",
+      "sha256": "1eafd8c1e36d92e30f5453d39a96d2972be0d3fe32af9cdf38229eb91de5c6bd"
+    },
+    "xor-local/U23/grade-30.npz": {
+      "bytes": 15852,
+      "provenance": "clean fixed 16-variable synthetic equation/candidate arrays",
+      "sha256": "bf8fbed58a8dfe24fc578f17ae2bc70905c466eb58e7addf74b61c57fa03be91"
+    },
+    "xor-local/U23/grade-36.npz": {
+      "bytes": 15356,
+      "provenance": "clean fixed 16-variable synthetic equation/candidate arrays",
+      "sha256": "e5cb8bb61e367fff9170167d6c8f7a07a89a5bb03074b580338e4bc613a37c38"
+    },
+    "xor-local/U23/grade-42.npz": {
+      "bytes": 15238,
+      "provenance": "clean fixed 16-variable synthetic equation/candidate arrays",
+      "sha256": "5528cafb078941bd067bbacc6a9a24f78b2fedda5d03b7c9aff88f71f307469a"
+    },
+    "xor-local/U23/grade-48.npz": {
+      "bytes": 15768,
+      "provenance": "clean fixed 16-variable synthetic equation/candidate arrays",
+      "sha256": "6239a98d2e2f3fc622853b7629db356d7a1a23af6f603f9af261a1c1c784d3c9"
+    },
+    "xor-local/U23/grade-54.npz": {
+      "bytes": 15582,
+      "provenance": "clean fixed 16-variable synthetic equation/candidate arrays",
+      "sha256": "3d9bf11667d44b31daf6b1acce7cb248e24e4aa95ec1eaa4f422bb6e9ee5d272"
+    },
+    "xor-local/U23/grade-60.npz": {
+      "bytes": 15712,
+      "provenance": "clean fixed 16-variable synthetic equation/candidate arrays",
+      "sha256": "2b253a1fab1b10ab529a3fd61745d6f6401ff9efcefaf039f17ca58e699dcc39"
+    },
+    "xor-local/U23/grade-66.npz": {
+      "bytes": 16019,
+      "provenance": "clean fixed 16-variable synthetic equation/candidate arrays",
+      "sha256": "c59944ad8d15f1aef1451128a803113d96f4317c549ff6170628d6094f9a9688"
+    },
+    "xor-local/U23/train-draws.npz": {
+      "bytes": 146045,
+      "provenance": "clean fixed 16-variable synthetic equation/candidate arrays",
+      "sha256": "8d95037e44c3047fde64ced76c08daa78c900e6713533c1b3e9b21b794f6da84"
+    },
+    "xor-local/U23/train-inputs.npz": {
+      "bytes": 334770,
+      "provenance": "clean fixed 16-variable synthetic equation/candidate arrays",
+      "sha256": "8d7a6ce18130339d3edd13e3e1628127814c078682d6b519e0f03c6cc219d8f6"
+    },
+    "xor-local/verify.py": {
+      "bytes": 2790,
+      "provenance": "as archived; small fixed regression reconstruction then evaluation",
+      "sha256": "ac6eaf0ace590231532d13112958952584abd88f7e85cf155b7eaf1bdb0c7ca2"
+    }
+  },
+  "scope": {
+    "2-SAT": 7495,
+    "3-XOR": 11942,
+    "Хорн": 1236
+  }
+}

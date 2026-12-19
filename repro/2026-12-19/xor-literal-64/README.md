@@ -1,0 +1,2 @@
+# Literal STRM on fixed noiseless 16-variable 3-XOR
+Frozen evidence and source for the three seeds. Run python3 grade_saved.py | cmp - COLD-L0-64.json here (NumPy, no PyTorch needed). The saved output tokens are the real full-vocabulary argmax at 16/21/32/42/63/64/84 source calls. The original weights are not in this checkout, so no weight-dependent replay is promised. The licensed author source is included with its MIT notice.
