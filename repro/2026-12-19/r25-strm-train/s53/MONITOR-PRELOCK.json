@@ -1,0 +1,38 @@
+{
+  "N48_each_m": true,
+  "anchor_random_DEV_json_sha": "073c81cc9bb28b3c36bb61d3b93a606499b2804ac312e58e90233b9f8dfc75ad",
+  "anchor_random_DEV_npz_sha": "42776775c0befaac62b97322a6b3ff8abe25bdd779b819ca22d932954ec551db",
+  "fit_plan_sha": "d032fb0350c5a361dea6ddc1e4bf3ccf8b0c984c6c17773180c49ca076538bf5",
+  "main_K": [
+    32,
+    64,
+    128
+  ],
+  "new_held": false,
+  "old_preexisting_fourth_anchor_unchanged": true,
+  "old_reference_no_new_inference": true,
+  "original_grade_source_sha": "35b0105410d53ddc27b86c3e44bf57da3e57de6de9b0bbb644212950548ed2ae",
+  "paired_by_family_size": true,
+  "queue": "terminal fit immutable mandatory; i1280 first, then i640/i320/i160 when eligible",
+  "roles": [
+    "train",
+    "dev"
+  ],
+  "source_caps": [
+    1,
+    2,
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64,
+    96,
+    128
+  ],
+  "source_device": "one CPU thread only, no fit worker overlap beyond own combined 2 physical seats",
+  "source_observer_sha": "63482d898e41232a6b84eec284b4a0b11d9f6d9966063c042f292816fcf89123",
+  "while_final_fit_may_use_one_readout_seat": true
+}

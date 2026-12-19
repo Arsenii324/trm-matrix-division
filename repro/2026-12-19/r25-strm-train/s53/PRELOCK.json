@@ -1,0 +1,52 @@
+{
+  "B": 8,
+  "G": 8,
+  "K": {
+    "long": [
+      28,
+      36
+    ],
+    "short": [
+      16,
+      22
+    ]
+  },
+  "actor": "strm",
+  "alpha": "GraphSTRM native readout alpha0",
+  "common_constructor_sha": "ede4d75646b92e670e89b0895ed44ebd17c580f4740d65e62569c652d195232e",
+  "common_seed53_parameter_sha": "b0fa0c84c89a9aad56e69981105aa30d1bd0108313f3e77bd30548a04fbc9cfb",
+  "fixed_before_any_target_fit": true,
+  "fourth_disjoint_frozen_anchor": {
+    "never_fit_or_grade_again": true,
+    "publicity": "read existing random DEV only",
+    "stage_sha": "8451de81d26cacec82ecb52048efadd7d2cdeb3d08a02eaf0bd31270ab72005a",
+    "weights_sha": "cfa51b90d30f7955be3aad3b7ca783776ae825812f8a5a035a6d21ab259b5116"
+  },
+  "init_independent_of_prior_seed29": true,
+  "main_contrast": "[p(n12-short)-p(n12-long)] - [p(n24-short)-p(n24-long)], distinct fit seed53 independently of closed seed29; same randomized DEV roster within each n",
+  "no_W_or_tmp_artifacts": true,
+  "optimizer_ages": [
+    160,
+    320,
+    640,
+    1280
+  ],
+  "physical_source_unit_sha": "969cc38ccf3a07b3e9b6f4189ad409fa633f8f4f07d6cc1f88943436789afefb",
+  "primary_cut": "equal m x observed-view x K32/64/128 macro at stage1280, paired same 48 DEV IDs per m within geometry size",
+  "registered_epoch": 1797679718.5642655,
+  "scientific_scope": "fixed original R25 bounded consistent random TRAIN/DEV only; no held, no chain, no retune",
+  "secondary": "per-m/view and each K whole/clauses/free; ages160/320/640 descriptive for newly trained cells only; fixed TRAIN monitor separated",
+  "seed": 53,
+  "source_main_sha": "6f9f83cc1a68f596de99e9793f73ebcb3939aa4372a46c4effbef1f593997141",
+  "three_target_keys": [
+    "n12-long",
+    "n24-short",
+    "n12-short"
+  ],
+  "training_data_sha": "b2aa19349b46996340231c03cc55a1c83c119ca52b753e69d758bda66f515c12",
+  "truth_usage": "original label-based optimizer only, ordered DEV post hoc scoring not fed to model",
+  "unchanged_lr_mult": 1.0,
+  "unchanged_max_training_schedule": 2560,
+  "unchanged_native_attn_scale_recipe_label": "anchored",
+  "w81": true
+}

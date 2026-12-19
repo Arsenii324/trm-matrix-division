@@ -1,0 +1,8 @@
+# R25: STRM training evidence on finite synthetic 3-XOR
+The three original plots distinguish actual TRAIN samples from separate random DEV and split by the number of given variables. A completed formula must satisfy every equation and every given bit. No-bit results are the primary unconditional measure.
+
+- [CPU s29, fixed n24 long, K16/K128 and 640–2560 optimizer updates](figures/STRM-R25-CPU-s29-n24long-TRAIN-640-2560-v1.png). The i640/i1280 emitted words and receipts are under [s29](s29/). The i2560 raw addendum is a separate transfer; the plotted point is not inferred.
+- [CPU s53, factorial TRAIN curves](figures/STRM-s53-TRAIN-whole-by-pins-K16-K128.png) and [plot data](figures/STRM-s53-TRAIN-whole-by-pins-K16-K128.csv). Source-role archives and the original factorial summary are in [s53](s53/).
+- [T4 STRM seeds 11 and 29](figures/STRM-R25-T4-TRAIN-320-640-v1.png), [aggregate data](t4/TRAIN-DEV-AGGREGATE-320-640.csv), and [strata by equation count](t4/TRAIN-DEV-PER-M-320-640.csv). The raw emitted words are included for v1 STRM and v2 Attention and Pair. Each provider output stores bits, recurrence caps, ids, and ambient size. Raw emitted words are not checkpoints; optimizer state is not in this release.
+
+CPU and GPU are separate runs with separate registered inputs and budgets. Missing TRAIN ages are not filled from DEV. In this fixed n24 comparison a model can improve with revealed bits while still getting zero complete formulas without them. The file-ledger release hashes are in RELEASE-MANIFEST.json. The preserved observer reference code under source/ expects the original launch layouts; it is not a one-click model-training bundle.

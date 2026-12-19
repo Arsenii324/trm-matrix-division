@@ -1,0 +1,1036 @@
+{
+  "K": [
+    1,
+    2,
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64,
+    96,
+    128
+  ],
+  "alpha": 0,
+  "cells": {
+    "18": {
+      "none": {
+        "clauses_hit": [
+          427,
+          427,
+          427,
+          437,
+          437,
+          437,
+          437,
+          437,
+          437,
+          437,
+          437,
+          437
+        ],
+        "clauses_total": 864,
+        "depends_on_recorded_exposure": {},
+        "free_bits_hit": [
+          307,
+          307,
+          307,
+          269,
+          269,
+          269,
+          269,
+          269,
+          269,
+          269,
+          269,
+          269
+        ],
+        "free_bits_total": 576,
+        "geometries": 48,
+        "last_to_next_gained": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "last_to_next_lost": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_clock": {
+          "active_start_sha": {},
+          "actual_alpha": 0.0,
+          "batch": 8,
+          "compact": false,
+          "cpu_s": 1.1134462460000023,
+          "mean_cpu_ms": 23.196796791666713,
+          "microsteps": 128,
+          "n_chains": 1,
+          "physical_module_calls": 768,
+          "physical_site_width": 81,
+          "recorded_output_ties": 0,
+          "start_sha": {},
+          "timing_kind": "one continued max-cap trace, instrumentation included",
+          "wall_s": 1.1137837339774705
+        },
+        "physical_train_count": 18,
+        "whole": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "one-third": {
+        "clauses_hit": [
+          437,
+          394,
+          513,
+          605,
+          620,
+          621,
+          622,
+          630,
+          629,
+          625,
+          624,
+          624
+        ],
+        "clauses_total": 864,
+        "depends_on_recorded_exposure": {},
+        "free_bits_hit": [
+          210,
+          201,
+          220,
+          254,
+          259,
+          260,
+          264,
+          266,
+          265,
+          261,
+          260,
+          260
+        ],
+        "free_bits_total": 384,
+        "geometries": 48,
+        "last_to_next_gained": [
+          0,
+          2,
+          6,
+          0,
+          0,
+          1,
+          2,
+          1,
+          0,
+          0,
+          0
+        ],
+        "last_to_next_lost": [
+          0,
+          0,
+          1,
+          3,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "native_clock": {
+          "active_start_sha": {},
+          "actual_alpha": 0.0,
+          "batch": 8,
+          "compact": false,
+          "cpu_s": 1.027393674000006,
+          "mean_cpu_ms": 21.404034875000125,
+          "microsteps": 128,
+          "n_chains": 1,
+          "physical_module_calls": 768,
+          "physical_site_width": 81,
+          "recorded_output_ties": 0,
+          "start_sha": {},
+          "timing_kind": "one continued max-cap trace, instrumentation included",
+          "wall_s": 1.0274050080042798
+        },
+        "physical_train_count": 18,
+        "whole": [
+          0,
+          0,
+          2,
+          7,
+          4,
+          4,
+          5,
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "two-thirds": {
+        "clauses_hit": [
+          564,
+          648,
+          746,
+          783,
+          790,
+          797,
+          801,
+          801,
+          797,
+          795,
+          777,
+          775
+        ],
+        "clauses_total": 864,
+        "depends_on_recorded_exposure": {},
+        "free_bits_hit": [
+          108,
+          132,
+          153,
+          164,
+          167,
+          169,
+          171,
+          171,
+          170,
+          169,
+          165,
+          165
+        ],
+        "free_bits_total": 192,
+        "geometries": 48,
+        "last_to_next_gained": [
+          4,
+          14,
+          10,
+          2,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "last_to_next_lost": [
+          3,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          0
+        ],
+        "native_clock": {
+          "active_start_sha": {},
+          "actual_alpha": 0.0,
+          "batch": 8,
+          "compact": false,
+          "cpu_s": 1.3120886020000029,
+          "mean_cpu_ms": 27.335179208333397,
+          "microsteps": 128,
+          "n_chains": 1,
+          "physical_module_calls": 768,
+          "physical_site_width": 81,
+          "recorded_output_ties": 0,
+          "start_sha": {},
+          "timing_kind": "one continued max-cap trace, instrumentation included",
+          "wall_s": 1.3121115469839424
+        },
+        "physical_train_count": 18,
+        "whole": [
+          4,
+          5,
+          18,
+          27,
+          28,
+          29,
+          31,
+          31,
+          30,
+          30,
+          28,
+          29
+        ]
+      }
+    },
+    "21": {
+      "none": {
+        "clauses_hit": [
+          518,
+          518,
+          518,
+          490,
+          490,
+          490,
+          490,
+          490,
+          490,
+          490,
+          490,
+          490
+        ],
+        "clauses_total": 1008,
+        "depends_on_recorded_exposure": {},
+        "free_bits_hit": [
+          309,
+          309,
+          309,
+          267,
+          267,
+          267,
+          267,
+          267,
+          267,
+          267,
+          267,
+          267
+        ],
+        "free_bits_total": 576,
+        "geometries": 48,
+        "last_to_next_gained": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "last_to_next_lost": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_clock": {
+          "active_start_sha": {},
+          "actual_alpha": 0.0,
+          "batch": 8,
+          "compact": false,
+          "cpu_s": 1.393737154,
+          "mean_cpu_ms": 29.036190708333336,
+          "microsteps": 128,
+          "n_chains": 1,
+          "physical_module_calls": 768,
+          "physical_site_width": 81,
+          "recorded_output_ties": 0,
+          "start_sha": {},
+          "timing_kind": "one continued max-cap trace, instrumentation included",
+          "wall_s": 1.3941644299920881
+        },
+        "physical_train_count": 21,
+        "whole": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "one-third": {
+        "clauses_hit": [
+          522,
+          507,
+          607,
+          670,
+          675,
+          689,
+          716,
+          722,
+          719,
+          712,
+          718,
+          723
+        ],
+        "clauses_total": 1008,
+        "depends_on_recorded_exposure": {},
+        "free_bits_hit": [
+          206,
+          218,
+          235,
+          252,
+          256,
+          261,
+          267,
+          268,
+          268,
+          263,
+          260,
+          259
+        ],
+        "free_bits_total": 384,
+        "geometries": 48,
+        "last_to_next_gained": [
+          1,
+          2,
+          4,
+          3,
+          1,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "last_to_next_lost": [
+          0,
+          1,
+          1,
+          2,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          0
+        ],
+        "native_clock": {
+          "active_start_sha": {},
+          "actual_alpha": 0.0,
+          "batch": 8,
+          "compact": false,
+          "cpu_s": 1.1681680900000053,
+          "mean_cpu_ms": 24.336835208333444,
+          "microsteps": 128,
+          "n_chains": 1,
+          "physical_module_calls": 768,
+          "physical_site_width": 81,
+          "recorded_output_ties": 0,
+          "start_sha": {},
+          "timing_kind": "one continued max-cap trace, instrumentation included",
+          "wall_s": 1.1681754759920295
+        },
+        "physical_train_count": 21,
+        "whole": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          7,
+          10,
+          10,
+          9,
+          7,
+          7,
+          7
+        ]
+      },
+      "two-thirds": {
+        "clauses_hit": [
+          644,
+          776,
+          898,
+          922,
+          943,
+          951,
+          953,
+          956,
+          956,
+          949,
+          949,
+          946
+        ],
+        "clauses_total": 1008,
+        "depends_on_recorded_exposure": {},
+        "free_bits_hit": [
+          106,
+          137,
+          163,
+          168,
+          172,
+          174,
+          175,
+          176,
+          176,
+          175,
+          175,
+          174
+        ],
+        "free_bits_total": 192,
+        "geometries": 48,
+        "last_to_next_gained": [
+          10,
+          13,
+          3,
+          4,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "last_to_next_lost": [
+          3,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "native_clock": {
+          "active_start_sha": {},
+          "actual_alpha": 0.0,
+          "batch": 8,
+          "compact": false,
+          "cpu_s": 0.9875854030000006,
+          "mean_cpu_ms": 20.574695895833347,
+          "microsteps": 128,
+          "n_chains": 1,
+          "physical_module_calls": 768,
+          "physical_site_width": 81,
+          "recorded_output_ties": 0,
+          "start_sha": {},
+          "timing_kind": "one continued max-cap trace, instrumentation included",
+          "wall_s": 0.9879437359923031
+        },
+        "physical_train_count": 21,
+        "whole": [
+          7,
+          14,
+          26,
+          28,
+          31,
+          33,
+          34,
+          35,
+          35,
+          34,
+          34,
+          34
+        ]
+      }
+    },
+    "24": {
+      "none": {
+        "clauses_hit": [
+          597,
+          597,
+          597,
+          555,
+          555,
+          555,
+          555,
+          555,
+          555,
+          555,
+          555,
+          555
+        ],
+        "clauses_total": 1152,
+        "depends_on_recorded_exposure": {},
+        "free_bits_hit": [
+          290,
+          290,
+          290,
+          286,
+          286,
+          286,
+          286,
+          286,
+          286,
+          286,
+          286,
+          286
+        ],
+        "free_bits_total": 576,
+        "geometries": 48,
+        "last_to_next_gained": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "last_to_next_lost": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_clock": {
+          "active_start_sha": {},
+          "actual_alpha": 0.0,
+          "batch": 8,
+          "compact": false,
+          "cpu_s": 1.1777072290000028,
+          "mean_cpu_ms": 24.535567270833393,
+          "microsteps": 128,
+          "n_chains": 1,
+          "physical_module_calls": 768,
+          "physical_site_width": 81,
+          "recorded_output_ties": 0,
+          "start_sha": {},
+          "timing_kind": "one continued max-cap trace, instrumentation included",
+          "wall_s": 1.1777420860016719
+        },
+        "physical_train_count": 24,
+        "whole": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "one-third": {
+        "clauses_hit": [
+          604,
+          570,
+          724,
+          825,
+          863,
+          872,
+          885,
+          923,
+          920,
+          919,
+          919,
+          909
+        ],
+        "clauses_total": 1152,
+        "depends_on_recorded_exposure": {},
+        "free_bits_hit": [
+          191,
+          202,
+          232,
+          264,
+          282,
+          287,
+          297,
+          302,
+          304,
+          298,
+          299,
+          301
+        ],
+        "free_bits_total": 384,
+        "geometries": 48,
+        "last_to_next_gained": [
+          0,
+          4,
+          8,
+          3,
+          1,
+          2,
+          4,
+          3,
+          0,
+          0,
+          1
+        ],
+        "last_to_next_lost": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          2,
+          1,
+          0,
+          1
+        ],
+        "native_clock": {
+          "active_start_sha": {},
+          "actual_alpha": 0.0,
+          "batch": 8,
+          "compact": false,
+          "cpu_s": 1.592869376000003,
+          "mean_cpu_ms": 33.18477866666673,
+          "microsteps": 128,
+          "n_chains": 1,
+          "physical_module_calls": 768,
+          "physical_site_width": 81,
+          "recorded_output_ties": 0,
+          "start_sha": {},
+          "timing_kind": "one continued max-cap trace, instrumentation included",
+          "wall_s": 1.5933721519977553
+        },
+        "physical_train_count": 24,
+        "whole": [
+          0,
+          0,
+          4,
+          11,
+          13,
+          13,
+          15,
+          19,
+          20,
+          19,
+          19,
+          19
+        ]
+      },
+      "two-thirds": {
+        "clauses_hit": [
+          723,
+          906,
+          1068,
+          1073,
+          1093,
+          1102,
+          1105,
+          1105,
+          1100,
+          1096,
+          1092,
+          1092
+        ],
+        "clauses_total": 1152,
+        "depends_on_recorded_exposure": {},
+        "free_bits_hit": [
+          102,
+          146,
+          171,
+          173,
+          177,
+          179,
+          180,
+          180,
+          179,
+          178,
+          177,
+          177
+        ],
+        "free_bits_total": 192,
+        "geometries": 48,
+        "last_to_next_gained": [
+          14,
+          17,
+          2,
+          4,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "last_to_next_lost": [
+          3,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "native_clock": {
+          "active_start_sha": {},
+          "actual_alpha": 0.0,
+          "batch": 8,
+          "compact": false,
+          "cpu_s": 1.5543160059999934,
+          "mean_cpu_ms": 32.381583458333196,
+          "microsteps": 128,
+          "n_chains": 1,
+          "physical_module_calls": 768,
+          "physical_site_width": 81,
+          "recorded_output_ties": 0,
+          "start_sha": {},
+          "timing_kind": "one continued max-cap trace, instrumentation included",
+          "wall_s": 1.5543284930172376
+        },
+        "physical_train_count": 24,
+        "whole": [
+          3,
+          14,
+          31,
+          33,
+          35,
+          37,
+          38,
+          38,
+          37,
+          36,
+          35,
+          35
+        ]
+      }
+    }
+  },
+  "data_output_only_after_prediction": true,
+  "first_optimizer_call": {
+    "K": 33,
+    "actual_module_invocations": 33,
+    "grad_norm": 0.8620181083679199,
+    "hook_trace": [
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        true
+      ],
+      [
+        8,
+        true
+      ],
+      [
+        8,
+        true
+      ],
+      [
+        8,
+        true
+      ],
+      [
+        8,
+        true
+      ],
+      [
+        8,
+        true
+      ],
+      [
+        8,
+        true
+      ],
+      [
+        8,
+        true
+      ]
+    ],
+    "labels_seen": 72,
+    "loss": 0.8248181612311397,
+    "m": 21,
+    "optimizer_cpu_s": 0.1489192199999998,
+    "optimizer_wall_s": 0.15668494699639268,
+    "physical_updates": 264
+  },
+  "held_opened": false,
+  "method": "strm",
+  "n": 12,
+  "native_stage_sha": "4f9d97efc355f4920442fa58072a97745348e7695f105413dd39c346eaad6a93",
+  "opt_steps": 320,
+  "optimizer_clock_counts": {
+    "K": 29,
+    "actual_module_invocations": 10248,
+    "clause_hist": {
+      "18": 512,
+      "21": 512,
+      "24": 1536
+    },
+    "current_sha": "d6cdaf7af17696e27b0b906fd5c91ba7c53c3570c43b56d215841b11fdf471b4",
+    "formulas": 2560,
+    "grad_norm": 0.17194432020187378,
+    "hook_trace": [],
+    "labels_seen": 24064,
+    "loss": 0.7906917727584775,
+    "m": 24,
+    "optimizer_cpu_s": 26.207128423000007,
+    "optimizer_wall_s": 26.357937590917572,
+    "physical_updates": 81984,
+    "steps": 320,
+    "view_hist": {
+      "0": 1280,
+      "1": 896,
+      "2": 384
+    }
+  },
+  "raw_sha": "1034a668d9f8f9fe1932fdedef98e6a1a88766c4f6b7504a35ca5526532a0d98",
+  "readout": "one fixed FP32 trajectory per view; anchor copied from given only; 48 named geometries per m",
+  "recipe": {
+    "EBR_direct_aux_labels": null,
+    "SXM_in_train": null,
+    "attn_scale": "anchored",
+    "gradient_steps": 8,
+    "lr_mult": 1.0,
+    "start_source": "fresh from pinned actor constructor"
+  },
+  "registration": "b2aa19349b46996340231c03cc55a1c83c119ca52b753e69d758bda66f515c12",
+  "role": "dev",
+  "seed": 53,
+  "shape_stage_manifest_sha": "7d9de440bd41dcfa425c840899767d0cf210edbaf8fff94cc9a657bd7b91e12b",
+  "trained_formula_draws": 2560,
+  "weight_sha": "cfa43b90b38fd8930025846af61d4bd862f54ec9216304acf15fbb63003ec96e"
+}

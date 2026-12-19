@@ -1,0 +1,97 @@
+actor,seed,n_active,training_unroll,fit_age_updates,inference_K,n_observed,pin_policy,exact_whole_train,train_geometries_per_pin,exact_pct,exact_seen_input_whole,exact_seen_input_n,status
+GraphSTRM,53,12,short,160,16,0,none,0,144,0.000000000,0,23,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,short,160,16,4,one-third,2,144,1.388888889,0,26,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,short,160,16,8,two-thirds,28,144,19.444444444,1,4,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,short,160,128,0,none,0,144,0.000000000,0,23,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,short,160,128,4,one-third,7,144,4.861111111,0,26,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,short,160,128,8,two-thirds,36,144,25.000000000,1,4,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,short,320,16,0,none,0,144,0.000000000,0,43,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,short,320,16,4,one-third,20,144,13.888888889,5,39,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,short,320,16,8,two-thirds,104,144,72.222222222,6,11,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,short,320,128,0,none,0,144,0.000000000,0,43,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,short,320,128,4,one-third,28,144,19.444444444,6,39,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,short,320,128,8,two-thirds,72,144,50.000000000,5,11,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,short,640,16,0,none,0,144,0.000000000,0,66,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,short,640,16,4,one-third,31,144,21.527777778,12,57,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,short,640,16,8,two-thirds,106,144,73.611111111,17,23,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,short,640,128,0,none,0,144,0.000000000,0,66,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,short,640,128,4,one-third,27,144,18.750000000,12,57,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,short,640,128,8,two-thirds,95,144,65.972222222,14,23,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,short,1280,16,0,none,3,144,2.083333333,2,105,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,short,1280,16,4,one-third,92,144,63.888888889,58,90,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,short,1280,16,8,two-thirds,137,144,95.138888889,36,39,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,short,1280,128,0,none,3,144,2.083333333,2,105,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,short,1280,128,4,one-third,91,144,63.194444444,56,90,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,short,1280,128,8,two-thirds,136,144,94.444444444,35,39,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,long,160,16,0,none,0,144,0.000000000,0,23,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,long,160,16,4,one-third,6,144,4.166666667,0,26,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,long,160,16,8,two-thirds,43,144,29.861111111,1,4,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,long,160,128,0,none,2,144,1.388888889,1,23,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,long,160,128,4,one-third,11,144,7.638888889,1,26,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,long,160,128,8,two-thirds,56,144,38.888888889,1,4,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,long,320,16,0,none,0,144,0.000000000,0,43,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,long,320,16,4,one-third,36,144,25.000000000,11,39,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,long,320,16,8,two-thirds,109,144,75.694444444,9,11,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,long,320,128,0,none,0,144,0.000000000,0,43,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,long,320,128,4,one-third,30,144,20.833333333,6,39,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,long,320,128,8,two-thirds,106,144,73.611111111,8,11,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,long,640,16,0,none,0,144,0.000000000,0,66,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,long,640,16,4,one-third,67,144,46.527777778,31,57,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,long,640,16,8,two-thirds,124,144,86.111111111,20,23,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,long,640,128,0,none,2,144,1.388888889,1,66,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,long,640,128,4,one-third,44,144,30.555555556,15,57,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,long,640,128,8,two-thirds,122,144,84.722222222,21,23,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,long,1280,16,0,none,0,144,0.000000000,0,105,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,long,1280,16,4,one-third,24,144,16.666666667,16,90,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,long,1280,16,8,two-thirds,131,144,90.972222222,33,39,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,long,1280,128,0,none,0,144,0.000000000,0,105,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,long,1280,128,4,one-third,67,144,46.527777778,39,90,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,12,long,1280,128,8,two-thirds,134,144,93.055555556,34,39,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,24,short,160,16,0,none,0,144,0.000000000,0,22,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,24,short,160,16,8,one-third,0,144,0.000000000,0,17,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,24,short,160,16,16,two-thirds,4,144,2.777777778,0,8,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,24,short,160,128,0,none,0,144,0.000000000,0,22,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,24,short,160,128,8,one-third,0,144,0.000000000,0,17,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,24,short,160,128,16,two-thirds,13,144,9.027777778,0,8,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,24,short,320,16,0,none,0,144,0.000000000,0,42,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,24,short,320,16,8,one-third,14,144,9.722222222,4,39,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,24,short,320,16,16,two-thirds,111,144,77.083333333,9,12,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,24,short,320,128,0,none,0,144,0.000000000,0,42,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,24,short,320,128,8,one-third,17,144,11.805555556,4,39,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,24,short,320,128,16,two-thirds,34,144,23.611111111,3,12,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,24,short,640,16,0,none,0,144,0.000000000,0,77,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,24,short,640,16,8,one-third,36,144,25.000000000,15,63,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,24,short,640,16,16,two-thirds,114,144,79.166666667,16,25,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,24,short,640,128,0,none,0,144,0.000000000,0,77,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,24,short,640,128,8,one-third,33,144,22.916666667,15,63,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,24,short,640,128,16,two-thirds,100,144,69.444444444,16,25,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,24,short,1280,16,0,none,0,144,0.000000000,0,110,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,24,short,1280,16,8,one-third,0,144,0.000000000,0,92,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,24,short,1280,16,16,two-thirds,9,144,6.250000000,3,54,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,24,short,1280,128,0,none,0,144,0.000000000,0,110,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,24,short,1280,128,8,one-third,0,144,0.000000000,0,92,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,24,short,1280,128,16,two-thirds,1,144,0.694444444,0,54,new fully cold-scored pinned fixed TRAIN monitor
+GraphSTRM,53,24,long,160,16,0,none,,,,,,missing TRAIN readout; no substitute
+GraphSTRM,53,24,long,160,16,8,one-third,,,,,,missing TRAIN readout; no substitute
+GraphSTRM,53,24,long,160,16,16,two-thirds,,,,,,missing TRAIN readout; no substitute
+GraphSTRM,53,24,long,160,128,0,none,,,,,,missing TRAIN readout; no substitute
+GraphSTRM,53,24,long,160,128,8,one-third,,,,,,missing TRAIN readout; no substitute
+GraphSTRM,53,24,long,160,128,16,two-thirds,,,,,,missing TRAIN readout; no substitute
+GraphSTRM,53,24,long,320,16,0,none,,,,,,missing TRAIN readout; no substitute
+GraphSTRM,53,24,long,320,16,8,one-third,,,,,,missing TRAIN readout; no substitute
+GraphSTRM,53,24,long,320,16,16,two-thirds,,,,,,missing TRAIN readout; no substitute
+GraphSTRM,53,24,long,320,128,0,none,,,,,,missing TRAIN readout; no substitute
+GraphSTRM,53,24,long,320,128,8,one-third,,,,,,missing TRAIN readout; no substitute
+GraphSTRM,53,24,long,320,128,16,two-thirds,,,,,,missing TRAIN readout; no substitute
+GraphSTRM,53,24,long,640,16,0,none,,,,,,missing TRAIN readout; no substitute
+GraphSTRM,53,24,long,640,16,8,one-third,,,,,,missing TRAIN readout; no substitute
+GraphSTRM,53,24,long,640,16,16,two-thirds,,,,,,missing TRAIN readout; no substitute
+GraphSTRM,53,24,long,640,128,0,none,,,,,,missing TRAIN readout; no substitute
+GraphSTRM,53,24,long,640,128,8,one-third,,,,,,missing TRAIN readout; no substitute
+GraphSTRM,53,24,long,640,128,16,two-thirds,,,,,,missing TRAIN readout; no substitute
+GraphSTRM,53,24,long,1280,16,0,none,0,144,0.000000000,,,"older frozen TRAIN monitor, terminal only"
+GraphSTRM,53,24,long,1280,16,8,one-third,71,144,49.305555556,,,"older frozen TRAIN monitor, terminal only"
+GraphSTRM,53,24,long,1280,16,16,two-thirds,133,144,92.361111111,,,"older frozen TRAIN monitor, terminal only"
+GraphSTRM,53,24,long,1280,128,0,none,0,144,0.000000000,0,111,"older frozen TRAIN monitor, terminal only"
+GraphSTRM,53,24,long,1280,128,8,one-third,99,144,68.750000000,64,86,"older frozen TRAIN monitor, terminal only"
+GraphSTRM,53,24,long,1280,128,16,two-thirds,134,144,93.055555556,53,59,"older frozen TRAIN monitor, terminal only"

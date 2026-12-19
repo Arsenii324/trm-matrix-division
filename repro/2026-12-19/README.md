@@ -12,3 +12,5 @@ This is the public, reproducible subset of the work in progress. Original local 
 Python 3 + NumPy is enough for the standalone grading scripts. Run them from their own directories. These studies measure particular checkpoints, data, and budgets, not universal architecture capabilities. Exact checksums of the independently replayable artifacts are in MANIFEST.json.
 
 - [E11 H12 late-state and readout: source, raw arrays and independent grading](e11-h12-late-state-vs-readout/README.ru.md)
+
+- [R25 STRM TRAIN figures, raw T4/CPU readouts and observer sources](r25-strm-train/README.md)

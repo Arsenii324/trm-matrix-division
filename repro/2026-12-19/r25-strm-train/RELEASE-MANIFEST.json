@@ -1,0 +1,1459 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "99693c29794ead6491ab707b1f17028719590cd869bc0bbb0106fcb253d98448",
+      "bytes": 1669
+    },
+    {
+      "path": "figures/STRM-R25-CPU-s29-n24long-TRAIN-640-2560-v1.png",
+      "sha256": "9ca583e521bfb70a87dc4d1526b7a02058ab7314b0f0701bea5bb2ec94db83e8",
+      "bytes": 129300
+    },
+    {
+      "path": "figures/STRM-R25-T4-TRAIN-320-640-v1.png",
+      "sha256": "ec58323a80904b9d6c32da373645ae6c022a61331c1f83a0b6321f1069c0a6cd",
+      "bytes": 100828
+    },
+    {
+      "path": "figures/STRM-s53-TRAIN-whole-by-pins-K16-K128.csv",
+      "sha256": "731e8b1bc12a3bf02b7e779759a06a1fa4c0d5092f6e3201492243dcf9464147",
+      "bytes": 10489
+    },
+    {
+      "path": "figures/STRM-s53-TRAIN-whole-by-pins-K16-K128.png",
+      "sha256": "429177d4f4bd6e3ee675eb18b892455d18c37687d374257049e0dd01ba8f8a22",
+      "bytes": 267161
+    },
+    {
+      "path": "s29/i1280/dev-fixed-48.json",
+      "sha256": "fa9b27e1b94574521e7eac3c7c7806cc005a9a546e11b5224ae0a81aeaa9f87f",
+      "bytes": 18043
+    },
+    {
+      "path": "s29/i1280/dev-fixed-48.npz",
+      "sha256": "14a79173c76b4dc8168e5285675e82227cb242f20e1d3c76af384f38bf619419",
+      "bytes": 23677
+    },
+    {
+      "path": "s29/i1280/train-fixed-48.json",
+      "sha256": "fb17442fa30c358a76192f38826702f33d9cb9bfd6c38bab766f1bee345cb829",
+      "bytes": 46912
+    },
+    {
+      "path": "s29/i1280/train-fixed-48.npz",
+      "sha256": "347cd7438458ae99010f7ac4d5442835b67432033998a3c3c1a9aba6e4baa626",
+      "bytes": 23795
+    },
+    {
+      "path": "s29/i640/dev-fixed-48.json",
+      "sha256": "7fffa9e8c93cb12c6a2ba04c759fde442f3e60685111abed365c6fa833faa1ba",
+      "bytes": 17955
+    },
+    {
+      "path": "s29/i640/dev-fixed-48.npz",
+      "sha256": "94ea372461255a302888af877616e1ecb64c0904664d4982b4b656fa1aa30656",
+      "bytes": 18881
+    },
+    {
+      "path": "s29/i640/train-fixed-48.json",
+      "sha256": "82ae1e83df5b364f2a136aeef5a83063861db6ff8199b79b04f4d6093d399e49",
+      "bytes": 46756
+    },
+    {
+      "path": "s29/i640/train-fixed-48.npz",
+      "sha256": "119b329174791e5f2949432099ad897e8973d295b88ac6b2894cd6ec182ff9db",
+      "bytes": 18925
+    },
+    {
+      "path": "s53/MONITOR-PRELOCK.json",
+      "sha256": "1a71a1a7028dd55b109d624442a3a1ea34c3a6ab000f48c6125e1bcd0847d672",
+      "bytes": 1098
+    },
+    {
+      "path": "s53/PRELOCK.json",
+      "sha256": "d032fb0350c5a361dea6ddc1e4bf3ccf8b0c984c6c17773180c49ca076538bf5",
+      "bytes": 2081
+    },
+    {
+      "path": "s53/new-s53/n12-long/i1280/dev-fixed-48.json",
+      "sha256": "cb4e9d0c24de2288b5190e46ecf1e5f9925c87dceed339249529b09d8328a73a",
+      "bytes": 19146
+    },
+    {
+      "path": "s53/new-s53/n12-long/i1280/dev-fixed-48.npz",
+      "sha256": "b018ec3589408692a637467faa263daaa01eec8cd7fe593aee0565b2614ed1a6",
+      "bytes": 27808
+    },
+    {
+      "path": "s53/new-s53/n12-long/i1280/train-fixed-48.json",
+      "sha256": "b9729da6bda42ef3992517ae637810a5f7e17f8939a241286725264a481e34ac",
+      "bytes": 51774
+    },
+    {
+      "path": "s53/new-s53/n12-long/i1280/train-fixed-48.npz",
+      "sha256": "7cb8df4c725354f9e98940879c27be9791df092ac56121492fb006d95e151cc7",
+      "bytes": 27535
+    },
+    {
+      "path": "s53/new-s53/n12-long/i160/dev-fixed-48.json",
+      "sha256": "35788a2658767962f2df74fa75395d7d027080dbc4a1dfdb86f88366aabde875",
+      "bytes": 19072
+    },
+    {
+      "path": "s53/new-s53/n12-long/i160/dev-fixed-48.npz",
+      "sha256": "6d9015ee6b63862e08554607bc87d57faf609e5a84da144ef629c7a065d0914d",
+      "bytes": 21187
+    },
+    {
+      "path": "s53/new-s53/n12-long/i160/train-fixed-48.json",
+      "sha256": "8a3e123bd0386ca8e43f193c65e6c850d4613cef735af4089d0119f9c38f0bae",
+      "bytes": 51589
+    },
+    {
+      "path": "s53/new-s53/n12-long/i160/train-fixed-48.npz",
+      "sha256": "de19e62288b7e419e826e3a221de767b2e90fdba1571f5f948c5c0b1e61210da",
+      "bytes": 20957
+    },
+    {
+      "path": "s53/new-s53/n12-long/i320/dev-fixed-48.json",
+      "sha256": "f6a7d67358d8783da92a2dfb235b7aa86c9626c7c1bce7a0cab0752a3c9a955b",
+      "bytes": 19130
+    },
+    {
+      "path": "s53/new-s53/n12-long/i320/dev-fixed-48.npz",
+      "sha256": "1034a668d9f8f9fe1932fdedef98e6a1a88766c4f6b7504a35ca5526532a0d98",
+      "bytes": 24708
+    },
+    {
+      "path": "s53/new-s53/n12-long/i320/train-fixed-48.json",
+      "sha256": "92f4c0aaf613b63073a2abb2e2e62db303177537c208b3fc9c6a42ed97ba9ca4",
+      "bytes": 51846
+    },
+    {
+      "path": "s53/new-s53/n12-long/i320/train-fixed-48.npz",
+      "sha256": "986459e4875eabd6757a2fa39be8c596ea4a116879030d90f44e767ab482207f",
+      "bytes": 24705
+    },
+    {
+      "path": "s53/new-s53/n12-long/i640/dev-fixed-48.json",
+      "sha256": "1b0c5b3ec2c1bf7d12f01e00df00bf2b5da776a1a167c66dfbc560602f3fd4c1",
+      "bytes": 19153
+    },
+    {
+      "path": "s53/new-s53/n12-long/i640/dev-fixed-48.npz",
+      "sha256": "54cd2426093ff847047e7e9e6c3dfac8e1ff9feace60411b19b578f68ea29214",
+      "bytes": 28188
+    },
+    {
+      "path": "s53/new-s53/n12-long/i640/train-fixed-48.json",
+      "sha256": "d684988dc26b268bc02fb9f5770183f522db19550964afd2f004223d044deb2d",
+      "bytes": 51912
+    },
+    {
+      "path": "s53/new-s53/n12-long/i640/train-fixed-48.npz",
+      "sha256": "d16dd4f39d28c895f285741a307d68a6449511c6b93136f5fb78cd198634690e",
+      "bytes": 28166
+    },
+    {
+      "path": "s53/new-s53/n12-short/i1280/dev-fixed-48.json",
+      "sha256": "d94970ca13c6a04b738042a348a6a4c1d288e2c966781a5f6d127d0b3a29c7b0",
+      "bytes": 18626
+    },
+    {
+      "path": "s53/new-s53/n12-short/i1280/dev-fixed-48.npz",
+      "sha256": "81eb33fb49166c9a045e30ebf70550419a25a00faf40ee126091d269e9f33115",
+      "bytes": 26921
+    },
+    {
+      "path": "s53/new-s53/n12-short/i1280/train-fixed-48.json",
+      "sha256": "b59283d3cc2c456bf2af044c7895be39519c644db66426b51e8c5b9693a1bf28",
+      "bytes": 51321
+    },
+    {
+      "path": "s53/new-s53/n12-short/i1280/train-fixed-48.npz",
+      "sha256": "e809e5423c1349f23f08207f3d4b9c2ad9842daecb533279da282b8ad48e42ab",
+      "bytes": 26467
+    },
+    {
+      "path": "s53/new-s53/n12-short/i160/dev-fixed-48.json",
+      "sha256": "811442cdc8e56e651c7c2fadc8d24bda39a0cdbfc1698a0188a4e20826893b91",
+      "bytes": 18506
+    },
+    {
+      "path": "s53/new-s53/n12-short/i160/dev-fixed-48.npz",
+      "sha256": "de274f762ef21c6665ad1105dc48408ae646d9a721eeafb03e623896d5cb8268",
+      "bytes": 19141
+    },
+    {
+      "path": "s53/new-s53/n12-short/i160/train-fixed-48.json",
+      "sha256": "980b05dc45622c14878b6298b181d221a18484470759363ccc3c0a9f5424eb21",
+      "bytes": 50990
+    },
+    {
+      "path": "s53/new-s53/n12-short/i160/train-fixed-48.npz",
+      "sha256": "d9626dcd1559c8f16a358ffd1a56e0a1e74eddc28770af0135dacb8eb8396d0a",
+      "bytes": 19081
+    },
+    {
+      "path": "s53/new-s53/n12-short/i320/dev-fixed-48.json",
+      "sha256": "f5fabe8fe53a5081ffbe6c3b9bb661d1b166df4c8bc385cfec788519539a618c",
+      "bytes": 18577
+    },
+    {
+      "path": "s53/new-s53/n12-short/i320/dev-fixed-48.npz",
+      "sha256": "e1fe8ab7d3bfbcae7db1890dbe27b2c661ec1e960c8ef7bf73cded5705539978",
+      "bytes": 26989
+    },
+    {
+      "path": "s53/new-s53/n12-short/i320/train-fixed-48.json",
+      "sha256": "f981ff7b7710c2de3762673029a811b07407d652a253e8275faa1f0ebab2a8da",
+      "bytes": 51269
+    },
+    {
+      "path": "s53/new-s53/n12-short/i320/train-fixed-48.npz",
+      "sha256": "578cc00998e8912912c2b343885010c335ca599fb5efc966af0783bd52477262",
+      "bytes": 26971
+    },
+    {
+      "path": "s53/new-s53/n12-short/i640/dev-fixed-48.json",
+      "sha256": "80aa8ba445eea91bd0ea437477afe0b02b424dd6bd0e6ca1aff4616099ac5860",
+      "bytes": 18583
+    },
+    {
+      "path": "s53/new-s53/n12-short/i640/dev-fixed-48.npz",
+      "sha256": "42329e123647a7f2f3cd95c9fc1f8bb364e3445e2ffef578c7fc15bdad05abe7",
+      "bytes": 24454
+    },
+    {
+      "path": "s53/new-s53/n12-short/i640/train-fixed-48.json",
+      "sha256": "5345167dfe561408738b3297b38c5732d4a5fbc4688af6038d2628469d260e62",
+      "bytes": 51282
+    },
+    {
+      "path": "s53/new-s53/n12-short/i640/train-fixed-48.npz",
+      "sha256": "aa904410f45534180fd4071914956b404a6a4c5ac709f7ca46d2bcdc6b0679cc",
+      "bytes": 24297
+    },
+    {
+      "path": "s53/new-s53/n24-short/i1280/dev-fixed-48.json",
+      "sha256": "1d66b84763c5831efa9117c2b5f20f7e06e1e2c7cd2b83221eb2e390c6b57195",
+      "bytes": 18622
+    },
+    {
+      "path": "s53/new-s53/n24-short/i1280/dev-fixed-48.npz",
+      "sha256": "1cc24bc0a489171d825fa0e5d421f057579c0b55784ae873b31e41749e32d3ca",
+      "bytes": 33155
+    },
+    {
+      "path": "s53/new-s53/n24-short/i1280/train-fixed-48.json",
+      "sha256": "08461a88068b184d73aec7bb52c64c6d9ce2da99eb25f308f01cefc650589a1a",
+      "bytes": 51253
+    },
+    {
+      "path": "s53/new-s53/n24-short/i1280/train-fixed-48.npz",
+      "sha256": "3005da8a511debbbfb6a6df74e7cb84d82930ad395789c2a4c59f500b82acd34",
+      "bytes": 33267
+    },
+    {
+      "path": "s53/new-s53/n24-short/i160/dev-fixed-48.json",
+      "sha256": "c6ff38d1dbd23954a720281b616693d3bee3d41942f623c6c8c4b4ac1f37f946",
+      "bytes": 18603
+    },
+    {
+      "path": "s53/new-s53/n24-short/i160/dev-fixed-48.npz",
+      "sha256": "b251ccdecc7cb9edccb6c1439e64f8c0f004580bbef9b001cf47dcdf55bc9a74",
+      "bytes": 32469
+    },
+    {
+      "path": "s53/new-s53/n24-short/i160/train-fixed-48.json",
+      "sha256": "8e3481c4168943a2f920f9353b45bb86567b3714fecb92aa8c9a0dd1473814f6",
+      "bytes": 51268
+    },
+    {
+      "path": "s53/new-s53/n24-short/i160/train-fixed-48.npz",
+      "sha256": "1ced707e0901398994d2c39c36e7e90575d1128fbed9379a4aa131959a6df03e",
+      "bytes": 32459
+    },
+    {
+      "path": "s53/new-s53/n24-short/i320/dev-fixed-48.json",
+      "sha256": "c47e049c8d680a17ad1aefe97ca446ea8e945654bb23c3336698f67bc32f712f",
+      "bytes": 18660
+    },
+    {
+      "path": "s53/new-s53/n24-short/i320/dev-fixed-48.npz",
+      "sha256": "3743fa190513d7aba81fcb0bf17cd1cac4d55c18bde279bc68257e012ce5abc3",
+      "bytes": 28008
+    },
+    {
+      "path": "s53/new-s53/n24-short/i320/train-fixed-48.json",
+      "sha256": "330e6511ba47feee63c1acb7ef7db59c207745838328d6ac728cb96443078c26",
+      "bytes": 51649
+    },
+    {
+      "path": "s53/new-s53/n24-short/i320/train-fixed-48.npz",
+      "sha256": "cd6278dd542fac24bfa37d1c6d938ab1166623c7c53783505a2699d9e55e0865",
+      "bytes": 28057
+    },
+    {
+      "path": "s53/new-s53/n24-short/i640/dev-fixed-48.json",
+      "sha256": "1e320edb9e843c4f651ebb83be8ec06815d339a3c4ff500bf22dfeffbb072c76",
+      "bytes": 18673
+    },
+    {
+      "path": "s53/new-s53/n24-short/i640/dev-fixed-48.npz",
+      "sha256": "636a2c6cb6bca7600fa70696671f28c01b123aa8f49c0b411fb2c04cb7942ca0",
+      "bytes": 31180
+    },
+    {
+      "path": "s53/new-s53/n24-short/i640/train-fixed-48.json",
+      "sha256": "70d00cb83adfae9ccb3ec44e95974f610c9a253e49424717db42cd1687ffc7c6",
+      "bytes": 51688
+    },
+    {
+      "path": "s53/new-s53/n24-short/i640/train-fixed-48.npz",
+      "sha256": "65c873a8dbba2b6227542d87217609070497b5bc1efc88e1cf12284b77059376",
+      "bytes": 31397
+    },
+    {
+      "path": "s53/previous-readonly-s29/n12-long/dev-age1280-alpha0.npz",
+      "sha256": "4487ac7993ffcfe47d5447a938b6f36b7a58167b493c941aa6b103deecf34ae1",
+      "bytes": 31225
+    },
+    {
+      "path": "s53/previous-readonly-s29/n12-short/dev-age1280-alpha0.npz",
+      "sha256": "fc361c56925136af3fc7ddf175867350bb4b466ce373fd570896cf5e5103fb89",
+      "bytes": 25672
+    },
+    {
+      "path": "s53/previous-readonly-s29/n24-long/dev-age1280-alpha0.npz",
+      "sha256": "14a79173c76b4dc8168e5285675e82227cb242f20e1d3c76af384f38bf619419",
+      "bytes": 23677
+    },
+    {
+      "path": "s53/previous-readonly-s29/n24-short/dev-age1280-alpha0.npz",
+      "sha256": "23b6a065d62e6c305ba7adbf380a7c56bf9f7c4fbbf7ad1e60e31a84c3aaf7fc",
+      "bytes": 33654
+    },
+    {
+      "path": "s53/s53-three-cells-age-and-role.csv",
+      "sha256": "6e61800be2b616e1b50a11d86a1fcc66f5fe1dd05b13e58f7db9d2d5738ac8d2",
+      "bytes": 1828
+    },
+    {
+      "path": "source/cold_observer.py",
+      "sha256": "d82fbe4d26ddb08ae0c2dc3d67e1c7d54b87e3a7d9ea3c9f72046d201543a302",
+      "bytes": 11337
+    },
+    {
+      "path": "source/observe.py",
+      "sha256": "63482d898e41232a6b84eec284b4a0b11d9f6d9966063c042f292816fcf89123",
+      "bytes": 6690
+    },
+    {
+      "path": "source/paired_exact_primary_cold.py",
+      "sha256": "3bc1b86b903fe8eceb1d7273498f47761acbfd539b3a6a2fc6d26427df213cb8",
+      "bytes": 10396
+    },
+    {
+      "path": "source/unchanged_grade_dev.py",
+      "sha256": "35b0105410d53ddc27b86c3e44bf57da3e57de6de9b0bbb644212950548ed2ae",
+      "bytes": 6134
+    },
+    {
+      "path": "source/unchanged_source_observer.py",
+      "sha256": "63482d898e41232a6b84eec284b4a0b11d9f6d9966063c042f292816fcf89123",
+      "bytes": 6690
+    },
+    {
+      "path": "t4/TRAIN-DEV-AGGREGATE-320-640.csv",
+      "sha256": "9fca6d11957861d9c1ca5ac0ca9284c685d4119b0bcc454b7c783357afbba44f",
+      "bytes": 24250
+    },
+    {
+      "path": "t4/TRAIN-DEV-PER-M-320-640.csv",
+      "sha256": "f046e41154aec7da0ec5765f585cbe5420196ae397f09fd52211160f037c5754",
+      "bytes": 62260
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/DEV-age320-n24-m36-pins0.npz",
+      "sha256": "46783c02f820bbea501c610ccbb0407c1a1dd3a467699005fec1b245a765ddc8",
+      "bytes": 2030
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/DEV-age320-n24-m36-pins16.npz",
+      "sha256": "483b87b6ce129b96c14ab3d161376dbea2316d21abfbfd1094619ab950dd9716",
+      "bytes": 1977
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/DEV-age320-n24-m36-pins8.npz",
+      "sha256": "ac4aaa90b3c1752fd2cf35a72f1dcadf40657da938a64f0deac1fc26cdcaa587",
+      "bytes": 2631
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/DEV-age320-n24-m42-pins0.npz",
+      "sha256": "c72ca0aac7be509651ad6c577f8385778d759c1244803fed6a9e1a610c8b7b03",
+      "bytes": 2040
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/DEV-age320-n24-m42-pins16.npz",
+      "sha256": "1c52faa9d83b04bd10bc734582b99f7857f5d9fef39778247c30fd46798e1608",
+      "bytes": 1946
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/DEV-age320-n24-m42-pins8.npz",
+      "sha256": "5f4a807b1cd649d9c92a4efd673d7fe49ba76b8ab5358e5ee809311b65808e31",
+      "bytes": 2541
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/DEV-age320-n24-m48-pins0.npz",
+      "sha256": "32e580e8db4dfbc8976bf70d68427c1c480fd7628574a4606072cc52e6ddda7e",
+      "bytes": 2031
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/DEV-age320-n24-m48-pins16.npz",
+      "sha256": "0daa190af8dfec262b0e30f527ff2a6faaad60789d00e5c70b10747fe263dfb4",
+      "bytes": 1924
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/DEV-age320-n24-m48-pins8.npz",
+      "sha256": "94eccaf58e5c3e68230c222363b7afae1e8e030e01469311097ba6a64a16d411",
+      "bytes": 2560
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/DEV-age640-n24-m36-pins0.npz",
+      "sha256": "46783c02f820bbea501c610ccbb0407c1a1dd3a467699005fec1b245a765ddc8",
+      "bytes": 2030
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/DEV-age640-n24-m36-pins16.npz",
+      "sha256": "c857feeee73493a9b88d270144b78aae00fe93709f6676a0d34d0cdfe59cfd7a",
+      "bytes": 1885
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/DEV-age640-n24-m36-pins8.npz",
+      "sha256": "2ba069f0e582f942b9c42aa650c3887956a99f5a9f527ff0f9987f0681a3c493",
+      "bytes": 2472
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/DEV-age640-n24-m42-pins0.npz",
+      "sha256": "c72ca0aac7be509651ad6c577f8385778d759c1244803fed6a9e1a610c8b7b03",
+      "bytes": 2040
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/DEV-age640-n24-m42-pins16.npz",
+      "sha256": "ed3deb046ee82ea60ad4d650df63f7a71dffebc44ab0d64a92381c29110e7fbb",
+      "bytes": 1862
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/DEV-age640-n24-m42-pins8.npz",
+      "sha256": "c74abc419e7ab31b582054d89bd8abe911290e8f1b7a801dc0f22bd98a844073",
+      "bytes": 2339
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/DEV-age640-n24-m48-pins0.npz",
+      "sha256": "32e580e8db4dfbc8976bf70d68427c1c480fd7628574a4606072cc52e6ddda7e",
+      "bytes": 2031
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/DEV-age640-n24-m48-pins16.npz",
+      "sha256": "a5a8eaf0526097f925f28f0382ec6fcab19a98bad7e52a796a34a58377c697f4",
+      "bytes": 1843
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/DEV-age640-n24-m48-pins8.npz",
+      "sha256": "3049bdb9811a10b959c9c377b2f5f21c6110ca86b72791e96533074c2a9acba7",
+      "bytes": 2289
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/TRAIN-age320-n24-m36-pins0.npz",
+      "sha256": "45e82f275b242349749eeed714375b0ae0126f463bc90381317ee512d7010288",
+      "bytes": 2051
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/TRAIN-age320-n24-m36-pins16.npz",
+      "sha256": "4643bc59862587c566fdcbec44d33f52ac08437e7d19f2ea3e138c0bc02451a9",
+      "bytes": 1988
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/TRAIN-age320-n24-m36-pins8.npz",
+      "sha256": "dcf8065dfdcada695e5fd5075fa1db0806d6913ab44565bd18534a7bbf8e8e3a",
+      "bytes": 2576
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/TRAIN-age320-n24-m42-pins0.npz",
+      "sha256": "9b2f9e9b4649ece749e2dd52b02cb76ab393a63e525fdb7c87025f4f24e21da3",
+      "bytes": 2043
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/TRAIN-age320-n24-m42-pins16.npz",
+      "sha256": "0d169e8de24d915fd7a2dd7396c534d38359bfc4ac8ab91bb08397d5869a2844",
+      "bytes": 1920
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/TRAIN-age320-n24-m42-pins8.npz",
+      "sha256": "f767dfbf03757d203ac1451c665f40a19ec6461c20dd690fac196fe0b7a1f1c4",
+      "bytes": 2493
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/TRAIN-age320-n24-m48-pins0.npz",
+      "sha256": "87ab1ba344812c580b173a87295d6262f7c33b0ee3121eac0feb953402d058fc",
+      "bytes": 2051
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/TRAIN-age320-n24-m48-pins16.npz",
+      "sha256": "74d08b22bae3e838aa89ea4dc1135c533189144a1846309f129c70a3f01b18ee",
+      "bytes": 1893
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/TRAIN-age320-n24-m48-pins8.npz",
+      "sha256": "84ffed38e6730eedcf2bc1a02454ae1fa03d3d7ea9b7ac80159b4c8e21f43d03",
+      "bytes": 2405
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/TRAIN-age640-n24-m36-pins0.npz",
+      "sha256": "45e82f275b242349749eeed714375b0ae0126f463bc90381317ee512d7010288",
+      "bytes": 2051
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/TRAIN-age640-n24-m36-pins16.npz",
+      "sha256": "3115d47a14b1cae8c1049f5ddf4e69c7222bd0dc2c59dc5368048147193e2276",
+      "bytes": 1925
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/TRAIN-age640-n24-m36-pins8.npz",
+      "sha256": "23012e2d182e26635d518106ba772e2a011d0c991215e443273c016d2a514e59",
+      "bytes": 2455
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/TRAIN-age640-n24-m42-pins0.npz",
+      "sha256": "9b2f9e9b4649ece749e2dd52b02cb76ab393a63e525fdb7c87025f4f24e21da3",
+      "bytes": 2043
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/TRAIN-age640-n24-m42-pins16.npz",
+      "sha256": "500859e3d7f67187a9ec1000ef8dbec0cdbca047c47e6f3ad81274270a696ab7",
+      "bytes": 1886
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/TRAIN-age640-n24-m42-pins8.npz",
+      "sha256": "fa933aa574098ed7d1c4ff147c9657b0a9356432f9557cc440e6df128eac48c4",
+      "bytes": 2307
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/TRAIN-age640-n24-m48-pins0.npz",
+      "sha256": "87ab1ba344812c580b173a87295d6262f7c33b0ee3121eac0feb953402d058fc",
+      "bytes": 2051
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/TRAIN-age640-n24-m48-pins16.npz",
+      "sha256": "75259991ef82eb7947e2b833dce14801bc09fa571c96120ce0182d6de72a2b90",
+      "bytes": 1848
+    },
+    {
+      "path": "t4/v1/gpu0-seed11-strm/TRAIN-age640-n24-m48-pins8.npz",
+      "sha256": "a9ead1972b575d3b505a2a4e335976a5615bc61a6304833a4a02f3ca96e54290",
+      "bytes": 2179
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/DEV-age320-n24-m36-pins0.npz",
+      "sha256": "8aebc8356793b1b50b9d5fc925704654de769b2df5933c5c0661f39eddf5f901",
+      "bytes": 2161
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/DEV-age320-n24-m36-pins16.npz",
+      "sha256": "c425b2fb3930657de78028685d7fbac79543a333b41aa6114859ce75c3de789c",
+      "bytes": 2755
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/DEV-age320-n24-m36-pins8.npz",
+      "sha256": "f4eb0223e6b5be73bea065e414b4f34e46dca02c3347796a2496261a59648c2b",
+      "bytes": 2755
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/DEV-age320-n24-m42-pins0.npz",
+      "sha256": "f53de9db9a1dd90de85efc5d61890b5e1a995230c6dcf9de79d67497e6ba686c",
+      "bytes": 2176
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/DEV-age320-n24-m42-pins16.npz",
+      "sha256": "3fbe49c93ca4108dbb99be7c21e1e02ba1bd9c1e70e0f1df21629f6028a3a41b",
+      "bytes": 2764
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/DEV-age320-n24-m42-pins8.npz",
+      "sha256": "bdc345c69820caf70cb9552924817bd52605025bff544896d3bc62c56ac0e6a9",
+      "bytes": 2729
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/DEV-age320-n24-m48-pins0.npz",
+      "sha256": "9f8cb2e4c900e9f9402e44583ef805d6285e0f0331ecbd2593e1f120d62c2c5c",
+      "bytes": 2172
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/DEV-age320-n24-m48-pins16.npz",
+      "sha256": "267f6ecc4a9d73374e1ac984f5c2c0b2ba00874f3b628b7c7a3d1d45997a7f3e",
+      "bytes": 2758
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/DEV-age320-n24-m48-pins8.npz",
+      "sha256": "272850125e43dc370fc091b0f9f3a7db7f9a544b62aabc53340e1c790b75db9d",
+      "bytes": 2747
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/DEV-age640-n24-m36-pins0.npz",
+      "sha256": "002f5bebe77609c38bffe4c08134c30f667616deac6afde7f8de8cb2b18a4bd5",
+      "bytes": 986
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/DEV-age640-n24-m36-pins16.npz",
+      "sha256": "7c274d14ba850f1e4974072500c750be363ebe1e74d172428d5bf12cbe83cc34",
+      "bytes": 1723
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/DEV-age640-n24-m36-pins8.npz",
+      "sha256": "aea4c9b10dbecda0d1222b17a155ed7c94815789a99a7e8fe8b695ff3db94326",
+      "bytes": 1549
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/DEV-age640-n24-m42-pins0.npz",
+      "sha256": "002f5bebe77609c38bffe4c08134c30f667616deac6afde7f8de8cb2b18a4bd5",
+      "bytes": 986
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/DEV-age640-n24-m42-pins16.npz",
+      "sha256": "2f32ae06e5fb504a97bfc93b01dae1db228af0971d2bf5b1ab86af89b5512d04",
+      "bytes": 1742
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/DEV-age640-n24-m42-pins8.npz",
+      "sha256": "5e00e86de48b4cfc434caf5924f0544ae8a0f4c87fc83486d1550646587ea7e9",
+      "bytes": 1550
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/DEV-age640-n24-m48-pins0.npz",
+      "sha256": "002f5bebe77609c38bffe4c08134c30f667616deac6afde7f8de8cb2b18a4bd5",
+      "bytes": 986
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/DEV-age640-n24-m48-pins16.npz",
+      "sha256": "346f371d5beea47318fe23c6d6e47b70c0a0d1da67bdb164766eaafeeca84ce3",
+      "bytes": 1748
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/DEV-age640-n24-m48-pins8.npz",
+      "sha256": "e7ad8d84117cc6e541788475e72be87d8f6e222bc3e50c918d87a59d85d70a16",
+      "bytes": 1566
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/TRAIN-age320-n24-m36-pins0.npz",
+      "sha256": "3abf406d6d9a7e4445719a91d6ab4d644db8ee37413c744802b8b71bac3a4a3c",
+      "bytes": 2171
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/TRAIN-age320-n24-m36-pins16.npz",
+      "sha256": "f095ebbcda4847f581fdb71e33b0b4580b72ac22b07f47cca097a68f81ffee17",
+      "bytes": 2572
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/TRAIN-age320-n24-m36-pins8.npz",
+      "sha256": "47d48b472a2587d60ba108fa35cc836ad53611757f58da7d4af19884b4775613",
+      "bytes": 2613
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/TRAIN-age320-n24-m42-pins0.npz",
+      "sha256": "adfcd1c083f0eac435bd20110d6d1b5dc8549b86a78af8d9d9373695b9da42f5",
+      "bytes": 2164
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/TRAIN-age320-n24-m42-pins16.npz",
+      "sha256": "51fd3333bfeb601f9324d23127b3a429d2a66f9c5ce61b0d77527891cc170b4c",
+      "bytes": 2573
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/TRAIN-age320-n24-m42-pins8.npz",
+      "sha256": "b94babbe075486e16da14d4dd84f9e4cb0dd6adbaf9bcd2e80ee4e9adbe8089b",
+      "bytes": 2598
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/TRAIN-age320-n24-m48-pins0.npz",
+      "sha256": "7fa8eca9a0cbb3a2a6befe1ff24c1f2f28b0757adaeed1b433fad55d545f8354",
+      "bytes": 2162
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/TRAIN-age320-n24-m48-pins16.npz",
+      "sha256": "b0c19a6b193fe03bff4bbb2f581a66dec58a4d357a0fc260ab64f29e73a108a2",
+      "bytes": 2546
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/TRAIN-age320-n24-m48-pins8.npz",
+      "sha256": "39f53dd406fe086f7e2e1ccb501966ad6b91d9cdb6bc47fc1d2eef243b1d6660",
+      "bytes": 2573
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/TRAIN-age640-n24-m36-pins0.npz",
+      "sha256": "2991c511505ee2cc5ca5dd4b28f9414865cf6d68da06ec7831cb3a6c75dad737",
+      "bytes": 1008
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/TRAIN-age640-n24-m36-pins16.npz",
+      "sha256": "6ae077c780e1fb093d430fd21a4c163c4e2d067b10253dbc2356595ec535a703",
+      "bytes": 1766
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/TRAIN-age640-n24-m36-pins8.npz",
+      "sha256": "da84d6483eac4fa93ca104582796ecb0160fea3ed67c9c06e7d83bb9ef9c4c46",
+      "bytes": 1584
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/TRAIN-age640-n24-m42-pins0.npz",
+      "sha256": "df9855b26f7746feb85196374154d0a6003cc20642aba458c72a8693a48767b7",
+      "bytes": 1004
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/TRAIN-age640-n24-m42-pins16.npz",
+      "sha256": "8d63cbea8fb888c5f78c4b6fe7f7fea65c08d1dd91777e02b47fd9b7f2ca48c4",
+      "bytes": 1756
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/TRAIN-age640-n24-m42-pins8.npz",
+      "sha256": "3344e60943405b2f00399a8f0bdac958fc4ca3f13cdd5d83e474032acb6ca56c",
+      "bytes": 1572
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/TRAIN-age640-n24-m48-pins0.npz",
+      "sha256": "25c29022015161f369953fce1466ab9672e04cc79b3550b71f975225fade04c2",
+      "bytes": 1004
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/TRAIN-age640-n24-m48-pins16.npz",
+      "sha256": "61f061f5b06624fd8c4718bdac83f565c6cb96251fb4b0e61509b6b2ba50ce56",
+      "bytes": 1754
+    },
+    {
+      "path": "t4/v1/gpu1-seed29-strm/TRAIN-age640-n24-m48-pins8.npz",
+      "sha256": "0c7b1117318fd82714e26bf465bf7eb48e315616301ef78a9c2425dcdbce3bac",
+      "bytes": 1555
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/DEV-age320-n24-m36-pins0.npz",
+      "sha256": "2384df0c2c3a072e68d0b8330bf198d2cfabba8a70f976d5389a47a1ccf9a85b",
+      "bytes": 4394
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/DEV-age320-n24-m36-pins16.npz",
+      "sha256": "9b43eb745f480e892b0f22360e199cc7e6e06b17193df3a78130e820e82bfac3",
+      "bytes": 2857
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/DEV-age320-n24-m36-pins8.npz",
+      "sha256": "f7dac90d3a9c36adee5d7b34147b6c796d00ffd922da776ca1eb2927a000dea9",
+      "bytes": 3769
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/DEV-age320-n24-m42-pins0.npz",
+      "sha256": "da4f9be9cd96972a696a531e1af6192fb1e0ad2dcac5a23d7436176c99bdfc18",
+      "bytes": 4330
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/DEV-age320-n24-m42-pins16.npz",
+      "sha256": "434b8d50c7465f8d93bd55db386316a5ddd7881252777adbf2c186d9b7e85a02",
+      "bytes": 2887
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/DEV-age320-n24-m42-pins8.npz",
+      "sha256": "d229357d965103b38778e0ca250fe91b963b24849a217100b4aa7d7df1799637",
+      "bytes": 3680
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/DEV-age320-n24-m48-pins0.npz",
+      "sha256": "2bf4882fbd12cb5d32ff463ca646f4516932a6b6f7798b956f7eaab01187faa8",
+      "bytes": 4258
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/DEV-age320-n24-m48-pins16.npz",
+      "sha256": "c5e33428a1f56fef343e040a13849a56fb286f4e3ae96da9d0cbe4f08d432c40",
+      "bytes": 2878
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/DEV-age320-n24-m48-pins8.npz",
+      "sha256": "000163ab2d3375f7fd251f5448ee446097d1b61677ad6da0c776ac8df6e5f9d0",
+      "bytes": 3743
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/DEV-age640-n24-m36-pins0.npz",
+      "sha256": "2e38cbebb4b9e34a4117a03768310f03ca7194d343bfa8903c6fb8e336812272",
+      "bytes": 2631
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/DEV-age640-n24-m36-pins16.npz",
+      "sha256": "b9f795331e5e521b1c7a0235de31e7d21809e95daa2593bd9ab04f4012e3ea3f",
+      "bytes": 2788
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/DEV-age640-n24-m36-pins8.npz",
+      "sha256": "c3499a2973074f6c100f9bea0185740e7182415c7ae634e2bdcda96d15fd4716",
+      "bytes": 3653
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/DEV-age640-n24-m42-pins0.npz",
+      "sha256": "0c0322aefb1a95d3bb59987c9d6f403d61c34d4b494853b21e0bc2d6e3ed70d7",
+      "bytes": 2510
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/DEV-age640-n24-m42-pins16.npz",
+      "sha256": "0d61945402a8fe9d31f44c396ce173f11d4b2c28df960cf12cae0c21797e35a3",
+      "bytes": 2984
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/DEV-age640-n24-m42-pins8.npz",
+      "sha256": "d107b8f36c30491507411180943d3b03db881a005696b2244490909381837ea7",
+      "bytes": 3747
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/DEV-age640-n24-m48-pins0.npz",
+      "sha256": "1f186f096c22a203c40f5cbe3fc4bcfe26dbbe08b3e3d00b1c4be2365f86f754",
+      "bytes": 2516
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/DEV-age640-n24-m48-pins16.npz",
+      "sha256": "77358adabd6840b0eafda90ac5de566876342000bc79a8c36d8cb43cbd392196",
+      "bytes": 2962
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/DEV-age640-n24-m48-pins8.npz",
+      "sha256": "6e8a2549e4ef7bc0d958c4e3e843a581aab3f9fd7c0ddc55688d1fcfb8f64d8f",
+      "bytes": 3704
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/TRAIN-age320-n24-m36-pins0.npz",
+      "sha256": "b3818245482edf15c49d4941dcdf7f399abbd414e4bc6ef53cec996d6db1cce8",
+      "bytes": 3419
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/TRAIN-age320-n24-m36-pins16.npz",
+      "sha256": "7b771e738e4781507e18f6b832acf21c1c805a11e356eb33c882ca1d24ec0401",
+      "bytes": 2643
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/TRAIN-age320-n24-m36-pins8.npz",
+      "sha256": "6bde1f636f5aa6f05531e3b0b9804a3bd2ccbf0259907458644d409178818e31",
+      "bytes": 3111
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/TRAIN-age320-n24-m42-pins0.npz",
+      "sha256": "30849f3b0a58e3cbdaebe57ad7662be32bb4d37f5849f0b07add838aec5a383a",
+      "bytes": 3377
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/TRAIN-age320-n24-m42-pins16.npz",
+      "sha256": "b3c730eb606114268dbf712e5e6f4df7ae28681125c3c0fc57ea645ec6aa25db",
+      "bytes": 2656
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/TRAIN-age320-n24-m42-pins8.npz",
+      "sha256": "ab44b929b69abb46abb4ef6954b92c4b267097c1d594422ec91dad5109db4e86",
+      "bytes": 3115
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/TRAIN-age320-n24-m48-pins0.npz",
+      "sha256": "3f15ea5e824e7fe77bc6d2b8f0b264aaa337a4c14b9d46f3baa8062599285f35",
+      "bytes": 3391
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/TRAIN-age320-n24-m48-pins16.npz",
+      "sha256": "b4b05c63e1c7505fe0fb7c6400324032817ab5ba6d2afe95ace629529188eb3a",
+      "bytes": 2594
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/TRAIN-age320-n24-m48-pins8.npz",
+      "sha256": "7d92a0fb87a3d8e168c0b90f531fd485a5c6f5927d014b4a607c1b01bf41a694",
+      "bytes": 3050
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/TRAIN-age640-n24-m36-pins0.npz",
+      "sha256": "72e2d998d81082453e893e37d208ff7a892ccb1b16f1c24494b5e3082e3bad1a",
+      "bytes": 2270
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/TRAIN-age640-n24-m36-pins16.npz",
+      "sha256": "6aebe9aa3f207403b9dd69e5835643c11b77ab3e99b848aa392e7892092e85e2",
+      "bytes": 2661
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/TRAIN-age640-n24-m36-pins8.npz",
+      "sha256": "29414782114738687abfda32fafdde33834f1c32daa857a8d5b64968858b4585",
+      "bytes": 3108
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/TRAIN-age640-n24-m42-pins0.npz",
+      "sha256": "b05ce5b6e691f33ea269995b2a4453721024e7acfd0f1587f62f046844d8ddb6",
+      "bytes": 2255
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/TRAIN-age640-n24-m42-pins16.npz",
+      "sha256": "1eff1e315ce29a34471390a8a91e9dc377cf6ba21a852650e88c03bb133ac741",
+      "bytes": 2643
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/TRAIN-age640-n24-m42-pins8.npz",
+      "sha256": "9e74c8cb88997231f7276aa886607d94a39e97474e0a7718932e50e911e7afb8",
+      "bytes": 3092
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/TRAIN-age640-n24-m48-pins0.npz",
+      "sha256": "dc8ddd4b5ddf21dc915656881a6fd6c1041d6b2eac6bc4da977e28592fb9950e",
+      "bytes": 2209
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/TRAIN-age640-n24-m48-pins16.npz",
+      "sha256": "3ddabef79f5453b1e6523b55b0f6c0febd86dd3b172ac631e1ef4caa8ff52518",
+      "bytes": 2707
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-attention/TRAIN-age640-n24-m48-pins8.npz",
+      "sha256": "7728c914fc638bac6a470f16fefddf09a2a90b42ab5a0a3b049d3003852baa8d",
+      "bytes": 3072
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/DEV-age320-n24-m36-pins0.npz",
+      "sha256": "a8fc6fec8910163a110a2a3b273bf57dbd8571f49375fa2ac9e56d1660ec1c93",
+      "bytes": 2505
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/DEV-age320-n24-m36-pins16.npz",
+      "sha256": "562cdcd7a90b236a48043860d0f834f544a20138043172169606cef02deeb9d2",
+      "bytes": 1818
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/DEV-age320-n24-m36-pins8.npz",
+      "sha256": "23991705b12c628b38b01e5c991279f2167f811ca6fbd53d4e691d0f783d994f",
+      "bytes": 1967
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/DEV-age320-n24-m42-pins0.npz",
+      "sha256": "423ebe976659b3f21cf008c12bd929ddfdb1099600aa2d419b0e74d2fc24e392",
+      "bytes": 2592
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/DEV-age320-n24-m42-pins16.npz",
+      "sha256": "9de817de325df94a367705acee12901dfcbb6518971525366eb9308cdd8e714a",
+      "bytes": 1841
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/DEV-age320-n24-m42-pins8.npz",
+      "sha256": "da8b9ccdaa2c18fd88eaed0ed7d7354444f33391badd3950926878b9c4483fdf",
+      "bytes": 1918
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/DEV-age320-n24-m48-pins0.npz",
+      "sha256": "5559f0fb36e7e54f1fe928fbd6d432f3f3e2707f28c460ba5466abadf15d877f",
+      "bytes": 2462
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/DEV-age320-n24-m48-pins16.npz",
+      "sha256": "01d4642f4e583b999a8c1e8245f025e5525ba89f1f806ae44de2088d998332a7",
+      "bytes": 1832
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/DEV-age320-n24-m48-pins8.npz",
+      "sha256": "1cd95f5bc9a4d557be72b4fffd2cfe867acf3c7a8917577d4442987fe3dab20c",
+      "bytes": 1878
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/DEV-age640-n24-m36-pins0.npz",
+      "sha256": "4a1cb1e8b5852f19cbb770d665d907a3486e80a06c4998f79fa8112a042e142b",
+      "bytes": 2465
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/DEV-age640-n24-m36-pins16.npz",
+      "sha256": "c9dc6a7ab42f691689b8254746e4c2613bc74662019d9a29eabadb468c00afbe",
+      "bytes": 1818
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/DEV-age640-n24-m36-pins8.npz",
+      "sha256": "449273b44e75344881cf0083386d79eac4d470ef2aecfd3f9f567d2d1cf575e0",
+      "bytes": 1983
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/DEV-age640-n24-m42-pins0.npz",
+      "sha256": "072faf4a5bc78e7ec1b25722d2b049db893a8472b2415d21ba9b0541e4b298dc",
+      "bytes": 2292
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/DEV-age640-n24-m42-pins16.npz",
+      "sha256": "9de817de325df94a367705acee12901dfcbb6518971525366eb9308cdd8e714a",
+      "bytes": 1841
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/DEV-age640-n24-m42-pins8.npz",
+      "sha256": "53cc3c4203428c3644d5f682205f9ae72fb51a9ab054e22c43ddaec5fc27685d",
+      "bytes": 1912
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/DEV-age640-n24-m48-pins0.npz",
+      "sha256": "368a443a0431bc5d153c48e09de88bba2adbd2672e175953f01248599a5fa6df",
+      "bytes": 2227
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/DEV-age640-n24-m48-pins16.npz",
+      "sha256": "01d4642f4e583b999a8c1e8245f025e5525ba89f1f806ae44de2088d998332a7",
+      "bytes": 1832
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/DEV-age640-n24-m48-pins8.npz",
+      "sha256": "24217596114a5fb120d99da19db1f06901f973422dfa444222bb5cd995fb8dda",
+      "bytes": 1933
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/TRAIN-age320-n24-m36-pins0.npz",
+      "sha256": "849d75be169c89dadfa60f66432e0917a61493adee6cf23ce14f43ea77a7e4c6",
+      "bytes": 2566
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/TRAIN-age320-n24-m36-pins16.npz",
+      "sha256": "5cf2dbc6aa85321cc0f7a2ad2e642fc1498a4594a9943d0acdfb93f2443cef61",
+      "bytes": 1874
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/TRAIN-age320-n24-m36-pins8.npz",
+      "sha256": "2ac0e45bc12471b20d3e624fd52a9a21fadf36a94c97f0d6fc0db575105c9118",
+      "bytes": 1975
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/TRAIN-age320-n24-m42-pins0.npz",
+      "sha256": "b8accf5bbec8c7bc705abc1ae71ffa3c003b7d9ab9ba074b983be25c8fdae832",
+      "bytes": 2519
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/TRAIN-age320-n24-m42-pins16.npz",
+      "sha256": "e8a0cd8a40f9c98881d4bf33606845ed8b5ff365d2102df1e6cab45f34ab6893",
+      "bytes": 1853
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/TRAIN-age320-n24-m42-pins8.npz",
+      "sha256": "74ccf437360c6cc143db756800def9ff2a5284bc78b6534d12d3999801bad47e",
+      "bytes": 1940
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/TRAIN-age320-n24-m48-pins0.npz",
+      "sha256": "6872440867fbe12328e437ffcf820ad7521c5544d5f88da8e4d25d072dfeac16",
+      "bytes": 2443
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/TRAIN-age320-n24-m48-pins16.npz",
+      "sha256": "35e083cd4f52be00308a3d1ed85f7d062fb72184138b969a9fdd1581f9c44cf1",
+      "bytes": 1841
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/TRAIN-age320-n24-m48-pins8.npz",
+      "sha256": "01a815fdf3466aae2a458f8edbdb797e7bee31d213e8e2cd77aef8360f3d9685",
+      "bytes": 1880
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/TRAIN-age640-n24-m36-pins0.npz",
+      "sha256": "6a3bf3b3c476b0c554d7e9465074c393bf6a2e158244bf9cf1d14c26a9d4bf02",
+      "bytes": 2516
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/TRAIN-age640-n24-m36-pins16.npz",
+      "sha256": "156729547acd5c92436d884cd4eee8fb2d9b9e240eb03d9f77d8ad7aa203e011",
+      "bytes": 1871
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/TRAIN-age640-n24-m36-pins8.npz",
+      "sha256": "43508dfb4333c90b0faac797af48f4c88933e095115d9b9b145977e78b2e2a51",
+      "bytes": 1990
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/TRAIN-age640-n24-m42-pins0.npz",
+      "sha256": "6a992104ea30836f52249d6e66b2dd2b4ab80c063cb516e09b0c421e9bdd775b",
+      "bytes": 2284
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/TRAIN-age640-n24-m42-pins16.npz",
+      "sha256": "e8a0cd8a40f9c98881d4bf33606845ed8b5ff365d2102df1e6cab45f34ab6893",
+      "bytes": 1853
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/TRAIN-age640-n24-m42-pins8.npz",
+      "sha256": "5acc5a31e8a204aa2be5189dd0bed5144e62ec5bf0cdff5d5b57a82b4f28034e",
+      "bytes": 1954
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/TRAIN-age640-n24-m48-pins0.npz",
+      "sha256": "54bfa66a352da9ebbc4ca0f3ec3535724908d0b2309791d8df7f326aec1a2889",
+      "bytes": 2256
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/TRAIN-age640-n24-m48-pins16.npz",
+      "sha256": "35e083cd4f52be00308a3d1ed85f7d062fb72184138b969a9fdd1581f9c44cf1",
+      "bytes": 1841
+    },
+    {
+      "path": "t4/v2/gpu0-seed11-pairs/TRAIN-age640-n24-m48-pins8.npz",
+      "sha256": "bf6f777e78a8419314c9cf69b09549dce33386b39bfe3e42d655fe279e49a5c1",
+      "bytes": 1911
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/DEV-age320-n24-m36-pins0.npz",
+      "sha256": "96327fe07db1c539a73500cef13b73babd37b5bee48db2869716e76da0375e08",
+      "bytes": 4551
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/DEV-age320-n24-m36-pins16.npz",
+      "sha256": "1471309e7437a21b8012e818ee923857ed8aff736290222af8ef31a404fa92f9",
+      "bytes": 2481
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/DEV-age320-n24-m36-pins8.npz",
+      "sha256": "8328ab6aec389c37b409c7b82cef232237544a2704d9559cc21c6d932b70fb7d",
+      "bytes": 3222
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/DEV-age320-n24-m42-pins0.npz",
+      "sha256": "8cf74e5a4bd6fb6ff8273d5ab3ce6e0798892ee851c3b18b9b9d23ec43f72db8",
+      "bytes": 4616
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/DEV-age320-n24-m42-pins16.npz",
+      "sha256": "0b3501e367f12928bdc52422fca523b1a6b3ab03c8607a91f5a3352ae38c8e90",
+      "bytes": 2503
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/DEV-age320-n24-m42-pins8.npz",
+      "sha256": "cbe3ebf64d074a4752282e8a7e191cee5077fba2e7ae5ca6f4c5a60c053e3aa8",
+      "bytes": 3300
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/DEV-age320-n24-m48-pins0.npz",
+      "sha256": "8c993abe3450f660168ced5a3acc346e3d8287764a3f6f64ceb015795132cd73",
+      "bytes": 4651
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/DEV-age320-n24-m48-pins16.npz",
+      "sha256": "dbae21ce32b21fcade0f34ef5db94f8639ebfb31449da73b00abe61bcda8b19d",
+      "bytes": 2460
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/DEV-age320-n24-m48-pins8.npz",
+      "sha256": "c79618be3adb72afd94aeeb89ac4d34a391c3b20429fd2d58a65ddb0cc72edd7",
+      "bytes": 3264
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/DEV-age640-n24-m36-pins0.npz",
+      "sha256": "1e757a5c5ef79d2bb69027ad1cc1009a1ec92a313e012f4611ddc069b91a2f16",
+      "bytes": 4460
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/DEV-age640-n24-m36-pins16.npz",
+      "sha256": "3bdc8b92bd46aa9e618f534ec4ba2fd083f9d75ea0abfd0cc11c6130e2926d15",
+      "bytes": 2439
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/DEV-age640-n24-m36-pins8.npz",
+      "sha256": "4c1341482a579181ce361f8e08644e23cac2496c603902efb450be4b1a20b23d",
+      "bytes": 3350
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/DEV-age640-n24-m42-pins0.npz",
+      "sha256": "ad3ed3b55014c366f6239ff855eee9a78b7727de2c00c6f1f87fe4b32c81c541",
+      "bytes": 4434
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/DEV-age640-n24-m42-pins16.npz",
+      "sha256": "cf9d6c3c439f3036c1068b33d33b7eceb0b2fed895dc343fef106b8ed70f178b",
+      "bytes": 2523
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/DEV-age640-n24-m42-pins8.npz",
+      "sha256": "88425b5d8255605aad8073f3fc06d12bee0f5c5531f644226c7ee7a2dcbf54a6",
+      "bytes": 3366
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/DEV-age640-n24-m48-pins0.npz",
+      "sha256": "686cb81d7f23e83a3373d55ebfba82dc5d5f6e5b776f30f4b684fa7d2f981601",
+      "bytes": 4473
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/DEV-age640-n24-m48-pins16.npz",
+      "sha256": "45485436b4407caf742a56d6d96073ef7c64d4d6ea6f15464d0c8a5c8a077625",
+      "bytes": 2481
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/DEV-age640-n24-m48-pins8.npz",
+      "sha256": "39b39c1de8281cd38ce66a050695d45a838ad5c02dd4cd65338ffb0eaeb9c533",
+      "bytes": 3424
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/TRAIN-age320-n24-m36-pins0.npz",
+      "sha256": "b23848887ef006cb01e253ea82a6380adc52898a1aa20d242f9cf1ec5237ae5b",
+      "bytes": 3648
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/TRAIN-age320-n24-m36-pins16.npz",
+      "sha256": "6b771352c71e7ce5dabd3b4b4c555a649461f9fc5a6aafd71395a289d4125d36",
+      "bytes": 2363
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/TRAIN-age320-n24-m36-pins8.npz",
+      "sha256": "abdf22ac97c7d35a80eee0688e93b3e4fc167ca2fbac20b4189358704161b556",
+      "bytes": 2933
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/TRAIN-age320-n24-m42-pins0.npz",
+      "sha256": "bfce51a8415c343069310ba38713c79af1fea16610cb9118c2af0d8290fb8d45",
+      "bytes": 3606
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/TRAIN-age320-n24-m42-pins16.npz",
+      "sha256": "1b293f2d73465834d4c992d18ed04a31fd8672058e633ca0b60e562f3ee27268",
+      "bytes": 2371
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/TRAIN-age320-n24-m42-pins8.npz",
+      "sha256": "e48597b5f61ea480da719012b777df46cd9261ca482b808d37f7c4d0b204dc57",
+      "bytes": 2911
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/TRAIN-age320-n24-m48-pins0.npz",
+      "sha256": "82c12201ad57ffa427fe78208d9773df494986cf5a11a4a2d02ced137dc6f12e",
+      "bytes": 3682
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/TRAIN-age320-n24-m48-pins16.npz",
+      "sha256": "e23ae4ee1bba8712b9372d8cb5dc4a8a9ce18e66b490eacd9a8fba8fbf7e10dc",
+      "bytes": 2353
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/TRAIN-age320-n24-m48-pins8.npz",
+      "sha256": "a6c04f402cb8b17df55ca8abbda038c474edb8f17face4a966888c2fe62b54af",
+      "bytes": 2844
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/TRAIN-age640-n24-m36-pins0.npz",
+      "sha256": "cc2e835531f5f3c9442f546f46121e7723c8529759b03fffe8e1ae5eb81095e2",
+      "bytes": 3560
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/TRAIN-age640-n24-m36-pins16.npz",
+      "sha256": "7cb8136bd04f83f6feac095d62cacfa7203175be11def313c7207bac690a9968",
+      "bytes": 2385
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/TRAIN-age640-n24-m36-pins8.npz",
+      "sha256": "b54946297cbab37d8592d16fb4983b611e397f9358fe490e50764a41fbae693a",
+      "bytes": 2992
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/TRAIN-age640-n24-m42-pins0.npz",
+      "sha256": "be93b2fbf086f2fe8f2f5aab3b46a594968457a9d6749c87556b302e99747156",
+      "bytes": 3578
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/TRAIN-age640-n24-m42-pins16.npz",
+      "sha256": "0d4a0d7054f675434c0ef02abd51f0a41a9b21be96936f2a385d7edab3632a28",
+      "bytes": 2370
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/TRAIN-age640-n24-m42-pins8.npz",
+      "sha256": "b062ba2e982b5c6d61d4dd3bdb4027d7269684a706243e39b82ee71d545e1f7d",
+      "bytes": 2991
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/TRAIN-age640-n24-m48-pins0.npz",
+      "sha256": "8d0b21af7a6c4bef84055fb1dfe43e41cba03cdea1770f4af92c6edb5b1c8266",
+      "bytes": 3575
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/TRAIN-age640-n24-m48-pins16.npz",
+      "sha256": "6923cf195496ca22182a83a4b1b83a6e2a2368a8afd8475b6c6f5d8c2b78363b",
+      "bytes": 2375
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-attention/TRAIN-age640-n24-m48-pins8.npz",
+      "sha256": "90ff07db8e5a7639cb91d6a7b1f346a65805f9466f33f8ee2a7fe15163e6d761",
+      "bytes": 3008
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/DEV-age320-n24-m36-pins0.npz",
+      "sha256": "2f74391e370cc13a946e56a4b6167e2c23cf2ba38472dbf6c902e743ee1ecdd4",
+      "bytes": 2495
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/DEV-age320-n24-m36-pins16.npz",
+      "sha256": "6ba86a54305722d27ff192e7f3688d0d0d506eaea08372997817a60715ee2129",
+      "bytes": 1818
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/DEV-age320-n24-m36-pins8.npz",
+      "sha256": "90fcc982b6d81dd420281ca44af1ad889eb351a4fb3e146a7a26719b4f7aabb2",
+      "bytes": 2003
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/DEV-age320-n24-m42-pins0.npz",
+      "sha256": "11c826c6b2d362e245c9fac3e1bf764df55b6d75a92876233350ad3b4ff701f3",
+      "bytes": 2458
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/DEV-age320-n24-m42-pins16.npz",
+      "sha256": "4128715f1aa7a2805a9c245ce4566cc9c07dfe077ea801462665ebce440a2944",
+      "bytes": 1841
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/DEV-age320-n24-m42-pins8.npz",
+      "sha256": "47ba48bf347f9973a684828b875a8381f364c5f2f99ae35a319d558603a2be5b",
+      "bytes": 2021
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/DEV-age320-n24-m48-pins0.npz",
+      "sha256": "5325c84cc7a2ae0612051981021d320d01d4fd8334dfb43375dac54996de18fe",
+      "bytes": 2293
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/DEV-age320-n24-m48-pins16.npz",
+      "sha256": "01d4642f4e583b999a8c1e8245f025e5525ba89f1f806ae44de2088d998332a7",
+      "bytes": 1832
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/DEV-age320-n24-m48-pins8.npz",
+      "sha256": "61409cbd8a9b1177779595c5ea2e1a94203bcf79bb2877ae58032d1c1b1673e3",
+      "bytes": 1955
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/DEV-age640-n24-m36-pins0.npz",
+      "sha256": "b6656daaf986b56c3ec085ccf8a1fc1115699a848272c8f536355d558f760ce8",
+      "bytes": 2218
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/DEV-age640-n24-m36-pins16.npz",
+      "sha256": "562cdcd7a90b236a48043860d0f834f544a20138043172169606cef02deeb9d2",
+      "bytes": 1818
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/DEV-age640-n24-m36-pins8.npz",
+      "sha256": "b30b97c1a61f012f2faf6e996c7c4da3e0cdc2c1d002b8ce287b755900489dae",
+      "bytes": 1935
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/DEV-age640-n24-m42-pins0.npz",
+      "sha256": "b759f65b60cf9a64016e74c61e88f50dd63301c1d5804ce01b2f382bd0a39403",
+      "bytes": 2217
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/DEV-age640-n24-m42-pins16.npz",
+      "sha256": "9de817de325df94a367705acee12901dfcbb6518971525366eb9308cdd8e714a",
+      "bytes": 1841
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/DEV-age640-n24-m42-pins8.npz",
+      "sha256": "fc4a86c9fe72530c013c0c9c37c7c820c820bc6cff392f0312445dc12788d4a9",
+      "bytes": 1908
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/DEV-age640-n24-m48-pins0.npz",
+      "sha256": "382af4e9254f2520bfb114fb6daa029dae70d4afff4644ad1c0f21ed69552e53",
+      "bytes": 2133
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/DEV-age640-n24-m48-pins16.npz",
+      "sha256": "01d4642f4e583b999a8c1e8245f025e5525ba89f1f806ae44de2088d998332a7",
+      "bytes": 1832
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/DEV-age640-n24-m48-pins8.npz",
+      "sha256": "b0e8304bf78ed93841032a7dad32022da125e68397d5fb8fe743eea8d534529c",
+      "bytes": 1898
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/TRAIN-age320-n24-m36-pins0.npz",
+      "sha256": "8c9c96a3e976b89afc518901a4d5d3abaa0e62b3ab32b4c8f85e2bbe25c3afd4",
+      "bytes": 2503
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/TRAIN-age320-n24-m36-pins16.npz",
+      "sha256": "3a92dd101894fb8add7399010d8f4e680a6341d1a20d178d133452fe2a21b2c6",
+      "bytes": 1874
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/TRAIN-age320-n24-m36-pins8.npz",
+      "sha256": "96b4378bdf2f6b8e835a08b39bca1d8d2ad7c4dc75710e10f775b326462f3423",
+      "bytes": 2028
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/TRAIN-age320-n24-m42-pins0.npz",
+      "sha256": "a2170021c8e38d5222c8dcfeea2970b4425d2d085c798d9aaebb73003c663785",
+      "bytes": 2364
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/TRAIN-age320-n24-m42-pins16.npz",
+      "sha256": "e8a0cd8a40f9c98881d4bf33606845ed8b5ff365d2102df1e6cab45f34ab6893",
+      "bytes": 1853
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/TRAIN-age320-n24-m42-pins8.npz",
+      "sha256": "8c04b49f2189d01e3c7e99d272bfbdc4cbb3112b14018704f14505773217471b",
+      "bytes": 1956
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/TRAIN-age320-n24-m48-pins0.npz",
+      "sha256": "80fd75cac432f3e3bd1eccf7323674c9b58631c4a9033d6e0e757edbea80d819",
+      "bytes": 2403
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/TRAIN-age320-n24-m48-pins16.npz",
+      "sha256": "35e083cd4f52be00308a3d1ed85f7d062fb72184138b969a9fdd1581f9c44cf1",
+      "bytes": 1841
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/TRAIN-age320-n24-m48-pins8.npz",
+      "sha256": "500de17ef10b15f65707d6a55b307ce0dc5b8d3cd1fe48c43dac645f9360010e",
+      "bytes": 1929
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/TRAIN-age640-n24-m36-pins0.npz",
+      "sha256": "80bb3e29e37d0e07661fc9efb3bf6c33c2f0295cb4b3d062ab5b56d05e014db5",
+      "bytes": 2275
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/TRAIN-age640-n24-m36-pins16.npz",
+      "sha256": "156729547acd5c92436d884cd4eee8fb2d9b9e240eb03d9f77d8ad7aa203e011",
+      "bytes": 1871
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/TRAIN-age640-n24-m36-pins8.npz",
+      "sha256": "504877af260b65f2242436ad40ca6e646992b0ea7a6e309b37fea3def291b193",
+      "bytes": 1970
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/TRAIN-age640-n24-m42-pins0.npz",
+      "sha256": "b9d181c2f61cd02ac772af5a77a690ecb8a322df4f54d0295f9c1c707a93154d",
+      "bytes": 2204
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/TRAIN-age640-n24-m42-pins16.npz",
+      "sha256": "e8a0cd8a40f9c98881d4bf33606845ed8b5ff365d2102df1e6cab45f34ab6893",
+      "bytes": 1853
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/TRAIN-age640-n24-m42-pins8.npz",
+      "sha256": "07d42b674763282cc013557057d3e8c61f900f7ed07c8cef2c2d5a8f27832611",
+      "bytes": 1929
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/TRAIN-age640-n24-m48-pins0.npz",
+      "sha256": "64137f1fb8d94ec1cb0dd25e8a846e8b9b43667762b24306f88ccd2189dfa2e3",
+      "bytes": 2174
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/TRAIN-age640-n24-m48-pins16.npz",
+      "sha256": "35e083cd4f52be00308a3d1ed85f7d062fb72184138b969a9fdd1581f9c44cf1",
+      "bytes": 1841
+    },
+    {
+      "path": "t4/v2/gpu1-seed29-pairs/TRAIN-age640-n24-m48-pins8.npz",
+      "sha256": "209a803b7a1c40da529b9052c9e541b09df7bc548683fc7be31b7160c63da0cb",
+      "bytes": 1866
+    }
+  ]
+}

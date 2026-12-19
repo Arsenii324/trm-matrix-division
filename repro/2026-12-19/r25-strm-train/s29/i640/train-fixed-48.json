@@ -1,0 +1,2410 @@
+{
+  "K": [
+    8,
+    16,
+    24,
+    28,
+    32,
+    36,
+    48,
+    64,
+    96,
+    128
+  ],
+  "alpha": 0,
+  "cells": {
+    "36": {
+      "none": {
+        "clauses_hit": [
+          872,
+          872,
+          872,
+          872,
+          872,
+          872,
+          872,
+          872,
+          872,
+          872
+        ],
+        "clauses_total": 1728,
+        "depends_on_recorded_exposure": {
+          "exact_input_seen": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              259,
+              259,
+              259,
+              259,
+              259,
+              259,
+              259,
+              259,
+              259,
+              259
+            ],
+            "free_bits_total": 528,
+            "geometries": 22,
+            "satisfied_clauses": [
+              410,
+              410,
+              410,
+              410,
+              410,
+              410,
+              410,
+              410,
+              410,
+              410
+            ]
+          },
+          "exact_input_unseen": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              303,
+              303,
+              303,
+              303,
+              303,
+              303,
+              303,
+              303,
+              303,
+              303
+            ],
+            "free_bits_total": 624,
+            "geometries": 26,
+            "satisfied_clauses": [
+              462,
+              462,
+              462,
+              462,
+              462,
+              462,
+              462,
+              462,
+              462,
+              462
+            ]
+          },
+          "named_never_seen": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              170,
+              170,
+              170,
+              170,
+              170,
+              170,
+              170,
+              170,
+              170,
+              170
+            ],
+            "free_bits_total": 360,
+            "geometries": 15,
+            "satisfied_clauses": [
+              268,
+              268,
+              268,
+              268,
+              268,
+              268,
+              268,
+              268,
+              268,
+              268
+            ]
+          },
+          "named_seen_any_view": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              392,
+              392,
+              392,
+              392,
+              392,
+              392,
+              392,
+              392,
+              392,
+              392
+            ],
+            "free_bits_total": 792,
+            "geometries": 33,
+            "satisfied_clauses": [
+              604,
+              604,
+              604,
+              604,
+              604,
+              604,
+              604,
+              604,
+              604,
+              604
+            ]
+          },
+          "sum_exact_view_draws": 27
+        },
+        "free_bits_hit": [
+          562,
+          562,
+          562,
+          562,
+          562,
+          562,
+          562,
+          562,
+          562,
+          562
+        ],
+        "free_bits_total": 1152,
+        "geometries": 48,
+        "last_to_next_gained": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "last_to_next_lost": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_clock": {
+          "active_start_sha": {},
+          "actual_alpha": 0.0,
+          "batch": 8,
+          "compact": false,
+          "cpu_s": 1.3826602739999996,
+          "mean_cpu_ms": 28.805422374999992,
+          "microsteps": 128,
+          "n_chains": 1,
+          "physical_module_calls": 768,
+          "physical_site_width": 81,
+          "recorded_output_ties": 0,
+          "start_sha": {},
+          "timing_kind": "one continued max-cap trace, instrumentation included",
+          "wall_s": 1.382740648026811
+        },
+        "physical_train_count": 36,
+        "whole": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "one-third": {
+        "clauses_hit": [
+          896,
+          896,
+          896,
+          896,
+          896,
+          896,
+          896,
+          896,
+          896,
+          896
+        ],
+        "clauses_total": 1728,
+        "depends_on_recorded_exposure": {
+          "exact_input_seen": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              139,
+              139,
+              139,
+              139,
+              139,
+              139,
+              139,
+              139,
+              139,
+              139
+            ],
+            "free_bits_total": 304,
+            "geometries": 19,
+            "satisfied_clauses": [
+              347,
+              347,
+              347,
+              347,
+              347,
+              347,
+              347,
+              347,
+              347,
+              347
+            ]
+          },
+          "exact_input_unseen": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              234,
+              234,
+              234,
+              234,
+              234,
+              234,
+              234,
+              234,
+              234,
+              234
+            ],
+            "free_bits_total": 464,
+            "geometries": 29,
+            "satisfied_clauses": [
+              549,
+              549,
+              549,
+              549,
+              549,
+              549,
+              549,
+              549,
+              549,
+              549
+            ]
+          },
+          "named_never_seen": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              120,
+              120,
+              120,
+              120,
+              120,
+              120,
+              120,
+              120,
+              120,
+              120
+            ],
+            "free_bits_total": 240,
+            "geometries": 15,
+            "satisfied_clauses": [
+              278,
+              278,
+              278,
+              278,
+              278,
+              278,
+              278,
+              278,
+              278,
+              278
+            ]
+          },
+          "named_seen_any_view": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              253,
+              253,
+              253,
+              253,
+              253,
+              253,
+              253,
+              253,
+              253,
+              253
+            ],
+            "free_bits_total": 528,
+            "geometries": 33,
+            "satisfied_clauses": [
+              618,
+              618,
+              618,
+              618,
+              618,
+              618,
+              618,
+              618,
+              618,
+              618
+            ]
+          },
+          "sum_exact_view_draws": 22
+        },
+        "free_bits_hit": [
+          373,
+          373,
+          373,
+          373,
+          373,
+          373,
+          373,
+          373,
+          373,
+          373
+        ],
+        "free_bits_total": 768,
+        "geometries": 48,
+        "last_to_next_gained": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "last_to_next_lost": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_clock": {
+          "active_start_sha": {},
+          "actual_alpha": 0.0,
+          "batch": 8,
+          "compact": false,
+          "cpu_s": 1.3177806299999997,
+          "mean_cpu_ms": 27.453763124999995,
+          "microsteps": 128,
+          "n_chains": 1,
+          "physical_module_calls": 768,
+          "physical_site_width": 81,
+          "recorded_output_ties": 0,
+          "start_sha": {},
+          "timing_kind": "one continued max-cap trace, instrumentation included",
+          "wall_s": 1.3178753059910377
+        },
+        "physical_train_count": 36,
+        "whole": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "two-thirds": {
+        "clauses_hit": [
+          1099,
+          1099,
+          1099,
+          1099,
+          1099,
+          1099,
+          1099,
+          1099,
+          1099,
+          1099
+        ],
+        "clauses_total": 1728,
+        "depends_on_recorded_exposure": {
+          "exact_input_seen": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              12,
+              12,
+              12,
+              12,
+              12,
+              12,
+              12,
+              12,
+              12,
+              12
+            ],
+            "free_bits_total": 24,
+            "geometries": 3,
+            "satisfied_clauses": [
+              72,
+              72,
+              72,
+              72,
+              72,
+              72,
+              72,
+              72,
+              72,
+              72
+            ]
+          },
+          "exact_input_unseen": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              175,
+              175,
+              175,
+              175,
+              175,
+              175,
+              175,
+              175,
+              175,
+              175
+            ],
+            "free_bits_total": 360,
+            "geometries": 45,
+            "satisfied_clauses": [
+              1027,
+              1027,
+              1027,
+              1027,
+              1027,
+              1027,
+              1027,
+              1027,
+              1027,
+              1027
+            ]
+          },
+          "named_never_seen": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              62,
+              62,
+              62,
+              62,
+              62,
+              62,
+              62,
+              62,
+              62,
+              62
+            ],
+            "free_bits_total": 120,
+            "geometries": 15,
+            "satisfied_clauses": [
+              347,
+              347,
+              347,
+              347,
+              347,
+              347,
+              347,
+              347,
+              347,
+              347
+            ]
+          },
+          "named_seen_any_view": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              125,
+              125,
+              125,
+              125,
+              125,
+              125,
+              125,
+              125,
+              125,
+              125
+            ],
+            "free_bits_total": 264,
+            "geometries": 33,
+            "satisfied_clauses": [
+              752,
+              752,
+              752,
+              752,
+              752,
+              752,
+              752,
+              752,
+              752,
+              752
+            ]
+          },
+          "sum_exact_view_draws": 3
+        },
+        "free_bits_hit": [
+          187,
+          187,
+          187,
+          187,
+          187,
+          187,
+          187,
+          187,
+          187,
+          187
+        ],
+        "free_bits_total": 384,
+        "geometries": 48,
+        "last_to_next_gained": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "last_to_next_lost": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_clock": {
+          "active_start_sha": {},
+          "actual_alpha": 0.0,
+          "batch": 8,
+          "compact": false,
+          "cpu_s": 1.4816727050000011,
+          "mean_cpu_ms": 30.86818135416669,
+          "microsteps": 128,
+          "n_chains": 1,
+          "physical_module_calls": 768,
+          "physical_site_width": 81,
+          "recorded_output_ties": 0,
+          "start_sha": {},
+          "timing_kind": "one continued max-cap trace, instrumentation included",
+          "wall_s": 1.481715522997547
+        },
+        "physical_train_count": 36,
+        "whole": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "42": {
+      "none": {
+        "clauses_hit": [
+          1049,
+          1049,
+          1049,
+          1049,
+          1049,
+          1049,
+          1049,
+          1049,
+          1049,
+          1049
+        ],
+        "clauses_total": 2016,
+        "depends_on_recorded_exposure": {
+          "exact_input_seen": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              226,
+              226,
+              226,
+              226,
+              226,
+              226,
+              226,
+              226,
+              226,
+              226
+            ],
+            "free_bits_total": 480,
+            "geometries": 20,
+            "satisfied_clauses": [
+              442,
+              442,
+              442,
+              442,
+              442,
+              442,
+              442,
+              442,
+              442,
+              442
+            ]
+          },
+          "exact_input_unseen": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              326,
+              326,
+              326,
+              326,
+              326,
+              326,
+              326,
+              326,
+              326,
+              326
+            ],
+            "free_bits_total": 672,
+            "geometries": 28,
+            "satisfied_clauses": [
+              607,
+              607,
+              607,
+              607,
+              607,
+              607,
+              607,
+              607,
+              607,
+              607
+            ]
+          },
+          "named_never_seen": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              169,
+              169,
+              169,
+              169,
+              169,
+              169,
+              169,
+              169,
+              169,
+              169
+            ],
+            "free_bits_total": 360,
+            "geometries": 15,
+            "satisfied_clauses": [
+              313,
+              313,
+              313,
+              313,
+              313,
+              313,
+              313,
+              313,
+              313,
+              313
+            ]
+          },
+          "named_seen_any_view": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              383,
+              383,
+              383,
+              383,
+              383,
+              383,
+              383,
+              383,
+              383,
+              383
+            ],
+            "free_bits_total": 792,
+            "geometries": 33,
+            "satisfied_clauses": [
+              736,
+              736,
+              736,
+              736,
+              736,
+              736,
+              736,
+              736,
+              736,
+              736
+            ]
+          },
+          "sum_exact_view_draws": 23
+        },
+        "free_bits_hit": [
+          552,
+          552,
+          552,
+          552,
+          552,
+          552,
+          552,
+          552,
+          552,
+          552
+        ],
+        "free_bits_total": 1152,
+        "geometries": 48,
+        "last_to_next_gained": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "last_to_next_lost": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_clock": {
+          "active_start_sha": {},
+          "actual_alpha": 0.0,
+          "batch": 8,
+          "compact": false,
+          "cpu_s": 1.7454615759999985,
+          "mean_cpu_ms": 36.3637828333333,
+          "microsteps": 128,
+          "n_chains": 1,
+          "physical_module_calls": 768,
+          "physical_site_width": 81,
+          "recorded_output_ties": 0,
+          "start_sha": {},
+          "timing_kind": "one continued max-cap trace, instrumentation included",
+          "wall_s": 1.7458533959870692
+        },
+        "physical_train_count": 42,
+        "whole": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "one-third": {
+        "clauses_hit": [
+          1076,
+          1076,
+          1076,
+          1076,
+          1076,
+          1076,
+          1076,
+          1076,
+          1076,
+          1076
+        ],
+        "clauses_total": 2016,
+        "depends_on_recorded_exposure": {
+          "exact_input_seen": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              126,
+              126,
+              126,
+              126,
+              126,
+              126,
+              126,
+              126,
+              126,
+              126
+            ],
+            "free_bits_total": 256,
+            "geometries": 16,
+            "satisfied_clauses": [
+              360,
+              360,
+              360,
+              360,
+              360,
+              360,
+              360,
+              360,
+              360,
+              360
+            ]
+          },
+          "exact_input_unseen": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              239,
+              239,
+              239,
+              239,
+              239,
+              239,
+              239,
+              239,
+              239,
+              239
+            ],
+            "free_bits_total": 512,
+            "geometries": 32,
+            "satisfied_clauses": [
+              716,
+              716,
+              716,
+              716,
+              716,
+              716,
+              716,
+              716,
+              716,
+              716
+            ]
+          },
+          "named_never_seen": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              108,
+              108,
+              108,
+              108,
+              108,
+              108,
+              108,
+              108,
+              108,
+              108
+            ],
+            "free_bits_total": 240,
+            "geometries": 15,
+            "satisfied_clauses": [
+              326,
+              326,
+              326,
+              326,
+              326,
+              326,
+              326,
+              326,
+              326,
+              326
+            ]
+          },
+          "named_seen_any_view": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              257,
+              257,
+              257,
+              257,
+              257,
+              257,
+              257,
+              257,
+              257,
+              257
+            ],
+            "free_bits_total": 528,
+            "geometries": 33,
+            "satisfied_clauses": [
+              750,
+              750,
+              750,
+              750,
+              750,
+              750,
+              750,
+              750,
+              750,
+              750
+            ]
+          },
+          "sum_exact_view_draws": 20
+        },
+        "free_bits_hit": [
+          365,
+          365,
+          365,
+          365,
+          365,
+          365,
+          365,
+          365,
+          365,
+          365
+        ],
+        "free_bits_total": 768,
+        "geometries": 48,
+        "last_to_next_gained": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "last_to_next_lost": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_clock": {
+          "active_start_sha": {},
+          "actual_alpha": 0.0,
+          "batch": 8,
+          "compact": false,
+          "cpu_s": 1.7730043370000015,
+          "mean_cpu_ms": 36.937590354166694,
+          "microsteps": 128,
+          "n_chains": 1,
+          "physical_module_calls": 768,
+          "physical_site_width": 81,
+          "recorded_output_ties": 0,
+          "start_sha": {},
+          "timing_kind": "one continued max-cap trace, instrumentation included",
+          "wall_s": 1.7731063140236074
+        },
+        "physical_train_count": 42,
+        "whole": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "two-thirds": {
+        "clauses_hit": [
+          1324,
+          1324,
+          1324,
+          1324,
+          1324,
+          1324,
+          1324,
+          1324,
+          1324,
+          1324
+        ],
+        "clauses_total": 2016,
+        "depends_on_recorded_exposure": {
+          "exact_input_seen": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              32,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32
+            ],
+            "free_bits_total": 64,
+            "geometries": 8,
+            "satisfied_clauses": [
+              209,
+              209,
+              209,
+              209,
+              209,
+              209,
+              209,
+              209,
+              209,
+              209
+            ]
+          },
+          "exact_input_unseen": {
+            "exact": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "free_bits_hit": [
+              166,
+              166,
+              166,
+              166,
+              166,
+              166,
+              166,
+              166,
+              166,
+              166
+            ],
+            "free_bits_total": 320,
+            "geometries": 40,
+            "satisfied_clauses": [
+              1115,
+              1115,
+              1115,
+              1115,
+              1115,
+              1115,
+              1115,
+              1115,
+              1115,
+              1115
+            ]
+          },
+          "named_never_seen": {
+            "exact": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "free_bits_hit": [
+              61,
+              61,
+              61,
+              61,
+              61,
+              61,
+              61,
+              61,
+              61,
+              61
+            ],
+            "free_bits_total": 120,
+            "geometries": 15,
+            "satisfied_clauses": [
+              422,
+              422,
+              422,
+              422,
+              422,
+              422,
+              422,
+              422,
+              422,
+              422
+            ]
+          },
+          "named_seen_any_view": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              137,
+              137,
+              137,
+              137,
+              137,
+              137,
+              137,
+              137,
+              137,
+              137
+            ],
+            "free_bits_total": 264,
+            "geometries": 33,
+            "satisfied_clauses": [
+              902,
+              902,
+              902,
+              902,
+              902,
+              902,
+              902,
+              902,
+              902,
+              902
+            ]
+          },
+          "sum_exact_view_draws": 9
+        },
+        "free_bits_hit": [
+          198,
+          198,
+          198,
+          198,
+          198,
+          198,
+          198,
+          198,
+          198,
+          198
+        ],
+        "free_bits_total": 384,
+        "geometries": 48,
+        "last_to_next_gained": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "last_to_next_lost": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_clock": {
+          "active_start_sha": {},
+          "actual_alpha": 0.0,
+          "batch": 8,
+          "compact": false,
+          "cpu_s": 1.9594988090000012,
+          "mean_cpu_ms": 40.82289185416669,
+          "microsteps": 128,
+          "n_chains": 1,
+          "physical_module_calls": 768,
+          "physical_site_width": 81,
+          "recorded_output_ties": 0,
+          "start_sha": {},
+          "timing_kind": "one continued max-cap trace, instrumentation included",
+          "wall_s": 1.9595610030082753
+        },
+        "physical_train_count": 42,
+        "whole": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "48": {
+      "none": {
+        "clauses_hit": [
+          1145,
+          1145,
+          1145,
+          1145,
+          1145,
+          1145,
+          1145,
+          1145,
+          1145,
+          1145
+        ],
+        "clauses_total": 2304,
+        "depends_on_recorded_exposure": {
+          "exact_input_seen": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              498,
+              498,
+              498,
+              498,
+              498,
+              498,
+              498,
+              498,
+              498,
+              498
+            ],
+            "free_bits_total": 1008,
+            "geometries": 42,
+            "satisfied_clauses": [
+              997,
+              997,
+              997,
+              997,
+              997,
+              997,
+              997,
+              997,
+              997,
+              997
+            ]
+          },
+          "exact_input_unseen": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              77,
+              77,
+              77,
+              77,
+              77,
+              77,
+              77,
+              77,
+              77,
+              77
+            ],
+            "free_bits_total": 144,
+            "geometries": 6,
+            "satisfied_clauses": [
+              148,
+              148,
+              148,
+              148,
+              148,
+              148,
+              148,
+              148,
+              148,
+              148
+            ]
+          },
+          "named_never_seen": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_total": 0,
+            "geometries": 0,
+            "satisfied_clauses": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "named_seen_any_view": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              575,
+              575,
+              575,
+              575,
+              575,
+              575,
+              575,
+              575,
+              575,
+              575
+            ],
+            "free_bits_total": 1152,
+            "geometries": 48,
+            "satisfied_clauses": [
+              1145,
+              1145,
+              1145,
+              1145,
+              1145,
+              1145,
+              1145,
+              1145,
+              1145,
+              1145
+            ]
+          },
+          "sum_exact_view_draws": 76
+        },
+        "free_bits_hit": [
+          575,
+          575,
+          575,
+          575,
+          575,
+          575,
+          575,
+          575,
+          575,
+          575
+        ],
+        "free_bits_total": 1152,
+        "geometries": 48,
+        "last_to_next_gained": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "last_to_next_lost": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_clock": {
+          "active_start_sha": {},
+          "actual_alpha": 0.0,
+          "batch": 8,
+          "compact": false,
+          "cpu_s": 2.1042261860000018,
+          "mean_cpu_ms": 43.8380455416667,
+          "microsteps": 128,
+          "n_chains": 1,
+          "physical_module_calls": 768,
+          "physical_site_width": 81,
+          "recorded_output_ties": 0,
+          "start_sha": {},
+          "timing_kind": "one continued max-cap trace, instrumentation included",
+          "wall_s": 2.1127473609958543
+        },
+        "physical_train_count": 48,
+        "whole": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "one-third": {
+        "clauses_hit": [
+          1127,
+          1127,
+          1127,
+          1127,
+          1127,
+          1127,
+          1127,
+          1127,
+          1127,
+          1127
+        ],
+        "clauses_total": 2304,
+        "depends_on_recorded_exposure": {
+          "exact_input_seen": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              265,
+              265,
+              265,
+              265,
+              265,
+              265,
+              265,
+              265,
+              265,
+              265
+            ],
+            "free_bits_total": 560,
+            "geometries": 35,
+            "satisfied_clauses": [
+              815,
+              815,
+              815,
+              815,
+              815,
+              815,
+              815,
+              815,
+              815,
+              815
+            ]
+          },
+          "exact_input_unseen": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              103,
+              103,
+              103,
+              103,
+              103,
+              103,
+              103,
+              103,
+              103,
+              103
+            ],
+            "free_bits_total": 208,
+            "geometries": 13,
+            "satisfied_clauses": [
+              312,
+              312,
+              312,
+              312,
+              312,
+              312,
+              312,
+              312,
+              312,
+              312
+            ]
+          },
+          "named_never_seen": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_total": 0,
+            "geometries": 0,
+            "satisfied_clauses": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "named_seen_any_view": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              368,
+              368,
+              368,
+              368,
+              368,
+              368,
+              368,
+              368,
+              368,
+              368
+            ],
+            "free_bits_total": 768,
+            "geometries": 48,
+            "satisfied_clauses": [
+              1127,
+              1127,
+              1127,
+              1127,
+              1127,
+              1127,
+              1127,
+              1127,
+              1127,
+              1127
+            ]
+          },
+          "sum_exact_view_draws": 48
+        },
+        "free_bits_hit": [
+          368,
+          368,
+          368,
+          368,
+          368,
+          368,
+          368,
+          368,
+          368,
+          368
+        ],
+        "free_bits_total": 768,
+        "geometries": 48,
+        "last_to_next_gained": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "last_to_next_lost": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_clock": {
+          "active_start_sha": {},
+          "actual_alpha": 0.0,
+          "batch": 8,
+          "compact": false,
+          "cpu_s": 2.063538702999999,
+          "mean_cpu_ms": 42.99038964583331,
+          "microsteps": 128,
+          "n_chains": 1,
+          "physical_module_calls": 768,
+          "physical_site_width": 81,
+          "recorded_output_ties": 0,
+          "start_sha": {},
+          "timing_kind": "one continued max-cap trace, instrumentation included",
+          "wall_s": 2.063671292999061
+        },
+        "physical_train_count": 48,
+        "whole": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "two-thirds": {
+        "clauses_hit": [
+          1431,
+          1431,
+          1431,
+          1431,
+          1431,
+          1431,
+          1431,
+          1431,
+          1431,
+          1431
+        ],
+        "clauses_total": 2304,
+        "depends_on_recorded_exposure": {
+          "exact_input_seen": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              74,
+              74,
+              74,
+              74,
+              74,
+              74,
+              74,
+              74,
+              74,
+              74
+            ],
+            "free_bits_total": 144,
+            "geometries": 18,
+            "satisfied_clauses": [
+              551,
+              551,
+              551,
+              551,
+              551,
+              551,
+              551,
+              551,
+              551,
+              551
+            ]
+          },
+          "exact_input_unseen": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              110,
+              110,
+              110,
+              110,
+              110,
+              110,
+              110,
+              110,
+              110,
+              110
+            ],
+            "free_bits_total": 240,
+            "geometries": 30,
+            "satisfied_clauses": [
+              880,
+              880,
+              880,
+              880,
+              880,
+              880,
+              880,
+              880,
+              880,
+              880
+            ]
+          },
+          "named_never_seen": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_total": 0,
+            "geometries": 0,
+            "satisfied_clauses": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "named_seen_any_view": {
+            "exact": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "free_bits_hit": [
+              184,
+              184,
+              184,
+              184,
+              184,
+              184,
+              184,
+              184,
+              184,
+              184
+            ],
+            "free_bits_total": 384,
+            "geometries": 48,
+            "satisfied_clauses": [
+              1431,
+              1431,
+              1431,
+              1431,
+              1431,
+              1431,
+              1431,
+              1431,
+              1431,
+              1431
+            ]
+          },
+          "sum_exact_view_draws": 27
+        },
+        "free_bits_hit": [
+          184,
+          184,
+          184,
+          184,
+          184,
+          184,
+          184,
+          184,
+          184,
+          184
+        ],
+        "free_bits_total": 384,
+        "geometries": 48,
+        "last_to_next_gained": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "last_to_next_lost": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "native_clock": {
+          "active_start_sha": {},
+          "actual_alpha": 0.0,
+          "batch": 8,
+          "compact": false,
+          "cpu_s": 1.876860777000001,
+          "mean_cpu_ms": 39.10126618750002,
+          "microsteps": 128,
+          "n_chains": 1,
+          "physical_module_calls": 768,
+          "physical_site_width": 81,
+          "recorded_output_ties": 0,
+          "start_sha": {},
+          "timing_kind": "one continued max-cap trace, instrumentation included",
+          "wall_s": 1.8772450620163
+        },
+        "physical_train_count": 48,
+        "whole": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "data_output_only_after_prediction": true,
+  "first_optimizer_call": {
+    "K": 35,
+    "actual_module_invocations": 35,
+    "grad_norm": 0.7401400208473206,
+    "hook_trace": [
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        false
+      ],
+      [
+        8,
+        true
+      ],
+      [
+        8,
+        true
+      ],
+      [
+        8,
+        true
+      ],
+      [
+        8,
+        true
+      ],
+      [
+        8,
+        true
+      ],
+      [
+        8,
+        true
+      ],
+      [
+        8,
+        true
+      ],
+      [
+        8,
+        true
+      ]
+    ],
+    "labels_seen": 168,
+    "loss": 1.0205677663341093,
+    "m": 42,
+    "optimizer_cpu_s": 0.2503931100000001,
+    "optimizer_wall_s": 0.2660082710062852,
+    "physical_updates": 280
+  },
+  "held_opened": false,
+  "method": "strm",
+  "n": 24,
+  "native_stage_sha": "dc4c9684ad47db340820f792ad60e6e44ede2d3e493c24a4440bbfbb36817696",
+  "opt_steps": 640,
+  "optimizer_clock_counts": {
+    "K": 34,
+    "actual_module_invocations": 20542,
+    "clause_hist": {
+      "36": 1024,
+      "42": 1024,
+      "48": 3072
+    },
+    "current_sha": "3cddd8f7b1addb467e05202088cdd23c7fe319e38ffeb19cf35e03f9c17e6fbe",
+    "formulas": 5120,
+    "grad_norm": 0.26505178213119507,
+    "hook_trace": [],
+    "labels_seen": 96256,
+    "loss": 0.6970565118616474,
+    "m": 42,
+    "optimizer_cpu_s": 61.282552404999954,
+    "optimizer_wall_s": 61.38450200902298,
+    "physical_updates": 164336,
+    "steps": 640,
+    "view_hist": {
+      "0": 2560,
+      "1": 1792,
+      "2": 768
+    }
+  },
+  "raw_sha": "119b329174791e5f2949432099ad897e8973d295b88ac6b2894cd6ec182ff9db",
+  "readout": "one fixed FP32 trajectory per view; anchor copied from given only; 48 named geometries per m",
+  "recipe": {
+    "EBR_direct_aux_labels": null,
+    "SXM_in_train": null,
+    "attn_scale": "anchored",
+    "gradient_steps": 8,
+    "lr_mult": 1.0,
+    "start_source": "fresh from pinned actor constructor"
+  },
+  "registration": "b2aa19349b46996340231c03cc55a1c83c119ca52b753e69d758bda66f515c12",
+  "role": "train",
+  "seed": 29,
+  "shape_stage_manifest_sha": "403a1c5faf434198760e4db9314785c1d4ba995d7825d59e7230d36bc2984b70",
+  "trained_formula_draws": 5120,
+  "weight_sha": "f06b330c02969c346ecb6d57d9cd3effb8d479989f227784a62cf34dc5c827b6"
+}
