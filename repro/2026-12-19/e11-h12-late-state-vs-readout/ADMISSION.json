@@ -1,0 +1,27 @@
+{
+  "RAM_available": 4693405696,
+  "W_floor": 3715641344,
+  "W_now": 3715919872,
+  "admit": true,
+  "guard_sha": "4b08c82af15166cd9083d986b981a4a448f6558a7eb7976389b5ba8e7138395a",
+  "maximum_block_calls": 3584,
+  "mem": 7955480576,
+  "nice": 19,
+  "physical_gauge": [
+    8.964705882352941,
+    8.976501305483028,
+    8.953063885267275
+  ],
+  "prelock_sha": "0fa3a8244efaf5744b79960efa1bd7524dcb0eaf31a4f95bea2414550ffa4e67",
+  "scope": "only one nice19 H12 source GraphSTRM state fork/readout diagnostic",
+  "sim_source_sha": "f03154808eb5a0b019f0e042aca106c53dc02183e15a4763d01dca3787ce807c",
+  "steal": [
+    0.00130718954248366,
+    0.0013054830287206266,
+    0.001303780964797914
+  ],
+  "threads": 1,
+  "tmp_floor": 4331667456,
+  "tmp_now": 4337278976,
+  "utc_epoch": 1797679361.5590672
+}

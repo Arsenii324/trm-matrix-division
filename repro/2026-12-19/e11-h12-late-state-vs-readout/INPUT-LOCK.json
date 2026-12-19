@@ -1,0 +1,39 @@
+{
+  "files": {
+    "cal-input.npz": {
+      "bytes": 4555,
+      "sha256": "a8f32429d82ca122c62f41dbe7b60eb92c377b828c9c2260e73bc556532dc8fc"
+    },
+    "cal-truth.npz": {
+      "bytes": 809,
+      "sha256": "8ee741ce9aaa82e4fe2e9d3b59d4ef32e07fde34955ab3ba875f5dd369853351"
+    },
+    "measure-input.npz": {
+      "bytes": 4578,
+      "sha256": "cbae9db3020e88bbfb77373eacef9e5238a4b41ac13f7aea6039a260d532d17a"
+    },
+    "measure-truth.npz": {
+      "bytes": 813,
+      "sha256": "cd0cb56ccd4ab9b34116c38ebf7c4b086925e53f2dd0b2e9f4ceff9886fe5204"
+    },
+    "previous-published-H12-input-only.npz": {
+      "bytes": 3385,
+      "sha256": "d22dc46010124de5f9b842f7770f56466d6299dab47af4fc32470b1da979ba2e"
+    },
+    "qual-input.npz": {
+      "bytes": 2840,
+      "sha256": "15b8f853f80ddaab8618c6c4bf8be8f099741a2c43fb129d9ffb0a80fc070621"
+    },
+    "qual-truth.npz": {
+      "bytes": 538,
+      "sha256": "f89b1feef3696bc6cb23f0d6bbdeb59e7300eb2428828e63b43b471d36cb6124"
+    }
+  },
+  "old_generated_role": "input-only exclusion; no old sign/outcome archive present",
+  "roles": {
+    "cal": 64,
+    "measure": 64,
+    "qual": 32
+  },
+  "structure": "H12/n25 B32; 13 pins used once; all distinct geometry incidence"
+}

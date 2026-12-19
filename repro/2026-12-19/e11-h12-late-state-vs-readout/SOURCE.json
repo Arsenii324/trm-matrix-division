@@ -1,0 +1,15 @@
+{
+  "exact_native_source_blob_graph_inputs": "6a5b0e4be853b735f1040e6cffa6cd5bc37db8ff",
+  "git_commit": "563b42c5b1d4eef7cc82c81f3da2c56347b115b4",
+  "pinned_native_source_sha": {
+    "experiments/E09/graph/net.py": "002461b38541f1c9e814b932fbb0e095a73a7eab9e3d77179173604b55044898",
+    "experiments/E11/wider_chain_replay.py": "3182c738d165a7d1f0275f493c041d4fd1b957fde7cc08ed0d7a9151e1894587",
+    "experiments/S05/ebr/models/layers.py": "f1b09f350a21e3ef3d5389ac69fc7858479f8e890084c6d9ba93f245858915c5",
+    "repro/2026-12-19/e11-steps/evidence/run.py": "3474b5d16d7d8edc6877019ec2c7bf8db4d520c779f431691ab86852c1519775"
+  },
+  "read_only_public_source_only_archive_sha256": "7132e6c8a836857521a32485e3a57b48909905df1b7a0ba680df6db3d693db7f",
+  "weight_blobs": {
+    "strm-11": "15f883a89f4818e79fffa9653c4755a0b320489a",
+    "strm-29": "9be35ab3815193df03a7b6b4afdbe34803637365"
+  }
+}

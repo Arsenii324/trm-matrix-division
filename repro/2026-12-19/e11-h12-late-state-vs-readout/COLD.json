@@ -1,0 +1,256 @@
+{
+  "per_seed": {
+    "11": {
+      "after_native": 58,
+      "before_all_64": 60,
+      "different_native_k128_projection_max_abs": 1.52587890625e-05,
+      "initial_native_failure_gained": 0,
+      "initial_native_success_lost": 2,
+      "probe": {
+        "full": {
+          "far": 58,
+          "gain_only_among_initially_unsolved": 0,
+          "independently_recomputed_margin_delta_max": 1.7942685959226878e-07,
+          "late_readout_gain_among_K64_successes_lost_at_K128": 0,
+          "normal_eq_residual": 1.916462112185908e-09,
+          "whole": 58
+        },
+        "shuffle": {
+          "far": 22,
+          "gain_only_among_initially_unsolved": 0,
+          "independently_recomputed_margin_delta_max": 1.876844660242405e-08,
+          "late_readout_gain_among_K64_successes_lost_at_K128": 0,
+          "normal_eq_residual": 1.6064619819067638e-07,
+          "whole": 0
+        },
+        "slow": {
+          "far": 58,
+          "gain_only_among_initially_unsolved": 0,
+          "independently_recomputed_margin_delta_max": 1.8706957138903135e-07,
+          "late_readout_gain_among_K64_successes_lost_at_K128": 0,
+          "normal_eq_residual": 2.729828627194434e-09,
+          "whole": 58
+        }
+      },
+      "same_input_sham": {
+        "0": [
+          64,
+          63,
+          60
+        ],
+        "12": [
+          64,
+          63,
+          60
+        ],
+        "24": [
+          64,
+          63,
+          59
+        ],
+        "48": [
+          64,
+          63,
+          59
+        ],
+        "64": [
+          64,
+          63,
+          58
+        ]
+      },
+      "switch_depths": [
+        1,
+        6,
+        12
+      ],
+      "switch_final_new_whole": 1,
+      "switch_final_new_whole_when_initial_valid": 1,
+      "switch_final_old_whole": 12,
+      "switch_new_sign_correct_both": {
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "12": [
+          1,
+          0,
+          0
+        ],
+        "24": [
+          3,
+          0,
+          0
+        ],
+        "48": [
+          10,
+          1,
+          0
+        ],
+        "64": [
+          17,
+          1,
+          1
+        ]
+      },
+      "switch_olds_correct_both": {
+        "0": [
+          64,
+          63,
+          60
+        ],
+        "12": [
+          46,
+          63,
+          60
+        ],
+        "24": [
+          33,
+          63,
+          59
+        ],
+        "48": [
+          20,
+          62,
+          58
+        ],
+        "64": [
+          13,
+          61,
+          58
+        ]
+      }
+    },
+    "29": {
+      "after_native": 5,
+      "before_all_64": 52,
+      "different_native_k128_projection_max_abs": 1.52587890625e-05,
+      "initial_native_failure_gained": 0,
+      "initial_native_success_lost": 47,
+      "probe": {
+        "full": {
+          "far": 60,
+          "gain_only_among_initially_unsolved": 0,
+          "independently_recomputed_margin_delta_max": 1.7897876425365666e-07,
+          "late_readout_gain_among_K64_successes_lost_at_K128": 21,
+          "normal_eq_residual": 3.727877088619058e-09,
+          "whole": 26
+        },
+        "shuffle": {
+          "far": 0,
+          "gain_only_among_initially_unsolved": 0,
+          "independently_recomputed_margin_delta_max": 1.4304720158397899e-08,
+          "late_readout_gain_among_K64_successes_lost_at_K128": 0,
+          "normal_eq_residual": 6.181330249824634e-08,
+          "whole": 0
+        },
+        "slow": {
+          "far": 56,
+          "gain_only_among_initially_unsolved": 0,
+          "independently_recomputed_margin_delta_max": 1.869770147600036e-07,
+          "late_readout_gain_among_K64_successes_lost_at_K128": 12,
+          "normal_eq_residual": 6.054025259925957e-09,
+          "whole": 17
+        }
+      },
+      "same_input_sham": {
+        "0": [
+          63,
+          63,
+          62
+        ],
+        "12": [
+          60,
+          61,
+          62
+        ],
+        "24": [
+          46,
+          54,
+          61
+        ],
+        "48": [
+          28,
+          41,
+          49
+        ],
+        "64": [
+          26,
+          38,
+          43
+        ]
+      },
+      "switch_depths": [
+        1,
+        6,
+        12
+      ],
+      "switch_final_new_whole": 0,
+      "switch_final_new_whole_when_initial_valid": 0,
+      "switch_final_old_whole": 3,
+      "switch_new_sign_correct_both": {
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "12": [
+          0,
+          0,
+          0
+        ],
+        "24": [
+          0,
+          0,
+          0
+        ],
+        "48": [
+          0,
+          0,
+          0
+        ],
+        "64": [
+          0,
+          0,
+          0
+        ]
+      },
+      "switch_olds_correct_both": {
+        "0": [
+          63,
+          63,
+          62
+        ],
+        "12": [
+          15,
+          61,
+          62
+        ],
+        "24": [
+          13,
+          53,
+          61
+        ],
+        "48": [
+          13,
+          41,
+          49
+        ],
+        "64": [
+          13,
+          38,
+          43
+        ]
+      }
+    }
+  },
+  "result_sha": "d2fdc144ccfeb312a1005a6701925188ede0691b31b1fff5c5489598a49702af",
+  "role_shapes": {
+    "calibration_pairs": 64,
+    "measurement_pairs": 64,
+    "physical_block_calls": 3584,
+    "qualification_pairs": 32
+  },
+  "scope": "frozen seeds11/29, fresh H12 only, structural/literal and ridge normal equations regrade; no native model execution"
+}
