@@ -1,0 +1,103 @@
+{
+  "independent_regrader_sha": "331f2152b8d4bdb133600ec6462fe6f7792a7e9d7db49effa79f889ff5c615bd",
+  "scope": "Exact role disjointness modulo row order, not graph-isomorphism disjointness; all paths of one length share a graph isomorphism class.",
+  "selection_sha": "4010312392fcff94fc7127c455155c15ba1a31c8805593dea4d5eed3f1abe638",
+  "sizes": {
+    "12": {
+      "same_variable_names_skeleton_overlap": {
+        "dev and held": 0,
+        "old_E11 and dev": 0,
+        "old_E11 and held": 0,
+        "old_E11 and train": 0,
+        "train and dev": 0,
+        "train and held": 0
+      },
+      "sources": {
+        "dev": {
+          "file": "artifacts/E18/data/dev-H12.npz",
+          "recomputed_same_named_geometry_ids": 48,
+          "sha": "c4542d8cf5509c80e90ef114c440b8ab01ac89b4c545b4b2e6c8c164b738bdf6"
+        },
+        "held": {
+          "file": "artifacts/E18/data/held-H12.npz",
+          "recomputed_same_named_geometry_ids": 192,
+          "sha": "1fa45e3a43fb9ea0956b8baea43f2ed0214450809b6a65fdd4cd052282d64519"
+        },
+        "old_E11": {
+          "file": "artifacts/E11/wider-H12-H24-H64/H12-inputs.npz",
+          "recomputed_same_named_geometry_ids": 64,
+          "sha": "4fe2b4d217b2668434a289e0050011f2afe4688a231d63af408e975094a30754"
+        },
+        "train": {
+          "file": "artifacts/E18/data/train-H12.npz",
+          "recomputed_same_named_geometry_ids": 768,
+          "sha": "9814dfec7e981ae417897e50269718dc0063e19d46271eeb2d8ab4024165813e"
+        }
+      }
+    },
+    "24": {
+      "same_variable_names_skeleton_overlap": {
+        "dev and held": 0,
+        "old_E11 and dev": 0,
+        "old_E11 and held": 0,
+        "old_E11 and train": 0,
+        "train and dev": 0,
+        "train and held": 0
+      },
+      "sources": {
+        "dev": {
+          "file": "artifacts/E18/data/dev-H24.npz",
+          "recomputed_same_named_geometry_ids": 48,
+          "sha": "b578980f1167878b8ef173bbcd190b06af0fa32a5b39177672fbf7ca2c07d9a1"
+        },
+        "held": {
+          "file": "artifacts/E18/data/held-H24.npz",
+          "recomputed_same_named_geometry_ids": 192,
+          "sha": "b760a8ed2409a62d5a01e6db64acbf9eab30eb3b0ce3a31e9a17e2129f34dba8"
+        },
+        "old_E11": {
+          "file": "artifacts/E11/wider-H12-H24-H64/H24-inputs.npz",
+          "recomputed_same_named_geometry_ids": 64,
+          "sha": "fc81a3b75913ae4dd2417be15ae6e9555e5a18581173919f7b9ff59d4ef4c206"
+        },
+        "train": {
+          "file": "artifacts/E18/data/train-H24.npz",
+          "recomputed_same_named_geometry_ids": 768,
+          "sha": "5b51e1e4dde5bff0cd9316967ecd8bfc7526a7d783e8f7357761d7c56d6cdc4a"
+        }
+      }
+    },
+    "64": {
+      "same_variable_names_skeleton_overlap": {
+        "dev and held": 0,
+        "old_E11 and dev": 0,
+        "old_E11 and held": 0,
+        "old_E11 and train": 0,
+        "train and dev": 0,
+        "train and held": 0
+      },
+      "sources": {
+        "dev": {
+          "file": "artifacts/E18/data/dev-H64.npz",
+          "recomputed_same_named_geometry_ids": 48,
+          "sha": "709233d42e2fabf7dfde33819e47faaf1788d2d7e1021f19a456a0479ab1222f"
+        },
+        "held": {
+          "file": "artifacts/E18/data/held-H64.npz",
+          "recomputed_same_named_geometry_ids": 192,
+          "sha": "09275ff3bb9e1b5234ff7e456091d48bf9f55be50aa9a5962e3b1692fcb2b9cb"
+        },
+        "old_E11": {
+          "file": "artifacts/E11/wider-H12-H24-H64/H64-inputs.npz",
+          "recomputed_same_named_geometry_ids": 64,
+          "sha": "b6011b431aef18b6ce200aca7767f43948bdaacbe5c08eaa1d3e7409c3dc6dc0"
+        },
+        "train": {
+          "file": "artifacts/E18/data/train-H64.npz",
+          "recomputed_same_named_geometry_ids": 768,
+          "sha": "b5aafddbd4606aa7bde6d58e74882c1ea3ad3b443ef64c01907c2503317015eb"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "actors": {
+    "frozen-attention-s29-H12.json": "b6c9cbeb4ee58146dda6f5c98e6432dd6c6d26b08d7df150df04a70ffb7a90a9",
+    "frozen-attention-s29-H24.json": "db7a7403cca900fd430c5658afc397ac4c7da7f4158588f031ed258b8b0befa7",
+    "frozen-attention-s29-H64.json": "1fde8c3c722e33107bda480df2374b70841e014d712c48f947942a53dcbf87a5",
+    "frozen-pairs-s29-H12.json": "77fe6d88bad4e11caabbd76bacf20fe75c06b11175dc79d61b09739a8376c56a",
+    "frozen-pairs-s29-H24.json": "498da2b376013f294615164afd5cbf0d9f326b6812eef305c994f476711f746d",
+    "frozen-pairs-s29-H64.json": "6076a6e5ceda4ae1aa949e6a7698be73e5504b5369e6791e67303f96d8307de6",
+    "frozen-strm-s29-H12.json": "ef357b37769076d029b9b1dc7adf695cbeb3e4cd9252f5769c0396089d94c98a",
+    "frozen-strm-s29-H24.json": "30ee92a70f970cd6eef7055773328da31c71eafd0b7153cd854418e33a1dfbb2",
+    "frozen-strm-s29-H64.json": "41a90d22c0210415014689ac7a32982291b450e2ad53144096266c46481415df",
+    "tuned-attention-s29-H12.json": "52765448979bddad63d51fce3d4fa78a8e786557f6ff4f8fe1673292a6c56687",
+    "tuned-attention-s29-H24.json": "6b7ca5b473ea0ec05d6cb869562f25c76a5b62251f71d7ab7143e1c43bcf9e1f",
+    "tuned-attention-s29-H64.json": "24410b4af04d1ee506968bcf8f8e1fe5bd051b76db941db06bf4ad490b226b9f",
+    "tuned-pairs-s29-H12.json": "22a680dc4f727d52aefd611a0d9521f8ffd05e1dd4ca278e8104e987b0c8b650",
+    "tuned-pairs-s29-H24.json": "fe372cfad6f1371489cb989cf6fd621d8bb7176ccc8d03ecfd3b17490c4c1271",
+    "tuned-pairs-s29-H64.json": "141a431c34b010835ce7ab83a9141f17634d97745ab404b73ba8ab48e9a76ac0",
+    "tuned-strm-s29-H12.json": "15b63cd0742ff5264a1a33f75ac9480a17c24b69809d43ea6472986b2c319d4f",
+    "tuned-strm-s29-H24.json": "85113dd91713978926471d33a051cb6c388f5f54ef65d089de0eca5335a8096a",
+    "tuned-strm-s29-H64.json": "7edfa9c0848a222f79b69f0738d1ea2a6fc463e64fba85c218e5780009402c37"
+  },
+  "no_grade_from_inference": true,
+  "one_cpu": true,
+  "platform": "darwin",
+  "selection_sha": "4010312392fcff94fc7127c455155c15ba1a31c8805593dea4d5eed3f1abe638"
+}

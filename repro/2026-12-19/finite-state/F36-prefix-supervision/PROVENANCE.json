@@ -1,0 +1,105 @@
+{
+  "archive_sha256": "c97961be617936d4d2302fbe9c30a0f05a8ad9cf9ed2e011047e9e82e821162e",
+  "archived_exact_members": 50,
+  "exclusions": [
+    "optimizer/checkpoints",
+    "native handoff and shutdown custody",
+    "private planning names/instructions",
+    "other experiments and live evaluations"
+  ],
+  "historical_output_roles": {
+    "exposed": {
+      "actors": 6,
+      "caps": [
+        4,
+        8,
+        16,
+        32
+      ]
+    },
+    "fresh": {
+      "actors": 6,
+      "caps": [
+        4,
+        8,
+        16,
+        32,
+        64
+      ]
+    }
+  },
+  "historical_scope": "F36 already closed; noiseless RESET/PARITY only",
+  "original_retained_native_sha256": "0705af8beaaf1bae1385d2d4f0c4a47f6f363ccd66bd2d967a6fe542fe3f684c",
+  "source_receipts": {
+    "diagnostics/F36-absolute-position-vs-two-operations-after-SET.json": {
+      "bytes": 110665,
+      "original_primary": "F36-absolute-position-vs-two-operations-after-SET.json",
+      "sha256": "d2159013bd4856cf2f2793eafafee3f301a2800e7978f66f850fd1d7a6db390f"
+    },
+    "diagnostics/F36-error-flow-by-reset-age.json": {
+      "bytes": 219312,
+      "original_primary": "F36-error-flow-by-reset-age.json",
+      "sha256": "87b682a98cd66928441ff2dcb8a8473d9f9dec7f8623bc9fa1f8a257e6a3b652"
+    },
+    "diagnostics/F36-future-only-native-rank-mediation.json": {
+      "bytes": 41953,
+      "original_primary": "F36-future-only-native-rank-mediation.json",
+      "sha256": "8d8099f28ead4f382ba53ba7069535545c8fb293dee88ea587884a5669443cdc"
+    },
+    "portable_F36_verify.py": {
+      "bytes": 2172,
+      "original_primary": "portable_F36_verify.py",
+      "sha256": "c113a8d90b2e6cf9f5bf0407991dcda3cf9c528ad5280603b047de7ee9cf8a82"
+    },
+    "report.ru.md": {
+      "bytes": 4914,
+      "original_primary": "F36-\u043f\u0440\u0435\u0444\u0438\u043a\u0441\u043d\u044b\u0439-loss-\u043a\u0440\u0430\u0442\u043a\u043e.md",
+      "sha256": "465c4fddac08bb83118bfd079b451fb462cd178fa21099af248ede8085195422"
+    },
+    "source/conditional-objective-eval-prelock.md": {
+      "bytes": 2120,
+      "original_primary": "source/conditional-objective-eval-prelock.md",
+      "sha256": "c7760bd5f118fa1167077e526b5abecbccfe5c908c6512695558bd6bfeec1797"
+    },
+    "source/conditional_objective_eval.py": {
+      "bytes": 8819,
+      "original_primary": "source/conditional_objective_eval.py",
+      "sha256": "8ac8d967782795d09dbbdbebbc86eb865c20bcdb0c760e66266f95a0717ccc83"
+    },
+    "source/conditional_objective_eval_cold.py": {
+      "bytes": 4070,
+      "original_primary": "source/conditional_objective_eval_cold.py",
+      "sha256": "09f5d82962942a0ec39c412946de4bd4d82cf066e0c5c78c5f6395722cdf864b"
+    },
+    "source/conditional_prefix_convergence_fit.py": {
+      "bytes": 8882,
+      "original_primary": "experiments/REC1/conditional_prefix_convergence_fit.py",
+      "sha256": "4920360207059045de1949b654893aeab83af2c288c9cd1407274524aaa8b40a"
+    },
+    "train/complete.json": {
+      "bytes": 241,
+      "original_primary": "train/complete.json",
+      "sha256": "0fcdf7ff1a5e8eba3f252aed2cee42cebf5677f9069f35dc5a106803df4ada5d"
+    },
+    "train/s29/calibration.json": {
+      "bytes": 1271,
+      "original_primary": "train/s29/calibration.json",
+      "sha256": "10f28168fd2375ec3f5605284a2e6401f10edeb1c0504ec3d809d37b919accfa"
+    },
+    "train/s29/complete.json": {
+      "bytes": 1527,
+      "original_primary": "train/s29/complete.json",
+      "sha256": "c79f89172bf7662ed39ab8024dcb067b6da2f477f30898e51a1975be299fdd06"
+    },
+    "train/s53/calibration.json": {
+      "bytes": 1271,
+      "original_primary": "train/s53/calibration.json",
+      "sha256": "4ce52293e308775b5f957a92c5c907b5e64a7e25aa646ca1ce5d82b48bba2fde"
+    },
+    "train/s53/complete.json": {
+      "bytes": 1527,
+      "original_primary": "train/s53/complete.json",
+      "sha256": "49a6a26dd0bff093687c975c50fc2d45edfa2b7b137fa4616d9a18a2448db020"
+    }
+  }
+}

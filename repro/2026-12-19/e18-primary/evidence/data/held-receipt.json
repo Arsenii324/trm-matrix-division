@@ -1,0 +1,24 @@
+{
+  "manifest": {
+    "12": {
+      "n": 25,
+      "n_pairs": 192,
+      "prior_exclusions": 880,
+      "sha": "1fa45e3a43fb9ea0956b8baea43f2ed0214450809b6a65fdd4cd052282d64519"
+    },
+    "24": {
+      "n": 49,
+      "n_pairs": 192,
+      "prior_exclusions": 880,
+      "sha": "b760a8ed2409a62d5a01e6db64acbf9eab30eb3b0ce3a31e9a17e2129f34dba8"
+    },
+    "64": {
+      "n": 129,
+      "n_pairs": 192,
+      "prior_exclusions": 880,
+      "sha": "09275ff3bb9e1b5234ff7e456091d48bf9f55be50aa9a5962e3b1692fcb2b9cb"
+    }
+  },
+  "registration": "c037a7898cbc465cc1960225a9e8872f733ed8a610cff4d7247d065db5439ecd",
+  "selector_sha": "4010312392fcff94fc7127c455155c15ba1a31c8805593dea4d5eed3f1abe638"
+}

@@ -1,0 +1,26 @@
+{
+  "H": 12,
+  "actual_one_chain_no_restarts": true,
+  "alpha_multiplier": 1.0,
+  "clock": {
+    "actual_module_calls": 6144,
+    "batches_per_view": 24,
+    "batchsize": 8,
+    "cpu_s": 3.400046999999997,
+    "includes_input_and_return_forward": true,
+    "n_independent_starts_per_view": 1,
+    "output_ties": 0,
+    "starts": {},
+    "statically_sized_tape_call": false,
+    "step_size": 0.0,
+    "wall_s": 3.4085626668529585
+  },
+  "exact_single_return_control": "trace verifies direct final equals last snapshot; known input fixed only",
+  "method": "strm",
+  "model": "tuned",
+  "profile": "ramp-all",
+  "raw_sha": "d4e43758b798dd6381d94b5662910e62e5337c0cca1b06216fd887bfc970c9cc",
+  "seed": 11,
+  "selection_sha": "4010312392fcff94fc7127c455155c15ba1a31c8805593dea4d5eed3f1abe638",
+  "weights_sha": "cf9036108659f38fedb092b9b77bbff78aae84ed60a570e9a11289d12dae3d91"
+}

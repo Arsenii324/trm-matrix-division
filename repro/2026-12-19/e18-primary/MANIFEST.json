@@ -1,0 +1,797 @@
+{
+  "base_public_commit": "ea5319d6197920375dcad0aaaf1a96fce155dc6c",
+  "exact_leaves": {
+    "clock-prefix-gate.json": {
+      "bytes": 23398,
+      "role": "immutable independent check or exact original score table",
+      "sha256": "ee4f3bb6439d1f7464d7c82d51c5261a7c8e341e2173aedde09eb27181b73a58"
+    },
+    "clock-receipt.json": {
+      "bytes": 202692,
+      "role": "prospective CPU cost measurements",
+      "sha256": "9f7ee9de81faa69a06e71e842a631ff490fba2278e537b499c555daf90b262f6"
+    },
+    "cold-held-curves.csv": {
+      "bytes": 31531,
+      "role": "immutable independent check or exact original score table",
+      "sha256": "0baf60a0f54dec40a0206ca2a84574cebc4b376d4ff04f956a9c84be4b9fd86e"
+    },
+    "cold-held-named-split-recheck.json": {
+      "bytes": 3864,
+      "role": "immutable independent check or exact original score table",
+      "sha256": "921c6d950ab35e28f7440f9a711ee628535aa71c52b2cab9c9105cb575d548d8"
+    },
+    "cold-held-proof.json": {
+      "bytes": 968791,
+      "role": "immutable independent check or exact original score table",
+      "sha256": "331f2152b8d4bdb133600ec6462fe6f7792a7e9d7db49effa79f889ff5c615bd"
+    },
+    "data/held-H12.npz": {
+      "bytes": 41876,
+      "role": "immutable isolated-path evaluation fixture",
+      "sha256": "1fa45e3a43fb9ea0956b8baea43f2ed0214450809b6a65fdd4cd052282d64519"
+    },
+    "data/held-H24.npz": {
+      "bytes": 58134,
+      "role": "immutable isolated-path evaluation fixture",
+      "sha256": "b760a8ed2409a62d5a01e6db64acbf9eab30eb3b0ce3a31e9a17e2129f34dba8"
+    },
+    "data/held-H64.npz": {
+      "bytes": 121883,
+      "role": "immutable isolated-path evaluation fixture",
+      "sha256": "09275ff3bb9e1b5234ff7e456091d48bf9f55be50aa9a5962e3b1692fcb2b9cb"
+    },
+    "data/held-receipt.json": {
+      "bytes": 697,
+      "role": "materialization gate for the closed split",
+      "sha256": "68ce95f2e676586680bc054fa3e85fb8ab74dff112401cf31abe198848ba7774"
+    },
+    "data/registration.json": {
+      "bytes": 1817,
+      "role": "preheld data and split registration",
+      "sha256": "c037a7898cbc465cc1960225a9e8872f733ed8a610cff4d7247d065db5439ecd"
+    },
+    "held/done-s11.json": {
+      "bytes": 2013,
+      "role": "physical raw roster for one seed",
+      "sha256": "7331aac7fe0bbc9a070a33a3da91b6216d0a12a4ae5514a8d7eed6106755be90"
+    },
+    "held/done-s29.json": {
+      "bytes": 2013,
+      "role": "physical raw roster for one seed",
+      "sha256": "59a11c8a4fbe807db52d7bc8a76621467865dd6c4511519a720f8175396547e9"
+    },
+    "held/done-s53.json": {
+      "bytes": 2013,
+      "role": "physical raw roster for one seed",
+      "sha256": "329611fff4c24415d7c2ed231bbb08bbae612e65d9890a742a2415b7f987d8b4"
+    },
+    "held/frozen-attention-s11-H12.json": {
+      "bytes": 2792,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "de6b81cf39d351804dbc22f67ddb825fb5c02e6f0a4433b1173280e6d3c25c1a"
+    },
+    "held/frozen-attention-s11-H12.npz": {
+      "bytes": 22814,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "ca35c8a9d0bc4c05c527dee0bc050fb88e4413a101554c74a5e7015fd80fbe69"
+    },
+    "held/frozen-attention-s11-H24.json": {
+      "bytes": 2795,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "844fa9b6d342924aaf9ed7a1e5267036001208d6304268a1fa1a6d8bd148324a"
+    },
+    "held/frozen-attention-s11-H24.npz": {
+      "bytes": 27948,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "5d298b78eb151969da95200559ffd317b6b93fcc82f5984fcea6a729bb456150"
+    },
+    "held/frozen-attention-s11-H64.json": {
+      "bytes": 2793,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "7c40955bd9578631f8623cb30a805e9fb4d2ee03c057916295a1f39e45051049"
+    },
+    "held/frozen-attention-s11-H64.npz": {
+      "bytes": 48688,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "70c040fbb9ff54c41c0c4c19953c70d50c0ccb07a79a1dd007802763752096fb"
+    },
+    "held/frozen-attention-s29-H12.json": {
+      "bytes": 2795,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "b6c9cbeb4ee58146dda6f5c98e6432dd6c6d26b08d7df150df04a70ffb7a90a9"
+    },
+    "held/frozen-attention-s29-H12.npz": {
+      "bytes": 23584,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "5ac8ccfd922b32eae3b9fb152baebc43c0bd52fc1bd2cdb0827f719b356f93e7"
+    },
+    "held/frozen-attention-s29-H24.json": {
+      "bytes": 2795,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "db7a7403cca900fd430c5658afc397ac4c7da7f4158588f031ed258b8b0befa7"
+    },
+    "held/frozen-attention-s29-H24.npz": {
+      "bytes": 30360,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "1c004e16daf014a4ee184d57ea0ff1ffd0c1d790d77de6cf7d8384fc3633717a"
+    },
+    "held/frozen-attention-s29-H64.json": {
+      "bytes": 2793,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "1fde8c3c722e33107bda480df2374b70841e014d712c48f947942a53dcbf87a5"
+    },
+    "held/frozen-attention-s29-H64.npz": {
+      "bytes": 48397,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "6fb636009e49f633226f165b8462b2389b5d0f1b1560ad4052075eb3365d40c3"
+    },
+    "held/frozen-attention-s53-H12.json": {
+      "bytes": 2794,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "097d17e04896fb372a62d791fab49d39f8e0c122bf72c4ab9990d2f5a2898fb8"
+    },
+    "held/frozen-attention-s53-H12.npz": {
+      "bytes": 24737,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "d32d6aa3e5d47bd7dc9107f789b821c473d02525cc21b830f33fce1fae873acc"
+    },
+    "held/frozen-attention-s53-H24.json": {
+      "bytes": 2794,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "201311b2483d7c80c32796384916b8955dc9f3ae82f25ead492275d3c10a7f72"
+    },
+    "held/frozen-attention-s53-H24.npz": {
+      "bytes": 30050,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "3ac968e13283d8480ff7c460711c5e03429bb25c84c568daab7bac87ed8ca577"
+    },
+    "held/frozen-attention-s53-H64.json": {
+      "bytes": 2795,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "5cd2f6754dcefa22a82d84b1afe332b7c7d0a00e3f28c089d96afad033441cce"
+    },
+    "held/frozen-attention-s53-H64.npz": {
+      "bytes": 48966,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "4643ba4076e033977c494b8ad067c02e1d6e66e993f6570621276c05d51608eb"
+    },
+    "held/frozen-pairs-s11-H12.json": {
+      "bytes": 2789,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "c29b39b862655f09c4613d04310fa373c9eede74c8cbad372051ed126e3a85d9"
+    },
+    "held/frozen-pairs-s11-H12.npz": {
+      "bytes": 23958,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "4dda73aa819da1e322652469e5ecfc30629dfe974f557732e3def20e4c4c0578"
+    },
+    "held/frozen-pairs-s11-H24.json": {
+      "bytes": 2791,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "aa788539799fc5bc27a0077614f0925c30e93fe5644b2659d15e78dd3fa75860"
+    },
+    "held/frozen-pairs-s11-H24.npz": {
+      "bytes": 29035,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "93e49dc0ad68224e2bbc3a38370a2edf5c548620784ca07effd5d971b16cd127"
+    },
+    "held/frozen-pairs-s11-H64.json": {
+      "bytes": 2790,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "074a48a963c58076aec500536d3d44400127f297b9f23c6c2a63a6c9448c3ef8"
+    },
+    "held/frozen-pairs-s11-H64.npz": {
+      "bytes": 49942,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "1aff571ad631332db851e4128b622047d4a0c1c08b378b05c5f5d2d92be2bde3"
+    },
+    "held/frozen-pairs-s29-H12.json": {
+      "bytes": 2790,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "77fe6d88bad4e11caabbd76bacf20fe75c06b11175dc79d61b09739a8376c56a"
+    },
+    "held/frozen-pairs-s29-H12.npz": {
+      "bytes": 23975,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "db4b5971ba0bdaf580d77e9d9da8aeaf38c9c62fbb9989988250b4717ae06b71"
+    },
+    "held/frozen-pairs-s29-H24.json": {
+      "bytes": 2789,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "498da2b376013f294615164afd5cbf0d9f326b6812eef305c994f476711f746d"
+    },
+    "held/frozen-pairs-s29-H24.npz": {
+      "bytes": 29551,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "560976c424e99504d5b5e5eb25b286e7bca27143fa91b4ec127036525f88ddc6"
+    },
+    "held/frozen-pairs-s29-H64.json": {
+      "bytes": 2790,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "6076a6e5ceda4ae1aa949e6a7698be73e5504b5369e6791e67303f96d8307de6"
+    },
+    "held/frozen-pairs-s29-H64.npz": {
+      "bytes": 49216,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "727c7e0254c7185cbb46bb5ab1460d34611acd33c20fc9d9170930011026db30"
+    },
+    "held/frozen-pairs-s53-H12.json": {
+      "bytes": 2791,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "8cb9ba7510aea7e22873073b751642ac1d7b46329f6a1309eb0dd96368e15a70"
+    },
+    "held/frozen-pairs-s53-H12.npz": {
+      "bytes": 23907,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "7b038eab622e0f844a8bdfe30dfcad72dd99a69eb73f32cbc33d1660bd0ef404"
+    },
+    "held/frozen-pairs-s53-H24.json": {
+      "bytes": 2787,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "7a133c72337352b385037cc31f53cc129ad55877b99fe9d6918bd9e73292f999"
+    },
+    "held/frozen-pairs-s53-H24.npz": {
+      "bytes": 29487,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "edc910672c45528c6245879eca33ed4a9258e281ed806caddb135b0c5076fdc0"
+    },
+    "held/frozen-pairs-s53-H64.json": {
+      "bytes": 2789,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "6c2426e4599a77a3afb9d8111fb87519cd1bebe92ee2686b309c8d6693d3c349"
+    },
+    "held/frozen-pairs-s53-H64.npz": {
+      "bytes": 48617,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "a6078ea730240be42c525d4caacb55972bb5bcfa2b1620e61755a20f9ec6d1e5"
+    },
+    "held/frozen-strm-s11-H12.json": {
+      "bytes": 873,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "94b48af778f932874253f87293c77b8ed016ced7bbd1de4b897e37a74a0d2b5d"
+    },
+    "held/frozen-strm-s11-H12.npz": {
+      "bytes": 23298,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "b65041f8330740d3fe3db0d274d148be2eb94885cb0851f5ad94950b02e37955"
+    },
+    "held/frozen-strm-s11-H24.json": {
+      "bytes": 873,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "c975e7775fd948820b7b1a8e7c9cbb3948f7fc431a3fca16319fad0c9e858f22"
+    },
+    "held/frozen-strm-s11-H24.npz": {
+      "bytes": 29343,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "34f6416249ca64e8d6d67b0da1376399d54e75699607e60b9e3a03f2426f527a"
+    },
+    "held/frozen-strm-s11-H64.json": {
+      "bytes": 875,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "5b972df08abeeda60afea2dc148b98539ea4b3fb87c4ec8fbd685c6fa04bc2a0"
+    },
+    "held/frozen-strm-s11-H64.npz": {
+      "bytes": 48643,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "43bfe85eb1ad7f3270d7e97f3fb3e7f89e359f8b02f98dceab5b3347747ddec5"
+    },
+    "held/frozen-strm-s29-H12.json": {
+      "bytes": 874,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "ef357b37769076d029b9b1dc7adf695cbeb3e4cd9252f5769c0396089d94c98a"
+    },
+    "held/frozen-strm-s29-H12.npz": {
+      "bytes": 24314,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "7ff10b5f6f875671e087ed5d52eb3a081823bd199a7a5a42c6928cfead71072c"
+    },
+    "held/frozen-strm-s29-H24.json": {
+      "bytes": 874,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "30ee92a70f970cd6eef7055773328da31c71eafd0b7153cd854418e33a1dfbb2"
+    },
+    "held/frozen-strm-s29-H24.npz": {
+      "bytes": 31331,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "1eee9c5b771e55da0e17164b8bbd6917593347407ecca1ccfa1cfd1de63930d3"
+    },
+    "held/frozen-strm-s29-H64.json": {
+      "bytes": 875,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "41a90d22c0210415014689ac7a32982291b450e2ad53144096266c46481415df"
+    },
+    "held/frozen-strm-s29-H64.npz": {
+      "bytes": 52892,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "1713d4ce700c0ced6128e477408b77da1f0779963b8d5773c1e8c2d3a15a2d00"
+    },
+    "held/frozen-strm-s53-H12.json": {
+      "bytes": 874,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "7fdfb2c4c59d73470153793d313aa23ed3980daea36c755aa8f3bda76c46d3fd"
+    },
+    "held/frozen-strm-s53-H12.npz": {
+      "bytes": 23966,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "98f4b2b59db4b6467a6294e8aff0c3c35588ebffcb87fc4d5154a3293b444a4a"
+    },
+    "held/frozen-strm-s53-H24.json": {
+      "bytes": 873,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "2734837561f734595b1e5c10d55989ee2825d505a5295102a91babc6fe59e04f"
+    },
+    "held/frozen-strm-s53-H24.npz": {
+      "bytes": 31030,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "8aa0337863f9a571f7282b98a5608558855d55e5b6bdba68525bfbb2c57f271d"
+    },
+    "held/frozen-strm-s53-H64.json": {
+      "bytes": 874,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "9d7cbff5659802b24ded7a9ae94a24ce7984cb18a3b0a874900e2c444ee518a3"
+    },
+    "held/frozen-strm-s53-H64.npz": {
+      "bytes": 53989,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "1145a3fbc729cd216b2bdf390aa19cc4e02474e2acdf7367bdc395a3bcaecaee"
+    },
+    "held/tuned-attention-s11-H12.json": {
+      "bytes": 2795,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "f5754bca6f9f73a9b0bacced2caedf275e607caf73908e5a42e872663b7675b4"
+    },
+    "held/tuned-attention-s11-H12.npz": {
+      "bytes": 22701,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "fcaac0b907b6994c2f9a0d95d0da3acadc73e2472d0fae8ae9b6cbe19ceaf149"
+    },
+    "held/tuned-attention-s11-H24.json": {
+      "bytes": 2796,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "505314b984e2425125104e242aaeaeeb777527a9662f4b37e3de5d6e93bd4fa8"
+    },
+    "held/tuned-attention-s11-H24.npz": {
+      "bytes": 29211,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "9714d997da26cfba1eae284378ec1c26777f024ff9811635c4b917dacc659a24"
+    },
+    "held/tuned-attention-s11-H64.json": {
+      "bytes": 2795,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "a48eaf4d667085d889e58b1960bf610a15c69b8d537190aed6f7eb83060dfcc8"
+    },
+    "held/tuned-attention-s11-H64.npz": {
+      "bytes": 48348,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "820f8f2a1b3d1c5e99cc2c33aca24aad019e1b9fe47f137dc2dfeba2bbecd6e4"
+    },
+    "held/tuned-attention-s29-H12.json": {
+      "bytes": 2794,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "52765448979bddad63d51fce3d4fa78a8e786557f6ff4f8fe1673292a6c56687"
+    },
+    "held/tuned-attention-s29-H12.npz": {
+      "bytes": 24556,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "9e804d9eb7a8a793f49d437849e0c78ddd4dca2f6a3630dbecbe4f3f52697cf7"
+    },
+    "held/tuned-attention-s29-H24.json": {
+      "bytes": 2797,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "6b7ca5b473ea0ec05d6cb869562f25c76a5b62251f71d7ab7143e1c43bcf9e1f"
+    },
+    "held/tuned-attention-s29-H24.npz": {
+      "bytes": 32666,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "8376f201a016714178696fa0a8064ff76442a4e584913eeba1f15d58befb59d2"
+    },
+    "held/tuned-attention-s29-H64.json": {
+      "bytes": 2787,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "24410b4af04d1ee506968bcf8f8e1fe5bd051b76db941db06bf4ad490b226b9f"
+    },
+    "held/tuned-attention-s29-H64.npz": {
+      "bytes": 58742,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "ee3e8a6b18fdd6ce80bffa27631f9e4473b5792a729089de456707b193e6ab44"
+    },
+    "held/tuned-attention-s53-H12.json": {
+      "bytes": 2797,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "b83c90a950d33ae29ef8689907057f0e14af0170efaea66f9a61004d5f8160ae"
+    },
+    "held/tuned-attention-s53-H12.npz": {
+      "bytes": 23873,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "6db551379b5d403a173e3e8345e81bcfdbd4a14fcc18bf137239bb05e3c8bd50"
+    },
+    "held/tuned-attention-s53-H24.json": {
+      "bytes": 2788,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "e190e6ce2de2aa41fbc982d30f3faf027e54b3efc91ea766302cee5fe5130b68"
+    },
+    "held/tuned-attention-s53-H24.npz": {
+      "bytes": 33648,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "f593b5312fcdc00193c7095024ce9bb527cd6260bc8e1f71dca50c060ce85646"
+    },
+    "held/tuned-attention-s53-H64.json": {
+      "bytes": 2795,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "9760f8f116741c89ba12572d653450d77edfd4d8019b491911dae8e089015619"
+    },
+    "held/tuned-attention-s53-H64.npz": {
+      "bytes": 63351,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "478b6d008503346782f4241ad8bf2ced2989b83b1a69def4f0aa6d1824486065"
+    },
+    "held/tuned-pairs-s11-H12.json": {
+      "bytes": 2796,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "671659d22059438d12d351c64b67a2f79673c4262b31a8979eb940119b0b16fa"
+    },
+    "held/tuned-pairs-s11-H12.npz": {
+      "bytes": 23913,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "b6f1cb5f90b4a405d6e4db5d046df26217b46b6e9391c01a8cde849d26d10122"
+    },
+    "held/tuned-pairs-s11-H24.json": {
+      "bytes": 2794,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "4033a6dfcb17c2d453ae2aad4a0b1f8ad3bb34dc087b4d4461a6d40a7681403c"
+    },
+    "held/tuned-pairs-s11-H24.npz": {
+      "bytes": 30081,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "fcc42769475c46272d616307a53bfeef6b784b6330deda48e2adb2e21f9840ac"
+    },
+    "held/tuned-pairs-s11-H64.json": {
+      "bytes": 2796,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "2efe2db02e293198997b4c13540c772924e3282aa7bc1109b7130a749ad4948e"
+    },
+    "held/tuned-pairs-s11-H64.npz": {
+      "bytes": 50411,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "f41714471ef8571f73ff8fc1754e70241ab709d99d72afa5ec7fe6d78eb734c6"
+    },
+    "held/tuned-pairs-s29-H12.json": {
+      "bytes": 2796,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "22a680dc4f727d52aefd611a0d9521f8ffd05e1dd4ca278e8104e987b0c8b650"
+    },
+    "held/tuned-pairs-s29-H12.npz": {
+      "bytes": 23952,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "2414ea00de7ea6a2bf067d16e93684729b28d41480954f160e54e5b6695a7642"
+    },
+    "held/tuned-pairs-s29-H24.json": {
+      "bytes": 2794,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "fe372cfad6f1371489cb989cf6fd621d8bb7176ccc8d03ecfd3b17490c4c1271"
+    },
+    "held/tuned-pairs-s29-H24.npz": {
+      "bytes": 29806,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "f5f5d6854515d0caabf71bfd13dfbc54e466039728cc73342561bef4c77af2c4"
+    },
+    "held/tuned-pairs-s29-H64.json": {
+      "bytes": 2795,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "141a431c34b010835ce7ab83a9141f17634d97745ab404b73ba8ab48e9a76ac0"
+    },
+    "held/tuned-pairs-s29-H64.npz": {
+      "bytes": 50326,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "6a42c6f5893060927c1b370d4c76ad3d5ce9bdad1fefb689a5d07d9e8e3099e0"
+    },
+    "held/tuned-pairs-s53-H12.json": {
+      "bytes": 2796,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "07a9ca61c69c656de0e92ec12ad62eba4eee0095b6af2eae61ff5b43ea913fe6"
+    },
+    "held/tuned-pairs-s53-H12.npz": {
+      "bytes": 23873,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "b2b71669f024e862f85dfc9e60e8f86d8ebd84bf7c329b2788599ea3ccd4a2e6"
+    },
+    "held/tuned-pairs-s53-H24.json": {
+      "bytes": 2794,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "6e39f7adfafd388d6e0ed0813130cc12d9aec81653a148f33461d022879bfc24"
+    },
+    "held/tuned-pairs-s53-H24.npz": {
+      "bytes": 30024,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "51a80361ace4628ebfdf5b498882f060cae7b756ddaf10a6c2887f5d3c4c9966"
+    },
+    "held/tuned-pairs-s53-H64.json": {
+      "bytes": 2796,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "8a46ebd39faad1809239d8552f084c82ffb9f92dd720d85ac7223687e962aad3"
+    },
+    "held/tuned-pairs-s53-H64.npz": {
+      "bytes": 50295,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "39fe5dc766f380fa046c821af0954e4ed0720d661664c4e2025f0b359380a3f3"
+    },
+    "held/tuned-strm-s11-H12.json": {
+      "bytes": 876,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "5c23679c1027f5da25193c095b5d7e232ad773d65b67516ad9a44a6c3cc7246d"
+    },
+    "held/tuned-strm-s11-H12.npz": {
+      "bytes": 23051,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "d4e43758b798dd6381d94b5662910e62e5337c0cca1b06216fd887bfc970c9cc"
+    },
+    "held/tuned-strm-s11-H24.json": {
+      "bytes": 875,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "d9545903bf81a31e3a7ca9b9f2e34596fa87576e0530e4d57e6a4ec36def9818"
+    },
+    "held/tuned-strm-s11-H24.npz": {
+      "bytes": 29639,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "eed9a3c03b163f74011b9c58f31f27ab2e841759995d5bbbabf48f58432ab2e7"
+    },
+    "held/tuned-strm-s11-H64.json": {
+      "bytes": 877,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "579b4fbc641a9f2f8144e40b0660a42a147187a97c91bab11d7f2e5de35de1a4"
+    },
+    "held/tuned-strm-s11-H64.npz": {
+      "bytes": 60018,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "7423b5402394184c4c47eb9c4b6f8be266a481266ef7366597058c0ccffb5d1a"
+    },
+    "held/tuned-strm-s29-H12.json": {
+      "bytes": 876,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "15b63cd0742ff5264a1a33f75ac9480a17c24b69809d43ea6472986b2c319d4f"
+    },
+    "held/tuned-strm-s29-H12.npz": {
+      "bytes": 23057,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "6e02b2c1427f3c8d5d5873ca50a3b80ada67974571c341903f6bd83842cb8a6a"
+    },
+    "held/tuned-strm-s29-H24.json": {
+      "bytes": 875,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "85113dd91713978926471d33a051cb6c388f5f54ef65d089de0eca5335a8096a"
+    },
+    "held/tuned-strm-s29-H24.npz": {
+      "bytes": 30609,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "3d5c9d77b8ca01a86b3a0d217a3c14ca732227e122da754104910e25c169e582"
+    },
+    "held/tuned-strm-s29-H64.json": {
+      "bytes": 876,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "7edfa9c0848a222f79b69f0738d1ea2a6fc463e64fba85c218e5780009402c37"
+    },
+    "held/tuned-strm-s29-H64.npz": {
+      "bytes": 65551,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "9296f86aaf27a1cec6adab877a915d1460577ab4e28393faae9e514adfa17e60"
+    },
+    "held/tuned-strm-s53-H12.json": {
+      "bytes": 877,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "8099a9799a1254c78b5479be9608dde3106b1739c538e91946a92c1befa7f36f"
+    },
+    "held/tuned-strm-s53-H12.npz": {
+      "bytes": 23033,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "80ff4ba29f911c55070dbb40ede4d382191cbce3726cd2fac1368465a63c05eb"
+    },
+    "held/tuned-strm-s53-H24.json": {
+      "bytes": 875,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "e095d8c7910b99bad2332171a28ce9df8052d5700905cc473d12f9b09747b4f2"
+    },
+    "held/tuned-strm-s53-H24.npz": {
+      "bytes": 31699,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "dedcdf6ff2bffc6b9cdf126c033ec586f3d3976f773b301087eca71aaf2a6de8"
+    },
+    "held/tuned-strm-s53-H64.json": {
+      "bytes": 876,
+      "role": "source runtime and checkpoint SHA for one raw return",
+      "sha256": "8899689ecb75e6fadf7318c1674e89822dfd0ce015eb92ab9eadfba73d294257"
+    },
+    "held/tuned-strm-s53-H64.npz": {
+      "bytes": 60813,
+      "role": "actual one-start frozen numerical trajectory",
+      "sha256": "76a62acb4160ca713ea746af0d6e9e735db8faa7be931a7672fce174a932cb0f"
+    },
+    "original-parents.json": {
+      "bytes": 1923,
+      "role": "registered frozen fit identities, without weights",
+      "sha256": "20c4a5dc1a89b0d15659605190f4713c0e25a1aae4799d7d7230cf957f549d59"
+    },
+    "runs/attention-alternate-s11/dev-192.json": {
+      "bytes": 55125,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "99953af3dec489e47423bff5a9043bdc8bd311c51a3737ad4d5d356495230b02"
+    },
+    "runs/attention-alternate-s11/dev-384.json": {
+      "bytes": 55325,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "88664f8c06ee42a77bda0a33c9cd827fd29ecb73200c385976bbd8f96d89fa94"
+    },
+    "runs/attention-credit-s11/dev-192.json": {
+      "bytes": 54087,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "d9fcd49cb3ac3bf1d30f3b9b64c60cc6944feff0b7762847464ba4c6fae95d8f"
+    },
+    "runs/attention-ramp-all-s11/dev-192.json": {
+      "bytes": 55302,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "e43f1fbf23c018a2a30ddd1ae2eaa01066910b4968317841aba971e9da4be805"
+    },
+    "runs/attention-ramp-all-s11/dev-384.json": {
+      "bytes": 55453,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "5a1783da3bce9df481efc810a7375e822a5d7b72d6ef13859b98806894eb6148"
+    },
+    "runs/attention-ramp-all-s29/dev-384.json": {
+      "bytes": 55196,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "60c31211fb9d2403afd730e786ed59d1b3968621bbe79da2d13db5fdbaefb3c3"
+    },
+    "runs/attention-ramp-all-s53/dev-384.json": {
+      "bytes": 55378,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "68bbe2588fa99f350d7d42a99b799f29439db84b513cb70ce9e2ff1e473a0efc"
+    },
+    "runs/attention-ramp-prefix-s11/dev-192.json": {
+      "bytes": 55458,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "82dc1072a2b344b9f38f4a412de1de8fb52d5b0a9add6b96be88effb4f18548e"
+    },
+    "runs/attention-ramp-prefix-s11/dev-384.json": {
+      "bytes": 55529,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "06327ec901c8d484915b07a5152d5b0852056f11a67bb0231623736694048bf8"
+    },
+    "runs/attention-reach-s11/dev-192.json": {
+      "bytes": 54633,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "ac625c017d0a5ebbe5ca5d7645a829a68bae389654a8802316b195f379b98378"
+    },
+    "runs/attention-short-s11/dev-192.json": {
+      "bytes": 54680,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "ad6a1a755d8f6aa149853f921199fd53970b49fbe3612aa0b0ba580c6a2a45d8"
+    },
+    "runs/pairs-alternate-s11/dev-192.json": {
+      "bytes": 54885,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "e730ac70c05a5013a30dd758ee7160f2d658922ba3cc58b1f9d27d476e34cc4c"
+    },
+    "runs/pairs-credit-s11/dev-192.json": {
+      "bytes": 54995,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "94129181b0fa592f4db1af7631e9ad2967d6ec08ff6a6e9783a0bef8f6fd4450"
+    },
+    "runs/pairs-credit-s11/dev-384.json": {
+      "bytes": 55020,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "b4e580bff00535be153e5a7b9b1f22902b40a06abcac2d1ea67d9658daf30b28"
+    },
+    "runs/pairs-ramp-all-s11/dev-192.json": {
+      "bytes": 55088,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "e1941c791222f9b9e7da68a1a18742126162ab3be42c9c7b90b6f3a96e8b6480"
+    },
+    "runs/pairs-ramp-all-s11/dev-384.json": {
+      "bytes": 55127,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "7e3d93b6ccc25371d0c0c101a6c50c033115735fccfb9599d10a5cd58cdf2c2b"
+    },
+    "runs/pairs-ramp-prefix-s11/dev-192.json": {
+      "bytes": 55082,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "cf2bcc4e370635b49d925752f9df5634adcd81039a05997b0adec654684385d9"
+    },
+    "runs/pairs-ramp-prefix-s11/dev-384.json": {
+      "bytes": 55152,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "a82dd8a69933e3c00c457aa09923a577a08ba26dee4a6ffa9b89348cc3e7287b"
+    },
+    "runs/pairs-ramp-prefix-s29/dev-384.json": {
+      "bytes": 55147,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "b675ad5b966305f2c76031ee4085d66de936b0540f39639a33eb121a769d708e"
+    },
+    "runs/pairs-ramp-prefix-s53/dev-384.json": {
+      "bytes": 55141,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "de55c17e2d1096be9e7c5c3db9b2ae0d72242de9b8d43c8ba39a76c7c2b499c5"
+    },
+    "runs/pairs-reach-s11/dev-192.json": {
+      "bytes": 54877,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "bf5e4cfb6244fa4a12f26f4ddae70af67f286ec86e53c8f130b3d3dfd1cd9bd6"
+    },
+    "runs/pairs-short-s11/dev-192.json": {
+      "bytes": 54587,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "7ba0e3464b7777c2b00f993131313419794d0f25918d39eabc9dc90130954272"
+    },
+    "runs/strm-alternate-s11/dev-192.json": {
+      "bytes": 17219,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "e847ca47ac36647ed2a3c07e70fe8916223506cc20bae0dae3228f91af2d1362"
+    },
+    "runs/strm-credit-s11/dev-192.json": {
+      "bytes": 17517,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "eff6e9c8f8a0e93b5803fc6d1a6c99be5b6be6b10f66786a61efe1aa42b92a7f"
+    },
+    "runs/strm-credit-s11/dev-384.json": {
+      "bytes": 17391,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "d26bfa9dc51125ce4764516c528608168162d6f977f9dc15f85b746b7652fdd7"
+    },
+    "runs/strm-ramp-all-s11/dev-192.json": {
+      "bytes": 17754,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "d2ec5f6318682661e0fa544d5bbb37bd8684db1cd4808358c099e0ee81fb75cf"
+    },
+    "runs/strm-ramp-all-s11/dev-384.json": {
+      "bytes": 17712,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "a49f50c64858d2ed6bd0c54acfed52249b1ed6b8e88bc054062e138ff2a5bb38"
+    },
+    "runs/strm-ramp-all-s29/dev-192.json": {
+      "bytes": 17657,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "eab9ff8118af25a5a518f5c15fc03c7be3850d499ed593126aeddadbceb19337"
+    },
+    "runs/strm-ramp-all-s53/dev-192.json": {
+      "bytes": 17577,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "da318363c9345a23b61e53635a38833bbf18d888e2c319f577f084c4a79ce2a3"
+    },
+    "runs/strm-ramp-prefix-s11/dev-192.json": {
+      "bytes": 17480,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "04fb6172053730357e247e583a83b8955621291701526cdd25acb6e799f54886"
+    },
+    "runs/strm-ramp-prefix-s11/dev-384.json": {
+      "bytes": 17687,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "d27ad70136318807777c6a38dc416d4989e819cb3332c284ce25a8981ca4f7e8"
+    },
+    "runs/strm-reach-s11/dev-192.json": {
+      "bytes": 17252,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "2fa0bf58c207a2ff5ecfebdad06748d97e3dbf2005d49a5953a172f439cbee72"
+    },
+    "runs/strm-short-s11/dev-192.json": {
+      "bytes": 17403,
+      "role": "recipe-selection development metadata (not data or model)",
+      "sha256": "ec4c78fca4c511d7eafa0e8daad921646be0a51b1b51da4eb56fc9b10042663c"
+    },
+    "selection.json": {
+      "bytes": 29370,
+      "role": "preheld fitted recipe and CPU decision",
+      "sha256": "4010312392fcff94fc7127c455155c15ba1a31c8805593dea4d5eed3f1abe638"
+    }
+  },
+  "existing_public_score_primitive_sha256": "8f50af24c8a8f460711e280943413c5a0dc0c3392d4e83adf8ad872a33120366",
+  "not_included": [
+    "selected and frozen weight bytes (only signed digests)",
+    "optimizers and executable checkpoints",
+    "nonarchived earlier split sources",
+    "transient logs, locks and all current R25 material"
+  ],
+  "parent_pooled_table_sha256": "bf33d4a94f711c30cfba822d2d8818f97049c90526641f9ec4ac7e8913308546",
+  "selector_sha256": "4010312392fcff94fc7127c455155c15ba1a31c8805593dea4d5eed3f1abe638",
+  "source": "previously closed E18 isolated noiseless pinned path study only",
+  "traces": 54,
+  "witnesses": 165888
+}

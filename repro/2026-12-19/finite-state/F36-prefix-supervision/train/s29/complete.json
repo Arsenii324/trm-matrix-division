@@ -1,0 +1,39 @@
+{
+  "plan": "4574368b7e201c51a863a12b267a8268db474a63028436ef35147743184b14bc",
+  "resume": "a488e9151f871cf21aced0e0a7a3f5439a37ce9ef0c0417fc94c3e2c91113734",
+  "actual_fits": {
+    "whole-.5": {
+      "160": "773841ec57cb52477cb3fda7af5881931536730a050368252f72204b64d22c14",
+      "320": "55ee2d3ae5067c8b7755482a7204cd56148855c71a6e11f9fffb21b02f8bd230",
+      "480": "84eaaea2069598c3dd5ba2239b1c634c49975c485e48deb3e0f4bae7687f0b8a",
+      "640": "f6c03e777258d505ca3c2ba61d7ad55b9e093fa5e8d9c655102561d770dfc8d6"
+    },
+    "prefix-.5": {
+      "160": "1d78f43572802f7b221efe93c15623d468aec3ee34e5cc7c71110a1a01a41516",
+      "320": "10543b6eb816c83e37fcf08d23d9889cc8369d39d6f40835b3981bb83dc50704",
+      "480": "ec12a37f7bd0b3909ef03ffb4dc7a2b4b557869edb7259a3a12182560f8dfc0c",
+      "640": "a7f480c552399d9be424b2051e28d012168626caaefa61dd4ce9a71bb636c801"
+    },
+    "off-0.": {
+      "160": "7ca2de7d2127de66b6d98ffdeb86e3f4e33e1f939f07ffeba93c3550117d1411",
+      "320": "1e6d577ed006fd27e4ec5b61224cd8a8d63e3389190930a220c356dc5972530f",
+      "480": "736d948cd0b695a6d4dfa133b85cfaa42e7d7f55e4458ff040f2e583de4abad0",
+      "640": "60fef496833402899a36f18de4ae1cfeafd6ed08587749986b509cbcaa9bc190"
+    }
+  },
+  "labels": {
+    "whole-.5": 112439,
+    "prefix-.5": 112439,
+    "off-0.": 112439
+  },
+  "calls": {
+    "whole-.5": 5120,
+    "prefix-.5": 5120,
+    "off-0.": 5120
+  },
+  "training_CPU": {
+    "whole-.5": 46.92892299999985,
+    "prefix-.5": 46.94951399999999,
+    "off-0.": 46.917563999999935
+  }
+}

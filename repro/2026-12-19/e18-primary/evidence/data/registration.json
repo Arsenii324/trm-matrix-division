@@ -1,0 +1,67 @@
+{
+  "base": {
+    "dev": 37055213,
+    "held": 97162941,
+    "train": 61092821
+  },
+  "count": {
+    "dev": 48,
+    "held": 192,
+    "train": 768
+  },
+  "development_only": {
+    "dev": {
+      "12": {
+        "n": 25,
+        "n_pairs": 48,
+        "prior_exclusions": 832,
+        "sha": "c4542d8cf5509c80e90ef114c440b8ab01ac89b4c545b4b2e6c8c164b738bdf6"
+      },
+      "24": {
+        "n": 49,
+        "n_pairs": 48,
+        "prior_exclusions": 832,
+        "sha": "b578980f1167878b8ef173bbcd190b06af0fa32a5b39177672fbf7ca2c07d9a1"
+      },
+      "64": {
+        "n": 129,
+        "n_pairs": 48,
+        "prior_exclusions": 832,
+        "sha": "709233d42e2fabf7dfde33819e47faaf1788d2d7e1021f19a456a0479ab1222f"
+      }
+    },
+    "train": {
+      "12": {
+        "n": 25,
+        "n_pairs": 768,
+        "prior_exclusions": 64,
+        "sha": "9814dfec7e981ae417897e50269718dc0063e19d46271eeb2d8ab4024165813e"
+      },
+      "24": {
+        "n": 49,
+        "n_pairs": 768,
+        "prior_exclusions": 64,
+        "sha": "5b51e1e4dde5bff0cd9316967ecd8bfc7526a7d783e8f7357761d7c56d6cdc4a"
+      },
+      "64": {
+        "n": 129,
+        "n_pairs": 768,
+        "prior_exclusions": 64,
+        "sha": "b5aafddbd4606aa7bde6d58e74882c1ea3ad3b443ef64c01907c2503317015eb"
+      }
+    }
+  },
+  "generator_sha": "3f82fba5c6606202187ff039f2ee29a5e17b9622412e506e18473c200f37680f",
+  "held_initially_not_materialized": true,
+  "lengths": [
+    12,
+    24,
+    64
+  ],
+  "plan_sha": "5469a6fe6c5bef14daf02dfe95fb0065100bf70e15d3651d7fe129b300759ec7",
+  "prior_same_shape_exclusion": {
+    "12": "4fe2b4d217b2668434a289e0050011f2afe4688a231d63af408e975094a30754",
+    "24": "fc81a3b75913ae4dd2417be15ae6e9555e5a18581173919f7b9ff59d4ef4c206",
+    "64": "b6011b431aef18b6ce200aca7767f43948bdaacbe5c08eaa1d3e7409c3dc6dc0"
+  }
+}
