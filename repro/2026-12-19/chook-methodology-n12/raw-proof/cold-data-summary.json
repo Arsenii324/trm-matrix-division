@@ -1,0 +1,80 @@
+{
+  "by_bank": {
+    "nonregular-dev": {
+      "active_bits": 1536,
+      "column_degree_histogram": {
+        "1": 210,
+        "2": 391,
+        "3": 431,
+        "4": 275,
+        "5": 170,
+        "6": 43,
+        "7": 13,
+        "8": 3
+      },
+      "constant_one_legal": 0,
+      "constant_zero_legal": 0,
+      "literal_teacher_witnesses": 128,
+      "q": 128,
+      "rank_checked": 128,
+      "rhs_ones": 794,
+      "sha256": "b0f0fae98727d8478439bc28a19ddca4195c7a17240a2bc9a197fefdf8921bfa",
+      "teacher_ones": 764
+    },
+    "nonregular-train": {
+      "active_bits": 6144,
+      "column_degree_histogram": {
+        "1": 823,
+        "2": 1543,
+        "3": 1733,
+        "4": 1221,
+        "5": 569,
+        "6": 200,
+        "7": 46,
+        "8": 8,
+        "9": 1
+      },
+      "constant_one_legal": 0,
+      "constant_zero_legal": 0,
+      "literal_teacher_witnesses": 512,
+      "q": 512,
+      "rank_checked": 512,
+      "rhs_ones": 3138,
+      "sha256": "52e763a285c8933ff7a6ecef5992c0edef8004ef32d31b1e1b680f857cf585a0",
+      "teacher_ones": 3065
+    },
+    "regular-dev": {
+      "active_bits": 1536,
+      "column_degree_histogram": {
+        "3": 1536
+      },
+      "constant_one_legal": 0,
+      "constant_zero_legal": 0,
+      "literal_teacher_witnesses": 128,
+      "q": 128,
+      "rank_checked": 128,
+      "rhs_ones": 752,
+      "sha256": "0c984ede47543e0e1fd11ecfe52342e07c9d71c75bb2c1ecabef6bcba824a39f",
+      "teacher_ones": 772
+    },
+    "regular-train": {
+      "active_bits": 6144,
+      "column_degree_histogram": {
+        "3": 6144
+      },
+      "constant_one_legal": 0,
+      "constant_zero_legal": 0,
+      "literal_teacher_witnesses": 512,
+      "q": 512,
+      "rank_checked": 512,
+      "rhs_ones": 3107,
+      "sha256": "d86056b693db1c569ad76e4db54327b8522efe2d53706e845468d9fa04ac9ea3",
+      "teacher_ones": 3065
+    }
+  },
+  "cold_validated_literal_count": 1280,
+  "exact_common_site_and_row_tapes_between_arms": true,
+  "geometry_global_uniqueness": true,
+  "input_registry_sha256": "02cf2d967dcf97c78cd16e2824405c8305582b6a24b4769dfa3f30bd80d99b45",
+  "roles_train_dev_only": true
+}

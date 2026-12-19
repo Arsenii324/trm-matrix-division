@@ -1,0 +1,113 @@
+{
+  "files": {
+    "RESULT.md": {
+      "bytes": 2608,
+      "sha256": "368cce9a21f23bea1dcd423a0edd6812c665700c1b9029cb45490d496404b8e6"
+    },
+    "raw-proof/README.md": {
+      "bytes": 2718,
+      "sha256": "3d6a186115981ffcc04b6b52d1c2b3dbc8cbe2112942451a7d304238c3117a88"
+    },
+    "raw-proof/cold-data-summary.json": {
+      "bytes": 2143,
+      "sha256": "7aa4f1eb2fc148d00273861ac66b061885fa865558fa1d4a28a69d2624dbd38f"
+    },
+    "raw-proof/inputs/nonregular-dev.npz": {
+      "bytes": 21322,
+      "sha256": "b0f0fae98727d8478439bc28a19ddca4195c7a17240a2bc9a197fefdf8921bfa"
+    },
+    "raw-proof/inputs/nonregular-train.npz": {
+      "bytes": 77401,
+      "sha256": "52e763a285c8933ff7a6ecef5992c0edef8004ef32d31b1e1b680f857cf585a0"
+    },
+    "raw-proof/inputs/regular-dev.npz": {
+      "bytes": 21620,
+      "sha256": "0c984ede47543e0e1fd11ecfe52342e07c9d71c75bb2c1ecabef6bcba824a39f"
+    },
+    "raw-proof/inputs/regular-train.npz": {
+      "bytes": 78808,
+      "sha256": "d86056b693db1c569ad76e4db54327b8522efe2d53706e845468d9fa04ac9ea3"
+    },
+    "raw-proof/optimizer-work.csv": {
+      "bytes": 447,
+      "sha256": "b479f8ceae825a45c9df5ff08aec3b456548aee3d4403ec88687f681628f4e8b"
+    },
+    "raw-proof/returns/pairs-nonregular-i1280.npz": {
+      "bytes": 15992,
+      "sha256": "e803c3d0819673949c98b18fabf01636f8219852f58d2f173319fdd91106ce3d"
+    },
+    "raw-proof/returns/pairs-nonregular-i160.npz": {
+      "bytes": 14962,
+      "sha256": "b3ceae8a04afc92a5ca4dc5ee3f52f5ea54214084d74d543dbc6a783a38707dc"
+    },
+    "raw-proof/returns/pairs-nonregular-i320.npz": {
+      "bytes": 16024,
+      "sha256": "31504b42b4192211fdc44176f59b5b8d8fd5f6e5db55748de41d80c7be82b957"
+    },
+    "raw-proof/returns/pairs-nonregular-i640.npz": {
+      "bytes": 16147,
+      "sha256": "ff62a5fb9b0629c1da74a5fbd92661fe19eafa86f78cc9d7a51653c901252419"
+    },
+    "raw-proof/returns/pairs-regular-i1280.npz": {
+      "bytes": 16433,
+      "sha256": "3355c1ed66e6403345f35a929b784e8319c78bc684876715860cb57181d5e7a0"
+    },
+    "raw-proof/returns/pairs-regular-i160.npz": {
+      "bytes": 15404,
+      "sha256": "29610873d1a191c939a202d7693a27a99e0fd49ea2eadb1a4f784ddb32e94109"
+    },
+    "raw-proof/returns/pairs-regular-i320.npz": {
+      "bytes": 15310,
+      "sha256": "32f86979156ac0562485b6b5c74ad9f9afee2961310656a42d22cafad03645bc"
+    },
+    "raw-proof/returns/pairs-regular-i640.npz": {
+      "bytes": 15279,
+      "sha256": "c499b0cae83f15884999c1db38522417afec7edaa912b8a72993b10246b7ad5a"
+    },
+    "raw-proof/returns/strm-nonregular-i1280.npz": {
+      "bytes": 15559,
+      "sha256": "1b433918b03c8138a2d7f29c5687e00d27fc8d48d2a6035bef5c6c38de3a4d7d"
+    },
+    "raw-proof/returns/strm-nonregular-i160.npz": {
+      "bytes": 10638,
+      "sha256": "fc01880ca28f42ab647f3decde1de951ca23fa3d80a4de3d946a89fdbe0accc2"
+    },
+    "raw-proof/returns/strm-nonregular-i320.npz": {
+      "bytes": 13196,
+      "sha256": "b773ee0bb6ad80ce1fe2d8e04c78f51d5ae41c0748a165907a3b419de3b392db"
+    },
+    "raw-proof/returns/strm-nonregular-i640.npz": {
+      "bytes": 12913,
+      "sha256": "f76c83b50566bd580ac2b7f0f769376bbef5da6702ba73e5615a736e4e500b2a"
+    },
+    "raw-proof/returns/strm-regular-i1280.npz": {
+      "bytes": 14750,
+      "sha256": "c8707547fb91645fc0a46b0d55c552457ef85bba5fe295a8b6693977aaeb3635"
+    },
+    "raw-proof/returns/strm-regular-i160.npz": {
+      "bytes": 15153,
+      "sha256": "99345ec009da680d69e5823951e89f51834504be9af8e310b1f7ac64c64378b6"
+    },
+    "raw-proof/returns/strm-regular-i320.npz": {
+      "bytes": 13208,
+      "sha256": "4372834d0e62580c058837a492c1756378cdee07d81992c7f257c1d8755eacd1"
+    },
+    "raw-proof/returns/strm-regular-i640.npz": {
+      "bytes": 14322,
+      "sha256": "f8cbbd98d635ab116ce9e809e5bb5cd24c7b89d828a05c16a5034ca3a33428fd"
+    },
+    "raw-proof/strm-prediction-modes.csv": {
+      "bytes": 9408,
+      "sha256": "24bf5db9ed44f8eed593ddd02c35ca2a39fb8b7eca0fd987bd4bb10a73dc3eb2"
+    },
+    "raw-proof/verify_raw.py": {
+      "bytes": 7024,
+      "sha256": "5783b14506e17b6668f8cf0fe0cb1a62adb72f560a4b3575fe1d653520361d69"
+    },
+    "train-dev-counts.csv": {
+      "bytes": 23420,
+      "sha256": "d25f12e425abb7b97b32bc25ca3fcfe159d5936017bea9bffde49827654a9f77"
+    }
+  },
+  "scope": "fixed n=m=12 synthetic TRAIN/DEV exact raw"
+}
