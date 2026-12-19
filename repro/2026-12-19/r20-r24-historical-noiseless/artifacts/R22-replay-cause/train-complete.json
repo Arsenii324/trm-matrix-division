@@ -1,0 +1,70 @@
+{
+  "draw": "56a0f77ff3b5f46fe3ca1cb0288c2f1f1d10d6426b8e17f451f527ed9579b3e3",
+  "fits": {
+    "attention-chain": {
+      "native_parent": "479cb85641df0f22951e380cd5635b74282436565fd733ce084d6e5cda729a93",
+      "receipt": "ca05e820bc1800a61103725398b58f606f92e9294d0d2e9ca59bf029101c43b1",
+      "relative": "fits/attention-chain-s29/320.pt",
+      "sha": "7ecf1080d73dfd9a9c18c8c8cc7efb8d8b286a741a58e927aa1650f284574241"
+    },
+    "attention-tree": {
+      "native_parent": "479cb85641df0f22951e380cd5635b74282436565fd733ce084d6e5cda729a93",
+      "receipt": "6f0e06eaa8df465e71fab2025f9bee66ae112b1ee8292534c8f84a81e87ebc36",
+      "relative": "fits/attention-tree-s29/320.pt",
+      "sha": "428689e0b22507857707820afd9156287f8d390c2c1c916d9a93cb6e121f9b79"
+    },
+    "pairs-chain": {
+      "native_parent": "e77e18463675719e7be9f953207f71952a9ae561636aa8fe68034dba16139caf",
+      "receipt": "951e4acaac2a069bb4c54808320f10c60e1e53df38596d6d97c621e567e1b96c",
+      "relative": "fits/pairs-chain-s29/320.pt",
+      "sha": "934a421587706750339225c55cbd824502936b981f20f9cd5a9cade7ea7a3e8a"
+    },
+    "pairs-tree": {
+      "native_parent": "e77e18463675719e7be9f953207f71952a9ae561636aa8fe68034dba16139caf",
+      "receipt": "8f35163012f7d0efba9113d6364eaf14aef6eccdad3d220afee7fa7b6fef1251",
+      "relative": "fits/pairs-tree-s29/320.pt",
+      "sha": "b7144e47a430ce2a3e2901af23f02c20d1f548db6212eb776f81aebafa0e6fa6"
+    },
+    "strm-chain": {
+      "native_parent": "a6bd0d5ef54b551797c3add05897c1aa7d3f0819d84b4650b4668ec976caf470",
+      "receipt": "bfe1ef1468053adfc94be6c99a2105052b018a37ce3f7aeb408fa7e580ffdbb7",
+      "relative": "fits/strm-chain-s29/320.pt",
+      "sha": "4bc1cfa7a00b55880ff1a1af21e4902cceaca6cb8e2a25a3bfdb9efc07b8e9d7"
+    },
+    "strm-tree": {
+      "native_parent": "a6bd0d5ef54b551797c3add05897c1aa7d3f0819d84b4650b4668ec976caf470",
+      "receipt": "781eaeaf11eed4a59b8ce6df3664dda47a1125d3a099b12e5991c5687bdea00c",
+      "relative": "fits/strm-tree-s29/320.pt",
+      "sha": "b9cdf8118ae4c779f5e4259e0bf463c75de0c153cd4fc3061dbac675fc5adb9c"
+    }
+  },
+  "prelock": "7aa1eb6840d1d03630dd26c8a21b3c06e622f70e88a318b860fcdcf44985c55d",
+  "registered_seed": 29,
+  "source": {
+    "ebrbench/models.py": "5430e69cb20ca19ef0b8d7edfaed0c267859893f49d54b707a541482899553ba",
+    "ebrbench/tasks.py": "a937457be5f941b02b16a4188a771c6892ba4c947177655b984948abc75abc93",
+    "ebrbench/vendor.py": "746633b79d36c4f86e324fd1abf1c20fc4ee5ce3a697d745c10faab6e16f8fe0",
+    "experiments/E09/graph/net.py": "002461b38541f1c9e814b932fbb0e095a73a7eab9e3d77179173604b55044898",
+    "experiments/E10/arms.py": "0fcdda4309feed17e2dd753df52c9575b035e58a376d5459eef92c07f5f03a21",
+    "experiments/E10/pairs/context.py": "149184069bdbcae3327fefe39d15d364c9a92d4a6514a3d891301a4ebee17332",
+    "experiments/E18/ramp.py": "d501deaba82cb083c32d68d99a85fb1b8ac7b73ebcbc0f2dd05530f7fc4fde2c",
+    "experiments/E18/train.py": "ac27dd674e14366181c4896558cee98512cf733fdee352f860b22c4c843a5c65",
+    "experiments/L19/l19_data.py": "59e094b62ca44ad93f216fd8ea49458b7f054a3ba69123ddf2682f6b7c885810",
+    "experiments/L19/l19_fit.py": "a1b3bc190ab633b1d7eb6c91c243480de909db2687cef7b601988b48691fb3e3",
+    "experiments/L19/plan.md": "ba1f6e4a37d3859cc8ed92bf105f95f759dad3f3ef5a7a661d9a95f0789d29ba",
+    "experiments/R20/pair-pin-domain-v1.md": "6b8fa94c9b973b65f546e62092ba0b7572e62f70b11e42b0f003b23e8473176e",
+    "experiments/R20/plan.md": "f1eef009eb263b01b0fbad4384f6e63b1ab3682773cd0a330145267917b5d802",
+    "experiments/R20/r20_data.py": "88fc7d13d000cd08c0ecfe72222f684991c2df35c8379732813b37213d46bbc5",
+    "experiments/R20/r20_fit.py": "1a15c57c0802bf71af62fe7f1aa269cc1c23298ff014f7b737be2c6265797fff",
+    "experiments/R20/r20_pair_domain.py": "b3f12c7c5e4ec981676ffd30d5b7d34df912c4cdb5ccda269f3518dbd983e407",
+    "experiments/R22-replay-cause/data22.py": "b3ee45c1e1339a3e6437ff4d6c863d41c7c0a95e3c81af9817586e9e0650ee82",
+    "experiments/R22-replay-cause/plan.md": "845f34a4f7aae1127bacf29671466253f1fc29006bf125902969a90b099de03b",
+    "experiments/R22-replay-cause/train22.py": "ea0d26318494daa4aac54f00dbaed99cc11b4f744d5d4cca0a56bb82659557ab",
+    "experiments/S05/ebr/config/arch/ebr.yaml": "68da47c0f4d8516494bd7bc8401e9d1d07a0d75609f4bdadc96e0701a724bbff",
+    "experiments/S05/ebr/models/attention.py": "92e09ee68ed1a97a3099f24be2d977acf425d3f418b5df2c8c4073e4acb3d62f",
+    "experiments/S05/ebr/models/energy.py": "63d7f2de8575afed4aec7babb31867fbfe2759da62a58375cec1ea9a9e284db3",
+    "experiments/S05/ebr/models/layers.py": "f1b09f350a21e3ef3d5389ac69fc7858479f8e890084c6d9ba93f245858915c5",
+    "experiments/S05/ebr/models/losses.py": "8329ca8561dfbdbbea6c9d069113e335266cb19c9709eec8a7f3ea5f571f3099"
+  },
+  "steps": 320
+}

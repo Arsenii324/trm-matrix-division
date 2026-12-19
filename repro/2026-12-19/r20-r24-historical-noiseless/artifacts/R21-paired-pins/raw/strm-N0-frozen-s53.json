@@ -1,0 +1,71 @@
+{
+  "ck": "80dda52fc12089da07fd383bf44e97ece0af76df371a51d6d1aa0001ac496f86",
+  "clocks": [
+    {
+      "active_start_sha": {},
+      "actual_alpha": 0.0,
+      "batch": 8,
+      "compact": false,
+      "cpu_s": 2.3425019999999996,
+      "mean_cpu_ms": 24.401062499999995,
+      "microsteps": 128,
+      "n_chains": 1,
+      "physical_module_calls": 1536,
+      "physical_site_width": 81,
+      "recorded_output_ties": 0,
+      "start_sha": {},
+      "timing_kind": "one continued max-cap trace, instrumentation included",
+      "wall_s": 2.383043834241107
+    },
+    {
+      "active_start_sha": {},
+      "actual_alpha": 0.0,
+      "batch": 8,
+      "compact": false,
+      "cpu_s": 2.411175999999999,
+      "mean_cpu_ms": 25.116416666666655,
+      "microsteps": 128,
+      "n_chains": 1,
+      "physical_module_calls": 1536,
+      "physical_site_width": 81,
+      "recorded_output_ties": 0,
+      "start_sha": {},
+      "timing_kind": "one continued max-cap trace, instrumentation included",
+      "wall_s": 2.4482543332269415
+    },
+    {
+      "active_start_sha": {},
+      "actual_alpha": 0.0,
+      "batch": 8,
+      "compact": false,
+      "cpu_s": 2.232747999999999,
+      "mean_cpu_ms": 23.25779166666666,
+      "microsteps": 128,
+      "n_chains": 1,
+      "physical_module_calls": 1536,
+      "physical_site_width": 81,
+      "recorded_output_ties": 0,
+      "start_sha": {},
+      "timing_kind": "one continued max-cap trace, instrumentation included",
+      "wall_s": 2.245299249654636
+    },
+    {
+      "active_start_sha": {},
+      "actual_alpha": 0.0,
+      "batch": 8,
+      "compact": false,
+      "cpu_s": 2.219917999999998,
+      "mean_cpu_ms": 23.124145833333312,
+      "microsteps": 128,
+      "n_chains": 1,
+      "physical_module_calls": 1536,
+      "physical_site_width": 81,
+      "recorded_output_ties": 0,
+      "start_sha": {},
+      "timing_kind": "one continued max-cap trace, instrumentation included",
+      "wall_s": 2.2285598332528025
+    }
+  ],
+  "raw_sha": "d36919e26da6a2b4f22b69129d318d32c337704262292f337974426f340b02f0",
+  "select": "13feae66a7f9e6806940be936ed258e6c6afd611b486a34b6077a2abb1142056"
+}

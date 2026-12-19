@@ -1,0 +1,2375 @@
+{
+  "audited_whole_return_rows": 8640,
+  "caps": [
+    8,
+    16,
+    32,
+    64,
+    96,
+    128
+  ],
+  "case_counts": {
+    "random": 80,
+    "random-pinned": 20,
+    "random-unpinned": 60
+  },
+  "cold_code_sha": "f258088d0394eee60021e6fe1222e7390ae0994ef49521371ab53e5e2dadf7ca",
+  "cold_per_case_pairs_at_K128": {
+    "attention": {
+      "160": {
+        "random": {
+          "both": 0,
+          "scratch_only": 0,
+          "warm_only": 5
+        },
+        "random-pinned": {
+          "both": 0,
+          "scratch_only": 0,
+          "warm_only": 5
+        },
+        "random-unpinned": {
+          "both": 0,
+          "scratch_only": 0,
+          "warm_only": 0
+        }
+      },
+      "320": {
+        "random": {
+          "both": 0,
+          "scratch_only": 0,
+          "warm_only": 2
+        },
+        "random-pinned": {
+          "both": 0,
+          "scratch_only": 0,
+          "warm_only": 2
+        },
+        "random-unpinned": {
+          "both": 0,
+          "scratch_only": 0,
+          "warm_only": 0
+        }
+      },
+      "80": {
+        "random": {
+          "both": 0,
+          "scratch_only": 0,
+          "warm_only": 8
+        },
+        "random-pinned": {
+          "both": 0,
+          "scratch_only": 0,
+          "warm_only": 8
+        },
+        "random-unpinned": {
+          "both": 0,
+          "scratch_only": 0,
+          "warm_only": 0
+        }
+      }
+    },
+    "pairs": {
+      "160": {
+        "random": {
+          "both": 4,
+          "scratch_only": 1,
+          "warm_only": 10
+        },
+        "random-pinned": {
+          "both": 4,
+          "scratch_only": 1,
+          "warm_only": 10
+        },
+        "random-unpinned": {
+          "both": 0,
+          "scratch_only": 0,
+          "warm_only": 0
+        }
+      },
+      "320": {
+        "random": {
+          "both": 5,
+          "scratch_only": 1,
+          "warm_only": 8
+        },
+        "random-pinned": {
+          "both": 5,
+          "scratch_only": 1,
+          "warm_only": 8
+        },
+        "random-unpinned": {
+          "both": 0,
+          "scratch_only": 0,
+          "warm_only": 0
+        }
+      },
+      "80": {
+        "random": {
+          "both": 2,
+          "scratch_only": 2,
+          "warm_only": 12
+        },
+        "random-pinned": {
+          "both": 2,
+          "scratch_only": 2,
+          "warm_only": 12
+        },
+        "random-unpinned": {
+          "both": 0,
+          "scratch_only": 0,
+          "warm_only": 0
+        }
+      }
+    },
+    "strm": {
+      "160": {
+        "random": {
+          "both": 0,
+          "scratch_only": 0,
+          "warm_only": 10
+        },
+        "random-pinned": {
+          "both": 0,
+          "scratch_only": 0,
+          "warm_only": 10
+        },
+        "random-unpinned": {
+          "both": 0,
+          "scratch_only": 0,
+          "warm_only": 0
+        }
+      },
+      "320": {
+        "random": {
+          "both": 0,
+          "scratch_only": 0,
+          "warm_only": 15
+        },
+        "random-pinned": {
+          "both": 0,
+          "scratch_only": 0,
+          "warm_only": 15
+        },
+        "random-unpinned": {
+          "both": 0,
+          "scratch_only": 0,
+          "warm_only": 0
+        }
+      },
+      "80": {
+        "random": {
+          "both": 0,
+          "scratch_only": 0,
+          "warm_only": 1
+        },
+        "random-pinned": {
+          "both": 0,
+          "scratch_only": 0,
+          "warm_only": 1
+        },
+        "random-unpinned": {
+          "both": 0,
+          "scratch_only": 0,
+          "warm_only": 0
+        }
+      }
+    }
+  },
+  "dev_sha": "918de344a154c1e24d15068a2d421657a51f305e7a00b106289bbe5f67da779a",
+  "matched_physical_train_budgets": {
+    "attention": {
+      "160": {
+        "actual_module_invocations": 10286,
+        "board_latent_steps": 123432,
+        "formula_draws": 1280,
+        "labels_seen": 28144,
+        "opt_steps": 160,
+        "scratch_cpu_s": 87.16848828900007,
+        "scratch_optimization_wall_s": 87.75212037697202,
+        "warm_cpu_s": 96.114307188,
+        "warm_optimization_wall_s": 96.27903360992786
+      },
+      "320": {
+        "actual_module_invocations": 20534,
+        "board_latent_steps": 246408,
+        "formula_draws": 2560,
+        "labels_seen": 56432,
+        "opt_steps": 320,
+        "scratch_cpu_s": 172.03544137400016,
+        "scratch_optimization_wall_s": 173.2830710519047,
+        "warm_cpu_s": 179.33316538599996,
+        "warm_optimization_wall_s": 179.86509084400313
+      },
+      "80": {
+        "actual_module_invocations": 5164,
+        "board_latent_steps": 61968,
+        "formula_draws": 640,
+        "labels_seen": 14128,
+        "opt_steps": 80,
+        "scratch_cpu_s": 45.992394118,
+        "scratch_optimization_wall_s": 46.268054541011225,
+        "warm_cpu_s": 50.82774932599999,
+        "warm_optimization_wall_s": 50.88507153792307
+      }
+    },
+    "pairs": {
+      "160": {
+        "actual_module_invocations": 10286,
+        "board_latent_steps": 123432,
+        "formula_draws": 1280,
+        "labels_seen": 28144,
+        "opt_steps": 160,
+        "scratch_cpu_s": 15.670741831000003,
+        "scratch_optimization_wall_s": 15.681099879919202,
+        "warm_cpu_s": 14.056440649000002,
+        "warm_optimization_wall_s": 14.06355583795812
+      },
+      "320": {
+        "actual_module_invocations": 20534,
+        "board_latent_steps": 246408,
+        "formula_draws": 2560,
+        "labels_seen": 56432,
+        "opt_steps": 320,
+        "scratch_cpu_s": 30.879450317000003,
+        "scratch_optimization_wall_s": 30.956640847944072,
+        "warm_cpu_s": 27.95666731600004,
+        "warm_optimization_wall_s": 28.023205282122944
+      },
+      "80": {
+        "actual_module_invocations": 5164,
+        "board_latent_steps": 61968,
+        "formula_draws": 640,
+        "labels_seen": 14128,
+        "opt_steps": 80,
+        "scratch_cpu_s": 8.273703314000004,
+        "scratch_optimization_wall_s": 8.274172989957151,
+        "warm_cpu_s": 7.514593955999998,
+        "warm_optimization_wall_s": 7.5202347729646135
+      }
+    },
+    "strm": {
+      "160": {
+        "actual_module_invocations": 5143,
+        "board_latent_steps": 41144,
+        "formula_draws": 1280,
+        "labels_seen": 28144,
+        "opt_steps": 160,
+        "scratch_cpu_s": 15.526127856999983,
+        "scratch_optimization_wall_s": 15.637312156977714,
+        "warm_cpu_s": 16.892901304,
+        "warm_optimization_wall_s": 16.907039802972577
+      },
+      "320": {
+        "actual_module_invocations": 10267,
+        "board_latent_steps": 82136,
+        "formula_draws": 2560,
+        "labels_seen": 56432,
+        "opt_steps": 320,
+        "scratch_cpu_s": 30.537030804999972,
+        "scratch_optimization_wall_s": 30.78602749593847,
+        "warm_cpu_s": 32.15739079399997,
+        "warm_optimization_wall_s": 32.17196341887757
+      },
+      "80": {
+        "actual_module_invocations": 2582,
+        "board_latent_steps": 20656,
+        "formula_draws": 640,
+        "labels_seen": 14128,
+        "opt_steps": 80,
+        "scratch_cpu_s": 7.6144046329999995,
+        "scratch_optimization_wall_s": 7.650131592978141,
+        "warm_cpu_s": 9.129138031,
+        "warm_optimization_wall_s": 9.13240632796078
+      }
+    }
+  },
+  "metrics_at_all_registered_caps": {
+    "attention": {
+      "160": {
+        "scratch": {
+          "random": {
+            "correct_free_bits": [
+              877,
+              886,
+              900,
+              908,
+              902,
+              907
+            ],
+            "equation_denom": 3840,
+            "equations": [
+              1685,
+              1624,
+              1696,
+              1668,
+              1660,
+              1655
+            ],
+            "free_bit_denom": 1760,
+            "full": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 80,
+            "predicted_free_ones": [
+              265,
+              280,
+              380,
+              374,
+              370,
+              371
+            ]
+          },
+          "random-pinned": {
+            "correct_free_bits": [
+              167,
+              170,
+              175,
+              177,
+              179,
+              179
+            ],
+            "equation_denom": 960,
+            "equations": [
+              466,
+              470,
+              494,
+              492,
+              494,
+              494
+            ],
+            "free_bit_denom": 320,
+            "full": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 20,
+            "predicted_free_ones": [
+              88,
+              97,
+              108,
+              110,
+              110,
+              110
+            ]
+          },
+          "random-unpinned": {
+            "correct_free_bits": [
+              710,
+              716,
+              725,
+              731,
+              723,
+              728
+            ],
+            "equation_denom": 2880,
+            "equations": [
+              1219,
+              1154,
+              1202,
+              1176,
+              1166,
+              1161
+            ],
+            "free_bit_denom": 1440,
+            "full": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 60,
+            "predicted_free_ones": [
+              177,
+              183,
+              272,
+              264,
+              260,
+              261
+            ]
+          }
+        },
+        "warm": {
+          "random": {
+            "correct_free_bits": [
+              1012,
+              994,
+              1017,
+              1032,
+              992,
+              1019
+            ],
+            "equation_denom": 3840,
+            "equations": [
+              2158,
+              2159,
+              2237,
+              2174,
+              2202,
+              2156
+            ],
+            "free_bit_denom": 1760,
+            "full": [
+              4,
+              4,
+              6,
+              3,
+              4,
+              5
+            ],
+            "n": 80,
+            "predicted_free_ones": [
+              524,
+              726,
+              731,
+              742,
+              668,
+              709
+            ]
+          },
+          "random-pinned": {
+            "correct_free_bits": [
+              278,
+              290,
+              285,
+              287,
+              285,
+              292
+            ],
+            "equation_denom": 960,
+            "equations": [
+              765,
+              803,
+              801,
+              789,
+              781,
+              806
+            ],
+            "free_bit_denom": 320,
+            "full": [
+              4,
+              4,
+              6,
+              3,
+              4,
+              5
+            ],
+            "n": 20,
+            "predicted_free_ones": [
+              137,
+              145,
+              144,
+              144,
+              144,
+              149
+            ]
+          },
+          "random-unpinned": {
+            "correct_free_bits": [
+              734,
+              704,
+              732,
+              745,
+              707,
+              727
+            ],
+            "equation_denom": 2880,
+            "equations": [
+              1393,
+              1356,
+              1436,
+              1385,
+              1421,
+              1350
+            ],
+            "free_bit_denom": 1440,
+            "full": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 60,
+            "predicted_free_ones": [
+              387,
+              581,
+              587,
+              598,
+              524,
+              560
+            ]
+          }
+        }
+      },
+      "320": {
+        "scratch": {
+          "random": {
+            "correct_free_bits": [
+              888,
+              893,
+              900,
+              908,
+              906,
+              901
+            ],
+            "equation_denom": 3840,
+            "equations": [
+              1672,
+              1745,
+              1729,
+              1796,
+              1813,
+              1835
+            ],
+            "free_bit_denom": 1760,
+            "full": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 80,
+            "predicted_free_ones": [
+              634,
+              695,
+              762,
+              762,
+              746,
+              761
+            ]
+          },
+          "random-pinned": {
+            "correct_free_bits": [
+              173,
+              169,
+              173,
+              186,
+              175,
+              177
+            ],
+            "equation_denom": 960,
+            "equations": [
+              462,
+              459,
+              470,
+              508,
+              495,
+              506
+            ],
+            "free_bit_denom": 320,
+            "full": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 20,
+            "predicted_free_ones": [
+              88,
+              110,
+              124,
+              127,
+              128,
+              128
+            ]
+          },
+          "random-unpinned": {
+            "correct_free_bits": [
+              715,
+              724,
+              727,
+              722,
+              731,
+              724
+            ],
+            "equation_denom": 2880,
+            "equations": [
+              1210,
+              1286,
+              1259,
+              1288,
+              1318,
+              1329
+            ],
+            "free_bit_denom": 1440,
+            "full": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 60,
+            "predicted_free_ones": [
+              546,
+              585,
+              638,
+              635,
+              618,
+              633
+            ]
+          }
+        },
+        "warm": {
+          "random": {
+            "correct_free_bits": [
+              1019,
+              998,
+              977,
+              999,
+              995,
+              975
+            ],
+            "equation_denom": 3840,
+            "equations": [
+              2177,
+              2188,
+              2102,
+              2110,
+              2089,
+              2152
+            ],
+            "free_bit_denom": 1760,
+            "full": [
+              2,
+              2,
+              1,
+              1,
+              0,
+              2
+            ],
+            "n": 80,
+            "predicted_free_ones": [
+              1095,
+              1270,
+              1157,
+              1281,
+              1219,
+              1151
+            ]
+          },
+          "random-pinned": {
+            "correct_free_bits": [
+              278,
+              273,
+              274,
+              275,
+              273,
+              279
+            ],
+            "equation_denom": 960,
+            "equations": [
+              764,
+              748,
+              733,
+              732,
+              725,
+              757
+            ],
+            "free_bit_denom": 320,
+            "full": [
+              2,
+              2,
+              1,
+              1,
+              0,
+              2
+            ],
+            "n": 20,
+            "predicted_free_ones": [
+              181,
+              184,
+              183,
+              176,
+              180,
+              186
+            ]
+          },
+          "random-unpinned": {
+            "correct_free_bits": [
+              741,
+              725,
+              703,
+              724,
+              722,
+              696
+            ],
+            "equation_denom": 2880,
+            "equations": [
+              1413,
+              1440,
+              1369,
+              1378,
+              1364,
+              1395
+            ],
+            "free_bit_denom": 1440,
+            "full": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 60,
+            "predicted_free_ones": [
+              914,
+              1086,
+              974,
+              1105,
+              1039,
+              965
+            ]
+          }
+        }
+      },
+      "80": {
+        "scratch": {
+          "random": {
+            "correct_free_bits": [
+              857,
+              872,
+              868,
+              879,
+              884,
+              888
+            ],
+            "equation_denom": 3840,
+            "equations": [
+              1853,
+              1866,
+              1844,
+              1864,
+              1861,
+              1855
+            ],
+            "free_bit_denom": 1760,
+            "full": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 80,
+            "predicted_free_ones": [
+              739,
+              766,
+              802,
+              803,
+              800,
+              802
+            ]
+          },
+          "random-pinned": {
+            "correct_free_bits": [
+              168,
+              168,
+              165,
+              167,
+              166,
+              166
+            ],
+            "equation_denom": 960,
+            "equations": [
+              481,
+              471,
+              455,
+              449,
+              448,
+              448
+            ],
+            "free_bit_denom": 320,
+            "full": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 20,
+            "predicted_free_ones": [
+              121,
+              123,
+              130,
+              130,
+              131,
+              131
+            ]
+          },
+          "random-unpinned": {
+            "correct_free_bits": [
+              689,
+              704,
+              703,
+              712,
+              718,
+              722
+            ],
+            "equation_denom": 2880,
+            "equations": [
+              1372,
+              1395,
+              1389,
+              1415,
+              1413,
+              1407
+            ],
+            "free_bit_denom": 1440,
+            "full": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 60,
+            "predicted_free_ones": [
+              618,
+              643,
+              672,
+              673,
+              669,
+              671
+            ]
+          }
+        },
+        "warm": {
+          "random": {
+            "correct_free_bits": [
+              1003,
+              1004,
+              1020,
+              1028,
+              984,
+              987
+            ],
+            "equation_denom": 3840,
+            "equations": [
+              2266,
+              2186,
+              2205,
+              2274,
+              2174,
+              2255
+            ],
+            "free_bit_denom": 1760,
+            "full": [
+              8,
+              6,
+              7,
+              5,
+              6,
+              8
+            ],
+            "n": 80,
+            "predicted_free_ones": [
+              977,
+              1038,
+              938,
+              800,
+              704,
+              835
+            ]
+          },
+          "random-pinned": {
+            "correct_free_bits": [
+              284,
+              287,
+              291,
+              291,
+              279,
+              290
+            ],
+            "equation_denom": 960,
+            "equations": [
+              793,
+              795,
+              817,
+              810,
+              771,
+              808
+            ],
+            "free_bit_denom": 320,
+            "full": [
+              8,
+              6,
+              7,
+              5,
+              6,
+              8
+            ],
+            "n": 20,
+            "predicted_free_ones": [
+              147,
+              142,
+              156,
+              152,
+              154,
+              147
+            ]
+          },
+          "random-unpinned": {
+            "correct_free_bits": [
+              719,
+              717,
+              729,
+              737,
+              705,
+              697
+            ],
+            "equation_denom": 2880,
+            "equations": [
+              1473,
+              1391,
+              1388,
+              1464,
+              1403,
+              1447
+            ],
+            "free_bit_denom": 1440,
+            "full": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 60,
+            "predicted_free_ones": [
+              830,
+              896,
+              782,
+              648,
+              550,
+              688
+            ]
+          }
+        }
+      }
+    },
+    "pairs": {
+      "160": {
+        "scratch": {
+          "random": {
+            "correct_free_bits": [
+              1045,
+              1023,
+              1018,
+              1016,
+              1010,
+              1005
+            ],
+            "equation_denom": 3840,
+            "equations": [
+              2154,
+              2232,
+              2293,
+              2298,
+              2298,
+              2293
+            ],
+            "free_bit_denom": 1760,
+            "full": [
+              6,
+              5,
+              5,
+              6,
+              5,
+              5
+            ],
+            "n": 80,
+            "predicted_free_ones": [
+              1341,
+              1033,
+              812,
+              712,
+              692,
+              687
+            ]
+          },
+          "random-pinned": {
+            "correct_free_bits": [
+              274,
+              274,
+              281,
+              281,
+              277,
+              277
+            ],
+            "equation_denom": 960,
+            "equations": [
+              791,
+              794,
+              816,
+              839,
+              835,
+              835
+            ],
+            "free_bit_denom": 320,
+            "full": [
+              5,
+              5,
+              5,
+              6,
+              5,
+              5
+            ],
+            "n": 20,
+            "predicted_free_ones": [
+              173,
+              177,
+              170,
+              164,
+              162,
+              162
+            ]
+          },
+          "random-unpinned": {
+            "correct_free_bits": [
+              771,
+              749,
+              737,
+              735,
+              733,
+              728
+            ],
+            "equation_denom": 2880,
+            "equations": [
+              1363,
+              1438,
+              1477,
+              1459,
+              1463,
+              1458
+            ],
+            "free_bit_denom": 1440,
+            "full": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 60,
+            "predicted_free_ones": [
+              1168,
+              856,
+              642,
+              548,
+              530,
+              525
+            ]
+          }
+        },
+        "warm": {
+          "random": {
+            "correct_free_bits": [
+              1052,
+              1065,
+              1074,
+              1074,
+              1074,
+              1074
+            ],
+            "equation_denom": 3840,
+            "equations": [
+              2294,
+              2322,
+              2343,
+              2343,
+              2343,
+              2343
+            ],
+            "free_bit_denom": 1760,
+            "full": [
+              14,
+              14,
+              14,
+              14,
+              14,
+              14
+            ],
+            "n": 80,
+            "predicted_free_ones": [
+              1522,
+              1095,
+              1002,
+              1002,
+              1002,
+              1002
+            ]
+          },
+          "random-pinned": {
+            "correct_free_bits": [
+              313,
+              313,
+              313,
+              313,
+              313,
+              313
+            ],
+            "equation_denom": 960,
+            "equations": [
+              939,
+              939,
+              939,
+              939,
+              939,
+              939
+            ],
+            "free_bit_denom": 320,
+            "full": [
+              14,
+              14,
+              14,
+              14,
+              14,
+              14
+            ],
+            "n": 20,
+            "predicted_free_ones": [
+              162,
+              162,
+              162,
+              162,
+              162,
+              162
+            ]
+          },
+          "random-unpinned": {
+            "correct_free_bits": [
+              739,
+              752,
+              761,
+              761,
+              761,
+              761
+            ],
+            "equation_denom": 2880,
+            "equations": [
+              1355,
+              1383,
+              1404,
+              1404,
+              1404,
+              1404
+            ],
+            "free_bit_denom": 1440,
+            "full": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 60,
+            "predicted_free_ones": [
+              1360,
+              933,
+              840,
+              840,
+              840,
+              840
+            ]
+          }
+        }
+      },
+      "320": {
+        "scratch": {
+          "random": {
+            "correct_free_bits": [
+              1003,
+              1009,
+              1033,
+              1042,
+              1042,
+              1046
+            ],
+            "equation_denom": 3840,
+            "equations": [
+              2185,
+              2286,
+              2342,
+              2343,
+              2330,
+              2339
+            ],
+            "free_bit_denom": 1760,
+            "full": [
+              5,
+              6,
+              6,
+              6,
+              6,
+              6
+            ],
+            "n": 80,
+            "predicted_free_ones": [
+              1065,
+              779,
+              777,
+              852,
+              828,
+              822
+            ]
+          },
+          "random-pinned": {
+            "correct_free_bits": [
+              289,
+              292,
+              300,
+              299,
+              299,
+              299
+            ],
+            "equation_denom": 960,
+            "equations": [
+              832,
+              853,
+              886,
+              885,
+              885,
+              885
+            ],
+            "free_bit_denom": 320,
+            "full": [
+              5,
+              5,
+              6,
+              6,
+              6,
+              6
+            ],
+            "n": 20,
+            "predicted_free_ones": [
+              170,
+              163,
+              161,
+              162,
+              162,
+              162
+            ]
+          },
+          "random-unpinned": {
+            "correct_free_bits": [
+              714,
+              717,
+              733,
+              743,
+              743,
+              747
+            ],
+            "equation_denom": 2880,
+            "equations": [
+              1353,
+              1433,
+              1456,
+              1458,
+              1445,
+              1454
+            ],
+            "free_bit_denom": 1440,
+            "full": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 60,
+            "predicted_free_ones": [
+              895,
+              616,
+              616,
+              690,
+              666,
+              660
+            ]
+          }
+        },
+        "warm": {
+          "random": {
+            "correct_free_bits": [
+              1064,
+              1050,
+              1058,
+              1058,
+              1058,
+              1058
+            ],
+            "equation_denom": 3840,
+            "equations": [
+              2254,
+              2305,
+              2354,
+              2354,
+              2354,
+              2354
+            ],
+            "free_bit_denom": 1760,
+            "full": [
+              13,
+              13,
+              13,
+              13,
+              13,
+              13
+            ],
+            "n": 80,
+            "predicted_free_ones": [
+              1468,
+              908,
+              830,
+              830,
+              830,
+              830
+            ]
+          },
+          "random-pinned": {
+            "correct_free_bits": [
+              312,
+              312,
+              312,
+              312,
+              312,
+              312
+            ],
+            "equation_denom": 960,
+            "equations": [
+              936,
+              936,
+              936,
+              936,
+              936,
+              936
+            ],
+            "free_bit_denom": 320,
+            "full": [
+              13,
+              13,
+              13,
+              13,
+              13,
+              13
+            ],
+            "n": 20,
+            "predicted_free_ones": [
+              161,
+              161,
+              161,
+              161,
+              161,
+              161
+            ]
+          },
+          "random-unpinned": {
+            "correct_free_bits": [
+              752,
+              738,
+              746,
+              746,
+              746,
+              746
+            ],
+            "equation_denom": 2880,
+            "equations": [
+              1318,
+              1369,
+              1418,
+              1418,
+              1418,
+              1418
+            ],
+            "free_bit_denom": 1440,
+            "full": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 60,
+            "predicted_free_ones": [
+              1307,
+              747,
+              669,
+              669,
+              669,
+              669
+            ]
+          }
+        }
+      },
+      "80": {
+        "scratch": {
+          "random": {
+            "correct_free_bits": [
+              1003,
+              993,
+              968,
+              977,
+              986,
+              987
+            ],
+            "equation_denom": 3840,
+            "equations": [
+              2020,
+              2184,
+              2275,
+              2363,
+              2368,
+              2375
+            ],
+            "free_bit_denom": 1760,
+            "full": [
+              0,
+              1,
+              2,
+              5,
+              4,
+              4
+            ],
+            "n": 80,
+            "predicted_free_ones": [
+              1251,
+              889,
+              472,
+              427,
+              426,
+              417
+            ]
+          },
+          "random-pinned": {
+            "correct_free_bits": [
+              236,
+              249,
+              256,
+              271,
+              275,
+              276
+            ],
+            "equation_denom": 960,
+            "equations": [
+              659,
+              699,
+              712,
+              775,
+              781,
+              800
+            ],
+            "free_bit_denom": 320,
+            "full": [
+              0,
+              1,
+              2,
+              5,
+              4,
+              4
+            ],
+            "n": 20,
+            "predicted_free_ones": [
+              199,
+              196,
+              187,
+              176,
+              170,
+              165
+            ]
+          },
+          "random-unpinned": {
+            "correct_free_bits": [
+              767,
+              744,
+              712,
+              706,
+              711,
+              711
+            ],
+            "equation_denom": 2880,
+            "equations": [
+              1361,
+              1485,
+              1563,
+              1588,
+              1587,
+              1575
+            ],
+            "free_bit_denom": 1440,
+            "full": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 60,
+            "predicted_free_ones": [
+              1052,
+              693,
+              285,
+              251,
+              256,
+              252
+            ]
+          }
+        },
+        "warm": {
+          "random": {
+            "correct_free_bits": [
+              1046,
+              1072,
+              1055,
+              1069,
+              1069,
+              1069
+            ],
+            "equation_denom": 3840,
+            "equations": [
+              2199,
+              2173,
+              2240,
+              2286,
+              2286,
+              2286
+            ],
+            "free_bit_denom": 1760,
+            "full": [
+              13,
+              13,
+              14,
+              14,
+              14,
+              14
+            ],
+            "n": 80,
+            "predicted_free_ones": [
+              1444,
+              1110,
+              807,
+              761,
+              761,
+              761
+            ]
+          },
+          "random-pinned": {
+            "correct_free_bits": [
+              312,
+              312,
+              313,
+              313,
+              313,
+              313
+            ],
+            "equation_denom": 960,
+            "equations": [
+              936,
+              936,
+              942,
+              942,
+              942,
+              942
+            ],
+            "free_bit_denom": 320,
+            "full": [
+              13,
+              13,
+              14,
+              14,
+              14,
+              14
+            ],
+            "n": 20,
+            "predicted_free_ones": [
+              161,
+              161,
+              160,
+              160,
+              160,
+              160
+            ]
+          },
+          "random-unpinned": {
+            "correct_free_bits": [
+              734,
+              760,
+              742,
+              756,
+              756,
+              756
+            ],
+            "equation_denom": 2880,
+            "equations": [
+              1263,
+              1237,
+              1298,
+              1344,
+              1344,
+              1344
+            ],
+            "free_bit_denom": 1440,
+            "full": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 60,
+            "predicted_free_ones": [
+              1283,
+              949,
+              647,
+              601,
+              601,
+              601
+            ]
+          }
+        }
+      }
+    },
+    "strm": {
+      "160": {
+        "scratch": {
+          "random": {
+            "correct_free_bits": [
+              876,
+              876,
+              885,
+              876,
+              876,
+              876
+            ],
+            "equation_denom": 3840,
+            "equations": [
+              1984,
+              1984,
+              1900,
+              1984,
+              1984,
+              1984
+            ],
+            "free_bit_denom": 1760,
+            "full": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 80,
+            "predicted_free_ones": [
+              0,
+              0,
+              1719,
+              0,
+              0,
+              0
+            ]
+          },
+          "random-pinned": {
+            "correct_free_bits": [
+              161,
+              161,
+              160,
+              161,
+              161,
+              161
+            ],
+            "equation_denom": 960,
+            "equations": [
+              514,
+              514,
+              490,
+              514,
+              514,
+              514
+            ],
+            "free_bit_denom": 320,
+            "full": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 20,
+            "predicted_free_ones": [
+              0,
+              0,
+              279,
+              0,
+              0,
+              0
+            ]
+          },
+          "random-unpinned": {
+            "correct_free_bits": [
+              715,
+              715,
+              725,
+              715,
+              715,
+              715
+            ],
+            "equation_denom": 2880,
+            "equations": [
+              1470,
+              1470,
+              1410,
+              1470,
+              1470,
+              1470
+            ],
+            "free_bit_denom": 1440,
+            "full": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 60,
+            "predicted_free_ones": [
+              0,
+              0,
+              1440,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "warm": {
+          "random": {
+            "correct_free_bits": [
+              1042,
+              1041,
+              1040,
+              1013,
+              1007,
+              1003
+            ],
+            "equation_denom": 3840,
+            "equations": [
+              2211,
+              2349,
+              2352,
+              2595,
+              2747,
+              2377
+            ],
+            "free_bit_denom": 1760,
+            "full": [
+              16,
+              17,
+              16,
+              12,
+              7,
+              10
+            ],
+            "n": 80,
+            "predicted_free_ones": [
+              1548,
+              1597,
+              1596,
+              217,
+              345,
+              655
+            ]
+          },
+          "random-pinned": {
+            "correct_free_bits": [
+              312,
+              316,
+              315,
+              310,
+              301,
+              300
+            ],
+            "equation_denom": 960,
+            "equations": [
+              929,
+              939,
+              942,
+              920,
+              879,
+              872
+            ],
+            "free_bit_denom": 320,
+            "full": [
+              16,
+              17,
+              16,
+              12,
+              7,
+              10
+            ],
+            "n": 20,
+            "predicted_free_ones": [
+              151,
+              157,
+              156,
+              155,
+              146,
+              155
+            ]
+          },
+          "random-unpinned": {
+            "correct_free_bits": [
+              730,
+              725,
+              725,
+              703,
+              706,
+              703
+            ],
+            "equation_denom": 2880,
+            "equations": [
+              1282,
+              1410,
+              1410,
+              1675,
+              1868,
+              1505
+            ],
+            "free_bit_denom": 1440,
+            "full": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 60,
+            "predicted_free_ones": [
+              1397,
+              1440,
+              1440,
+              62,
+              199,
+              500
+            ]
+          }
+        }
+      },
+      "320": {
+        "scratch": {
+          "random": {
+            "correct_free_bits": [
+              876,
+              876,
+              883,
+              866,
+              869,
+              876
+            ],
+            "equation_denom": 3840,
+            "equations": [
+              1984,
+              1984,
+              1906,
+              2110,
+              2234,
+              1984
+            ],
+            "free_bit_denom": 1760,
+            "full": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 80,
+            "predicted_free_ones": [
+              0,
+              0,
+              1759,
+              1692,
+              85,
+              0
+            ]
+          },
+          "random-pinned": {
+            "correct_free_bits": [
+              161,
+              161,
+              158,
+              161,
+              164,
+              161
+            ],
+            "equation_denom": 960,
+            "equations": [
+              514,
+              514,
+              496,
+              524,
+              548,
+              514
+            ],
+            "free_bit_denom": 320,
+            "full": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 20,
+            "predicted_free_ones": [
+              0,
+              0,
+              319,
+              310,
+              17,
+              0
+            ]
+          },
+          "random-unpinned": {
+            "correct_free_bits": [
+              715,
+              715,
+              725,
+              705,
+              705,
+              715
+            ],
+            "equation_denom": 2880,
+            "equations": [
+              1470,
+              1470,
+              1410,
+              1586,
+              1686,
+              1470
+            ],
+            "free_bit_denom": 1440,
+            "full": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 60,
+            "predicted_free_ones": [
+              0,
+              0,
+              1440,
+              1382,
+              68,
+              0
+            ]
+          }
+        },
+        "warm": {
+          "random": {
+            "correct_free_bits": [
+              1033,
+              1051,
+              1046,
+              1024,
+              1006,
+              1016
+            ],
+            "equation_denom": 3840,
+            "equations": [
+              2422,
+              2280,
+              2397,
+              2781,
+              2478,
+              2703
+            ],
+            "free_bit_denom": 1760,
+            "full": [
+              18,
+              20,
+              20,
+              19,
+              16,
+              15
+            ],
+            "n": 80,
+            "predicted_free_ones": [
+              159,
+              1571,
+              1586,
+              292,
+              642,
+              1268
+            ]
+          },
+          "random-pinned": {
+            "correct_free_bits": [
+              318,
+              320,
+              320,
+              318,
+              313,
+              310
+            ],
+            "equation_denom": 960,
+            "equations": [
+              952,
+              960,
+              960,
+              951,
+              926,
+              913
+            ],
+            "free_bit_denom": 320,
+            "full": [
+              18,
+              20,
+              20,
+              19,
+              16,
+              15
+            ],
+            "n": 20,
+            "predicted_free_ones": [
+              159,
+              159,
+              159,
+              159,
+              164,
+              165
+            ]
+          },
+          "random-unpinned": {
+            "correct_free_bits": [
+              715,
+              731,
+              726,
+              706,
+              693,
+              706
+            ],
+            "equation_denom": 2880,
+            "equations": [
+              1470,
+              1320,
+              1437,
+              1830,
+              1552,
+              1790
+            ],
+            "free_bit_denom": 1440,
+            "full": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 60,
+            "predicted_free_ones": [
+              0,
+              1412,
+              1427,
+              133,
+              478,
+              1103
+            ]
+          }
+        }
+      },
+      "80": {
+        "scratch": {
+          "random": {
+            "correct_free_bits": [
+              876,
+              876,
+              870,
+              866,
+              870,
+              876
+            ],
+            "equation_denom": 3840,
+            "equations": [
+              1984,
+              1984,
+              2306,
+              2114,
+              2440,
+              1984
+            ],
+            "free_bit_denom": 1760,
+            "full": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 80,
+            "predicted_free_ones": [
+              0,
+              0,
+              1292,
+              1688,
+              206,
+              0
+            ]
+          },
+          "random-pinned": {
+            "correct_free_bits": [
+              161,
+              161,
+              163,
+              159,
+              165,
+              161
+            ],
+            "equation_denom": 960,
+            "equations": [
+              514,
+              514,
+              501,
+              532,
+              565,
+              514
+            ],
+            "free_bit_denom": 320,
+            "full": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 20,
+            "predicted_free_ones": [
+              0,
+              0,
+              130,
+              304,
+              24,
+              0
+            ]
+          },
+          "random-unpinned": {
+            "correct_free_bits": [
+              715,
+              715,
+              707,
+              707,
+              705,
+              715
+            ],
+            "equation_denom": 2880,
+            "equations": [
+              1470,
+              1470,
+              1805,
+              1582,
+              1875,
+              1470
+            ],
+            "free_bit_denom": 1440,
+            "full": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 60,
+            "predicted_free_ones": [
+              0,
+              0,
+              1162,
+              1384,
+              182,
+              0
+            ]
+          }
+        },
+        "warm": {
+          "random": {
+            "correct_free_bits": [
+              1024,
+              1036,
+              1037,
+              1004,
+              985,
+              962
+            ],
+            "equation_denom": 3840,
+            "equations": [
+              2385,
+              2340,
+              2341,
+              2718,
+              2713,
+              2532
+            ],
+            "free_bit_denom": 1760,
+            "full": [
+              14,
+              12,
+              13,
+              7,
+              3,
+              1
+            ],
+            "n": 80,
+            "predicted_free_ones": [
+              152,
+              1594,
+              1595,
+              292,
+              327,
+              468
+            ]
+          },
+          "random-pinned": {
+            "correct_free_bits": [
+              309,
+              311,
+              312,
+              297,
+              289,
+              270
+            ],
+            "equation_denom": 960,
+            "equations": [
+              915,
+              930,
+              931,
+              873,
+              838,
+              758
+            ],
+            "free_bit_denom": 320,
+            "full": [
+              14,
+              12,
+              13,
+              7,
+              3,
+              1
+            ],
+            "n": 20,
+            "predicted_free_ones": [
+              152,
+              154,
+              155,
+              146,
+              146,
+              131
+            ]
+          },
+          "random-unpinned": {
+            "correct_free_bits": [
+              715,
+              725,
+              725,
+              707,
+              696,
+              692
+            ],
+            "equation_denom": 2880,
+            "equations": [
+              1470,
+              1410,
+              1410,
+              1845,
+              1875,
+              1774
+            ],
+            "free_bit_denom": 1440,
+            "full": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "n": 60,
+            "predicted_free_ones": [
+              0,
+              1440,
+              1440,
+              146,
+              181,
+              337
+            ]
+          }
+        }
+      }
+    }
+  },
+  "production": "random DEV only; no chains or held",
+  "scratch_raw_stage_exact_agreement_K128": {
+    "attention": {
+      "cap128_160_vs_320_equal_boards": 0,
+      "cap128_80_vs_160_equal_boards": 0,
+      "total": 80
+    },
+    "pairs": {
+      "cap128_160_vs_320_equal_boards": 45,
+      "cap128_80_vs_160_equal_boards": 30,
+      "total": 80
+    },
+    "strm": {
+      "cap128_160_vs_320_equal_boards": 80,
+      "cap128_80_vs_160_equal_boards": 80,
+      "total": 80
+    }
+  },
+  "seed": 29,
+  "shape": [
+    80,
+    48,
+    81
+  ],
+  "stages": [
+    80,
+    160,
+    320
+  ]
+}

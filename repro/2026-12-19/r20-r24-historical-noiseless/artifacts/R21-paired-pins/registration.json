@@ -1,0 +1,338 @@
+{
+  "blocked_exact_named": 816,
+  "mean_starts": [
+    10.5,
+    10.114583333333334,
+    12.625
+  ],
+  "pre_draw": {
+    "M": 48,
+    "N_active": 24,
+    "actors": {
+      "attention-N0-frozen-s11": {
+        "kind": "frozen",
+        "sha": "3018342e0d88dabc6dacbcd615c8d41e9cdd103a911b0f3e2fc2ca0f9d3b1051",
+        "weights": "artifacts/E10/clampfast/ebr-masked-s11/12800.pt"
+      },
+      "attention-N0-frozen-s29": {
+        "kind": "frozen",
+        "sha": "479cb85641df0f22951e380cd5635b74282436565fd733ce084d6e5cda729a93",
+        "weights": "artifacts/E10/clampfast/ebr-masked-s29/12800.pt"
+      },
+      "attention-N0-frozen-s53": {
+        "kind": "frozen",
+        "sha": "84ee6d3399d4921216854e8aaea59f9fddea74957ec120d6932c24238e1df045",
+        "weights": "artifacts/E10/clampfast/ebr-masked-s53/12800.pt"
+      },
+      "attention-N24-long-s11": {
+        "backend": {
+          "numpy": "2.4.6",
+          "platform": "darwin",
+          "python": "3.11.0 | packaged by conda-forge | (main, Jan 14 2023, 12:25:12) [Clang 14.0.6 ]",
+          "threads": 1,
+          "torch": "2.8.0"
+        },
+        "input_index_sha": "8a71f9f3b2fbe9f41b12d3a967632dc58197d2107a35524b915c6984fd3c70f0",
+        "kind": "fit",
+        "parent_sha": "3018342e0d88dabc6dacbcd615c8d41e9cdd103a911b0f3e2fc2ca0f9d3b1051",
+        "receipt_sha": "a16edc6faa39991738eb77e463e0c9c1c468ea5dec92ad68a021435d71d4b252",
+        "sha": "884f4c7ece42bcb123702605d5f5487fe3b6676a45b01ef88c4f3aff1693f2aa",
+        "summary": {
+          "actual_module_invocations": 20550,
+          "board_latent_steps": 246600,
+          "cpu_s": 238.1818320000001,
+          "formula_draws": 2560,
+          "gradient_norm": 1389.143310546875,
+          "labels_seen": 56320,
+          "loss": 3.706484012722769,
+          "opt_steps": 320,
+          "optimizer_wall_s": 247.8314755540341,
+          "state_sha": "d66137e66cbfb80ee5fec52a81dfc8a65bbb14427e62abb9ff7262818af6513f"
+        },
+        "term": "fits/attention-N24-long-s11/complete.json",
+        "weights": "fits/attention-N24-long-s11/320.pt"
+      },
+      "attention-N24-long-s29": {
+        "backend": {
+          "numpy": "2.5.5",
+          "platform": "linux",
+          "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+          "threads": 1,
+          "torch": "2.8.0+cpu"
+        },
+        "input_index_sha": "82077fae271d4dc7975664c51d6863e1ab5a45634bc2fa97b1279ae5846b3669",
+        "kind": "fit",
+        "parent_sha": "479cb85641df0f22951e380cd5635b74282436565fd733ce084d6e5cda729a93",
+        "receipt_sha": "7e4448f3f6cae992e182e0e9c9068f3b2a7508ae54dc809fad132de214a4d222",
+        "sha": "4675484676e8610a8b501525c2ad62fffc48b24d6567ef6b516a2a490e31f006",
+        "summary": {
+          "actual_module_invocations": 20534,
+          "board_latent_steps": 246408,
+          "cpu_s": 179.33316538599996,
+          "formula_draws": 2560,
+          "gradient_norm": 15.741127014160156,
+          "labels_seen": 56432,
+          "loss": 1.707753121513166,
+          "opt_steps": 320,
+          "optimizer_wall_s": 179.86509084400313,
+          "state_sha": "5aec56afac59346d8668963209fb2b1f858be6e9bafe1633b54eb77432cf2a6a"
+        },
+        "term": "fits/attention-N24-long-s29/complete.json",
+        "weights": "fits/attention-N24-long-s29/320.pt"
+      },
+      "attention-N24-long-s53": {
+        "backend": {
+          "numpy": "2.4.6",
+          "platform": "darwin",
+          "python": "3.11.0 | packaged by conda-forge | (main, Jan 14 2023, 12:25:12) [Clang 14.0.6 ]",
+          "threads": 1,
+          "torch": "2.8.0"
+        },
+        "input_index_sha": "638ad22f9b60c259d917371b5dca18f791b7152e5eda9797456265186c468807",
+        "kind": "fit",
+        "parent_sha": "84ee6d3399d4921216854e8aaea59f9fddea74957ec120d6932c24238e1df045",
+        "receipt_sha": "17a177f8c2b1c7e1ec240a0749dbfc8054cc5c6b997eead6616c10083184127b",
+        "sha": "0574ffde354a035d97820829073104651a85aa2f36ec035af6c10222761fc9e2",
+        "summary": {
+          "actual_module_invocations": 20432,
+          "board_latent_steps": 245184,
+          "cpu_s": 174.5534300000002,
+          "formula_draws": 2560,
+          "gradient_norm": 80.39241790771484,
+          "labels_seen": 56608,
+          "loss": 1.8793106125423482,
+          "opt_steps": 320,
+          "optimizer_wall_s": 179.1174460472539,
+          "state_sha": "ccfa97a8434072c97dd3d0030b34af767371d8e1d05f4d7ebd8dddb1458325b6"
+        },
+        "term": "fits/attention-N24-long-s53/complete.json",
+        "weights": "fits/attention-N24-long-s53/320.pt"
+      },
+      "pairs-N0-frozen-s11": {
+        "kind": "frozen",
+        "sha": "d541fb453145bdb8cd227ecad5526fd529b5c15ac22d84f4516bb75cd26fa5bb",
+        "weights": "artifacts/E10/pairs/high/ebr-masked-s11/12800.pt"
+      },
+      "pairs-N0-frozen-s29": {
+        "kind": "frozen",
+        "sha": "e77e18463675719e7be9f953207f71952a9ae561636aa8fe68034dba16139caf",
+        "weights": "artifacts/E10/pairs/high/ebr-masked-s29/12800.pt"
+      },
+      "pairs-N0-frozen-s53": {
+        "kind": "frozen",
+        "sha": "0c9e1033a63c3714532db098811f90a3e90025a08b5dc2d8f5589fbdb0d3cad0",
+        "weights": "artifacts/E10/pairs/high/ebr-masked-s53/12800.pt"
+      },
+      "pairs-N24-long-s11": {
+        "backend": {
+          "numpy": "2.4.6",
+          "platform": "darwin",
+          "python": "3.11.0 | packaged by conda-forge | (main, Jan 14 2023, 12:25:12) [Clang 14.0.6 ]",
+          "threads": 1,
+          "torch": "2.8.0"
+        },
+        "input_index_sha": "8a71f9f3b2fbe9f41b12d3a967632dc58197d2107a35524b915c6984fd3c70f0",
+        "kind": "fit",
+        "parent_sha": "d541fb453145bdb8cd227ecad5526fd529b5c15ac22d84f4516bb75cd26fa5bb",
+        "receipt_sha": "e848987d2bcff2e6738010c0fa25da9a8cc5e3daf034dd4ed1e176c0c22472d2",
+        "sha": "faa79bf32d9860856e0e2f2d37ee1cde891d59a9d7de022672cdb551ae5be87f",
+        "summary": {
+          "actual_module_invocations": 20550,
+          "board_latent_steps": 246600,
+          "cpu_s": 19.051804999999952,
+          "formula_draws": 2560,
+          "gradient_norm": 7.791546821594238,
+          "labels_seen": 56320,
+          "loss": 0.7057210089289313,
+          "opt_steps": 320,
+          "optimizer_wall_s": 19.23862732446287,
+          "state_sha": "e1931cc0883bec35f41ca0619b95e375b2ebe18965bd3fc322f514d25a8d6cf8"
+        },
+        "term": "pair-pin-v1/fits/pairs-N24-long-s11/complete.json",
+        "weights": "pair-pin-v1/fits/pairs-N24-long-s11/320.pt"
+      },
+      "pairs-N24-long-s29": {
+        "backend": {
+          "numpy": "2.5.5",
+          "platform": "linux",
+          "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+          "threads": 1,
+          "torch": "2.8.0+cpu"
+        },
+        "input_index_sha": "82077fae271d4dc7975664c51d6863e1ab5a45634bc2fa97b1279ae5846b3669",
+        "kind": "fit",
+        "parent_sha": "e77e18463675719e7be9f953207f71952a9ae561636aa8fe68034dba16139caf",
+        "receipt_sha": "dfa20be5f39bf51b1841cca080b7c07981a77af2de91888abb90d3b01d0b2684",
+        "sha": "7c9b786a4f3c8220d3ade3ee40f0d7718715f8b248e35107cd1eccbed365f851",
+        "summary": {
+          "actual_module_invocations": 20534,
+          "board_latent_steps": 246408,
+          "cpu_s": 27.95666731600004,
+          "formula_draws": 2560,
+          "gradient_norm": 1.6830116510391235,
+          "labels_seen": 56432,
+          "loss": 0.6493633451357694,
+          "opt_steps": 320,
+          "optimizer_wall_s": 28.023205282122944,
+          "state_sha": "ebc22969ad1ce5f9d481d985370c600090ff689651afdc19d518c04f305aad9a"
+        },
+        "term": "pair-pin-v1/fits/pairs-N24-long-s29/complete.json",
+        "weights": "pair-pin-v1/fits/pairs-N24-long-s29/320.pt"
+      },
+      "pairs-N24-long-s53": {
+        "backend": {
+          "numpy": "2.4.6",
+          "platform": "darwin",
+          "python": "3.11.0 | packaged by conda-forge | (main, Jan 14 2023, 12:25:12) [Clang 14.0.6 ]",
+          "threads": 1,
+          "torch": "2.8.0"
+        },
+        "input_index_sha": "638ad22f9b60c259d917371b5dca18f791b7152e5eda9797456265186c468807",
+        "kind": "fit",
+        "parent_sha": "0c9e1033a63c3714532db098811f90a3e90025a08b5dc2d8f5589fbdb0d3cad0",
+        "receipt_sha": "52ec522969c3f293e1bfd32c504a7286c726966e32c8fe3b6e7048404b9eb490",
+        "sha": "6f9716d1a1c4bd274570505d7d03a86eb44d8d5f401579e5d01be0e43119a13c",
+        "summary": {
+          "actual_module_invocations": 20432,
+          "board_latent_steps": 245184,
+          "cpu_s": 18.499447999999987,
+          "formula_draws": 2560,
+          "gradient_norm": 7.748006820678711,
+          "labels_seen": 56608,
+          "loss": 0.6127249647012503,
+          "opt_steps": 320,
+          "optimizer_wall_s": 18.673742173588835,
+          "state_sha": "ceab9b8d804a9a1f7c04c05b1b5cbcd44d4e9dfe1f6b645df7f367ee751fc671"
+        },
+        "term": "pair-pin-v1/fits/pairs-N24-long-s53/complete.json",
+        "weights": "pair-pin-v1/fits/pairs-N24-long-s53/320.pt"
+      },
+      "strm-N0-frozen-s11": {
+        "kind": "frozen",
+        "sha": "edc746f02165e78f441587d040d9af54b5e944f7ba750de4ec07ca9bd3c79842",
+        "weights": "artifacts/E09/graph/strm-masked-s11/12800.pt"
+      },
+      "strm-N0-frozen-s29": {
+        "kind": "frozen",
+        "sha": "a6bd0d5ef54b551797c3add05897c1aa7d3f0819d84b4650b4668ec976caf470",
+        "weights": "artifacts/E09/graph/strm-masked-s29/12800.pt"
+      },
+      "strm-N0-frozen-s53": {
+        "kind": "frozen",
+        "sha": "80dda52fc12089da07fd383bf44e97ece0af76df371a51d6d1aa0001ac496f86",
+        "weights": "artifacts/E09/graph/strm-masked-s53/12800.pt"
+      },
+      "strm-N24-long-s11": {
+        "backend": {
+          "numpy": "2.4.6",
+          "platform": "darwin",
+          "python": "3.11.0 | packaged by conda-forge | (main, Jan 14 2023, 12:25:12) [Clang 14.0.6 ]",
+          "threads": 1,
+          "torch": "2.8.0"
+        },
+        "input_index_sha": "8a71f9f3b2fbe9f41b12d3a967632dc58197d2107a35524b915c6984fd3c70f0",
+        "kind": "fit",
+        "parent_sha": "edc746f02165e78f441587d040d9af54b5e944f7ba750de4ec07ca9bd3c79842",
+        "receipt_sha": "125e1bc6d78ea38e414644b900e2aae01731b028314cef43551d3c92ec42840d",
+        "sha": "dd3d49a8648d32a33e1801b01a1a4bd285a57ee723544c1e28dc8b5680353825",
+        "summary": {
+          "actual_module_invocations": 10275,
+          "board_latent_steps": 82200,
+          "cpu_s": 29.380376999999985,
+          "formula_draws": 2560,
+          "gradient_norm": 3.0635826587677,
+          "labels_seen": 56320,
+          "loss": 0.5074398133175824,
+          "opt_steps": 320,
+          "optimizer_wall_s": 30.08703421370592,
+          "state_sha": "e4a20ec7914821ae5c6e1fef7a6eaa702e9351e4aa4c1b432c8a7772c5563cf8"
+        },
+        "term": "fits/strm-N24-long-s11/complete.json",
+        "weights": "fits/strm-N24-long-s11/320.pt"
+      },
+      "strm-N24-long-s29": {
+        "backend": {
+          "numpy": "2.5.5",
+          "platform": "linux",
+          "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+          "threads": 1,
+          "torch": "2.8.0+cpu"
+        },
+        "input_index_sha": "82077fae271d4dc7975664c51d6863e1ab5a45634bc2fa97b1279ae5846b3669",
+        "kind": "fit",
+        "parent_sha": "a6bd0d5ef54b551797c3add05897c1aa7d3f0819d84b4650b4668ec976caf470",
+        "receipt_sha": "0d6abf29916a118e8a20b572afe1e06eea74c3dda9fa3edfe6a2757f2013c303",
+        "sha": "896e25b26d78d9cf9390e37411e8cc72e14596a64aa49a5ab159f67b14dcb80c",
+        "summary": {
+          "actual_module_invocations": 10267,
+          "board_latent_steps": 82136,
+          "cpu_s": 32.15739079399997,
+          "formula_draws": 2560,
+          "gradient_norm": 0.25889852643013,
+          "labels_seen": 56432,
+          "loss": 0.5797622682855346,
+          "opt_steps": 320,
+          "optimizer_wall_s": 32.17196341887757,
+          "state_sha": "abf3bf365316ada9430c19598a83a9248694766ebd7d5036cac7a66697d433be"
+        },
+        "term": "fits/strm-N24-long-s29/complete.json",
+        "weights": "fits/strm-N24-long-s29/320.pt"
+      },
+      "strm-N24-long-s53": {
+        "backend": {
+          "numpy": "2.4.6",
+          "platform": "darwin",
+          "python": "3.11.0 | packaged by conda-forge | (main, Jan 14 2023, 12:25:12) [Clang 14.0.6 ]",
+          "threads": 1,
+          "torch": "2.8.0"
+        },
+        "input_index_sha": "638ad22f9b60c259d917371b5dca18f791b7152e5eda9797456265186c468807",
+        "kind": "fit",
+        "parent_sha": "80dda52fc12089da07fd383bf44e97ece0af76df371a51d6d1aa0001ac496f86",
+        "receipt_sha": "af5259093d3a335399226e549191dec481685ec7cd80d5c690ad962832fa9455",
+        "sha": "d44d51be59c9db16c9e46f6fa70bd047b8f43353971c9e78b8f2f386ac7e3ad4",
+        "summary": {
+          "actual_module_invocations": 10216,
+          "board_latent_steps": 81728,
+          "cpu_s": 25.650072999999978,
+          "formula_draws": 2560,
+          "gradient_norm": 0.8323479890823364,
+          "labels_seen": 56608,
+          "loss": 0.5760317248362881,
+          "opt_steps": 320,
+          "optimizer_wall_s": 26.331904339254834,
+          "state_sha": "6e46d864119baed0106ce28e59dbbc0cefda17635b3cb7953dd76b75715f1823"
+        },
+        "term": "fits/strm-N24-long-s53/complete.json",
+        "weights": "fits/strm-N24-long-s53/320.pt"
+      }
+    },
+    "caps": [
+      16,
+      32,
+      64,
+      96,
+      128
+    ],
+    "n": 96,
+    "only_mask_uses_A": true,
+    "seed": 68120977,
+    "seeded_placement_generation": true,
+    "source": {
+      "R20_grade": "c63907f36e58e847082fe956d450f5bc1f3eb154cbcee039f944ca1b73076729",
+      "actor": "c84094bc37f3ab0831a84d91fc8ad2f1504270cfbf440e1a0fdfa2d8c2706521",
+      "plan": "c15ffe679257d08532745883b338ec31d7bd2bd0be01e05d8d718e16e5f4c060",
+      "r20_selection": "5849613607e15f38abfea539b35a9579d0a734112e21a664ee7963fb302f396b",
+      "script": "9975449443805fdd866d941e535fba19bef30f1a9aa6a9a92b7d086f068fdf6c"
+    },
+    "views": [
+      "no-active-pins",
+      "random-eight",
+      "same-degree-placebo",
+      "more-local-starts"
+    ]
+  },
+  "pre_draw_sha": "83fec4d1a9e1de017d814b65e340773b6b62ca2bbd5dc89c9a8a6a50df72db10",
+  "raw_sha": "e09959216ae7f9c349943d3514c5b182e4b8213dd4a8f20e38832c8e675403e5",
+  "strict_local_increase": 67
+}

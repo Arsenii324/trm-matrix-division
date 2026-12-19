@@ -1,0 +1,174 @@
+{
+  "dev": "f5a146a8fd53f721d0ffe535882e1f8a047a822834271d2146001c98d78f1c5d",
+  "files_verified": 36,
+  "held_birth": "bd1a8c54fba49f95b632202ece8cf47807de9f5a0c2c442c32d589568bbca69c",
+  "lock_confirmed_free_at_close": true,
+  "old_external_jobs_touched": false,
+  "owned_seed": 29,
+  "report": "3a0ce5440ad107f3fb510af8f1e34d57bb9bf3d93e78854344df1eb91bdedd7e",
+  "result": "complete",
+  "same_H18_by_time": {
+    "attention": {
+      "chain": {
+        "64_to_128_same_pair": [
+          4,
+          0,
+          1,
+          43
+        ],
+        "whole_by_K": [
+          0,
+          2,
+          4,
+          5,
+          5
+        ]
+      },
+      "frozen": {
+        "64_to_128_same_pair": [
+          7,
+          0,
+          7,
+          34
+        ],
+        "whole_by_K": [
+          0,
+          4,
+          7,
+          14,
+          14
+        ]
+      },
+      "tree": {
+        "64_to_128_same_pair": [
+          5,
+          1,
+          1,
+          41
+        ],
+        "whole_by_K": [
+          0,
+          3,
+          6,
+          7,
+          6
+        ]
+      },
+      "tree_against_path_at128": [
+        0,
+        5,
+        6,
+        37
+      ]
+    },
+    "pairs": {
+      "chain": {
+        "64_to_128_same_pair": [
+          15,
+          2,
+          5,
+          26
+        ],
+        "whole_by_K": [
+          0,
+          0,
+          17,
+          19,
+          20
+        ]
+      },
+      "frozen": {
+        "64_to_128_same_pair": [
+          1,
+          2,
+          8,
+          37
+        ],
+        "whole_by_K": [
+          0,
+          0,
+          3,
+          6,
+          9
+        ]
+      },
+      "tree": {
+        "64_to_128_same_pair": [
+          7,
+          1,
+          20,
+          20
+        ],
+        "whole_by_K": [
+          0,
+          0,
+          8,
+          18,
+          27
+        ]
+      },
+      "tree_against_path_at128": [
+        15,
+        5,
+        12,
+        16
+      ]
+    },
+    "strm": {
+      "chain": {
+        "64_to_128_same_pair": [
+          40,
+          0,
+          3,
+          5
+        ],
+        "whole_by_K": [
+          0,
+          1,
+          40,
+          43,
+          43
+        ]
+      },
+      "frozen": {
+        "64_to_128_same_pair": [
+          0,
+          18,
+          0,
+          30
+        ],
+        "whole_by_K": [
+          0,
+          23,
+          18,
+          2,
+          0
+        ]
+      },
+      "tree": {
+        "64_to_128_same_pair": [
+          11,
+          5,
+          16,
+          16
+        ],
+        "whole_by_K": [
+          0,
+          0,
+          16,
+          26,
+          27
+        ]
+      },
+      "tree_against_path_at128": [
+        24,
+        19,
+        3,
+        2
+      ]
+    }
+  },
+  "selection": "b6238ed01eafe069038e6291bc7c03d33df9f700e7eb678fffc4771589c4b2ed",
+  "test": "9512038559ddb79be3e5c9d96158cd46e92f7ef9a7c6d565060a2447d5f062c5",
+  "train": "accc9b5f7975d605c8ad27b9649e6360316ee39b387cd02d256771926781d60c"
+}

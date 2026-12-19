@@ -1,0 +1,71 @@
+{
+  "ck": "896e25b26d78d9cf9390e37411e8cc72e14596a64aa49a5ab159f67b14dcb80c",
+  "clocks": [
+    {
+      "active_start_sha": {},
+      "actual_alpha": 0.0,
+      "batch": 8,
+      "compact": false,
+      "cpu_s": 2.5740450000000017,
+      "mean_cpu_ms": 26.81296875000002,
+      "microsteps": 128,
+      "n_chains": 1,
+      "physical_module_calls": 1536,
+      "physical_site_width": 81,
+      "recorded_output_ties": 0,
+      "start_sha": {},
+      "timing_kind": "one continued max-cap trace, instrumentation included",
+      "wall_s": 2.6610700819874182
+    },
+    {
+      "active_start_sha": {},
+      "actual_alpha": 0.0,
+      "batch": 8,
+      "compact": false,
+      "cpu_s": 2.7396399999999987,
+      "mean_cpu_ms": 28.537916666666657,
+      "microsteps": 128,
+      "n_chains": 1,
+      "physical_module_calls": 1536,
+      "physical_site_width": 81,
+      "recorded_output_ties": 0,
+      "start_sha": {},
+      "timing_kind": "one continued max-cap trace, instrumentation included",
+      "wall_s": 2.8118600400630385
+    },
+    {
+      "active_start_sha": {},
+      "actual_alpha": 0.0,
+      "batch": 8,
+      "compact": false,
+      "cpu_s": 2.4066589999999994,
+      "mean_cpu_ms": 25.06936458333333,
+      "microsteps": 128,
+      "n_chains": 1,
+      "physical_module_calls": 1536,
+      "physical_site_width": 81,
+      "recorded_output_ties": 0,
+      "start_sha": {},
+      "timing_kind": "one continued max-cap trace, instrumentation included",
+      "wall_s": 2.4567374967737123
+    },
+    {
+      "active_start_sha": {},
+      "actual_alpha": 0.0,
+      "batch": 8,
+      "compact": false,
+      "cpu_s": 2.404726000000002,
+      "mean_cpu_ms": 25.049229166666688,
+      "microsteps": 128,
+      "n_chains": 1,
+      "physical_module_calls": 1536,
+      "physical_site_width": 81,
+      "recorded_output_ties": 0,
+      "start_sha": {},
+      "timing_kind": "one continued max-cap trace, instrumentation included",
+      "wall_s": 2.4806869593448937
+    }
+  ],
+  "raw_sha": "2d467fbf12378fe66d646e30e76abdd2ed1f0d3b825d96d0fd8b1ca3d0005e99",
+  "select": "13feae66a7f9e6806940be936ed258e6c6afd611b486a34b6077a2abb1142056"
+}

@@ -1,0 +1,97 @@
+{
+  "synthetic": false,
+  "input_sha256": "fc74a3c836601aeeac224594d65e0991cb2a14a7b8a43742cac9999b86ad00a0",
+  "dev_selector_sha256": "5849613607e15f38abfea539b35a9579d0a734112e21a664ee7963fb302f396b",
+  "dev_display_key": "display_H",
+  "dev_central_informative_cells_at_K128": 6,
+  "source_sha256": "6dfc36cbc8dd0059eca66cbdc926b56022b3eef382c7df83c6b0a77556ccfaff",
+  "chain_rows": 2376,
+  "ignored_non_chain_rows": 2214,
+  "fit_seeds": [
+    11,
+    29,
+    53
+  ],
+  "same_pairs_per_fit_at_H": 48,
+  "train_k_input_labels": {
+    "short": "short",
+    "long": "long"
+  },
+  "H_display": [
+    6,
+    12,
+    18,
+    24
+  ],
+  "H_logged": [
+    6,
+    12,
+    18,
+    24,
+    30,
+    36
+  ],
+  "K_display": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64,
+    96,
+    128
+  ],
+  "K_logged": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64,
+    96,
+    128,
+    160
+  ],
+  "K_minmax_marks": [
+    16,
+    64,
+    128
+  ],
+  "full_is_both_complete_witnesses": true,
+  "far_is_both_far_bits": true,
+  "fit_range_not_CI": true,
+  "files": {
+    "R20-full-strm-through-K128.png": {
+      "bytes": 188030,
+      "sha256": "fb7011b821e9cec19eaec40bfd6b307031ca30da00c16121a891dea8f639b821"
+    },
+    "R20-far-strm-through-K128.png": {
+      "bytes": 186754,
+      "sha256": "db68ea520ef8a3a6ea19ad51a20082502fe0b88556277b35388430e786024d39"
+    },
+    "R20-full-attention-through-K128.png": {
+      "bytes": 153898,
+      "sha256": "ec48b92d511327c14bfed8b041b941ec00a59fad4d97390e11f9a69d1552b0ed"
+    },
+    "R20-far-attention-through-K128.png": {
+      "bytes": 176958,
+      "sha256": "1003601515687197c7b1a7deb1688dd00af36db9d9a075750d535a4494c70abb"
+    },
+    "R20-full-pairs-through-K128.png": {
+      "bytes": 181521,
+      "sha256": "08d221a64582fee21874546904b5f38c97903ac83e0ac1ed95b17103edf2489c"
+    },
+    "R20-far-pairs-through-K128.png": {
+      "bytes": 190029,
+      "sha256": "fa7080b89cd5283e26638a7e29883d206afe72ea58c995959e5fd8fe37ba34c0"
+    },
+    "R20-plot-values.csv": {
+      "bytes": 84814,
+      "sha256": "facc2b9ac52351a87c302cbee1b2e8c426f1571058d265854bbec99e617d8ba2"
+    }
+  }
+}

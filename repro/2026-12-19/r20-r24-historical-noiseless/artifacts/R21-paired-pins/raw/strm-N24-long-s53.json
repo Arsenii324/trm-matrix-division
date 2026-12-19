@@ -1,0 +1,71 @@
+{
+  "ck": "d44d51be59c9db16c9e46f6fa70bd047b8f43353971c9e78b8f2f386ac7e3ad4",
+  "clocks": [
+    {
+      "active_start_sha": {},
+      "actual_alpha": 0.0,
+      "batch": 8,
+      "compact": false,
+      "cpu_s": 2.6224010000000004,
+      "mean_cpu_ms": 27.316677083333335,
+      "microsteps": 128,
+      "n_chains": 1,
+      "physical_module_calls": 1536,
+      "physical_site_width": 81,
+      "recorded_output_ties": 0,
+      "start_sha": {},
+      "timing_kind": "one continued max-cap trace, instrumentation included",
+      "wall_s": 2.6903161661466584
+    },
+    {
+      "active_start_sha": {},
+      "actual_alpha": 0.0,
+      "batch": 8,
+      "compact": false,
+      "cpu_s": 2.7608400000000026,
+      "mean_cpu_ms": 28.758750000000024,
+      "microsteps": 128,
+      "n_chains": 1,
+      "physical_module_calls": 1536,
+      "physical_site_width": 81,
+      "recorded_output_ties": 0,
+      "start_sha": {},
+      "timing_kind": "one continued max-cap trace, instrumentation included",
+      "wall_s": 2.8239734161179513
+    },
+    {
+      "active_start_sha": {},
+      "actual_alpha": 0.0,
+      "batch": 8,
+      "compact": false,
+      "cpu_s": 2.3655160000000013,
+      "mean_cpu_ms": 24.640791666666683,
+      "microsteps": 128,
+      "n_chains": 1,
+      "physical_module_calls": 1536,
+      "physical_site_width": 81,
+      "recorded_output_ties": 0,
+      "start_sha": {},
+      "timing_kind": "one continued max-cap trace, instrumentation included",
+      "wall_s": 2.4078210840234533
+    },
+    {
+      "active_start_sha": {},
+      "actual_alpha": 0.0,
+      "batch": 8,
+      "compact": false,
+      "cpu_s": 2.486162,
+      "mean_cpu_ms": 25.897520833333335,
+      "microsteps": 128,
+      "n_chains": 1,
+      "physical_module_calls": 1536,
+      "physical_site_width": 81,
+      "recorded_output_ties": 0,
+      "start_sha": {},
+      "timing_kind": "one continued max-cap trace, instrumentation included",
+      "wall_s": 2.5703628310002387
+    }
+  ],
+  "raw_sha": "f069b11f353be8e66476fa3415a567f09ec9d4646df5b5b4e9298add482cb8a9",
+  "select": "13feae66a7f9e6806940be936ed258e6c6afd611b486a34b6077a2abb1142056"
+}

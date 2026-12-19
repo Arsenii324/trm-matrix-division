@@ -1,0 +1,11 @@
+{
+  "rule": "fixed 320, native alpha, one continuing state, H12 fresh pair K64 predeclared",
+  "source": {
+    "experiments/L19/l19_infer.py": "3eab70025030e0bdc65faf066d931a568ea51d0a8d1478c738a61608edfac8c6",
+    "experiments/R20/evaluate_r20.py": "c84094bc37f3ab0831a84d91fc8ad2f1504270cfbf440e1a0fdfa2d8c2706521",
+    "experiments/R22-replay-cause/eval22.py": "ebfa27fe53959882027de6962485010acf82a3f6021aa83acebd7ec4115d9836",
+    "experiments/R22-replay-cause/grade22.py": "055ff1972a63e0e6869ef0a09fc0b4fb16b7956fbc3dba6cfad648ee2b3dc264",
+    "experiments/R22-replay-cause/plan.md": "845f34a4f7aae1127bacf29671466253f1fc29006bf125902969a90b099de03b"
+  },
+  "train": "accc9b5f7975d605c8ad27b9649e6360316ee39b387cd02d256771926781d60c"
+}

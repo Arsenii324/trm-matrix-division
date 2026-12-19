@@ -1,0 +1,71 @@
+{
+  "ck": "dd3d49a8648d32a33e1801b01a1a4bd285a57ee723544c1e28dc8b5680353825",
+  "clocks": [
+    {
+      "active_start_sha": {},
+      "actual_alpha": 0.0,
+      "batch": 8,
+      "compact": false,
+      "cpu_s": 2.5288490000000006,
+      "mean_cpu_ms": 26.34217708333334,
+      "microsteps": 128,
+      "n_chains": 1,
+      "physical_module_calls": 1536,
+      "physical_site_width": 81,
+      "recorded_output_ties": 0,
+      "start_sha": {},
+      "timing_kind": "one continued max-cap trace, instrumentation included",
+      "wall_s": 2.5879792500054464
+    },
+    {
+      "active_start_sha": {},
+      "actual_alpha": 0.0,
+      "batch": 8,
+      "compact": false,
+      "cpu_s": 2.661842000000001,
+      "mean_cpu_ms": 27.727520833333344,
+      "microsteps": 128,
+      "n_chains": 1,
+      "physical_module_calls": 1536,
+      "physical_site_width": 81,
+      "recorded_output_ties": 0,
+      "start_sha": {},
+      "timing_kind": "one continued max-cap trace, instrumentation included",
+      "wall_s": 2.7463132082484663
+    },
+    {
+      "active_start_sha": {},
+      "actual_alpha": 0.0,
+      "batch": 8,
+      "compact": false,
+      "cpu_s": 2.4176169999999964,
+      "mean_cpu_ms": 25.183510416666632,
+      "microsteps": 128,
+      "n_chains": 1,
+      "physical_module_calls": 1536,
+      "physical_site_width": 81,
+      "recorded_output_ties": 0,
+      "start_sha": {},
+      "timing_kind": "one continued max-cap trace, instrumentation included",
+      "wall_s": 2.454829668160528
+    },
+    {
+      "active_start_sha": {},
+      "actual_alpha": 0.0,
+      "batch": 8,
+      "compact": false,
+      "cpu_s": 2.5198340000000012,
+      "mean_cpu_ms": 26.248270833333347,
+      "microsteps": 128,
+      "n_chains": 1,
+      "physical_module_calls": 1536,
+      "physical_site_width": 81,
+      "recorded_output_ties": 0,
+      "start_sha": {},
+      "timing_kind": "one continued max-cap trace, instrumentation included",
+      "wall_s": 2.5874361250316724
+    }
+  ],
+  "raw_sha": "674fd16261765b1cd57d7c136a6c7298123e0628d15eb278f10065d57b940fa2",
+  "select": "13feae66a7f9e6806940be936ed258e6c6afd611b486a34b6077a2abb1142056"
+}

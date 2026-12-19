@@ -1,0 +1,662 @@
+{
+  "already_tracked_exact_blobs": {},
+  "files": {
+    "R24-STOPPED.md": {
+      "bytes": 565,
+      "class": "verified historical stop, status only",
+      "sha256": "49da7c6b5ebbe6a588c934b06e4d51d64e56f7f25a79da75a6144f17cc1399a9"
+    },
+    "README.md": {
+      "bytes": 3891,
+      "class": "historical release role and omissions",
+      "sha256": "a024cd5c0a616d7084258348512448d20b840d82618061dcd00f39014506406d"
+    },
+    "artifacts/R20/held-cold-proof.json": {
+      "bytes": 1226387,
+      "class": "closed historical aggregate proof and raw digests",
+      "sha256": "11857f46c0f089ffaf0e1625de3ae6b4e2f51e058dc37192a35d5ef2802fd2ab"
+    },
+    "artifacts/R20/held-counts.csv": {
+      "bytes": 294955,
+      "class": "closed historical aggregate counts",
+      "sha256": "fc74a3c836601aeeac224594d65e0991cb2a14a7b8a43742cac9999b86ad00a0"
+    },
+    "artifacts/R20/plots/R20-far-attention-through-K128.png": {
+      "bytes": 176958,
+      "class": "existing historical figure",
+      "sha256": "1003601515687197c7b1a7deb1688dd00af36db9d9a075750d535a4494c70abb"
+    },
+    "artifacts/R20/plots/R20-far-pairs-through-K128.png": {
+      "bytes": 190029,
+      "class": "existing historical figure",
+      "sha256": "fa7080b89cd5283e26638a7e29883d206afe72ea58c995959e5fd8fe37ba34c0"
+    },
+    "artifacts/R20/plots/R20-far-strm-through-K128.png": {
+      "bytes": 186754,
+      "class": "existing historical figure",
+      "sha256": "db68ea520ef8a3a6ea19ad51a20082502fe0b88556277b35388430e786024d39"
+    },
+    "artifacts/R20/plots/R20-full-attention-through-K128.png": {
+      "bytes": 153898,
+      "class": "existing historical figure",
+      "sha256": "ec48b92d511327c14bfed8b041b941ec00a59fad4d97390e11f9a69d1552b0ed"
+    },
+    "artifacts/R20/plots/R20-full-pairs-through-K128.png": {
+      "bytes": 181521,
+      "class": "existing historical figure",
+      "sha256": "08d221a64582fee21874546904b5f38c97903ac83e0ac1ed95b17103edf2489c"
+    },
+    "artifacts/R20/plots/R20-full-strm-through-K128.png": {
+      "bytes": 188030,
+      "class": "existing historical figure",
+      "sha256": "fb7011b821e9cec19eaec40bfd6b307031ca30da00c16121a891dea8f639b821"
+    },
+    "artifacts/R20/plots/R20-plot-manifest.json": {
+      "bytes": 2145,
+      "class": "historical plot provenance",
+      "sha256": "0ecf86644d208821bfc76f20998f904b93d11bae1954381191763afd3cca839a"
+    },
+    "artifacts/R20/plots/R20-plot-values.csv": {
+      "bytes": 84814,
+      "class": "historical plot counts",
+      "sha256": "facc2b9ac52351a87c302cbee1b2e8c426f1571058d265854bbec99e617d8ba2"
+    },
+    "artifacts/R20/second-witness-matrix-proof.json": {
+      "bytes": 27499,
+      "class": "closed independent aggregate proof",
+      "sha256": "c63907f36e58e847082fe956d450f5bc1f3eb154cbcee039f944ca1b73076729"
+    },
+    "artifacts/R20/selection.json": {
+      "bytes": 101369,
+      "class": "historical registration / selection provenance",
+      "sha256": "5849613607e15f38abfea539b35a9579d0a734112e21a664ee7963fb302f396b"
+    },
+    "artifacts/R21-paired-pins/complete.json": {
+      "bytes": 46091,
+      "class": "historical aggregate",
+      "sha256": "798bf18ce33379dbd1e7b3bcd1d0e4b81aa246c0cd5760c2125714c5c0e9f23a"
+    },
+    "artifacts/R21-paired-pins/independent-regrade.json": {
+      "bytes": 2364,
+      "class": "independent aggregate proof",
+      "sha256": "51f83ccc5f902a8871f04533c28f6837d29dc1017e6b275ccdd4e7d655d8a3b3"
+    },
+    "artifacts/R21-paired-pins/inputs.npz": {
+      "bytes": 34371,
+      "class": "exact synthetic diagnostic input",
+      "sha256": "e09959216ae7f9c349943d3514c5b182e4b8213dd4a8f20e38832c8e675403e5"
+    },
+    "artifacts/R21-paired-pins/pre-draw-policy.json": {
+      "bytes": 13394,
+      "class": "diagnostic protocol provenance",
+      "sha256": "83fec4d1a9e1de017d814b65e340773b6b62ca2bbd5dc89c9a8a6a50df72db10"
+    },
+    "artifacts/R21-paired-pins/raw/attention-N0-frozen-s11.json": {
+      "bytes": 9972,
+      "class": "exact diagnostic recorder receipt",
+      "sha256": "5cf272402dc270ab4c6d3ae35ddb30b97cb521964ff397fc5cb4c7d27b933f8f"
+    },
+    "artifacts/R21-paired-pins/raw/attention-N0-frozen-s11.npz": {
+      "bytes": 11397,
+      "class": "exact synthetic diagnostic returns",
+      "sha256": "dae543a99412c1871fc870c6b917387b7b58a73365867c94cbfef96c06dcc15f"
+    },
+    "artifacts/R21-paired-pins/raw/attention-N0-frozen-s29.json": {
+      "bytes": 9968,
+      "class": "exact diagnostic recorder receipt",
+      "sha256": "432cb0aa6c2eb7f54d946d6d41e53de8d6d8604ffdcbc7b2a713e6d1ca935dda"
+    },
+    "artifacts/R21-paired-pins/raw/attention-N0-frozen-s29.npz": {
+      "bytes": 10981,
+      "class": "exact synthetic diagnostic returns",
+      "sha256": "cc1fd6158233e3fd6a1a10c7759cd42a1f2cd6052769cb14d39d5618ed3b411d"
+    },
+    "artifacts/R21-paired-pins/raw/attention-N0-frozen-s53.json": {
+      "bytes": 9975,
+      "class": "exact diagnostic recorder receipt",
+      "sha256": "aee8a51f3eba019e3851351e9875236530fd7776cb3252e2b14372947e2d9ecc"
+    },
+    "artifacts/R21-paired-pins/raw/attention-N0-frozen-s53.npz": {
+      "bytes": 11889,
+      "class": "exact synthetic diagnostic returns",
+      "sha256": "b25400ea7b1c5aa86a53be8b86d77304f39fe73c19211e1af3bd151f7e6c954c"
+    },
+    "artifacts/R21-paired-pins/raw/attention-N24-long-s11.json": {
+      "bytes": 9972,
+      "class": "exact diagnostic recorder receipt",
+      "sha256": "6d15df835f4736a0760490e0657a020ab11b39a2ec61e0292b8b62b597fa976d"
+    },
+    "artifacts/R21-paired-pins/raw/attention-N24-long-s11.npz": {
+      "bytes": 16171,
+      "class": "exact synthetic diagnostic returns",
+      "sha256": "aabdd58c7cd02980bd26a7347c5b53fdefd8ec0d1b390b3bdd6dc8cc34f7626f"
+    },
+    "artifacts/R21-paired-pins/raw/attention-N24-long-s29.json": {
+      "bytes": 9973,
+      "class": "exact diagnostic recorder receipt",
+      "sha256": "0cce57956528a3fe5553a4d342c20d1ab7e376d0ad438051d10cc7a029207068"
+    },
+    "artifacts/R21-paired-pins/raw/attention-N24-long-s29.npz": {
+      "bytes": 13717,
+      "class": "exact synthetic diagnostic returns",
+      "sha256": "839abc64e6ee38703d9e206cb08190dd2f90b41268dc9835fafc321d4f25d37f"
+    },
+    "artifacts/R21-paired-pins/raw/attention-N24-long-s53.json": {
+      "bytes": 9982,
+      "class": "exact diagnostic recorder receipt",
+      "sha256": "3784cea99edf0fbe5864be91650695ec4f482e7ac310979c739bd843d2a4de4c"
+    },
+    "artifacts/R21-paired-pins/raw/attention-N24-long-s53.npz": {
+      "bytes": 15691,
+      "class": "exact synthetic diagnostic returns",
+      "sha256": "579617f23b11f1b79d7248f6effc93885866c2ed1835d0009c11ca45e159e62f"
+    },
+    "artifacts/R21-paired-pins/raw/pairs-N0-frozen-s11.json": {
+      "bytes": 9989,
+      "class": "exact diagnostic recorder receipt",
+      "sha256": "7d68ec1b6fdbe31dab7b0fe5d12c2503fb01849ce9f3b94a0dc6a75429a21c9e"
+    },
+    "artifacts/R21-paired-pins/raw/pairs-N0-frozen-s11.npz": {
+      "bytes": 9321,
+      "class": "exact synthetic diagnostic returns",
+      "sha256": "b982c890b418fbcfcc5aead27c46fc0f1f4283b2832ac63f3f0eab911d1355be"
+    },
+    "artifacts/R21-paired-pins/raw/pairs-N0-frozen-s29.json": {
+      "bytes": 9982,
+      "class": "exact diagnostic recorder receipt",
+      "sha256": "2e0f404117266f63bbd91627d781799e195c0941f44cdc51df2c7e4bfe4fa5d8"
+    },
+    "artifacts/R21-paired-pins/raw/pairs-N0-frozen-s29.npz": {
+      "bytes": 9701,
+      "class": "exact synthetic diagnostic returns",
+      "sha256": "0cde67a28533f0a358fe1c80b7bb02554aa73598548649033b35e1f98caf3b5c"
+    },
+    "artifacts/R21-paired-pins/raw/pairs-N0-frozen-s53.json": {
+      "bytes": 9970,
+      "class": "exact diagnostic recorder receipt",
+      "sha256": "3983d9af1dbef5ab063548aed93d0c68fd72561a4f637ab4ca52b56646b35ce7"
+    },
+    "artifacts/R21-paired-pins/raw/pairs-N0-frozen-s53.npz": {
+      "bytes": 9608,
+      "class": "exact synthetic diagnostic returns",
+      "sha256": "7e672a007766955ce38db15bb5870180ad99dd9b0e9f3c9266e4eb15a879768e"
+    },
+    "artifacts/R21-paired-pins/raw/pairs-N24-long-s11.json": {
+      "bytes": 9993,
+      "class": "exact diagnostic recorder receipt",
+      "sha256": "dbad1a72c9cec0c57be15f0d1cda94294f16dc91b101559eb0c414b07d760af5"
+    },
+    "artifacts/R21-paired-pins/raw/pairs-N24-long-s11.npz": {
+      "bytes": 9457,
+      "class": "exact synthetic diagnostic returns",
+      "sha256": "b4722ac837bbf19e6271990b8a739c7826646b992e68d5004cb40c18c952b1c8"
+    },
+    "artifacts/R21-paired-pins/raw/pairs-N24-long-s29.json": {
+      "bytes": 9991,
+      "class": "exact diagnostic recorder receipt",
+      "sha256": "67b12998bdae9129223fd0a7b7598895c8051cb39e33423885858f1cc5feede2"
+    },
+    "artifacts/R21-paired-pins/raw/pairs-N24-long-s29.npz": {
+      "bytes": 9424,
+      "class": "exact synthetic diagnostic returns",
+      "sha256": "03fc1addaa59a8f8177ccf23f1dd78873540ce93af65923b982d820f8ad3e318"
+    },
+    "artifacts/R21-paired-pins/raw/pairs-N24-long-s53.json": {
+      "bytes": 9990,
+      "class": "exact diagnostic recorder receipt",
+      "sha256": "dcbf5367504c38281a5a429544a53ad6fa259c087de53eb765b0b7388f2d719c"
+    },
+    "artifacts/R21-paired-pins/raw/pairs-N24-long-s53.npz": {
+      "bytes": 9499,
+      "class": "exact synthetic diagnostic returns",
+      "sha256": "425f9c53710a5b58438e883b3a4355654202f79879ab6ff3f9287a92352606b8"
+    },
+    "artifacts/R21-paired-pins/raw/strm-N0-frozen-s11.json": {
+      "bytes": 2145,
+      "class": "exact diagnostic recorder receipt",
+      "sha256": "10b6f3a275ba924601cc994822df32bd826fc770dfc7e5d194fd883a21dd5212"
+    },
+    "artifacts/R21-paired-pins/raw/strm-N0-frozen-s11.npz": {
+      "bytes": 10307,
+      "class": "exact synthetic diagnostic returns",
+      "sha256": "d7d781f6840b85e34654af1e037234aff62743b975a2162f88ad9a16f993093e"
+    },
+    "artifacts/R21-paired-pins/raw/strm-N0-frozen-s29.json": {
+      "bytes": 2134,
+      "class": "exact diagnostic recorder receipt",
+      "sha256": "afd06ac5d9bba3801a62976aca1ce7fa425d956f54807ef7678ae3f199febe14"
+    },
+    "artifacts/R21-paired-pins/raw/strm-N0-frozen-s29.npz": {
+      "bytes": 12397,
+      "class": "exact synthetic diagnostic returns",
+      "sha256": "88dbdb2fb6600efd0c18415978bd57898cb4261533a126e69181fe753c1412e3"
+    },
+    "artifacts/R21-paired-pins/raw/strm-N0-frozen-s53.json": {
+      "bytes": 2144,
+      "class": "exact diagnostic recorder receipt",
+      "sha256": "963e5a2ca28c7ca097af564fae8648fb5dba5557f4fe694951c4a2ce9ed1b534"
+    },
+    "artifacts/R21-paired-pins/raw/strm-N0-frozen-s53.npz": {
+      "bytes": 11772,
+      "class": "exact synthetic diagnostic returns",
+      "sha256": "d36919e26da6a2b4f22b69129d318d32c337704262292f337974426f340b02f0"
+    },
+    "artifacts/R21-paired-pins/raw/strm-N24-long-s11.json": {
+      "bytes": 2147,
+      "class": "exact diagnostic recorder receipt",
+      "sha256": "fff097fa2fc0438b475c98a28b467d062d0159db7f900e7d21f3baf36d49aea7"
+    },
+    "artifacts/R21-paired-pins/raw/strm-N24-long-s11.npz": {
+      "bytes": 9885,
+      "class": "exact synthetic diagnostic returns",
+      "sha256": "674fd16261765b1cd57d7c136a6c7298123e0628d15eb278f10065d57b940fa2"
+    },
+    "artifacts/R21-paired-pins/raw/strm-N24-long-s29.json": {
+      "bytes": 2147,
+      "class": "exact diagnostic recorder receipt",
+      "sha256": "155650fb84cc6747b33c0278d07df25e164e205247eb0bd3178248d1815e4035"
+    },
+    "artifacts/R21-paired-pins/raw/strm-N24-long-s29.npz": {
+      "bytes": 12947,
+      "class": "exact synthetic diagnostic returns",
+      "sha256": "2d467fbf12378fe66d646e30e76abdd2ed1f0d3b825d96d0fd8b1ca3d0005e99"
+    },
+    "artifacts/R21-paired-pins/raw/strm-N24-long-s53.json": {
+      "bytes": 2140,
+      "class": "exact diagnostic recorder receipt",
+      "sha256": "3758eef7310214ea5c3be08b385c56ce8c59a518aa919abd44684bad84bf60c4"
+    },
+    "artifacts/R21-paired-pins/raw/strm-N24-long-s53.npz": {
+      "bytes": 11731,
+      "class": "exact synthetic diagnostic returns",
+      "sha256": "f069b11f353be8e66476fa3415a567f09ec9d4646df5b5b4e9298add482cb8a9"
+    },
+    "artifacts/R21-paired-pins/recorded-cohorts.csv": {
+      "bytes": 18602,
+      "class": "360 exact score cells",
+      "sha256": "4b9a3cd6b5cb3a88cc13f4058a155e368f99bf4138f27671a683b9c20d01fa2b"
+    },
+    "artifacts/R21-paired-pins/registration.json": {
+      "bytes": 14361,
+      "class": "diagnostic input and source provenance",
+      "sha256": "13feae66a7f9e6806940be936ed258e6c6afd611b486a34b6077a2abb1142056"
+    },
+    "artifacts/R22-replay-cause/data/dev-chain.npz": {
+      "bytes": 6426,
+      "class": "exact synthetic DEV input",
+      "sha256": "5466ce1345049ad6807bd3e068c0576f2efacac348dd88af53c3661b2f35fae7"
+    },
+    "artifacts/R22-replay-cause/data/dev-random24.npz": {
+      "bytes": 20599,
+      "class": "exact synthetic DEV input",
+      "sha256": "362c6cb63cef198615d54e365f5f07824dd11ccdeb52fc525ee9eafdce1875ed"
+    },
+    "artifacts/R22-replay-cause/data/dev-tree.npz": {
+      "bytes": 6413,
+      "class": "exact synthetic DEV input",
+      "sha256": "9296b9ad53984bc841dee1be7905a7c85cfb7ea4e9ddb323e3eb535952ec8ba7"
+    },
+    "artifacts/R22-replay-cause/dev-grade.json": {
+      "bytes": 202473,
+      "class": "full exact dev aggregate",
+      "sha256": "f5a146a8fd53f721d0ffe535882e1f8a047a822834271d2146001c98d78f1c5d"
+    },
+    "artifacts/R22-replay-cause/evaluation-prelock.json": {
+      "bytes": 743,
+      "class": "actual evaluation prelock",
+      "sha256": "95737b14b145da57b308b9f5a8a46546aeafd116e923f4e8b9db15fdba1cb40e"
+    },
+    "artifacts/R22-replay-cause/final-receipt.json": {
+      "bytes": 2991,
+      "class": "historical terminal receipt",
+      "sha256": "a934188a64521cd64f2cafe3b8516d6cbc240cb21401b8e1ef6747482373c4ba"
+    },
+    "artifacts/R22-replay-cause/held-grade.json": {
+      "bytes": 301782,
+      "class": "full closed historical held aggregate, no held input/raw",
+      "sha256": "9512038559ddb79be3e5c9d96158cd46e92f7ef9a7c6d565060a2447d5f062c5"
+    },
+    "artifacts/R22-replay-cause/numerical/dev/attention-chain/chain.npz": {
+      "bytes": 2820,
+      "class": "exact synthetic DEV returns",
+      "sha256": "e1fff07c257c811dea62afe75380af0717bc52bdc8861568025d42a143ff3779"
+    },
+    "artifacts/R22-replay-cause/numerical/dev/attention-chain/random24.npz": {
+      "bytes": 5881,
+      "class": "exact synthetic DEV returns",
+      "sha256": "2432df271cde3cdb29dcc91b9f0978cbb0d253c2d710925507997cd6e44c72d2"
+    },
+    "artifacts/R22-replay-cause/numerical/dev/attention-chain/tree.npz": {
+      "bytes": 2866,
+      "class": "exact synthetic DEV returns",
+      "sha256": "d8cfa63c87dc00568ba60740d4e284e41f0d4a9297394eaddfb69bbd740ae1ad"
+    },
+    "artifacts/R22-replay-cause/numerical/dev/attention-frozen/chain.npz": {
+      "bytes": 2939,
+      "class": "exact synthetic DEV returns",
+      "sha256": "fba7127a997acd2e1e009cbed2e893d042f89e15c2afa59704c25d04edf6b23c"
+    },
+    "artifacts/R22-replay-cause/numerical/dev/attention-frozen/random24.npz": {
+      "bytes": 5273,
+      "class": "exact synthetic DEV returns",
+      "sha256": "b3a04116e8d405c13a7f31f5dd24053f073bf407609b176a660625e2f0c54e49"
+    },
+    "artifacts/R22-replay-cause/numerical/dev/attention-frozen/tree.npz": {
+      "bytes": 2847,
+      "class": "exact synthetic DEV returns",
+      "sha256": "b457145ceaa626ae53efe92bf91d29accd2c8e13c332f271b7c7255748595488"
+    },
+    "artifacts/R22-replay-cause/numerical/dev/attention-tree/chain.npz": {
+      "bytes": 2830,
+      "class": "exact synthetic DEV returns",
+      "sha256": "785dd73e6da682ebdcd7a0ad210d82c562cc51342151899c32cffdd9b7120f01"
+    },
+    "artifacts/R22-replay-cause/numerical/dev/attention-tree/random24.npz": {
+      "bytes": 5411,
+      "class": "exact synthetic DEV returns",
+      "sha256": "af9b01bcf131ee0db2c3a32c37a8f24ae90575af3e2836fd71828c23f2628a8f"
+    },
+    "artifacts/R22-replay-cause/numerical/dev/attention-tree/tree.npz": {
+      "bytes": 2860,
+      "class": "exact synthetic DEV returns",
+      "sha256": "9d2d908b7aa534b6c09b3e739c24e8537a0e4f2f67f98f50abe8fe07e09ad1f4"
+    },
+    "artifacts/R22-replay-cause/numerical/dev/pairs-chain/chain.npz": {
+      "bytes": 2980,
+      "class": "exact synthetic DEV returns",
+      "sha256": "35e27d545a4da024caf9b4c5ce934e1385766630b173319723a08282b8947540"
+    },
+    "artifacts/R22-replay-cause/numerical/dev/pairs-chain/random24.npz": {
+      "bytes": 5121,
+      "class": "exact synthetic DEV returns",
+      "sha256": "485fab6c5306a5b98876fffda80fe6dbd30797bc7d8f721f2f4257d82f41d0ba"
+    },
+    "artifacts/R22-replay-cause/numerical/dev/pairs-chain/tree.npz": {
+      "bytes": 2921,
+      "class": "exact synthetic DEV returns",
+      "sha256": "350649d0ad4f4b2140b69833a73f543f60329aab14006699b82b887067a43902"
+    },
+    "artifacts/R22-replay-cause/numerical/dev/pairs-frozen/chain.npz": {
+      "bytes": 2972,
+      "class": "exact synthetic DEV returns",
+      "sha256": "9c48f5c036e802d149f803cc1de4a6bae2506364e0214b489e24ac6b1d52c9e1"
+    },
+    "artifacts/R22-replay-cause/numerical/dev/pairs-frozen/random24.npz": {
+      "bytes": 5375,
+      "class": "exact synthetic DEV returns",
+      "sha256": "ff8f67b436ca67b8a39b91c1af67024453d4b0261c36a80d2954ae8f40c17be3"
+    },
+    "artifacts/R22-replay-cause/numerical/dev/pairs-frozen/tree.npz": {
+      "bytes": 2936,
+      "class": "exact synthetic DEV returns",
+      "sha256": "b7a638026a7e09b948f4c47d8bbbefb31f8746e54aa9cd132d4c28d6cbd1d127"
+    },
+    "artifacts/R22-replay-cause/numerical/dev/pairs-tree/chain.npz": {
+      "bytes": 2975,
+      "class": "exact synthetic DEV returns",
+      "sha256": "8a6ad3a8837145d7acb379f0a562252c773a9b8b6753ea043abaf7f9ae36a6ce"
+    },
+    "artifacts/R22-replay-cause/numerical/dev/pairs-tree/random24.npz": {
+      "bytes": 5116,
+      "class": "exact synthetic DEV returns",
+      "sha256": "b7ec5b3bdb61d0cb6e6a169f7a626963d75d72e05608f2bce64dd98aedc1afd7"
+    },
+    "artifacts/R22-replay-cause/numerical/dev/pairs-tree/tree.npz": {
+      "bytes": 2939,
+      "class": "exact synthetic DEV returns",
+      "sha256": "593eba3a96aef3c64827302ba47c6c7f13787357c0f09f1ad17927013b202741"
+    },
+    "artifacts/R22-replay-cause/numerical/dev/strm-chain/chain.npz": {
+      "bytes": 2844,
+      "class": "exact synthetic DEV returns",
+      "sha256": "2bc6902e39497e11ad626e50d3bf64a9e4aebad5f81be41b9534822d34a7e4a3"
+    },
+    "artifacts/R22-replay-cause/numerical/dev/strm-chain/random24.npz": {
+      "bytes": 6707,
+      "class": "exact synthetic DEV returns",
+      "sha256": "4f756a210bcd7d094b9d5edd9384fea1bf761ada97f2cf4eeddaa9149cbc7b54"
+    },
+    "artifacts/R22-replay-cause/numerical/dev/strm-chain/tree.npz": {
+      "bytes": 2801,
+      "class": "exact synthetic DEV returns",
+      "sha256": "c64a35689fb962c5f7dd4925a5edb7bde781451ecdf3717989db3380342a4622"
+    },
+    "artifacts/R22-replay-cause/numerical/dev/strm-frozen/chain.npz": {
+      "bytes": 2977,
+      "class": "exact synthetic DEV returns",
+      "sha256": "15cb35ea08c2b1c0d09f27f7c6dc0f8caec0e8139966a71fa1e7ae9b6566e385"
+    },
+    "artifacts/R22-replay-cause/numerical/dev/strm-frozen/random24.npz": {
+      "bytes": 5940,
+      "class": "exact synthetic DEV returns",
+      "sha256": "0ecfd12a958246c615bf22fd18e195cb3d153234a6c6a33a6ab06782b45f6b79"
+    },
+    "artifacts/R22-replay-cause/numerical/dev/strm-frozen/tree.npz": {
+      "bytes": 3021,
+      "class": "exact synthetic DEV returns",
+      "sha256": "2835a77c92cebf09e07c4671c9e949996c0a3f52e000beed53fc1122b3c45fbd"
+    },
+    "artifacts/R22-replay-cause/numerical/dev/strm-tree/chain.npz": {
+      "bytes": 2879,
+      "class": "exact synthetic DEV returns",
+      "sha256": "65eb0f3b412d1cba3d1bce210d617b19ece80f284d13c5e7d88870f2d1674b6b"
+    },
+    "artifacts/R22-replay-cause/numerical/dev/strm-tree/random24.npz": {
+      "bytes": 6433,
+      "class": "exact synthetic DEV returns",
+      "sha256": "9d47926ffe6b5658c81565572b92d50ac83d5375bc06c057921b08bffe37b8ea"
+    },
+    "artifacts/R22-replay-cause/numerical/dev/strm-tree/tree.npz": {
+      "bytes": 2824,
+      "class": "exact synthetic DEV returns",
+      "sha256": "b64cc2262251120b5c0fd868abbaaefb4eadeb5628c631c2698c6db9736c8033"
+    },
+    "artifacts/R22-replay-cause/registration.json": {
+      "bytes": 1235,
+      "class": "used TRAIN & DEV provenance",
+      "sha256": "84dc2a7d499df5cb6987fd951d2757366d4429314d14777e2cd00e3ab9484808"
+    },
+    "artifacts/R22-replay-cause/train-complete.json": {
+      "bytes": 4771,
+      "class": "physical optimizer receipt, no parameter tensors",
+      "sha256": "accc9b5f7975d605c8ad27b9649e6360316ee39b387cd02d256771926781d60c"
+    },
+    "artifacts/R23-scratch-counterpart/COLD-r23-n24-long-s29-DEV.json": {
+      "bytes": 49666,
+      "class": "exact independent DEV proof, all planned cuts",
+      "sha256": "3f97c57b55aef260ceb12d5f4a6af878e4fde23d15f29027d2111eed41e73e5f"
+    },
+    "artifacts/R23-scratch-counterpart/DEV-only-capsule/dev-rand24.npz": {
+      "bytes": 25238,
+      "class": "exact synthetic DEV input",
+      "sha256": "918de344a154c1e24d15068a2d421657a51f305e7a00b106289bbe5f67da779a"
+    },
+    "artifacts/R23-scratch-counterpart/RESULT.ru.md": {
+      "bytes": 6309,
+      "class": "historical DEV result",
+      "sha256": "c9f49d14a66e4bee6a2319db63cf314d45852bdf25849fae536b9f67c10ddce4"
+    },
+    "artifacts/R23-scratch-counterpart/TRAIN-readout-v1/FULL-TRAIN-COLD.json": {
+      "bytes": 69765,
+      "class": "exact independent TRAIN proof",
+      "sha256": "f741f045c73104737c1c8657a025c22ab58dbb3622d9f5af53c0d322db7a0af9"
+    },
+    "artifacts/R23-scratch-counterpart/TRAIN-readout-v1/PRELOCK.json": {
+      "bytes": 4366,
+      "class": "historical TRAIN fixed panel provenance",
+      "sha256": "2a140af828db1cffff5d9bc994fe228911ff97b34625d5e9b775284ab3379e89"
+    },
+    "artifacts/R23-scratch-counterpart/TRAIN-readout-v1/TRAIN-SR.ru.md": {
+      "bytes": 3700,
+      "class": "consolidated historical TRAIN readout",
+      "sha256": "402bb40624750d0174362196472813d3f34918305c9fc02729245ed7b2a312d8"
+    },
+    "artifacts/R23-scratch-counterpart/TRAIN-readout-v1/train-counts.csv": {
+      "bytes": 35968,
+      "class": "648 exact TRAIN score cells",
+      "sha256": "c462bdf566102372131be782561c090c5bb3118971ac6f7ebf746e97703ae2d5"
+    },
+    "artifacts/R23-scratch-counterpart/dev/attention-N24-long-s29/complete.json": {
+      "bytes": 30602,
+      "class": "exact DEV recorder provenance, no weights",
+      "sha256": "4dec7d04e588d01f0d63f92e85239a55ca9f1fa13b58cc88db5c41ab605b4d7e"
+    },
+    "artifacts/R23-scratch-counterpart/dev/attention-N24-long-s29/scratch-160.npz": {
+      "bytes": 2430,
+      "class": "exact synthetic DEV returns",
+      "sha256": "fe868ed0310ee36e61c430839ff1a6a8abe5608522d8ddb80ca810963e000641"
+    },
+    "artifacts/R23-scratch-counterpart/dev/attention-N24-long-s29/scratch-320.npz": {
+      "bytes": 3860,
+      "class": "exact synthetic DEV returns",
+      "sha256": "288be1c52c01daea00cceb8987daf93537474d6307a1b332817fcb9ae53fda8d"
+    },
+    "artifacts/R23-scratch-counterpart/dev/attention-N24-long-s29/scratch-80.npz": {
+      "bytes": 2353,
+      "class": "exact synthetic DEV returns",
+      "sha256": "41bbb1700400e925ad6b41d3f43fbd3a0e332c04b404de7115f0f2703c3fa34b"
+    },
+    "artifacts/R23-scratch-counterpart/dev/attention-N24-long-s29/warm-160.npz": {
+      "bytes": 3496,
+      "class": "exact synthetic DEV returns",
+      "sha256": "9261babef08aea719a8f84dd3240a120dcf488dd18bda0c91c7cb4f392fb219e"
+    },
+    "artifacts/R23-scratch-counterpart/dev/attention-N24-long-s29/warm-320.npz": {
+      "bytes": 3257,
+      "class": "exact synthetic DEV returns",
+      "sha256": "4ffa6ac52bd0faea0519fe0371a3b87e1afb53063e5b3be00564ccf315a2e317"
+    },
+    "artifacts/R23-scratch-counterpart/dev/attention-N24-long-s29/warm-80.npz": {
+      "bytes": 3724,
+      "class": "exact synthetic DEV returns",
+      "sha256": "7579ebb879cfaf546e52d1427268acbf8256fb45f1bf5797a56af70de528eafe"
+    },
+    "artifacts/R23-scratch-counterpart/dev/pairs-N24-long-s29/complete.json": {
+      "bytes": 30385,
+      "class": "exact DEV recorder provenance, no weights",
+      "sha256": "f1db507ee682018148f2f31a8c283d63441768852fc18c49f350aa0d892921eb"
+    },
+    "artifacts/R23-scratch-counterpart/dev/pairs-N24-long-s29/scratch-160.npz": {
+      "bytes": 2322,
+      "class": "exact synthetic DEV returns",
+      "sha256": "8336e77fd67de2394bcefa20b82103e467dd3e6beb51ece4f8ba3ab17e461b92"
+    },
+    "artifacts/R23-scratch-counterpart/dev/pairs-N24-long-s29/scratch-320.npz": {
+      "bytes": 2230,
+      "class": "exact synthetic DEV returns",
+      "sha256": "852bb6a0e4b10417e3b7823f22eff07d58cecf0bc7be5a755d692caa9918e7a5"
+    },
+    "artifacts/R23-scratch-counterpart/dev/pairs-N24-long-s29/scratch-80.npz": {
+      "bytes": 2563,
+      "class": "exact synthetic DEV returns",
+      "sha256": "1679c14bdb5c3ef1883c631e0e642abbc3ddb02ca364e054541c3f5f27996974"
+    },
+    "artifacts/R23-scratch-counterpart/dev/pairs-N24-long-s29/warm-160.npz": {
+      "bytes": 1928,
+      "class": "exact synthetic DEV returns",
+      "sha256": "2a04bb8041e538527b971a98fb3ddca4a0b437ad4ba47f01369547bcd811859c"
+    },
+    "artifacts/R23-scratch-counterpart/dev/pairs-N24-long-s29/warm-320.npz": {
+      "bytes": 1974,
+      "class": "exact synthetic DEV returns",
+      "sha256": "1a8f4e39832d390bf16dbb9f5bbd4c879fb748cd9ee64808cb4555e32934ed61"
+    },
+    "artifacts/R23-scratch-counterpart/dev/pairs-N24-long-s29/warm-80.npz": {
+      "bytes": 2267,
+      "class": "exact synthetic DEV returns",
+      "sha256": "ba02ff6ea3fe205f0730c633bb6d64624ab93ed32757258da39aee4360ef08e1"
+    },
+    "artifacts/R23-scratch-counterpart/dev/strm-N24-long-s29/complete.json": {
+      "bytes": 20344,
+      "class": "exact DEV recorder provenance, no weights",
+      "sha256": "c9e3cd4e78cce2abf17802d11ebddb9ef73ae61cc405337428256394bc8db17e"
+    },
+    "artifacts/R23-scratch-counterpart/dev/strm-N24-long-s29/scratch-160.npz": {
+      "bytes": 2631,
+      "class": "exact synthetic DEV returns",
+      "sha256": "cfd989b7bc7bdc0108e50ec5b7881a954ded238e752a80bb0b71abc58adda2c8"
+    },
+    "artifacts/R23-scratch-counterpart/dev/strm-N24-long-s29/scratch-320.npz": {
+      "bytes": 2966,
+      "class": "exact synthetic DEV returns",
+      "sha256": "e32b3bafe6925ee71745bc478edfb46f09c484f5e872f317f40477677929d17d"
+    },
+    "artifacts/R23-scratch-counterpart/dev/strm-N24-long-s29/scratch-80.npz": {
+      "bytes": 3427,
+      "class": "exact synthetic DEV returns",
+      "sha256": "a9a4040735393720fbe8a8bb40558abb991431c79e711b27d24bb198157e9c48"
+    },
+    "artifacts/R23-scratch-counterpart/dev/strm-N24-long-s29/warm-160.npz": {
+      "bytes": 3133,
+      "class": "exact synthetic DEV returns",
+      "sha256": "c4e0fb205b6c47b710f2df023bbcb9608e5fea67ff1d43b695c0fd87d83fc60d"
+    },
+    "artifacts/R23-scratch-counterpart/dev/strm-N24-long-s29/warm-320.npz": {
+      "bytes": 3619,
+      "class": "exact synthetic DEV returns",
+      "sha256": "c9fb17f6f158aaa12cfc417fc21f80bc5c159d99187d9f29375718016d6ced04"
+    },
+    "artifacts/R23-scratch-counterpart/dev/strm-N24-long-s29/warm-80.npz": {
+      "bytes": 3166,
+      "class": "exact synthetic DEV returns",
+      "sha256": "f2dbd744c2bf978a3bd3a6118341e97f869d0fb84a421dc9dbbb8f6d13506fea"
+    },
+    "artifacts/R23-scratch-counterpart/r23-dev-counts.csv": {
+      "bytes": 19855,
+      "class": "324 exact DEV score cells",
+      "sha256": "d0583513752dea7cd75a96b4df1b66592b3f28e77b34ca9c62fd682a29625f62"
+    },
+    "experiments/R20/pair-pin-domain-v1.md": {
+      "bytes": 1654,
+      "class": "learned pair-domain protocol note",
+      "sha256": "6b8fa94c9b973b65f546e62092ba0b7572e62f70b11e42b0f003b23e8473176e"
+    },
+    "experiments/R20/plan.md": {
+      "bytes": 6593,
+      "class": "native historical protocol",
+      "sha256": "f1eef009eb263b01b0fbad4384f6e63b1ab3682773cd0a330145267917b5d802"
+    },
+    "experiments/R21-paired-pins/plan.md": {
+      "bytes": 2199,
+      "class": "historical protocol",
+      "sha256": "c15ffe679257d08532745883b338ec31d7bd2bd0be01e05d8d718e16e5f4c060"
+    },
+    "experiments/R21-paired-pins/regrade.py": {
+      "bytes": 5928,
+      "class": "unchanged standalone literal checker",
+      "sha256": "95364d97b433da8132ac08516101f79b1c15d6c9b88b5b22b5cc33f18b9b03e4"
+    },
+    "experiments/R22-replay-cause/plan.md": {
+      "bytes": 5233,
+      "class": "historical protocol",
+      "sha256": "845f34a4f7aae1127bacf29671466253f1fc29006bf125902969a90b099de03b"
+    },
+    "experiments/R23-scratch-counterpart/PREREGISTRATION.md": {
+      "bytes": 2561,
+      "class": "historical protocol",
+      "sha256": "ec31d2224eb7daef98df0e765d90145a0a04d04b2653e2a9c7b9fc534025ea79"
+    },
+    "research/R20-random-training-chain-transfer-2026-12-19.md": {
+      "bytes": 10518,
+      "class": "historical result",
+      "sha256": "720169e2ae8244364031d84475d12d32b86ccc2a6477da4d728444ecd6051efa"
+    },
+    "research/R21-conditional-pins-2026-12-19.ru.md": {
+      "bytes": 7079,
+      "class": "historical result",
+      "sha256": "22fc315651e0d1499aa059df6517b76a0c61b791640ef992e04be6d86bbbe815"
+    },
+    "runs/R22-replay-geometry-seed29.csv": {
+      "bytes": 4892,
+      "class": "75 exact held summary cells",
+      "sha256": "9a4c4d373941b9296127d64cc60646f32d7e8ee88a606536015c80249def6467"
+    },
+    "runs/R22-replay-geometry-seed29.md": {
+      "bytes": 8203,
+      "class": "historical result",
+      "sha256": "14e2e61c86103a6891c9da6f4ed5b5d8c5b2d4cd857c71339f522e56dcf7782b"
+    }
+  },
+  "public_commit_compared_exact_blob": "f3a2fe3c9a7670956de575ce3cb2b405b6ba659c",
+  "scope": "closed historical fixed finite noiseless R20-R23 plus verified R24 stop only"
+}

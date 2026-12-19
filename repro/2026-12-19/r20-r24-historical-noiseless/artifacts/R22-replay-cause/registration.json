@@ -1,0 +1,53 @@
+{
+  "dev": {
+    "chain": {
+      "both_views": true,
+      "depth_hist_edges": {
+        "11": 24
+      },
+      "n": 24,
+      "sha": "5466ce1345049ad6807bd3e068c0576f2efacac348dd88af53c3661b2f35fae7"
+    },
+    "random24": {
+      "m": 48,
+      "n": 64,
+      "rank_rejection": {
+        "exact_duplicate_rejections": 0,
+        "rank_rejections": 3
+      },
+      "sha": "362c6cb63cef198615d54e365f5f07824dd11ccdeb52fc525ee9eafdce1875ed",
+      "unpinned": 48
+    },
+    "tree": {
+      "both_views": true,
+      "depth_hist_edges": {
+        "10": 2,
+        "8": 14,
+        "9": 8
+      },
+      "n": 24,
+      "sha": "9296b9ad53984bc841dee1be7905a7c85cfb7ea4e9ddb323e3eb535952ec8ba7"
+    }
+  },
+  "prelock": "7aa1eb6840d1d03630dd26c8a21b3c06e622f70e88a318b860fcdcf44985c55d",
+  "train": {
+    "chain": {
+      "both_views": true,
+      "depth_hist_edges": {
+        "11": 512
+      },
+      "n": 512,
+      "sha": "682eb6fbc7f769ece6bc9670b591fdd68bdef9c3936713ed9c8245b2cd0075d1"
+    },
+    "tree": {
+      "both_views": true,
+      "depth_hist_edges": {
+        "10": 31,
+        "8": 319,
+        "9": 162
+      },
+      "n": 512,
+      "sha": "43a6fadd8c2711f2faf0719adb50dac3b468fc4c88e11432acbae0e1bbd99d40"
+    }
+  }
+}

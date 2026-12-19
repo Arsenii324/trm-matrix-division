@@ -1,0 +1,1829 @@
+{
+  "boards": 336960,
+  "checked_clause_values": 7853760,
+  "csv_sha": "fc74a3c836601aeeac224594d65e0991cb2a14a7b8a43742cac9999b86ad00a0",
+  "exact_raw_leaf_count": 360,
+  "independent_one_bit_negatives": 8,
+  "method": "batched signed integer matrix product mod2, per-case positional replay",
+  "primary_sha": "11857f46c0f089ffaf0e1625de3ae6b4e2f51e058dc37192a35d5ef2802fd2ab",
+  "program_sha": "9f1136ed0c3e528ed99e080e790e9844bed6fefdae7fb54197b0373115094448",
+  "role_geometry": {
+    "H12": {
+      "attention-N0-frozen-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N0-frozen-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N0-frozen-s53": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N0-frozen-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N0-frozen-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N0-frozen-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N0-frozen-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N0-frozen-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N0-frozen-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-short-s53": [
+        48,
+        2,
+        11
+      ]
+    },
+    "H18": {
+      "attention-N0-frozen-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N0-frozen-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N0-frozen-s53": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N0-frozen-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N0-frozen-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N0-frozen-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N0-frozen-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N0-frozen-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N0-frozen-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-short-s53": [
+        48,
+        2,
+        11
+      ]
+    },
+    "H24": {
+      "attention-N0-frozen-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N0-frozen-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N0-frozen-s53": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N0-frozen-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N0-frozen-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N0-frozen-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N0-frozen-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N0-frozen-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N0-frozen-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-short-s53": [
+        48,
+        2,
+        11
+      ]
+    },
+    "H30": {
+      "attention-N0-frozen-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N0-frozen-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N0-frozen-s53": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N0-frozen-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N0-frozen-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N0-frozen-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N0-frozen-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N0-frozen-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N0-frozen-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-short-s53": [
+        48,
+        2,
+        11
+      ]
+    },
+    "H36": {
+      "attention-N0-frozen-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N0-frozen-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N0-frozen-s53": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N0-frozen-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N0-frozen-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N0-frozen-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N0-frozen-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N0-frozen-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N0-frozen-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-short-s53": [
+        48,
+        2,
+        11
+      ]
+    },
+    "H6": {
+      "attention-N0-frozen-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N0-frozen-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N0-frozen-s53": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N12-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "attention-N24-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N0-frozen-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N0-frozen-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N0-frozen-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N12-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "pairs-N24-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N0-frozen-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N0-frozen-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N0-frozen-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N12-short-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-long-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-long-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-long-s53": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-short-s11": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-short-s29": [
+        48,
+        2,
+        11
+      ],
+      "strm-N24-short-s53": [
+        48,
+        2,
+        11
+      ]
+    },
+    "rand12": {
+      "attention-N0-frozen-s11": [
+        96,
+        1,
+        6
+      ],
+      "attention-N0-frozen-s29": [
+        96,
+        1,
+        6
+      ],
+      "attention-N0-frozen-s53": [
+        96,
+        1,
+        6
+      ],
+      "attention-N12-long-s11": [
+        96,
+        1,
+        6
+      ],
+      "attention-N12-long-s29": [
+        96,
+        1,
+        6
+      ],
+      "attention-N12-long-s53": [
+        96,
+        1,
+        6
+      ],
+      "attention-N12-short-s11": [
+        96,
+        1,
+        6
+      ],
+      "attention-N12-short-s29": [
+        96,
+        1,
+        6
+      ],
+      "attention-N12-short-s53": [
+        96,
+        1,
+        6
+      ],
+      "attention-N24-long-s11": [
+        96,
+        1,
+        6
+      ],
+      "attention-N24-long-s29": [
+        96,
+        1,
+        6
+      ],
+      "attention-N24-long-s53": [
+        96,
+        1,
+        6
+      ],
+      "attention-N24-short-s11": [
+        96,
+        1,
+        6
+      ],
+      "attention-N24-short-s29": [
+        96,
+        1,
+        6
+      ],
+      "attention-N24-short-s53": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N0-frozen-s11": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N0-frozen-s29": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N0-frozen-s53": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N12-long-s11": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N12-long-s29": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N12-long-s53": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N12-short-s11": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N12-short-s29": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N12-short-s53": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N24-long-s11": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N24-long-s29": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N24-long-s53": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N24-short-s11": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N24-short-s29": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N24-short-s53": [
+        96,
+        1,
+        6
+      ],
+      "strm-N0-frozen-s11": [
+        96,
+        1,
+        6
+      ],
+      "strm-N0-frozen-s29": [
+        96,
+        1,
+        6
+      ],
+      "strm-N0-frozen-s53": [
+        96,
+        1,
+        6
+      ],
+      "strm-N12-long-s11": [
+        96,
+        1,
+        6
+      ],
+      "strm-N12-long-s29": [
+        96,
+        1,
+        6
+      ],
+      "strm-N12-long-s53": [
+        96,
+        1,
+        6
+      ],
+      "strm-N12-short-s11": [
+        96,
+        1,
+        6
+      ],
+      "strm-N12-short-s29": [
+        96,
+        1,
+        6
+      ],
+      "strm-N12-short-s53": [
+        96,
+        1,
+        6
+      ],
+      "strm-N24-long-s11": [
+        96,
+        1,
+        6
+      ],
+      "strm-N24-long-s29": [
+        96,
+        1,
+        6
+      ],
+      "strm-N24-long-s53": [
+        96,
+        1,
+        6
+      ],
+      "strm-N24-short-s11": [
+        96,
+        1,
+        6
+      ],
+      "strm-N24-short-s29": [
+        96,
+        1,
+        6
+      ],
+      "strm-N24-short-s53": [
+        96,
+        1,
+        6
+      ]
+    },
+    "rand24": {
+      "attention-N0-frozen-s11": [
+        96,
+        1,
+        6
+      ],
+      "attention-N0-frozen-s29": [
+        96,
+        1,
+        6
+      ],
+      "attention-N0-frozen-s53": [
+        96,
+        1,
+        6
+      ],
+      "attention-N12-long-s11": [
+        96,
+        1,
+        6
+      ],
+      "attention-N12-long-s29": [
+        96,
+        1,
+        6
+      ],
+      "attention-N12-long-s53": [
+        96,
+        1,
+        6
+      ],
+      "attention-N12-short-s11": [
+        96,
+        1,
+        6
+      ],
+      "attention-N12-short-s29": [
+        96,
+        1,
+        6
+      ],
+      "attention-N12-short-s53": [
+        96,
+        1,
+        6
+      ],
+      "attention-N24-long-s11": [
+        96,
+        1,
+        6
+      ],
+      "attention-N24-long-s29": [
+        96,
+        1,
+        6
+      ],
+      "attention-N24-long-s53": [
+        96,
+        1,
+        6
+      ],
+      "attention-N24-short-s11": [
+        96,
+        1,
+        6
+      ],
+      "attention-N24-short-s29": [
+        96,
+        1,
+        6
+      ],
+      "attention-N24-short-s53": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N0-frozen-s11": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N0-frozen-s29": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N0-frozen-s53": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N12-long-s11": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N12-long-s29": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N12-long-s53": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N12-short-s11": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N12-short-s29": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N12-short-s53": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N24-long-s11": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N24-long-s29": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N24-long-s53": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N24-short-s11": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N24-short-s29": [
+        96,
+        1,
+        6
+      ],
+      "pairs-N24-short-s53": [
+        96,
+        1,
+        6
+      ],
+      "strm-N0-frozen-s11": [
+        96,
+        1,
+        6
+      ],
+      "strm-N0-frozen-s29": [
+        96,
+        1,
+        6
+      ],
+      "strm-N0-frozen-s53": [
+        96,
+        1,
+        6
+      ],
+      "strm-N12-long-s11": [
+        96,
+        1,
+        6
+      ],
+      "strm-N12-long-s29": [
+        96,
+        1,
+        6
+      ],
+      "strm-N12-long-s53": [
+        96,
+        1,
+        6
+      ],
+      "strm-N12-short-s11": [
+        96,
+        1,
+        6
+      ],
+      "strm-N12-short-s29": [
+        96,
+        1,
+        6
+      ],
+      "strm-N12-short-s53": [
+        96,
+        1,
+        6
+      ],
+      "strm-N24-long-s11": [
+        96,
+        1,
+        6
+      ],
+      "strm-N24-long-s29": [
+        96,
+        1,
+        6
+      ],
+      "strm-N24-long-s53": [
+        96,
+        1,
+        6
+      ],
+      "strm-N24-short-s11": [
+        96,
+        1,
+        6
+      ],
+      "strm-N24-short-s29": [
+        96,
+        1,
+        6
+      ],
+      "strm-N24-short-s53": [
+        96,
+        1,
+        6
+      ]
+    }
+  },
+  "selector_sha": "5849613607e15f38abfea539b35a9579d0a734112e21a664ee7963fb302f396b"
+}
