@@ -1,0 +1,2625 @@
+{
+  "checkpoint_sha": "3018342e0d88dabc6dacbcd615c8d41e9cdd103a911b0f3e2fc2ca0f9d3b1051",
+  "prediction_sha": "5966cad78611b430c2e480266e49583185d372caa5d5fb88e1a19ab78b45ea4a",
+  "fit_s": 1585.4744236194529,
+  "eval_s": 1.158069167053327,
+  "wall_since_job_start_s": 792.5059300839202,
+  "counts": {
+    "1": {
+      "n": 512,
+      "whole": 512,
+      "correct_rows": 3072
+    },
+    "3": {
+      "n": 512,
+      "whole": 512,
+      "correct_rows": 3072
+    },
+    "6": {
+      "n": 512,
+      "whole": 512,
+      "correct_rows": 3072
+    }
+  },
+  "start_sha256": [
+    "2e888745fc3280864303ef9cd266cebe40eaa0c1c9fa910b432502d560493d59",
+    "575eccbd7814861dd5b58d7deb7388d15d226c99527501b451e2a4ca7b5488f5",
+    "5cf355e46fbd5303fa652bb44879e2694de896eeb7424b3c84f1b55b9fe23340",
+    "39839b5bc3a9d6b68e7cd239661d67b272bea8b115e8e9d4281d011a70e0c5b5",
+    "738b27e0fe412d2a2d141bf34a81324f8bba53dadb265c544b1858ebc27ca5bf",
+    "2bb919b8e021faed01566cd501fddd1d87653595b78e9667bb24036ddcef04bd",
+    "044a70d6b4e1ddd1b6f7187b5e50be9ef8dfd9ff88b17e0ce1a7f3ad3d1b693b",
+    "511c0ec44523f556a35dc1a3a40c0bfc995898db4e77b09dbb197cb744f2a5da",
+    "aaebfcd411d1645a458e376e0a05cfe93530c1d8f2d92e55ac812d1ed813f856",
+    "7b600111157fe9ed172224c3843229dcd9d9dddff7f5437c37b42d2247c9f206",
+    "5cfa8c522b29f196a7856d3aeb94038a6798d2118dd5476a6b34fd3f81a98fe4",
+    "8abf56edd8bfb3c7df50b38aa91c6dff2ab24cc95dab346893f14b234f2f3a5e",
+    "95e3a283e933dfcdba591c446e4bd74bee99a558b9ca5e3d431dd96d7816902f",
+    "2d7439e3809e9a62e5b3af2602043a0d378bac64f5be865c99e8f290a94ee751",
+    "375b4101b82eeca6a9ceac0c4cdeb767d27385c1e601228803be88920bde8cee",
+    "be0ac25926d6942fdbf77207a5a1253bba561d16a377e0a7a62a03d972288349",
+    "8e91b318be779a299d95f4897ccc9d2dda84e3d3faea34d396a957e1174fb929",
+    "2350eece81dfb253d339ecabdcdd07ffe617cece276b120adc237ac5aabde665",
+    "80bd3cf1ca96a0653c4444f57e42416f3148492f5ec1831556ac60fbce2d4fc5",
+    "20e760d1722ad311e08c69ade7dd064b1e78ffd0e4cbccb53f30407fc07e8757",
+    "1f99f4272deaaabdd0909a57db9898a52ae0a7f781ea1897af2041e657531bbc",
+    "b8cde8d37d2a8dfe43cba9196816c84b8a4ef71cf9e4e0c7f57993b8d023014f",
+    "61cad14628430b6be5beaeda3965c5e639c2f30a7368d6a95e706a765b54dde2",
+    "1bba1cdbc0b43f9700dc7c77313d705447b0a0d1e742ac040b6fafc6b24c15d2"
+  ],
+  "history": [
+    {
+      "step": 100,
+      "training_s": 14.928639792022295,
+      "loss": 0.7281137543022624,
+      "grad_norm": 1.280342698097229,
+      "rss_bytes": 506626048,
+      "guard": {
+        "local_epoch": 1797625514.006252,
+        "memory_free_pct": 70,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          11.796875,
+          9.5576171875,
+          7.13427734375
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 200,
+      "training_s": 29.201950251008384,
+      "loss": 0.4357893607337582,
+      "grad_norm": 0.8315858840942383,
+      "rss_bytes": 519176192,
+      "guard": {
+        "local_epoch": 1797625528.33962,
+        "memory_free_pct": 69,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          11.89501953125,
+          9.65380859375,
+          7.1962890625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 300,
+      "training_s": 42.87824000103865,
+      "loss": 0.33654354202858877,
+      "grad_norm": 0.7870572805404663,
+      "rss_bytes": 557514752,
+      "guard": {
+        "local_epoch": 1797625543.567275,
+        "memory_free_pct": 70,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          11.9912109375,
+          9.7841796875,
+          7.28515625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 400,
+      "training_s": 58.16267833404709,
+      "loss": 0.5054093192446413,
+      "grad_norm": 1.4408786296844482,
+      "rss_bytes": 561070080,
+      "guard": {
+        "local_epoch": 1797625558.926212,
+        "memory_free_pct": 69,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          11.97265625,
+          9.91259765625,
+          7.38818359375
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 500,
+      "training_s": 82.81295212497935,
+      "loss": 0.2816183505860253,
+      "grad_norm": 0.9859631061553955,
+      "rss_bytes": 561070080,
+      "guard": {
+        "local_epoch": 1797625583.6369002,
+        "memory_free_pct": 65,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          22.69287109375,
+          12.53076171875,
+          8.3876953125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 600,
+      "training_s": 99.06933095806744,
+      "loss": 0.22818280462634463,
+      "grad_norm": 1.3639260530471802,
+      "rss_bytes": 561070080,
+      "guard": {
+        "local_epoch": 1797625599.9516191,
+        "memory_free_pct": 66,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          20.26318359375,
+          12.63916015625,
+          8.5224609375
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 700,
+      "training_s": 113.57363670808263,
+      "loss": 0.14441877017856306,
+      "grad_norm": 0.658706784248352,
+      "rss_bytes": 561070080,
+      "guard": {
+        "local_epoch": 1797625614.507491,
+        "memory_free_pct": 65,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          21.74560546875,
+          13.3154296875,
+          8.83349609375
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 800,
+      "training_s": 126.70924158301204,
+      "loss": 0.08776277469982736,
+      "grad_norm": 0.38876980543136597,
+      "rss_bytes": 561070080,
+      "guard": {
+        "local_epoch": 1797625627.693272,
+        "memory_free_pct": 64,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          20.16015625,
+          13.2548828125,
+          8.86376953125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 900,
+      "training_s": 138.43777587497607,
+      "loss": 0.16788435692460588,
+      "grad_norm": 1.1887251138687134,
+      "rss_bytes": 511705088,
+      "guard": {
+        "local_epoch": 1797625644.029879,
+        "memory_free_pct": 65,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          17.4384765625,
+          13.076171875,
+          8.90087890625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 1000,
+      "training_s": 151.33172683394514,
+      "loss": 0.028769525586874733,
+      "grad_norm": 0.12295368313789368,
+      "rss_bytes": 535822336,
+      "guard": {
+        "local_epoch": 1797625656.97832,
+        "memory_free_pct": 65,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          16.515625,
+          13.0234375,
+          8.9306640625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 1100,
+      "training_s": 161.9225652089808,
+      "loss": 0.09317478721633703,
+      "grad_norm": 0.30642619729042053,
+      "rss_bytes": 548241408,
+      "guard": {
+        "local_epoch": 1797625667.621998,
+        "memory_free_pct": 65,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          15.513671875,
+          12.92333984375,
+          8.9423828125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 1200,
+      "training_s": 175.7822121679783,
+      "loss": 0.09025650885810817,
+      "grad_norm": 0.5762717127799988,
+      "rss_bytes": 559284224,
+      "guard": {
+        "local_epoch": 1797625681.541409,
+        "memory_free_pct": 64,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          16.005859375,
+          13.15576171875,
+          9.09423828125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 1300,
+      "training_s": 186.95827487600036,
+      "loss": 0.21209787612154252,
+      "grad_norm": 1.0540599822998047,
+      "rss_bytes": 559284224,
+      "guard": {
+        "local_epoch": 1797625692.780176,
+        "memory_free_pct": 64,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          15.23583984375,
+          13.083984375,
+          9.11572265625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 1400,
+      "training_s": 197.98731116810814,
+      "loss": 0.08369505251981939,
+      "grad_norm": 0.9829410910606384,
+      "rss_bytes": 562724864,
+      "guard": {
+        "local_epoch": 1797625703.869897,
+        "memory_free_pct": 64,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          14.95263671875,
+          13.0966796875,
+          9.16650390625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 1500,
+      "training_s": 211.48405295913108,
+      "loss": 0.03256930497082671,
+      "grad_norm": 0.22107408940792084,
+      "rss_bytes": 562724864,
+      "guard": {
+        "local_epoch": 1797625717.4190888,
+        "memory_free_pct": 63,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          15.06640625,
+          13.2197265625,
+          9.279296875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 1600,
+      "training_s": 224.25182825012598,
+      "loss": 0.17473005590264565,
+      "grad_norm": 0.8906358480453491,
+      "rss_bytes": 562724864,
+      "guard": {
+        "local_epoch": 1797625730.2404091,
+        "memory_free_pct": 63,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          14.0107421875,
+          13.07763671875,
+          9.296875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 1700,
+      "training_s": 236.93024862511083,
+      "loss": 0.04383782350684079,
+      "grad_norm": 0.28719717264175415,
+      "rss_bytes": 562724864,
+      "guard": {
+        "local_epoch": 1797625744.288217,
+        "memory_free_pct": 63,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          13.77978515625,
+          13.07275390625,
+          9.36083984375
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 1800,
+      "training_s": 251.12505816703197,
+      "loss": 0.06689336022584279,
+      "grad_norm": 0.4683437943458557,
+      "rss_bytes": 562724864,
+      "guard": {
+        "local_epoch": 1797625758.538592,
+        "memory_free_pct": 61,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          13.1181640625,
+          12.95458984375,
+          9.36181640625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 1900,
+      "training_s": 265.01634941704106,
+      "loss": 0.1157646016443884,
+      "grad_norm": 1.459997534751892,
+      "rss_bytes": 562724864,
+      "guard": {
+        "local_epoch": 1797625772.488978,
+        "memory_free_pct": 61,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          13.369140625,
+          13.00732421875,
+          9.4423828125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 2000,
+      "training_s": 277.4007501259912,
+      "loss": 0.08842928608477402,
+      "grad_norm": 1.5205498933792114,
+      "rss_bytes": 562724864,
+      "guard": {
+        "local_epoch": 1797625784.930959,
+        "memory_free_pct": 61,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          12.8359375,
+          12.908203125,
+          9.46875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 2100,
+      "training_s": 289.770363583928,
+      "loss": 0.018666579886158444,
+      "grad_norm": 0.0879317969083786,
+      "rss_bytes": 562724864,
+      "guard": {
+        "local_epoch": 1797625797.372158,
+        "memory_free_pct": 61,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          12.53369140625,
+          12.84423828125,
+          9.486328125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 2200,
+      "training_s": 305.21532554284204,
+      "loss": 0.06013563107270973,
+      "grad_norm": 0.5798460841178894,
+      "rss_bytes": 562724864,
+      "guard": {
+        "local_epoch": 1797625812.873225,
+        "memory_free_pct": 60,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          24.91796875,
+          15.57666015625,
+          10.52001953125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 2300,
+      "training_s": 317.78034195885994,
+      "loss": 0.06319377620501249,
+      "grad_norm": 0.6581240892410278,
+      "rss_bytes": 562724864,
+      "guard": {
+        "local_epoch": 1797625825.498492,
+        "memory_free_pct": 59,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          21.7724609375,
+          15.33642578125,
+          10.521484375
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 2400,
+      "training_s": 330.7705213337904,
+      "loss": 0.09580996484634463,
+      "grad_norm": 0.5944291949272156,
+      "rss_bytes": 562724864,
+      "guard": {
+        "local_epoch": 1797625838.546289,
+        "memory_free_pct": 59,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          20.91015625,
+          15.35888671875,
+          10.5849609375
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 2500,
+      "training_s": 343.7108112927526,
+      "loss": 0.022652131679540763,
+      "grad_norm": 0.08856648951768875,
+      "rss_bytes": 562724864,
+      "guard": {
+        "local_epoch": 1797625851.5504699,
+        "memory_free_pct": 58,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          19.58837890625,
+          15.3271484375,
+          10.6552734375
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 2600,
+      "training_s": 358.6791714177234,
+      "loss": 0.038854219432379856,
+      "grad_norm": 0.4118841290473938,
+      "rss_bytes": 562724864,
+      "guard": {
+        "local_epoch": 1797625866.5731509,
+        "memory_free_pct": 56,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          17.70361328125,
+          15.115234375,
+          10.6611328125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 2700,
+      "training_s": 372.208695042762,
+      "loss": 0.04508328241388015,
+      "grad_norm": 0.667363703250885,
+      "rss_bytes": 562724864,
+      "guard": {
+        "local_epoch": 1797625880.162675,
+        "memory_free_pct": 56,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          16.791015625,
+          15.04296875,
+          10.712890625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 2800,
+      "training_s": 385.995765625732,
+      "loss": 0.027061784626253183,
+      "grad_norm": 0.4197947382926941,
+      "rss_bytes": 562724864,
+      "guard": {
+        "local_epoch": 1797625894.033004,
+        "memory_free_pct": 54,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          16.84326171875,
+          15.13818359375,
+          10.822265625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 2900,
+      "training_s": 399.45846591773443,
+      "loss": 0.11205244773074419,
+      "grad_norm": 0.9132267832756042,
+      "rss_bytes": 562724864,
+      "guard": {
+        "local_epoch": 1797625907.5637388,
+        "memory_free_pct": 55,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          16.03076171875,
+          15.0185546875,
+          10.830078125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 3000,
+      "training_s": 412.88259062578436,
+      "loss": 0.05241426731487878,
+      "grad_norm": 0.4770033359527588,
+      "rss_bytes": 562724864,
+      "guard": {
+        "local_epoch": 1797625921.047446,
+        "memory_free_pct": 56,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          15.7646484375,
+          15.00244140625,
+          10.89697265625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 3100,
+      "training_s": 425.23751041770447,
+      "loss": 0.050407319638534315,
+      "grad_norm": 0.8339906334877014,
+      "rss_bytes": 562724864,
+      "guard": {
+        "local_epoch": 1797625933.457292,
+        "memory_free_pct": 57,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          15.0185546875,
+          14.86962890625,
+          10.89794921875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 3200,
+      "training_s": 437.3368042927468,
+      "loss": 0.09031447706948448,
+      "grad_norm": 1.3213634490966797,
+      "rss_bytes": 562724864,
+      "guard": {
+        "local_epoch": 1797625945.6052392,
+        "memory_free_pct": 57,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          14.06689453125,
+          14.6767578125,
+          10.8984375
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 3300,
+      "training_s": 448.5946967926575,
+      "loss": 0.041921685250724906,
+      "grad_norm": 0.29579249024391174,
+      "rss_bytes": 540819456,
+      "guard": {
+        "local_epoch": 1797625961.541985,
+        "memory_free_pct": 57,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          12.56298828125,
+          14.31591796875,
+          10.83544921875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 3400,
+      "training_s": 459.958811000688,
+      "loss": 0.1182450629004828,
+      "grad_norm": 1.1041080951690674,
+      "rss_bytes": 545095680,
+      "guard": {
+        "local_epoch": 1797625972.973482,
+        "memory_free_pct": 57,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          11.95361328125,
+          14.12451171875,
+          10.8076171875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 3500,
+      "training_s": 472.6077303336933,
+      "loss": 0.025161059437021172,
+      "grad_norm": 0.16526049375534058,
+      "rss_bytes": 555171840,
+      "guard": {
+        "local_epoch": 1797625985.685222,
+        "memory_free_pct": 57,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          11.52685546875,
+          13.921875,
+          10.79296875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 3600,
+      "training_s": 483.95981908380054,
+      "loss": 0.021305587043799052,
+      "grad_norm": 0.14558030664920807,
+      "rss_bytes": 560021504,
+      "guard": {
+        "local_epoch": 1797625997.097399,
+        "memory_free_pct": 57,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          11.05126953125,
+          13.7421875,
+          10.765625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 3700,
+      "training_s": 496.2063183748396,
+      "loss": 0.07155849478122465,
+      "grad_norm": 0.6793417930603027,
+      "rss_bytes": 561446912,
+      "guard": {
+        "local_epoch": 1797626009.401786,
+        "memory_free_pct": 57,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          11.28564453125,
+          13.669921875,
+          10.7919921875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 3800,
+      "training_s": 508.23946404177696,
+      "loss": 0.15771034810093632,
+      "grad_norm": 1.6256320476531982,
+      "rss_bytes": 561905664,
+      "guard": {
+        "local_epoch": 1797626021.496427,
+        "memory_free_pct": 56,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.927734375,
+          13.515625,
+          10.7705078125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 3900,
+      "training_s": 519.989609291777,
+      "loss": 0.04969779332564809,
+      "grad_norm": 0.3144681751728058,
+      "rss_bytes": 561905664,
+      "guard": {
+        "local_epoch": 1797626033.3235872,
+        "memory_free_pct": 56,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.791015625,
+          13.39990234375,
+          10.7607421875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 4000,
+      "training_s": 532.2089381248225,
+      "loss": 0.06115930788968995,
+      "grad_norm": 0.37148869037628174,
+      "rss_bytes": 561905664,
+      "guard": {
+        "local_epoch": 1797626045.602295,
+        "memory_free_pct": 56,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.4375,
+          13.19873046875,
+          10.734375
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 4100,
+      "training_s": 544.5715017077746,
+      "loss": 0.16224769814789186,
+      "grad_norm": 0.44335171580314636,
+      "rss_bytes": 561905664,
+      "guard": {
+        "local_epoch": 1797626058.024149,
+        "memory_free_pct": 56,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.37646484375,
+          13.09326171875,
+          10.7255859375
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 4200,
+      "training_s": 557.287729040836,
+      "loss": 0.03374137530244237,
+      "grad_norm": 0.2858230471611023,
+      "rss_bytes": 561905664,
+      "guard": {
+        "local_epoch": 1797626070.799205,
+        "memory_free_pct": 56,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.6357421875,
+          13.021484375,
+          10.7412109375
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 4300,
+      "training_s": 569.0827088739024,
+      "loss": 0.047854369871617154,
+      "grad_norm": 0.6231446862220764,
+      "rss_bytes": 561905664,
+      "guard": {
+        "local_epoch": 1797626082.654853,
+        "memory_free_pct": 56,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.53759765625,
+          12.92138671875,
+          10.732421875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 4400,
+      "training_s": 580.9038647908019,
+      "loss": 0.01598323766388599,
+      "grad_norm": 0.06655898690223694,
+      "rss_bytes": 561905664,
+      "guard": {
+        "local_epoch": 1797626094.534688,
+        "memory_free_pct": 57,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.4111328125,
+          12.77734375,
+          10.71923828125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 4500,
+      "training_s": 593.0518833327806,
+      "loss": 0.014894659216421932,
+      "grad_norm": 0.04589805379509926,
+      "rss_bytes": 561905664,
+      "guard": {
+        "local_epoch": 1797626106.736331,
+        "memory_free_pct": 58,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.44677734375,
+          12.70263671875,
+          10.71630859375
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 4600,
+      "training_s": 604.3323368327692,
+      "loss": 0.15722215363906258,
+      "grad_norm": 0.634978711605072,
+      "rss_bytes": 561905664,
+      "guard": {
+        "local_epoch": 1797626118.074286,
+        "memory_free_pct": 57,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.4638671875,
+          12.63037109375,
+          10.71337890625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 4700,
+      "training_s": 615.7531839997973,
+      "loss": 0.019460702843285865,
+      "grad_norm": 0.2228715568780899,
+      "rss_bytes": 561905664,
+      "guard": {
+        "local_epoch": 1797626129.5488288,
+        "memory_free_pct": 58,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.822265625,
+          12.59912109375,
+          10.7353515625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 4800,
+      "training_s": 626.7979091247544,
+      "loss": 0.017524149659298147,
+      "grad_norm": 0.09969521313905716,
+      "rss_bytes": 561905664,
+      "guard": {
+        "local_epoch": 1797626140.652218,
+        "memory_free_pct": 57,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.7626953125,
+          12.52880859375,
+          10.732421875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 4900,
+      "training_s": 637.6914427917218,
+      "loss": 0.03188363075273057,
+      "grad_norm": 0.22789868712425232,
+      "rss_bytes": 561905664,
+      "guard": {
+        "local_epoch": 1797626151.609855,
+        "memory_free_pct": 57,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.49755859375,
+          12.41259765625,
+          10.7119140625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 5000,
+      "training_s": 648.833923499682,
+      "loss": 0.027667083519351352,
+      "grad_norm": 0.42082977294921875,
+      "rss_bytes": 561905664,
+      "guard": {
+        "local_epoch": 1797626162.803156,
+        "memory_free_pct": 58,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.47509765625,
+          12.34814453125,
+          10.708984375
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 5100,
+      "training_s": 659.453174958704,
+      "loss": 0.015273836771584587,
+      "grad_norm": 0.1053740456700325,
+      "rss_bytes": 561905664,
+      "guard": {
+        "local_epoch": 1797626173.4743931,
+        "memory_free_pct": 57,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.6357421875,
+          12.31982421875,
+          10.7177734375
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 5200,
+      "training_s": 669.8974971676944,
+      "loss": 0.007458281424526033,
+      "grad_norm": 0.03149884194135666,
+      "rss_bytes": 561905664,
+      "guard": {
+        "local_epoch": 1797626183.970294,
+        "memory_free_pct": 58,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.396484375,
+          12.2109375,
+          10.697265625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 5300,
+      "training_s": 679.6207872926025,
+      "loss": 0.015830352496141866,
+      "grad_norm": 0.21384410560131073,
+      "rss_bytes": 561905664,
+      "guard": {
+        "local_epoch": 1797626193.743785,
+        "memory_free_pct": 57,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.86962890625,
+          12.25244140625,
+          10.7294921875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 5400,
+      "training_s": 689.9825447085313,
+      "loss": 0.016300432815575458,
+      "grad_norm": 0.17729641497135162,
+      "rss_bytes": 561905664,
+      "guard": {
+        "local_epoch": 1797626204.1572192,
+        "memory_free_pct": 57,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.6552734375,
+          12.1611328125,
+          10.71484375
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 5500,
+      "training_s": 700.1415323334513,
+      "loss": 0.01922895348058173,
+      "grad_norm": 0.45332205295562744,
+      "rss_bytes": 561905664,
+      "guard": {
+        "local_epoch": 1797626214.367079,
+        "memory_free_pct": 58,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.5400390625,
+          12.06884765625,
+          10.70751953125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 5600,
+      "training_s": 710.6415242083604,
+      "loss": 0.009251570285206763,
+      "grad_norm": 0.052582550793886185,
+      "rss_bytes": 561905664,
+      "guard": {
+        "local_epoch": 1797626224.919456,
+        "memory_free_pct": 58,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.06884765625,
+          11.91748046875,
+          10.66943359375
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 5700,
+      "training_s": 721.5918252503034,
+      "loss": 0.04340543069836147,
+      "grad_norm": 0.6496686935424805,
+      "rss_bytes": 561905664,
+      "guard": {
+        "local_epoch": 1797626235.921228,
+        "memory_free_pct": 58,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          9.9521484375,
+          11.8359375,
+          10.65478515625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 5800,
+      "training_s": 732.705012958264,
+      "loss": 0.01262627318200346,
+      "grad_norm": 0.2164457142353058,
+      "rss_bytes": 561905664,
+      "guard": {
+        "local_epoch": 1797626247.0892239,
+        "memory_free_pct": 58,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          9.88525390625,
+          11.7587890625,
+          10.64111328125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 5900,
+      "training_s": 743.4998383333441,
+      "loss": 0.015791512301236044,
+      "grad_norm": 0.12164366245269775,
+      "rss_bytes": 561905664,
+      "guard": {
+        "local_epoch": 1797626257.936552,
+        "memory_free_pct": 58,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          9.4345703125,
+          11.6015625,
+          10.59814453125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 6000,
+      "training_s": 754.7332429173402,
+      "loss": 0.015321253621623385,
+      "grad_norm": 0.09099523723125458,
+      "rss_bytes": 561905664,
+      "guard": {
+        "local_epoch": 1797626269.2238002,
+        "memory_free_pct": 58,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          9.4912109375,
+          11.50634765625,
+          10.58056640625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 6100,
+      "training_s": 765.4015162503347,
+      "loss": 0.010156514498396352,
+      "grad_norm": 0.06351090222597122,
+      "rss_bytes": 561905664,
+      "guard": {
+        "local_epoch": 1797626279.9453409,
+        "memory_free_pct": 58,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          9.88916015625,
+          11.5224609375,
+          10.59716796875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 6200,
+      "training_s": 775.7673160003033,
+      "loss": 0.016311316576281282,
+      "grad_norm": 0.06884735077619553,
+      "rss_bytes": 561905664,
+      "guard": {
+        "local_epoch": 1797626290.3641841,
+        "memory_free_pct": 58,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          9.74560546875,
+          11.43896484375,
+          10.57763671875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 6300,
+      "training_s": 787.2898311673198,
+      "loss": 0.023012183358875272,
+      "grad_norm": 0.620978057384491,
+      "rss_bytes": 561905664,
+      "guard": {
+        "local_epoch": 1797626301.9398222,
+        "memory_free_pct": 59,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          9.8642578125,
+          11.40771484375,
+          10.57666015625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 6400,
+      "training_s": 798.5365731262136,
+      "loss": 0.012977520545694001,
+      "grad_norm": 0.17451076209545135,
+      "rss_bytes": 561905664,
+      "guard": {
+        "local_epoch": 1797626313.2391942,
+        "memory_free_pct": 59,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          9.8173828125,
+          11.34521484375,
+          10.56396484375
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 6500,
+      "training_s": 808.9283112921985,
+      "loss": 0.013936106423883684,
+      "grad_norm": 0.1582202911376953,
+      "rss_bytes": 557711360,
+      "guard": {
+        "local_epoch": 1797626327.34493,
+        "memory_free_pct": 58,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          9.86279296875,
+          11.27880859375,
+          10.5537109375
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 6600,
+      "training_s": 819.783492917195,
+      "loss": 0.016120543701506677,
+      "grad_norm": 0.19333864748477936,
+      "rss_bytes": 559497216,
+      "guard": {
+        "local_epoch": 1797626338.254598,
+        "memory_free_pct": 59,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          9.65625,
+          11.18701171875,
+          10.529296875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 6700,
+      "training_s": 831.1424682502402,
+      "loss": 0.08914281329135054,
+      "grad_norm": 0.8560293316841125,
+      "rss_bytes": 561364992,
+      "guard": {
+        "local_epoch": 1797626349.676234,
+        "memory_free_pct": 59,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          9.81689453125,
+          11.14501953125,
+          10.52490234375
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 6800,
+      "training_s": 841.6194548332132,
+      "loss": 0.7543736520849743,
+      "grad_norm": 8.962749481201172,
+      "rss_bytes": 561594368,
+      "guard": {
+        "local_epoch": 1797626360.211382,
+        "memory_free_pct": 59,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          9.93115234375,
+          11.1240234375,
+          10.52392578125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 6900,
+      "training_s": 852.3650493331952,
+      "loss": 0.062266902118377425,
+      "grad_norm": 0.36948004364967346,
+      "rss_bytes": 562626560,
+      "guard": {
+        "local_epoch": 1797626371.0172281,
+        "memory_free_pct": 58,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          9.86767578125,
+          11.06982421875,
+          10.51123046875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 7000,
+      "training_s": 865.0757032081019,
+      "loss": 0.01103723203023603,
+      "grad_norm": 0.089451365172863,
+      "rss_bytes": 571539456,
+      "guard": {
+        "local_epoch": 1797626383.7882292,
+        "memory_free_pct": 58,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          9.79443359375,
+          11.01708984375,
+          10.49853515625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 7100,
+      "training_s": 877.523193791043,
+      "loss": 0.010433004046832112,
+      "grad_norm": 0.0414283350110054,
+      "rss_bytes": 575471616,
+      "guard": {
+        "local_epoch": 1797626396.295923,
+        "memory_free_pct": 59,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.85546875,
+          11.18115234375,
+          10.56494140625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 7200,
+      "training_s": 889.0566129160579,
+      "loss": 0.03874309330221588,
+      "grad_norm": 0.3663278818130493,
+      "rss_bytes": 576094208,
+      "guard": {
+        "local_epoch": 1797626407.891484,
+        "memory_free_pct": 58,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.9443359375,
+          11.1904296875,
+          10.57568359375
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 7300,
+      "training_s": 901.6191645821091,
+      "loss": 0.0290340616112791,
+      "grad_norm": 0.5078424215316772,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626420.513206,
+        "memory_free_pct": 57,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          12.99462890625,
+          11.6494140625,
+          10.7509765625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 7400,
+      "training_s": 915.6636256230995,
+      "loss": 0.017724058390774355,
+      "grad_norm": 0.10331040620803833,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626434.627842,
+        "memory_free_pct": 55,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          12.994140625,
+          11.71484375,
+          10.7890625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 7500,
+      "training_s": 931.6211887061363,
+      "loss": 0.010169020192526215,
+      "grad_norm": 0.09380654990673065,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626450.646678,
+        "memory_free_pct": 55,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          13.1669921875,
+          11.810546875,
+          10.8388671875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 7600,
+      "training_s": 946.2994852061383,
+      "loss": 0.010606181536209755,
+      "grad_norm": 0.13443627953529358,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626465.4668648,
+        "memory_free_pct": 55,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          13.25732421875,
+          11.89990234375,
+          10.88720703125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 7700,
+      "training_s": 961.3381567470497,
+      "loss": 0.01386616367397296,
+      "grad_norm": 0.18786127865314484,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626480.56921,
+        "memory_free_pct": 55,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          13.15087890625,
+          11.93798828125,
+          10.91796875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 7800,
+      "training_s": 975.813014997053,
+      "loss": 0.0059350021657297415,
+      "grad_norm": 0.005140670109540224,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626495.1069,
+        "memory_free_pct": 53,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          13.1474609375,
+          11.9912109375,
+          10.95361328125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 7900,
+      "training_s": 988.7494611630682,
+      "loss": 0.007579485179303691,
+      "grad_norm": 0.018588604405522346,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626508.103193,
+        "memory_free_pct": 54,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          13.13720703125,
+          12.0244140625,
+          10.97705078125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 8000,
+      "training_s": 1000.9742580790771,
+      "loss": 0.006362785817670746,
+      "grad_norm": 0.013801529072225094,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626520.391399,
+        "memory_free_pct": 55,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          12.5771484375,
+          11.95703125,
+          10.97119140625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 8100,
+      "training_s": 1013.5265627040062,
+      "loss": 0.007407601138932952,
+      "grad_norm": 0.026555942371487617,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626533.009383,
+        "memory_free_pct": 55,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          12.4013671875,
+          11.94091796875,
+          10.97705078125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 8200,
+      "training_s": 1026.3388592040865,
+      "loss": 0.008735061240034888,
+      "grad_norm": 0.039516616612672806,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626545.883351,
+        "memory_free_pct": 56,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          12.1025390625,
+          11.89501953125,
+          10.97705078125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 8300,
+      "training_s": 1039.5801613701042,
+      "loss": 0.06294645060358241,
+      "grad_norm": 0.4056530296802521,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626559.1842408,
+        "memory_free_pct": 55,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          12.56689453125,
+          11.99755859375,
+          11.02392578125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 8400,
+      "training_s": 1052.4833487871801,
+      "loss": 0.006171386242649543,
+      "grad_norm": 0.010694089345633984,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626572.1490052,
+        "memory_free_pct": 55,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          12.21875,
+          11.9482421875,
+          11.0224609375
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 8500,
+      "training_s": 1065.502812037128,
+      "loss": 0.009336036712147706,
+      "grad_norm": 0.030250465497374535,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626585.2312078,
+        "memory_free_pct": 55,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          11.6591796875,
+          11.8359375,
+          10.99755859375
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 8600,
+      "training_s": 1079.515216870117,
+      "loss": 0.035270316803812846,
+      "grad_norm": 0.3109362721443176,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626599.309653,
+        "memory_free_pct": 56,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          12.09228515625,
+          11.9228515625,
+          11.0380859375
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 8700,
+      "training_s": 1094.3161016621161,
+      "loss": 0.0056695741438092,
+      "grad_norm": 0.012991552241146564,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626614.1794372,
+        "memory_free_pct": 55,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          12.70458984375,
+          12.05859375,
+          11.10107421875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 8800,
+      "training_s": 1107.8177857451374,
+      "loss": 0.007695549101391978,
+      "grad_norm": 0.01962115243077278,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626627.749457,
+        "memory_free_pct": 56,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          12.73828125,
+          12.10302734375,
+          11.13330078125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 8900,
+      "training_s": 1120.2343587861396,
+      "loss": 0.007339191669896182,
+      "grad_norm": 0.03430653735995293,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626640.221644,
+        "memory_free_pct": 56,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          12.1240234375,
+          11.9990234375,
+          11.11279296875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 9000,
+      "training_s": 1131.9615587440785,
+      "loss": 0.005106586185340339,
+      "grad_norm": 0.013325363397598267,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626652.0041,
+        "memory_free_pct": 55,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          11.9443359375,
+          11.9658203125,
+          11.11083984375
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 9100,
+      "training_s": 1144.845504244091,
+      "loss": 0.006740619799065826,
+      "grad_norm": 0.027706066146492958,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626664.94105,
+        "memory_free_pct": 56,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          12.18994140625,
+          12.0166015625,
+          11.14306640625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 9200,
+      "training_s": 1159.6303456190508,
+      "loss": 0.010912495765424322,
+      "grad_norm": 0.048740435391664505,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626679.8016992,
+        "memory_free_pct": 55,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          12.36279296875,
+          12.06396484375,
+          11.17529296875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 9300,
+      "training_s": 1173.0233740780968,
+      "loss": 0.010241720997393433,
+      "grad_norm": 0.050292085856199265,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626693.262121,
+        "memory_free_pct": 55,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          12.2265625,
+          12.04443359375,
+          11.17822265625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 9400,
+      "training_s": 1187.284988203086,
+      "loss": 0.006686579686985063,
+      "grad_norm": 0.018361980095505714,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626707.583387,
+        "memory_free_pct": 55,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          12.04052734375,
+          12.009765625,
+          11.1796875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 9500,
+      "training_s": 1200.2584189111367,
+      "loss": 0.007171742376834969,
+      "grad_norm": 0.013336064293980598,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626720.625356,
+        "memory_free_pct": 55,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          12.08056640625,
+          12.0234375,
+          11.19873046875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 9600,
+      "training_s": 1214.0554885781603,
+      "loss": 0.008081137230495609,
+      "grad_norm": 0.052737586200237274,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626734.480195,
+        "memory_free_pct": 56,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          12.208984375,
+          12.05419921875,
+          11.2236328125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 9700,
+      "training_s": 1226.2355479531689,
+      "loss": 0.008061394925199897,
+      "grad_norm": 0.0663682147860527,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626746.722247,
+        "memory_free_pct": 55,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          12.02880859375,
+          12.01953125,
+          11.220703125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 9800,
+      "training_s": 1240.3737919530831,
+      "loss": 0.008123498045151315,
+      "grad_norm": 0.055599093437194824,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626760.945838,
+        "memory_free_pct": 55,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          11.8681640625,
+          11.98486328125,
+          11.22216796875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 9900,
+      "training_s": 1254.3710638690973,
+      "loss": 0.005980366783853066,
+      "grad_norm": 0.015152587555348873,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626775.009876,
+        "memory_free_pct": 55,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          12.056640625,
+          12.01806640625,
+          11.2470703125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 10000,
+      "training_s": 1268.0476112441393,
+      "loss": 0.00674273907995996,
+      "grad_norm": 0.01670406572520733,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626788.754396,
+        "memory_free_pct": 55,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          11.826171875,
+          11.96826171875,
+          11.23828125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 10100,
+      "training_s": 1281.6189754530787,
+      "loss": 0.015086857290871093,
+      "grad_norm": 0.10701041668653488,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626802.388384,
+        "memory_free_pct": 55,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          12.39453125,
+          12.083984375,
+          11.29150390625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 10200,
+      "training_s": 1294.8958169950638,
+      "loss": 0.005622301495780868,
+      "grad_norm": 0.011529611423611641,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626815.7181451,
+        "memory_free_pct": 55,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          12.14111328125,
+          12.0458984375,
+          11.29150390625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 10300,
+      "training_s": 1306.478933412116,
+      "loss": 0.004770233696261978,
+      "grad_norm": 0.0031745382584631443,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626827.354432,
+        "memory_free_pct": 55,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          12.31103515625,
+          12.07861328125,
+          11.31103515625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 10400,
+      "training_s": 1319.2503339120885,
+      "loss": 0.008342418155410017,
+      "grad_norm": 0.07297306507825851,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626840.190086,
+        "memory_free_pct": 55,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          11.76171875,
+          11.96142578125,
+          11.28173828125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 10500,
+      "training_s": 1332.007912454079,
+      "loss": 0.005682943866878832,
+      "grad_norm": 0.0067099034786224365,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626853.00847,
+        "memory_free_pct": 55,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          12.1181640625,
+          12.02880859375,
+          11.31298828125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 10600,
+      "training_s": 1346.3299776620697,
+      "loss": 0.006892215847293837,
+      "grad_norm": 0.04402772709727287,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626867.3779032,
+        "memory_free_pct": 36,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          11.8017578125,
+          11.9619140625,
+          11.30126953125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 10700,
+      "training_s": 1358.5105666201562,
+      "loss": 0.008745562707304325,
+      "grad_norm": 0.06042215973138809,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626879.610987,
+        "memory_free_pct": 39,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          11.61083984375,
+          11.91357421875,
+          11.29541015625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 10800,
+      "training_s": 1369.9125123281265,
+      "loss": 0.008314251431020174,
+      "grad_norm": 0.05382567644119263,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626891.0623329,
+        "memory_free_pct": 33,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          11.2216796875,
+          11.8173828125,
+          11.26806640625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 10900,
+      "training_s": 1381.238099369104,
+      "loss": 0.0058016668711859945,
+      "grad_norm": 0.01786382682621479,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626902.437403,
+        "memory_free_pct": 21,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.873046875,
+          11.72412109375,
+          11.24072265625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 11000,
+      "training_s": 1392.3327579111792,
+      "loss": 0.008700401298368602,
+      "grad_norm": 0.12634408473968506,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626913.582674,
+        "memory_free_pct": 55,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.43701171875,
+          11.6015625,
+          11.20263671875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 11100,
+      "training_s": 1402.9599042031914,
+      "loss": 0.009839261972378638,
+      "grad_norm": 0.0847819373011589,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626924.257987,
+        "memory_free_pct": 55,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.28271484375,
+          11.53125,
+          11.18212890625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 11200,
+      "training_s": 1415.0258160781814,
+      "loss": 0.0072503225090242394,
+      "grad_norm": 0.030164461582899094,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626936.372978,
+        "memory_free_pct": 56,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.08447265625,
+          11.42333984375,
+          11.14892578125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 11300,
+      "training_s": 1426.0818228692515,
+      "loss": 0.009437081627122458,
+      "grad_norm": 0.1324804127216339,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626947.4768069,
+        "memory_free_pct": 56,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          11.29150390625,
+          11.6259765625,
+          11.22314453125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 11400,
+      "training_s": 1437.638780035195,
+      "loss": 0.008370864597770316,
+      "grad_norm": 0.069007508456707,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626959.07842,
+        "memory_free_pct": 56,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.71142578125,
+          11.48974609375,
+          11.17919921875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 11500,
+      "training_s": 1450.0201892852783,
+      "loss": 0.0067916771245837915,
+      "grad_norm": 0.02639787271618843,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626971.5083468,
+        "memory_free_pct": 57,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.41748046875,
+          11.3837890625,
+          11.146484375
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 11600,
+      "training_s": 1461.6008223693352,
+      "loss": 0.006410145743527203,
+      "grad_norm": 0.03297783061861992,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626983.163875,
+        "memory_free_pct": 56,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.21826171875,
+          11.3056640625,
+          11.12109375
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 11700,
+      "training_s": 1473.097555578337,
+      "loss": 0.006208987852526511,
+      "grad_norm": 0.039816129952669144,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797626994.713789,
+        "memory_free_pct": 58,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          9.85498046875,
+          11.1748046875,
+          11.0771484375
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 11800,
+      "training_s": 1484.3257642863318,
+      "loss": 0.007018237521665555,
+      "grad_norm": 0.06711654365062714,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797627005.9940748,
+        "memory_free_pct": 59,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          9.72314453125,
+          11.10302734375,
+          11.052734375
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 11900,
+      "training_s": 1495.5190465783235,
+      "loss": 0.008313641959326469,
+      "grad_norm": 0.15658986568450928,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797627017.2461271,
+        "memory_free_pct": 60,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.06005859375,
+          11.13134765625,
+          11.0634765625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 12000,
+      "training_s": 1506.9628907863516,
+      "loss": 0.004472695251784994,
+      "grad_norm": 0.004045519046485424,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797627028.746282,
+        "memory_free_pct": 52,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          9.8037109375,
+          11.04345703125,
+          11.033203125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 12100,
+      "training_s": 1517.5363654113607,
+      "loss": 0.005200630464568608,
+      "grad_norm": 0.017147423699498177,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797627039.369663,
+        "memory_free_pct": 60,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          9.9072265625,
+          11.02490234375,
+          11.0263671875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 12200,
+      "training_s": 1527.0612795364577,
+      "loss": 0.007522063899664648,
+      "grad_norm": 0.09258268028497696,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797627048.946222,
+        "memory_free_pct": 61,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          9.84765625,
+          10.974609375,
+          11.0078125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 12300,
+      "training_s": 1536.3432682445273,
+      "loss": 0.006352324702878932,
+      "grad_norm": 0.03842269629240036,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797627058.275727,
+        "memory_free_pct": 61,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          9.62353515625,
+          10.8916015625,
+          10.9775390625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 12400,
+      "training_s": 1546.1189376196126,
+      "loss": 0.005120788210483646,
+      "grad_norm": 0.006207173690199852,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797627068.096854,
+        "memory_free_pct": 60,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.38232421875,
+          11.01025390625,
+          11.0185546875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 12500,
+      "training_s": 1555.6025152445072,
+      "loss": 0.011388770755327259,
+      "grad_norm": 0.1131439059972763,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797627077.625726,
+        "memory_free_pct": 60,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.0830078125,
+          10.9267578125,
+          10.98828125
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 12600,
+      "training_s": 1564.9811144535197,
+      "loss": 0.019665045292313502,
+      "grad_norm": 0.10355920344591141,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797627087.050285,
+        "memory_free_pct": 61,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          10.50537109375,
+          10.99365234375,
+          11.01123046875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 12700,
+      "training_s": 1575.4563713694224,
+      "loss": 0.0053570103284865875,
+      "grad_norm": 0.024857858195900917,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797627097.575271,
+        "memory_free_pct": 60,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          9.9599609375,
+          10.861328125,
+          10.9638671875
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    },
+    {
+      "step": 12800,
+      "training_s": 1585.4744236194529,
+      "loss": 0.007286997014575292,
+      "grad_norm": 0.048888880759477615,
+      "rss_bytes": 576389120,
+      "guard": {
+        "local_epoch": 1797627107.641325,
+        "memory_free_pct": 60,
+        "speed_limit_pct": null,
+        "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "load": [
+          9.8857421875,
+          10.81591796875,
+          10.9462890625
+        ],
+        "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+        "force_pause": false
+      }
+    }
+  ],
+  "guard": {
+    "local_epoch": 1797627107.641325,
+    "memory_free_pct": 60,
+    "speed_limit_pct": null,
+    "thermal_warnings": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+    "load": [
+      9.8857421875,
+      10.81591796875,
+      10.9462890625
+    ],
+    "limit": "one Torch thread; pause at atomic boundary if active-use/thermal/memory guard trips",
+    "force_pause": false
+  }
+}

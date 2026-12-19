@@ -1,0 +1,43 @@
+{
+  "author_score": {
+    "fixed D4": {
+      "cov20": 90.63876651982379,
+      "n1": 0,
+      "n20": 0,
+      "segments": 4.0
+    },
+    "gtan<0.2": {
+      "cov20": 90.63876651982379,
+      "n1": 0,
+      "n20": 0,
+      "segments": 2.4041176470588237
+    }
+  },
+  "combined_sha256": "01484789dc00bd6a8dfa58e2ef678c6c23d7d7b2d8654e23ad71796418871251",
+  "manifest_sha256": "2dcd9ad6ac9d758a6a68e8c7763619aaeb2fed7cab67689400261a622af9fc41",
+  "merge_invocation_wall_seconds": 194.63605766603723,
+  "per_sample_sha256": {
+    "sample-00.npz": "3155d7a8acece82b088197c60c996a98e9a470cf8c0f5a0b4122dce48d1f5b13",
+    "sample-01.npz": "58c850ef8c5b969d8ddf17bc5609cb834d2ce6e3df0b0bed64ad3140a75ae08d",
+    "sample-02.npz": "fa09eac069681aa6a0e0021088e3355ea196be7303e49a48f2ae9caa3e518cd0",
+    "sample-03.npz": "c40b50cca0df7625aa12ea39d4abd8aefa6def7a67482d96d4578eea8478d65a",
+    "sample-04.npz": "55504e8b579462a88594e48bf8dafedd6c848fbee088cec035a6ee5e80e62f1b",
+    "sample-05.npz": "8af942792847cdf9925bf9514e4d12651b62815b4b33311b32f00a94f1b41a19",
+    "sample-06.npz": "e2f7e80f90e69cdf83a276d98e0f7b5b083b8eeb58d371ee8ecdd51d24309472",
+    "sample-07.npz": "859e307c3fe1247d1d328aaadc15d646e193ab8c6512182e66399d39e04da567",
+    "sample-08.npz": "9aa0daa39727ead72cb347a20daacdaba41b823eee834e92168ebd5e37f2ff3a",
+    "sample-09.npz": "48623f978e12d840cbc8bfe01f4dbdaca9b93ce1fba395d2806d0595055d4406",
+    "sample-10.npz": "f2edbb074d98596512621e6b400a0fd0d2688530222587e89b8b7c57bd78ea4d",
+    "sample-11.npz": "134f9e8f0cc539c2b6998c6338cdb85671a376a060646e6ae69ec5a6573f3e87",
+    "sample-12.npz": "5ba28429c1007609dbd3d6f0c41638cf534848f7d0320fdc5fc572d99a81b03c",
+    "sample-13.npz": "00812d4d3bd07e9adec211d9664c26983225d63c10ab5ab450c125aea0704ec5",
+    "sample-14.npz": "30457eaecb0dd5673e4c455ae5418a3ce2d2fb9fdee995722c9e4b88f154f50f",
+    "sample-15.npz": "34d2946d7af987e551c2b8c11a88564bf8151c6fa7344f56316491c9b49532d8",
+    "sample-16.npz": "b680725e58dcd9efbcc8c77d3741fdef343b9ff5b4a3ca16fc45550311357062",
+    "sample-17.npz": "b90706b996bc874cff3cea2896f7cb17060bf82512853c2016b67d7fe0251355",
+    "sample-18.npz": "506cd7521ff8a06b702d921c850ee520e885c565b550bf6ca15d199835a72417",
+    "sample-19.npz": "a012a37e68818e107348e2157586c30796823c9bd547cc1c9f00b1b1a8f513ab"
+  },
+  "sample_count": 20,
+  "sampler_wall_seconds": 191.2353294241475
+}

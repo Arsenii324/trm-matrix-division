@@ -1,0 +1,207 @@
+{
+  "audit_checks": {
+    "raw_scores": 0,
+    "raw_transport": 0,
+    "released_packets": 0
+  },
+  "original_source_audit_sha256": "65168872e25dc49e8257742a63a036ef585b46ad446ea3bb20776cef97559619",
+  "recorded_num_scores": 34012224,
+  "scope": "fixed released GC10; one unchanged CRAM checkpoint; three deterministic views, no fit",
+  "summary": {
+    "identity": {
+      "no_train_isomorphic": {
+        "entirely_legal_stop_sets": 11,
+        "equal_class_mean_all_valid_min": 1.0,
+        "equal_class_mean_full_separation": 0.0,
+        "legal_color_orbits_affected": 271,
+        "loose_all_valid": 11,
+        "median_set_separation": -8.351930443197489,
+        "min_all_valid": 11,
+        "min_gap_summary": [
+          0.9379198543319944,
+          1.220720051205717,
+          1.9544863874325529
+        ],
+        "min_some_valid": 11,
+        "n": 11,
+        "no_stop_set": 0,
+        "perfect_set_separation": 0,
+        "stop_invalid_boards": 0,
+        "stop_supported_partitions": 271,
+        "total_legal_orbits": 271
+      },
+      "public_all": {
+        "entirely_legal_stop_sets": 192,
+        "equal_class_mean_all_valid_min": 0.9836065573770492,
+        "equal_class_mean_full_separation": 0.0,
+        "legal_color_orbits_affected": 1783,
+        "loose_all_valid": 191,
+        "median_set_separation": -9.589362678394536,
+        "min_all_valid": 191,
+        "min_gap_summary": [
+          -0.33817012823419645,
+          1.445857120794244,
+          2.9488007919862866
+        ],
+        "min_some_valid": 191,
+        "n": 192,
+        "no_stop_set": 0,
+        "perfect_set_separation": 0,
+        "stop_invalid_boards": 0,
+        "stop_supported_partitions": 1783,
+        "total_legal_orbits": 1783
+      },
+      "train_isomorphic": {
+        "entirely_legal_stop_sets": 181,
+        "equal_class_mean_all_valid_min": 0.9803921568627451,
+        "equal_class_mean_full_separation": 0.0,
+        "legal_color_orbits_affected": 1512,
+        "loose_all_valid": 180,
+        "median_set_separation": -10.017288579721935,
+        "min_all_valid": 180,
+        "min_gap_summary": [
+          -0.33817012823419645,
+          1.4588794987648726,
+          2.9488007919862866
+        ],
+        "min_some_valid": 180,
+        "n": 181,
+        "no_stop_set": 0,
+        "perfect_set_separation": 0,
+        "stop_invalid_boards": 0,
+        "stop_supported_partitions": 1512,
+        "total_legal_orbits": 1512
+      }
+    },
+    "relabel1": {
+      "no_train_isomorphic": {
+        "entirely_legal_stop_sets": 11,
+        "equal_class_mean_all_valid_min": 1.0,
+        "equal_class_mean_full_separation": 0.0,
+        "legal_color_orbits_affected": 271,
+        "loose_all_valid": 11,
+        "median_set_separation": -7.946714954916388,
+        "min_all_valid": 11,
+        "min_gap_summary": [
+          1.245148190006148,
+          1.4813518282026052,
+          1.9749856404960155
+        ],
+        "min_some_valid": 11,
+        "n": 11,
+        "no_stop_set": 0,
+        "perfect_set_separation": 0,
+        "stop_invalid_boards": 0,
+        "stop_supported_partitions": 271,
+        "total_legal_orbits": 271
+      },
+      "public_all": {
+        "entirely_legal_stop_sets": 192,
+        "equal_class_mean_all_valid_min": 1.0,
+        "equal_class_mean_full_separation": 0.0,
+        "legal_color_orbits_affected": 1783,
+        "loose_all_valid": 192,
+        "median_set_separation": -7.4127986846724525,
+        "min_all_valid": 192,
+        "min_gap_summary": [
+          0.4117862038547173,
+          1.3664424922317266,
+          2.2964604860171676
+        ],
+        "min_some_valid": 192,
+        "n": 192,
+        "no_stop_set": 0,
+        "perfect_set_separation": 0,
+        "stop_invalid_boards": 0,
+        "stop_supported_partitions": 1783,
+        "total_legal_orbits": 1783
+      },
+      "train_isomorphic": {
+        "entirely_legal_stop_sets": 181,
+        "equal_class_mean_all_valid_min": 1.0,
+        "equal_class_mean_full_separation": 0.0,
+        "legal_color_orbits_affected": 1512,
+        "loose_all_valid": 181,
+        "median_set_separation": -7.387613851553397,
+        "min_all_valid": 181,
+        "min_gap_summary": [
+          0.4117862038547173,
+          1.3559322770452127,
+          2.2964604860171676
+        ],
+        "min_some_valid": 181,
+        "n": 181,
+        "no_stop_set": 0,
+        "perfect_set_separation": 0,
+        "stop_invalid_boards": 0,
+        "stop_supported_partitions": 1512,
+        "total_legal_orbits": 1512
+      }
+    },
+    "relabel2": {
+      "no_train_isomorphic": {
+        "entirely_legal_stop_sets": 11,
+        "equal_class_mean_all_valid_min": 1.0,
+        "equal_class_mean_full_separation": 0.0,
+        "legal_color_orbits_affected": 271,
+        "loose_all_valid": 11,
+        "median_set_separation": -7.700898052402408,
+        "min_all_valid": 11,
+        "min_gap_summary": [
+          0.49065763130784035,
+          1.4684443306177855,
+          2.079058911156608
+        ],
+        "min_some_valid": 11,
+        "n": 11,
+        "no_stop_set": 0,
+        "perfect_set_separation": 0,
+        "stop_invalid_boards": 0,
+        "stop_supported_partitions": 271,
+        "total_legal_orbits": 271
+      },
+      "public_all": {
+        "entirely_legal_stop_sets": 192,
+        "equal_class_mean_all_valid_min": 0.9918032786885246,
+        "equal_class_mean_full_separation": 0.0,
+        "legal_color_orbits_affected": 1783,
+        "loose_all_valid": 191,
+        "median_set_separation": -7.7652131445211126,
+        "min_all_valid": 191,
+        "min_gap_summary": [
+          -0.549311937764287,
+          1.3821062967181206,
+          2.6477214051410556
+        ],
+        "min_some_valid": 191,
+        "n": 192,
+        "no_stop_set": 0,
+        "perfect_set_separation": 0,
+        "stop_invalid_boards": 0,
+        "stop_supported_partitions": 1783,
+        "total_legal_orbits": 1783
+      },
+      "train_isomorphic": {
+        "entirely_legal_stop_sets": 181,
+        "equal_class_mean_all_valid_min": 0.9901960784313726,
+        "equal_class_mean_full_separation": 0.0,
+        "legal_color_orbits_affected": 1512,
+        "loose_all_valid": 180,
+        "median_set_separation": -7.790145865728846,
+        "min_all_valid": 180,
+        "min_gap_summary": [
+          -0.549311937764287,
+          1.3750113807618618,
+          2.6477214051410556
+        ],
+        "min_some_valid": 180,
+        "n": 181,
+        "no_stop_set": 0,
+        "perfect_set_separation": 0,
+        "stop_invalid_boards": 0,
+        "stop_supported_partitions": 1512,
+        "total_legal_orbits": 1512
+      }
+    }
+  }
+}

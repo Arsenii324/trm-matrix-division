@@ -1,0 +1,18 @@
+{
+  "code": "5cc581a40c328165c01092f395e5c8f8ce47d239df11034fe42ffecb83362777",
+  "protocol": "6175b2dec6acf61eca2d138a320e9b308e6f8a1e9c9565135fb144d3e9e75919",
+  "data": "5bb1f2bab8b3eeea7761d54a626c2321f480339ef869310df6fd3ff5eddad41d",
+  "source": {
+    "experiments/REG1/train_trace.py": "1e9cb1906c1dbb8ab1714372f3f0add3158c51a0385b4e99cfb1430f6f45a566",
+    "experiments/S05/ebr/models/energy.py": "63d7f2de8575afed4aec7babb31867fbfe2759da62a58375cec1ea9a9e284db3",
+    "experiments/S05/ebr/models/losses.py": "8329ca8561dfbdbbea6c9d069113e335266cb19c9709eec8a7f3ea5f571f3099"
+  },
+  "exact_fit_resume": {
+    "29/conditional-snapshot-token-rms": "07ca63c4bb57e0b29a7c06d0888d9eee93de1ab7250572643645d20b532fce22",
+    "29/stock-dense": "d93fba21a02498e1f658062625707006a23e1df1824852b1f170dc9e9f6611a2",
+    "53/conditional-snapshot-token-rms": "8ac9720816dd30e9b565e5a05d56ac01219d5984c67372e38bf7194ab88220ea",
+    "53/stock-dense": "a86d5a3c3659d7ef2c623e4b35cb024ea07a3c21bdaa837b50d60a160ee8cb40"
+  },
+  "previous_actual64": "04d75f1844301c85d44ff07850993ec781e70fa9b337b826cd13556447815a9e",
+  "scope": "24 rows twice per seed. TRAIN ONLY. fixed Adam moments; no training curve"
+}

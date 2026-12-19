@@ -1,0 +1,123 @@
+{
+  "e10_base_model_sha256": "0fcdda4309feed17e2dd753df52c9575b035e58a376d5459eef92c07f5f03a21",
+  "e10_selected_development_receipt_seed_sha256": {
+    "11": "be018af4181d77cce71e440a7b5745750579647a2d5a4473a009650389fc484d",
+    "29": "232f46952192d4ca3db8c620fa5968839d2841ad439389f640fbd74d96337c3f",
+    "53": "657c8fd0ea4f0fbb38989af2476c303d0325919867641e60fa1cee917570e775"
+  },
+  "exact_release_files": {
+    "experiments/E10/contrast/control.py": {
+      "bytes": 1545,
+      "role": "closed E10 development recipe or output grader for fixed six-free-bit paths",
+      "sha256": "44dd3afba03f62d517f1be9cd2befa8bad66ba9805f12aef1a02bd734e36f3fc"
+    },
+    "experiments/E10/contrast/plan.md": {
+      "bytes": 1071,
+      "role": "closed E10 development recipe or output grader for fixed six-free-bit paths",
+      "sha256": "3c72da73034e8cec452e102f0b4ea214106be68f7f5784ca814e11c84d305b13"
+    },
+    "experiments/E10/regrade.py": {
+      "bytes": 5602,
+      "role": "closed E10 development recipe or output grader for fixed six-free-bit paths",
+      "sha256": "b641df9fe91afb1730b20f4f25062331db20f62ef1ed9a02b1da2b0ae2cf800b"
+    },
+    "experiments/E10/report.py": {
+      "bytes": 12241,
+      "role": "closed E10 development recipe or output grader for fixed six-free-bit paths",
+      "sha256": "757ae45402a28c2d37db4d7f6514bec26fa32d223ee996859cb6d2592f1fe0fc"
+    },
+    "experiments/E10/run.py": {
+      "bytes": 2560,
+      "role": "closed E10 development recipe or output grader for fixed six-free-bit paths",
+      "sha256": "c353852343c64ebbda6bb33a7627f117b690817d11c9c2fb73e464458e327305"
+    },
+    "experiments/REC1/conditional-objective-causal-path.md": {
+      "bytes": 2152,
+      "role": "exact fixed RESET/PARITY gradient and one-optimizer-step audit",
+      "sha256": "6175b2dec6acf61eca2d138a320e9b308e6f8a1e9c9565135fb144d3e9e75919"
+    },
+    "experiments/REC1/conditional_objective_causal_path.py": {
+      "bytes": 8595,
+      "role": "exact fixed RESET/PARITY gradient and one-optimizer-step audit",
+      "sha256": "5cc581a40c328165c01092f395e5c8f8ce47d239df11034fe42ffecb83362777"
+    },
+    "repro/2026-12-19/legacy-training-checkpoints/evidence/e10/complete.json": {
+      "bytes": 231,
+      "role": "sealed development-only routing decision",
+      "sha256": "a78905049e3203ac808cd5314731771b1457fa58e8e3373da6858a18c9c97e40"
+    },
+    "repro/2026-12-19/legacy-training-checkpoints/evidence/e10/finalists.json": {
+      "bytes": 141,
+      "role": "sealed development-only routing decision",
+      "sha256": "8cc83f486904b4903e603cfc220da782e1e60d300c18040edd603b4d3ca20b6a"
+    },
+    "repro/2026-12-19/legacy-training-checkpoints/evidence/e10/fixed-800-step-controls.json": {
+      "bytes": 2390,
+      "role": "matched development control results on the actual frozen source menu",
+      "sha256": "e9970c662c36638ef31464770960133e7239be87c071434bab7f3c7071136ab2"
+    },
+    "repro/2026-12-19/legacy-training-checkpoints/evidence/e10/seed-11-dev-12800.json": {
+      "bytes": 95461,
+      "role": "source-fixed final development scores; not held test or model bytes",
+      "sha256": "be018af4181d77cce71e440a7b5745750579647a2d5a4473a009650389fc484d"
+    },
+    "repro/2026-12-19/legacy-training-checkpoints/evidence/e10/seed-29-dev-12800.json": {
+      "bytes": 95454,
+      "role": "source-fixed final development scores; not held test or model bytes",
+      "sha256": "232f46952192d4ca3db8c620fa5968839d2841ad439389f640fbd74d96337c3f"
+    },
+    "repro/2026-12-19/legacy-training-checkpoints/evidence/e10/seed-53-dev-12800.json": {
+      "bytes": 95514,
+      "role": "source-fixed final development scores; not held test or model bytes",
+      "sha256": "657c8fd0ea4f0fbb38989af2476c303d0325919867641e60fa1cee917570e775"
+    },
+    "repro/2026-12-19/legacy-training-checkpoints/evidence/e10/selection.json": {
+      "bytes": 312,
+      "role": "sealed development-only routing decision",
+      "sha256": "4f64e8ee4dad42ccf77cadfe6096b4b52f5835c7355e2a43a7eb10c1ea8609d4"
+    },
+    "repro/2026-12-19/legacy-training-checkpoints/evidence/finite-objective/29-conditional-snapshot-token-rms.json": {
+      "bytes": 11280,
+      "role": "exact positive/negative controlled conditional objective records",
+      "sha256": "ad751ce613cbb01ddeff141f7b9153d65e13bbaa3c2663e7f62e7a1b3591b8e1"
+    },
+    "repro/2026-12-19/legacy-training-checkpoints/evidence/finite-objective/29-stock-dense.json": {
+      "bytes": 11798,
+      "role": "exact positive/negative controlled conditional objective records",
+      "sha256": "43065e74d9b296927534529abb99d618e2feac866758841b600c2fffce21087e"
+    },
+    "repro/2026-12-19/legacy-training-checkpoints/evidence/finite-objective/53-conditional-snapshot-token-rms.json": {
+      "bytes": 11291,
+      "role": "exact positive/negative controlled conditional objective records",
+      "sha256": "3d84dc24ffe3b9c90ac21be4cb987d01c4567e815c5f022c5828d8d8e86bb878"
+    },
+    "repro/2026-12-19/legacy-training-checkpoints/evidence/finite-objective/53-stock-dense.json": {
+      "bytes": 11864,
+      "role": "exact positive/negative controlled conditional objective records",
+      "sha256": "439decbcc5af3f13cf2aeb3084bc6cce02d2b7e89fdae97fde039c1e79fedeb0"
+    },
+    "repro/2026-12-19/legacy-training-checkpoints/evidence/finite-objective/complete.json": {
+      "bytes": 962,
+      "role": "closed synthetic conditional training-path proof",
+      "sha256": "e83ab7e64831e3cc1d77c5f81f6967bf46542ae6e1a9ed7e779f606ca9040d0b"
+    },
+    "repro/2026-12-19/legacy-training-checkpoints/evidence/finite-objective/plan.json": {
+      "bytes": 1195,
+      "role": "closed synthetic conditional training-path proof",
+      "sha256": "17596856bd36f1c00577470cc0c2c9c4ec3c36c2e4c4e90ec534ae0cdd16a44c"
+    }
+  },
+  "finite_objective_raw_receipts": {
+    "29/conditional-snapshot-token-rms": "ad751ce613cbb01ddeff141f7b9153d65e13bbaa3c2663e7f62e7a1b3591b8e1",
+    "29/stock-dense": "43065e74d9b296927534529abb99d618e2feac866758841b600c2fffce21087e",
+    "53/conditional-snapshot-token-rms": "3d84dc24ffe3b9c90ac21be4cb987d01c4567e815c5f022c5828d8d8e86bb878",
+    "53/stock-dense": "439decbcc5af3f13cf2aeb3084bc6cce02d2b7e89fdae97fde039c1e79fedeb0"
+  },
+  "omitted": [
+    "general SAT arms and code, S10/R25 live evaluation",
+    "retired device job wrappers or unpublished experiments",
+    "full prior random/cohort datasets and checkpoints",
+    "open processes, credential state, unrelated notes"
+  ],
+  "scope": "E10 fixed six-free-bit pinned-chain DEV source and finite RESET/PARITY conditional objective records"
+}

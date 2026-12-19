@@ -1,0 +1,92 @@
+{
+  "exact_files": {
+    "evidence/gc10/cram-complete.json": {
+      "bytes": 9758,
+      "role": "exact regrade archive sourced from closed published-model run",
+      "sha256": "7338ca9991e1b8a5e42671087cc54497cd688978f2975a58089f88ebbead79f4"
+    },
+    "evidence/gc10/cram-scalar-audit-summary.json": {
+      "bytes": 6641,
+      "role": "completed native scalar checks (compact existing summary, not a solver)",
+      "sha256": "ecc57a6896bb7f4d66e0b19b3490c0abc532eb93ce584359119853c56defc924"
+    },
+    "evidence/gc10/cram-seed-0.npz": {
+      "bytes": 24899,
+      "role": "exact regrade archive sourced from closed published-model run",
+      "sha256": "e5d9b5cce31365c6c071a36b4d15daa0f9b6c17ff5cf0afbc5e10a1da126d252"
+    },
+    "evidence/gc10/cram-seed-1.npz": {
+      "bytes": 25066,
+      "role": "exact regrade archive sourced from closed published-model run",
+      "sha256": "b564170ecc0a8090ba649359ea7c0214a89ffbb3af7eaf46e1bc3e17beddd68d"
+    },
+    "evidence/gc10/cram-seed-2.npz": {
+      "bytes": 24749,
+      "role": "exact regrade archive sourced from closed published-model run",
+      "sha256": "25810fd7e021f60e3dbfd5dc1e62f00c7573d849ef30af3650a4046e3dfeaa0a"
+    },
+    "evidence/gc10/ebr-cold-grade.json": {
+      "bytes": 9694,
+      "role": "exact regrade archive sourced from closed published-model run",
+      "sha256": "5cd36d10a926dde180f8d933b51dbdd32060aff64ec985e1d74af0cc16122a33"
+    },
+    "evidence/gc10/ebr-complete.json": {
+      "bytes": 3619,
+      "role": "exact regrade archive sourced from closed published-model run",
+      "sha256": "dd01ac7daf709d4ab4b54eec2fffeb8b288811c7e06532b330759bbb05dcabea"
+    },
+    "evidence/gc10/ebr-terminal.npz": {
+      "bytes": 229708,
+      "role": "exact regrade archive sourced from closed published-model run",
+      "sha256": "9f299d16b1b7244cb7e7a1a398c46ac8b68d94c15862517516cf72f8e4ea430e"
+    },
+    "evidence/gc10/exposure-receipt.json": {
+      "bytes": 3498,
+      "role": "derived exact exposure/canonical-count metadata; no data or machine records",
+      "sha256": "01fd1b43c9cf15e3d89bfa253d8b8c63246830360fba7a7757d705efff021736"
+    },
+    "evidence/gc8/cram-independent-verify.json": {
+      "bytes": 810,
+      "role": "exact regrade archive sourced from closed published-model run",
+      "sha256": "45b250c1ddbc0af886846530cb9359063aaf28fe409113d2eeb21372d8e04620"
+    },
+    "evidence/gc8/cram-receipt.json": {
+      "bytes": 6322,
+      "role": "exact regrade archive sourced from closed published-model run",
+      "sha256": "5c6c0150f246e543460b3da7ef24adb8e8dd27bf8e83db74169a76bc47914888"
+    },
+    "evidence/gc8/cram-summary.json": {
+      "bytes": 85087,
+      "role": "exact regrade archive sourced from closed published-model run",
+      "sha256": "e2fb235634a25ae67d6592f7d3298470093a3d6d6b2fd9e7509f0a9ec1da1cab"
+    },
+    "evidence/gc8/ebr-analysis.json": {
+      "bytes": 31032,
+      "role": "exact regrade archive sourced from closed published-model run",
+      "sha256": "b55bc203fa13a9e5ee478f61dc43939522befc69e7b2e7407aa84688db971256"
+    },
+    "evidence/gc8/ebr-completion.json": {
+      "bytes": 2375,
+      "role": "exact regrade archive sourced from closed published-model run",
+      "sha256": "d9e1b4c8e539e305d9fadd14562df3bff187cdb5381683fe0dd817812dc91e0f"
+    },
+    "evidence/gc8/ebr-structure-verify.json": {
+      "bytes": 4396,
+      "role": "exact regrade archive sourced from closed published-model run",
+      "sha256": "844a359f152b840ad9359e27aa96c2457eff4dd54c9501dc763c965b858b81ea"
+    },
+    "gc10-counts.csv": {
+      "bytes": 225,
+      "role": "deterministic table view of original cold counts",
+      "sha256": "810a4563d93f12c9406cebc0cc57b29bd0d2ee810b705f0388b860cf6f45eaec"
+    }
+  },
+  "no_release": [
+    "upstream adjacency arrays and colorings (redistribution not established)",
+    "checkpoints and RNG packets",
+    "arbitrary graph solver",
+    "private runtime notes"
+  ],
+  "revision_manifest_only_licenses_note": "CRAM source license does not establish licensing of the separate dataset.",
+  "scientific_scope": "Historical inference-only verification on 8-/10-vertex author fixtures; no training or selection change"
+}

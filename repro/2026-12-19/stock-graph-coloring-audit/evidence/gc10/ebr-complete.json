@@ -1,0 +1,82 @@
+{
+  "protocol": {
+    "step": 70000,
+    "weights": "700ecf9f8ba974050e01716642c746a21b3c62f5c1790f9520d99f7a87de7d6f",
+    "dataset": {
+      "test_adjacencies": "97815d8cf86ef714b0a8aae8c4e055e3cbd80cc1dce7096d25dce143da441b9c",
+      "test_colorings": "9cd7626b32f9aa0f41896530136918aa695a8942c69c66b2cf33de3f7c9c283d",
+      "train_adjacencies": "dd3e63ada1de8c342b13289ac7ba56b97b4f7c20a6e4f72cdadc102458411f62"
+    },
+    "code": {
+      "models/energy.py": "63d7f2de8575afed4aec7babb31867fbfe2759da62a58375cec1ea9a9e284db3",
+      "models/losses.py": "8329ca8561dfbdbbea6c9d069113e335266cb19c9709eec8a7f3ea5f571f3099",
+      "models/layers.py": "f1b09f350a21e3ef3d5389ac69fc7858479f8e890084c6d9ba93f245858915c5",
+      "evaluators/common.py": "65dbd6090d720ab6713135513e644fccaac3d8a6ca900cbe44e3ad3721044835",
+      "evaluators/gram.py": "9a4723295898411f79017a68f01773a08375bc0a902c5897e2e60fe97f74efec"
+    },
+    "replay": "0901116bb75ea63fd59b0b052bb2a8597101ecebb13b803917531e1e1cb33e57",
+    "source_compatibility": [
+      "model.inner.q_head.weight",
+      "model.inner.q_head.bias"
+    ],
+    "seed": 0,
+    "batch": 192,
+    "depth": 4,
+    "cycles": 21,
+    "tau": 0.2,
+    "dtype": "float32",
+    "cpu_threads": 1,
+    "machine": "mac-cpu",
+    "torch": "2.8.0",
+    "pid": 39647,
+    "exposure": "released fixed test, not tuning",
+    "physical_batch_differs_from_author_gpu": true
+  },
+  "completed_samples": 20,
+  "per_candidate_seconds": [
+    103.97610483306926,
+    111.94540924998,
+    117.71217641700059,
+    110.89516262500547,
+    117.82056612498127,
+    116.725664250087,
+    126.90940341702662,
+    127.00546520808712,
+    121.81559337500948,
+    113.48920520790853,
+    118.09790612501092,
+    110.20924783300143,
+    109.05707829201128,
+    101.63719970895909,
+    103.89717833301984,
+    115.38491862500086,
+    108.4278347499203,
+    108.8067637499189,
+    107.89552691706922,
+    113.60080212506
+  ],
+  "archive": "9f299d16b1b7244cb7e7a1a398c46ac8b68d94c15862517516cf72f8e4ea430e",
+  "seconds": 2162.60179049999,
+  "packet": {
+    "0": "a13cc3107f2f6948f5411499df1dee8a903321ee55b3a51282ab000efed4f3f3",
+    "1": "99420e72141eb8d82553fff2b950749a358697a32f3a230065672fe6a165b7e0",
+    "2": "db4a3d7bd500653386eba2b7288068980f068c972beddb2f64df3b4cd000196d",
+    "3": "172ec2b63264e68b10cabb84263c835650b26030691f1c38339ee14c54cc5f5a",
+    "4": "1668830560f57bc347f602c7cf20ac09442bd0bbdbf04a27d0d464993a8a0478",
+    "5": "afd9d19c2daed66a97124af25eb94cea024066f7afdf3a69e633f651e3ace5fc",
+    "6": "90d6ccf353b257ef210ac6ce6ce361cf9398d0a35ed28b4e801d8551afe6bc09",
+    "7": "883784894fbfabdbc10aeb66eadf4824b26848e1783a9c1b2e15750bb14ec679",
+    "8": "39d5d8f8158e2accbc4870e81eea8163446552367def6044c7fe2c74bcaaeb42",
+    "9": "1e8501223bbcdcc19d9bac0a758be3a3b6f557d0eced08f9e199f803c8c0ff7b",
+    "10": "a39963f67adcd02ec77b66dcfde26070f619083d55f49a4d68a51c8015eba493",
+    "11": "3d12ca5648f26382b67bb52ab7d8b41d65dbda0cbd4ea60bd17f010f71b3e5f4",
+    "12": "1fd977f2a4e80b4740b107157fe74ef2317978f0352abb87af6d12bef3f148a1",
+    "13": "8f5d56cdd7600b963426168e56bc2a17f61e738d8c40a74b4ff0bf3041ab6a77",
+    "14": "b57bb220b9b06d49d1d98df312d1ef25cf2600ab5d097c40fe46b9fe6052bf73",
+    "15": "67ab8ba947dbd63b89ec3417f7b5e937287196afb6b65519f5c38e929f7f6d90",
+    "16": "5d35a2c116e439dd4fa93b12ca5dddd5d701cfc0a372b69e0f21f8c7923db4dc",
+    "17": "a82ad8fdae48757ab6807cd63328011bbda76fb52a17c98d6504d77321774865",
+    "18": "37b473be3cef26611bdaa47faa9a1db41205cf29b1d8a282e37a6382f4238efc",
+    "19": "9f04630c49ec39358bc03c9090bc7d84030117604ed33131dfbb766994345819"
+  }
+}

@@ -1,0 +1,5 @@
+# Exact archived candidate words from the stock GC10 run.
+!evidence/gc10/ebr-terminal.npz
+!evidence/gc10/cram-seed-0.npz
+!evidence/gc10/cram-seed-1.npz
+!evidence/gc10/cram-seed-2.npz

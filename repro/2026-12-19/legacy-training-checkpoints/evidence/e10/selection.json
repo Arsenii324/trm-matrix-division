@@ -1,0 +1,9 @@
+{
+  "arm": "clampfast",
+  "steps": 12800,
+  "extended": true,
+  "cap": 8,
+  "source": "0fcdda4309feed17e2dd753df52c9575b035e58a376d5459eef92c07f5f03a21",
+  "dev": "be018af4181d77cce71e440a7b5745750579647a2d5a4473a009650389fc484d",
+  "driver": "c353852343c64ebbda6bb33a7627f117b690817d11c9c2fb73e464458e327305"
+}

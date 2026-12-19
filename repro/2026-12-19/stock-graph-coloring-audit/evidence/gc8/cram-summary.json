@@ -1,0 +1,4109 @@
+{
+  "certified_n": 255,
+  "true_orbits": 912,
+  "all_view_counts": {
+    "id": {
+      "clean_min": 255,
+      "ambiguous": 0,
+      "change_at_looser_ties": 0,
+      "min_raw_identity_overlap": 255,
+      "nonconstant_energy_changes": 0,
+      "best_invalid_gap_min_median_max": [
+        2.6494634647949056,
+        4.013819439802319,
+        5.200720213470049
+      ],
+      "term_orbits": 893,
+      "term_accepted_raw": 943,
+      "term_false": 0,
+      "term_empty": 0,
+      "tau_false": 32849,
+      "tau_all": 34181,
+      "orbit_spread_med_max": [
+        20.920199325846625,
+        29.162122616311535
+      ],
+      "transport_max_error": 0.0
+    },
+    "r1": {
+      "clean_min": 255,
+      "ambiguous": 0,
+      "change_at_looser_ties": 0,
+      "min_raw_identity_overlap": 12,
+      "nonconstant_energy_changes": 255,
+      "best_invalid_gap_min_median_max": [
+        2.679804061248433,
+        3.9372135287849233,
+        4.94931112206541
+      ],
+      "term_orbits": 888,
+      "term_accepted_raw": 943,
+      "term_false": 0,
+      "term_empty": 0,
+      "tau_false": 28372,
+      "tau_all": 29698,
+      "orbit_spread_med_max": [
+        17.093891189635258,
+        29.504778258909937
+      ],
+      "transport_max_error": 0.0
+    },
+    "r2": {
+      "clean_min": 255,
+      "ambiguous": 0,
+      "change_at_looser_ties": 0,
+      "min_raw_identity_overlap": 63,
+      "nonconstant_energy_changes": 255,
+      "best_invalid_gap_min_median_max": [
+        2.7125004915869795,
+        3.946149863069877,
+        5.012346658448223
+      ],
+      "term_orbits": 906,
+      "term_accepted_raw": 953,
+      "term_false": 0,
+      "term_empty": 0,
+      "tau_false": 28610,
+      "tau_all": 29929,
+      "orbit_spread_med_max": [
+        18.064165264222538,
+        29.25919907988282
+      ],
+      "transport_max_error": 0.0
+    },
+    "r3": {
+      "clean_min": 255,
+      "ambiguous": 0,
+      "change_at_looser_ties": 0,
+      "min_raw_identity_overlap": 142,
+      "nonconstant_energy_changes": 255,
+      "best_invalid_gap_min_median_max": [
+        2.031966239635949,
+        3.997968406736618,
+        5.752045628032647
+      ],
+      "term_orbits": 895,
+      "term_accepted_raw": 925,
+      "term_false": 0,
+      "term_empty": 3,
+      "tau_false": 32595,
+      "tau_all": 33926,
+      "orbit_spread_med_max": [
+        20.43942561445874,
+        29.407197632826865
+      ],
+      "transport_max_error": 0.0
+    },
+    "r4": {
+      "clean_min": 255,
+      "ambiguous": 0,
+      "change_at_looser_ties": 0,
+      "min_raw_identity_overlap": 59,
+      "nonconstant_energy_changes": 255,
+      "best_invalid_gap_min_median_max": [
+        2.576057105228756,
+        3.9674393199384212,
+        5.682351884897798
+      ],
+      "term_orbits": 894,
+      "term_accepted_raw": 955,
+      "term_false": 0,
+      "term_empty": 2,
+      "tau_false": 28214,
+      "tau_all": 29548,
+      "orbit_spread_med_max": [
+        18.640150444058236,
+        29.211910545360297
+      ],
+      "transport_max_error": 0.0
+    }
+  },
+  "search": {
+    "id": {
+      "0": {
+        "proper_1": {
+          "total": 2,
+          "by_seed": [
+            1,
+            1,
+            0
+          ]
+        },
+        "proper_lowenergy": {
+          "total": 19,
+          "by_seed": [
+            6,
+            5,
+            8
+          ]
+        },
+        "proper_majority": {
+          "total": 19,
+          "by_seed": [
+            6,
+            5,
+            8
+          ]
+        },
+        "proper_any20": {
+          "total": 53,
+          "by_seed": [
+            20,
+            19,
+            14
+          ]
+        },
+        "proper_chains": {
+          "total": 58,
+          "by_seed": [
+            23,
+            20,
+            15
+          ]
+        },
+        "terms_stops": {
+          "total": 7,
+          "by_seed": [
+            3,
+            1,
+            3
+          ]
+        },
+        "wrong_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fallback_proper": {
+          "total": 51,
+          "by_seed": [
+            20,
+            19,
+            12
+          ]
+        },
+        "moves_sum": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "moves_at_author_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "found_strict_canonical": {
+          "total": 7,
+          "by_seed": [
+            3,
+            1,
+            3
+          ]
+        },
+        "found_orbits": {
+          "total": 57,
+          "by_seed": [
+            22,
+            20,
+            15
+          ]
+        },
+        "econ_min_hit_chains": {
+          "total": 1,
+          "by_seed": [
+            0,
+            1,
+            0
+          ]
+        },
+        "found_strict_in_original_order": {
+          "total": 7,
+          "by_seed": [
+            3,
+            1,
+            3
+          ]
+        },
+        "cap_chains": 15300,
+        "successes_per_seed_denominator": 255,
+        "coverage_per_seed_denominator": 912,
+        "sampler_sec_by_seed": [
+          0.016490499954670668,
+          0.016393834026530385,
+          0.015381457982584834
+        ],
+        "multiplicity_1": {
+          "graphs": 80,
+          "orbits": 80,
+          "cov_all_obs": 0.029166666666666667,
+          "proper1": 0.0
+        },
+        "multiplicity_2\u20134": {
+          "graphs": 135,
+          "orbits": 388,
+          "cov_all_obs": 0.01288659793814433,
+          "proper1": 0.0
+        },
+        "multiplicity_5+": {
+          "graphs": 40,
+          "orbits": 444,
+          "cov_all_obs": 0.026276276276276277,
+          "proper1": 0.016666666666666666
+        }
+      },
+      "16": {
+        "proper_1": {
+          "total": 153,
+          "by_seed": [
+            48,
+            47,
+            58
+          ]
+        },
+        "proper_lowenergy": {
+          "total": 742,
+          "by_seed": [
+            250,
+            245,
+            247
+          ]
+        },
+        "proper_majority": {
+          "total": 584,
+          "by_seed": [
+            203,
+            190,
+            191
+          ]
+        },
+        "proper_any20": {
+          "total": 754,
+          "by_seed": [
+            251,
+            251,
+            252
+          ]
+        },
+        "proper_chains": {
+          "total": 3362,
+          "by_seed": [
+            1116,
+            1139,
+            1107
+          ]
+        },
+        "terms_stops": {
+          "total": 2986,
+          "by_seed": [
+            1001,
+            1015,
+            970
+          ]
+        },
+        "wrong_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fallback_proper": {
+          "total": 376,
+          "by_seed": [
+            115,
+            124,
+            137
+          ]
+        },
+        "moves_sum": {
+          "total": 227950,
+          "by_seed": [
+            75929,
+            75925,
+            76096
+          ]
+        },
+        "moves_at_author_stops": {
+          "total": 30926,
+          "by_seed": [
+            10345,
+            10565,
+            10016
+          ]
+        },
+        "found_strict_canonical": {
+          "total": 1609,
+          "by_seed": [
+            540,
+            537,
+            532
+          ]
+        },
+        "found_orbits": {
+          "total": 1740,
+          "by_seed": [
+            578,
+            577,
+            585
+          ]
+        },
+        "econ_min_hit_chains": {
+          "total": 1286,
+          "by_seed": [
+            416,
+            447,
+            423
+          ]
+        },
+        "found_strict_in_original_order": {
+          "total": 1609,
+          "by_seed": [
+            540,
+            537,
+            532
+          ]
+        },
+        "cap_chains": 15300,
+        "successes_per_seed_denominator": 255,
+        "coverage_per_seed_denominator": 912,
+        "sampler_sec_by_seed": [
+          0.11142258299514651,
+          0.11183379194699228,
+          0.10638608306180686
+        ],
+        "multiplicity_1": {
+          "graphs": 80,
+          "orbits": 80,
+          "cov_all_obs": 0.9708333333333333,
+          "proper1": 0.125
+        },
+        "multiplicity_2\u20134": {
+          "graphs": 135,
+          "orbits": 388,
+          "cov_all_obs": 0.7955326460481099,
+          "proper1": 0.2222222222222222
+        },
+        "multiplicity_5+": {
+          "graphs": 40,
+          "orbits": 444,
+          "cov_all_obs": 0.4361861861861862,
+          "proper1": 0.275
+        }
+      },
+      "64": {
+        "proper_1": {
+          "total": 498,
+          "by_seed": [
+            161,
+            160,
+            177
+          ]
+        },
+        "proper_lowenergy": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_majority": {
+          "total": 720,
+          "by_seed": [
+            242,
+            235,
+            243
+          ]
+        },
+        "proper_any20": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_chains": {
+          "total": 10059,
+          "by_seed": [
+            3362,
+            3312,
+            3385
+          ]
+        },
+        "terms_stops": {
+          "total": 9837,
+          "by_seed": [
+            3292,
+            3235,
+            3310
+          ]
+        },
+        "wrong_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fallback_proper": {
+          "total": 222,
+          "by_seed": [
+            70,
+            77,
+            75
+          ]
+        },
+        "moves_sum": {
+          "total": 622268,
+          "by_seed": [
+            206218,
+            208248,
+            207802
+          ]
+        },
+        "moves_at_author_stops": {
+          "total": 272636,
+          "by_seed": [
+            90506,
+            88888,
+            93242
+          ]
+        },
+        "found_strict_canonical": {
+          "total": 2348,
+          "by_seed": [
+            783,
+            781,
+            784
+          ]
+        },
+        "found_orbits": {
+          "total": 2355,
+          "by_seed": [
+            786,
+            783,
+            786
+          ]
+        },
+        "econ_min_hit_chains": {
+          "total": 4669,
+          "by_seed": [
+            1604,
+            1522,
+            1543
+          ]
+        },
+        "found_strict_in_original_order": {
+          "total": 2348,
+          "by_seed": [
+            783,
+            781,
+            784
+          ]
+        },
+        "cap_chains": 15300,
+        "successes_per_seed_denominator": 255,
+        "coverage_per_seed_denominator": 912,
+        "sampler_sec_by_seed": [
+          0.2649740419583395,
+          0.2831592499278486,
+          0.27847916702739894
+        ],
+        "multiplicity_1": {
+          "graphs": 80,
+          "orbits": 80,
+          "cov_all_obs": 1.0,
+          "proper1": 0.5458333333333333
+        },
+        "multiplicity_2\u20134": {
+          "graphs": 135,
+          "orbits": 388,
+          "cov_all_obs": 0.979381443298969,
+          "proper1": 0.6666666666666666
+        },
+        "multiplicity_5+": {
+          "graphs": 40,
+          "orbits": 444,
+          "cov_all_obs": 0.7319819819819819,
+          "proper1": 0.8083333333333333
+        }
+      },
+      "256": {
+        "proper_1": {
+          "total": 707,
+          "by_seed": [
+            234,
+            231,
+            242
+          ]
+        },
+        "proper_lowenergy": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_majority": {
+          "total": 755,
+          "by_seed": [
+            252,
+            251,
+            252
+          ]
+        },
+        "proper_any20": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_chains": {
+          "total": 14308,
+          "by_seed": [
+            4775,
+            4756,
+            4777
+          ]
+        },
+        "terms_stops": {
+          "total": 14225,
+          "by_seed": [
+            4744,
+            4728,
+            4753
+          ]
+        },
+        "wrong_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fallback_proper": {
+          "total": 83,
+          "by_seed": [
+            31,
+            28,
+            24
+          ]
+        },
+        "moves_sum": {
+          "total": 1087331,
+          "by_seed": [
+            361809,
+            366461,
+            359061
+          ]
+        },
+        "moves_at_author_stops": {
+          "total": 812131,
+          "by_seed": [
+            270673,
+            271229,
+            270229
+          ]
+        },
+        "found_strict_canonical": {
+          "total": 2426,
+          "by_seed": [
+            805,
+            806,
+            815
+          ]
+        },
+        "found_orbits": {
+          "total": 2430,
+          "by_seed": [
+            806,
+            808,
+            816
+          ]
+        },
+        "econ_min_hit_chains": {
+          "total": 7271,
+          "by_seed": [
+            2474,
+            2398,
+            2399
+          ]
+        },
+        "found_strict_in_original_order": {
+          "total": 2426,
+          "by_seed": [
+            805,
+            806,
+            815
+          ]
+        },
+        "cap_chains": 15300,
+        "successes_per_seed_denominator": 255,
+        "coverage_per_seed_denominator": 912,
+        "sampler_sec_by_seed": [
+          0.5302584170131013,
+          0.5047075420152396,
+          0.5521385829197243
+        ],
+        "multiplicity_1": {
+          "graphs": 80,
+          "orbits": 80,
+          "cov_all_obs": 1.0,
+          "proper1": 0.8791666666666667
+        },
+        "multiplicity_2\u20134": {
+          "graphs": 135,
+          "orbits": 388,
+          "cov_all_obs": 0.9939862542955327,
+          "proper1": 0.9308641975308642
+        },
+        "multiplicity_5+": {
+          "graphs": 40,
+          "orbits": 444,
+          "cov_all_obs": 0.7755255255255256,
+          "proper1": 0.9916666666666667
+        }
+      },
+      "1024": {
+        "proper_1": {
+          "total": 761,
+          "by_seed": [
+            254,
+            253,
+            254
+          ]
+        },
+        "proper_lowenergy": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_majority": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_any20": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_chains": {
+          "total": 15186,
+          "by_seed": [
+            5061,
+            5065,
+            5060
+          ]
+        },
+        "terms_stops": {
+          "total": 15186,
+          "by_seed": [
+            5061,
+            5065,
+            5060
+          ]
+        },
+        "wrong_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fallback_proper": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "moves_sum": {
+          "total": 1353681,
+          "by_seed": [
+            448550,
+            454875,
+            450256
+          ]
+        },
+        "moves_at_author_stops": {
+          "total": 1236945,
+          "by_seed": [
+            408614,
+            419035,
+            409296
+          ]
+        },
+        "found_strict_canonical": {
+          "total": 2430,
+          "by_seed": [
+            807,
+            808,
+            815
+          ]
+        },
+        "found_orbits": {
+          "total": 2434,
+          "by_seed": [
+            808,
+            810,
+            816
+          ]
+        },
+        "econ_min_hit_chains": {
+          "total": 7963,
+          "by_seed": [
+            2683,
+            2652,
+            2628
+          ]
+        },
+        "found_strict_in_original_order": {
+          "total": 2430,
+          "by_seed": [
+            807,
+            808,
+            815
+          ]
+        },
+        "cap_chains": 15300,
+        "successes_per_seed_denominator": 255,
+        "coverage_per_seed_denominator": 912,
+        "sampler_sec_by_seed": [
+          0.7437712079845369,
+          0.7778744170209393,
+          0.7558422079309821
+        ],
+        "multiplicity_1": {
+          "graphs": 80,
+          "orbits": 80,
+          "cov_all_obs": 1.0,
+          "proper1": 0.9916666666666667
+        },
+        "multiplicity_2\u20134": {
+          "graphs": 135,
+          "orbits": 388,
+          "cov_all_obs": 0.9948453608247423,
+          "proper1": 0.9950617283950617
+        },
+        "multiplicity_5+": {
+          "graphs": 40,
+          "orbits": 444,
+          "cov_all_obs": 0.7777777777777778,
+          "proper1": 1.0
+        }
+      },
+      "10000": {
+        "proper_1": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_lowenergy": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_majority": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_any20": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_chains": {
+          "total": 15300,
+          "by_seed": [
+            5100,
+            5100,
+            5100
+          ]
+        },
+        "terms_stops": {
+          "total": 15300,
+          "by_seed": [
+            5100,
+            5100,
+            5100
+          ]
+        },
+        "wrong_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fallback_proper": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "moves_sum": {
+          "total": 1432101,
+          "by_seed": [
+            473542,
+            479491,
+            479068
+          ]
+        },
+        "moves_at_author_stops": {
+          "total": 1432101,
+          "by_seed": [
+            473542,
+            479491,
+            479068
+          ]
+        },
+        "found_strict_canonical": {
+          "total": 2431,
+          "by_seed": [
+            807,
+            809,
+            815
+          ]
+        },
+        "found_orbits": {
+          "total": 2435,
+          "by_seed": [
+            808,
+            811,
+            816
+          ]
+        },
+        "econ_min_hit_chains": {
+          "total": 8047,
+          "by_seed": [
+            2712,
+            2679,
+            2656
+          ]
+        },
+        "found_strict_in_original_order": {
+          "total": 2431,
+          "by_seed": [
+            807,
+            809,
+            815
+          ]
+        },
+        "cap_chains": 15300,
+        "successes_per_seed_denominator": 255,
+        "coverage_per_seed_denominator": 912,
+        "sampler_sec_by_seed": [
+          0.9852235409198329,
+          0.9667106660781428,
+          0.9432459159288555
+        ],
+        "multiplicity_1": {
+          "graphs": 80,
+          "orbits": 80,
+          "cov_all_obs": 1.0,
+          "proper1": 1.0
+        },
+        "multiplicity_2\u20134": {
+          "graphs": 135,
+          "orbits": 388,
+          "cov_all_obs": 0.9948453608247423,
+          "proper1": 1.0
+        },
+        "multiplicity_5+": {
+          "graphs": 40,
+          "orbits": 444,
+          "cov_all_obs": 0.7785285285285285,
+          "proper1": 1.0
+        }
+      }
+    },
+    "r1": {
+      "0": {
+        "proper_1": {
+          "total": 3,
+          "by_seed": [
+            0,
+            2,
+            1
+          ]
+        },
+        "proper_lowenergy": {
+          "total": 22,
+          "by_seed": [
+            8,
+            9,
+            5
+          ]
+        },
+        "proper_majority": {
+          "total": 22,
+          "by_seed": [
+            8,
+            9,
+            5
+          ]
+        },
+        "proper_any20": {
+          "total": 45,
+          "by_seed": [
+            17,
+            14,
+            14
+          ]
+        },
+        "proper_chains": {
+          "total": 48,
+          "by_seed": [
+            18,
+            15,
+            15
+          ]
+        },
+        "terms_stops": {
+          "total": 10,
+          "by_seed": [
+            3,
+            5,
+            2
+          ]
+        },
+        "wrong_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fallback_proper": {
+          "total": 38,
+          "by_seed": [
+            15,
+            10,
+            13
+          ]
+        },
+        "moves_sum": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "moves_at_author_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "found_strict_canonical": {
+          "total": 9,
+          "by_seed": [
+            3,
+            4,
+            2
+          ]
+        },
+        "found_orbits": {
+          "total": 47,
+          "by_seed": [
+            18,
+            14,
+            15
+          ]
+        },
+        "econ_min_hit_chains": {
+          "total": 1,
+          "by_seed": [
+            1,
+            0,
+            0
+          ]
+        },
+        "found_strict_in_original_order": {
+          "total": 8,
+          "by_seed": [
+            4,
+            2,
+            2
+          ]
+        },
+        "cap_chains": 15300,
+        "successes_per_seed_denominator": 255,
+        "coverage_per_seed_denominator": 912,
+        "sampler_sec_by_seed": [
+          0.01469670794904232,
+          0.017357666976749897,
+          0.016091249999590218
+        ],
+        "multiplicity_1": {
+          "graphs": 80,
+          "orbits": 80,
+          "cov_all_obs": 0.025,
+          "proper1": 0.0
+        },
+        "multiplicity_2\u20134": {
+          "graphs": 135,
+          "orbits": 388,
+          "cov_all_obs": 0.018900343642611683,
+          "proper1": 0.0049382716049382715
+        },
+        "multiplicity_5+": {
+          "graphs": 40,
+          "orbits": 444,
+          "cov_all_obs": 0.014264264264264264,
+          "proper1": 0.008333333333333333
+        }
+      },
+      "16": {
+        "proper_1": {
+          "total": 189,
+          "by_seed": [
+            70,
+            59,
+            60
+          ]
+        },
+        "proper_lowenergy": {
+          "total": 742,
+          "by_seed": [
+            248,
+            245,
+            249
+          ]
+        },
+        "proper_majority": {
+          "total": 590,
+          "by_seed": [
+            198,
+            195,
+            197
+          ]
+        },
+        "proper_any20": {
+          "total": 752,
+          "by_seed": [
+            250,
+            251,
+            251
+          ]
+        },
+        "proper_chains": {
+          "total": 3422,
+          "by_seed": [
+            1132,
+            1133,
+            1157
+          ]
+        },
+        "terms_stops": {
+          "total": 2908,
+          "by_seed": [
+            983,
+            968,
+            957
+          ]
+        },
+        "wrong_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fallback_proper": {
+          "total": 514,
+          "by_seed": [
+            149,
+            165,
+            200
+          ]
+        },
+        "moves_sum": {
+          "total": 228422,
+          "by_seed": [
+            75975,
+            76138,
+            76309
+          ]
+        },
+        "moves_at_author_stops": {
+          "total": 30150,
+          "by_seed": [
+            10103,
+            10026,
+            10021
+          ]
+        },
+        "found_strict_canonical": {
+          "total": 1562,
+          "by_seed": [
+            529,
+            518,
+            515
+          ]
+        },
+        "found_orbits": {
+          "total": 1734,
+          "by_seed": [
+            579,
+            571,
+            584
+          ]
+        },
+        "econ_min_hit_chains": {
+          "total": 1260,
+          "by_seed": [
+            433,
+            410,
+            417
+          ]
+        },
+        "found_strict_in_original_order": {
+          "total": 234,
+          "by_seed": [
+            79,
+            76,
+            79
+          ]
+        },
+        "cap_chains": 15300,
+        "successes_per_seed_denominator": 255,
+        "coverage_per_seed_denominator": 912,
+        "sampler_sec_by_seed": [
+          0.1155833329539746,
+          0.10513070796150714,
+          0.11348341696429998
+        ],
+        "multiplicity_1": {
+          "graphs": 80,
+          "orbits": 80,
+          "cov_all_obs": 0.9583333333333334,
+          "proper1": 0.20416666666666666
+        },
+        "multiplicity_2\u20134": {
+          "graphs": 135,
+          "orbits": 388,
+          "cov_all_obs": 0.7749140893470791,
+          "proper1": 0.2345679012345679
+        },
+        "multiplicity_5+": {
+          "graphs": 40,
+          "orbits": 444,
+          "cov_all_obs": 0.4519519519519519,
+          "proper1": 0.375
+        }
+      },
+      "64": {
+        "proper_1": {
+          "total": 495,
+          "by_seed": [
+            172,
+            162,
+            161
+          ]
+        },
+        "proper_lowenergy": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_majority": {
+          "total": 734,
+          "by_seed": [
+            249,
+            246,
+            239
+          ]
+        },
+        "proper_any20": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_chains": {
+          "total": 10069,
+          "by_seed": [
+            3395,
+            3340,
+            3334
+          ]
+        },
+        "terms_stops": {
+          "total": 9579,
+          "by_seed": [
+            3217,
+            3183,
+            3179
+          ]
+        },
+        "wrong_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fallback_proper": {
+          "total": 490,
+          "by_seed": [
+            178,
+            157,
+            155
+          ]
+        },
+        "moves_sum": {
+          "total": 634999,
+          "by_seed": [
+            210325,
+            211765,
+            212909
+          ]
+        },
+        "moves_at_author_stops": {
+          "total": 268855,
+          "by_seed": [
+            89813,
+            89077,
+            89965
+          ]
+        },
+        "found_strict_canonical": {
+          "total": 2265,
+          "by_seed": [
+            756,
+            750,
+            759
+          ]
+        },
+        "found_orbits": {
+          "total": 2304,
+          "by_seed": [
+            775,
+            760,
+            769
+          ]
+        },
+        "econ_min_hit_chains": {
+          "total": 4542,
+          "by_seed": [
+            1552,
+            1466,
+            1524
+          ]
+        },
+        "found_strict_in_original_order": {
+          "total": 249,
+          "by_seed": [
+            84,
+            78,
+            87
+          ]
+        },
+        "cap_chains": 15300,
+        "successes_per_seed_denominator": 255,
+        "coverage_per_seed_denominator": 912,
+        "sampler_sec_by_seed": [
+          0.2845000410452485,
+          0.28558683302253485,
+          0.2899964170064777
+        ],
+        "multiplicity_1": {
+          "graphs": 80,
+          "orbits": 80,
+          "cov_all_obs": 1.0,
+          "proper1": 0.5291666666666667
+        },
+        "multiplicity_2\u20134": {
+          "graphs": 135,
+          "orbits": 388,
+          "cov_all_obs": 0.979381443298969,
+          "proper1": 0.671604938271605
+        },
+        "multiplicity_5+": {
+          "graphs": 40,
+          "orbits": 444,
+          "cov_all_obs": 0.6936936936936937,
+          "proper1": 0.8
+        }
+      },
+      "256": {
+        "proper_1": {
+          "total": 726,
+          "by_seed": [
+            241,
+            241,
+            244
+          ]
+        },
+        "proper_lowenergy": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_majority": {
+          "total": 757,
+          "by_seed": [
+            253,
+            252,
+            252
+          ]
+        },
+        "proper_any20": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_chains": {
+          "total": 14564,
+          "by_seed": [
+            4856,
+            4843,
+            4865
+          ]
+        },
+        "terms_stops": {
+          "total": 14401,
+          "by_seed": [
+            4801,
+            4783,
+            4817
+          ]
+        },
+        "wrong_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fallback_proper": {
+          "total": 163,
+          "by_seed": [
+            55,
+            60,
+            48
+          ]
+        },
+        "moves_sum": {
+          "total": 1094713,
+          "by_seed": [
+            362202,
+            367425,
+            365086
+          ]
+        },
+        "moves_at_author_stops": {
+          "total": 864569,
+          "by_seed": [
+            285658,
+            286273,
+            292638
+          ]
+        },
+        "found_strict_canonical": {
+          "total": 2386,
+          "by_seed": [
+            805,
+            791,
+            790
+          ]
+        },
+        "found_orbits": {
+          "total": 2403,
+          "by_seed": [
+            813,
+            798,
+            792
+          ]
+        },
+        "econ_min_hit_chains": {
+          "total": 7259,
+          "by_seed": [
+            2431,
+            2399,
+            2429
+          ]
+        },
+        "found_strict_in_original_order": {
+          "total": 234,
+          "by_seed": [
+            81,
+            75,
+            78
+          ]
+        },
+        "cap_chains": 15300,
+        "successes_per_seed_denominator": 255,
+        "coverage_per_seed_denominator": 912,
+        "sampler_sec_by_seed": [
+          0.5410427500028163,
+          0.5615786249982193,
+          0.5278092080261558
+        ],
+        "multiplicity_1": {
+          "graphs": 80,
+          "orbits": 80,
+          "cov_all_obs": 1.0,
+          "proper1": 0.9208333333333333
+        },
+        "multiplicity_2\u20134": {
+          "graphs": 135,
+          "orbits": 388,
+          "cov_all_obs": 0.9939862542955327,
+          "proper1": 0.9506172839506173
+        },
+        "multiplicity_5+": {
+          "graphs": 40,
+          "orbits": 444,
+          "cov_all_obs": 0.7552552552552553,
+          "proper1": 1.0
+        }
+      },
+      "1024": {
+        "proper_1": {
+          "total": 764,
+          "by_seed": [
+            255,
+            254,
+            255
+          ]
+        },
+        "proper_lowenergy": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_majority": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_any20": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_chains": {
+          "total": 15207,
+          "by_seed": [
+            5069,
+            5071,
+            5067
+          ]
+        },
+        "terms_stops": {
+          "total": 15203,
+          "by_seed": [
+            5067,
+            5070,
+            5066
+          ]
+        },
+        "wrong_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fallback_proper": {
+          "total": 4,
+          "by_seed": [
+            2,
+            1,
+            1
+          ]
+        },
+        "moves_sum": {
+          "total": 1298469,
+          "by_seed": [
+            428759,
+            440063,
+            429647
+          ]
+        },
+        "moves_at_author_stops": {
+          "total": 1199141,
+          "by_seed": [
+            394967,
+            409343,
+            394831
+          ]
+        },
+        "found_strict_canonical": {
+          "total": 2390,
+          "by_seed": [
+            806,
+            793,
+            791
+          ]
+        },
+        "found_orbits": {
+          "total": 2406,
+          "by_seed": [
+            814,
+            799,
+            793
+          ]
+        },
+        "econ_min_hit_chains": {
+          "total": 7782,
+          "by_seed": [
+            2591,
+            2586,
+            2605
+          ]
+        },
+        "found_strict_in_original_order": {
+          "total": 215,
+          "by_seed": [
+            75,
+            69,
+            71
+          ]
+        },
+        "cap_chains": 15300,
+        "successes_per_seed_denominator": 255,
+        "coverage_per_seed_denominator": 912,
+        "sampler_sec_by_seed": [
+          0.7198881660588086,
+          0.7454452499514446,
+          0.7082535419613123
+        ],
+        "multiplicity_1": {
+          "graphs": 80,
+          "orbits": 80,
+          "cov_all_obs": 1.0,
+          "proper1": 1.0
+        },
+        "multiplicity_2\u20134": {
+          "graphs": 135,
+          "orbits": 388,
+          "cov_all_obs": 0.9948453608247423,
+          "proper1": 0.9975308641975309
+        },
+        "multiplicity_5+": {
+          "graphs": 40,
+          "orbits": 444,
+          "cov_all_obs": 0.7567567567567568,
+          "proper1": 1.0
+        }
+      }
+    },
+    "r2": {
+      "0": {
+        "proper_1": {
+          "total": 3,
+          "by_seed": [
+            1,
+            1,
+            1
+          ]
+        },
+        "proper_lowenergy": {
+          "total": 16,
+          "by_seed": [
+            6,
+            1,
+            9
+          ]
+        },
+        "proper_majority": {
+          "total": 16,
+          "by_seed": [
+            6,
+            1,
+            9
+          ]
+        },
+        "proper_any20": {
+          "total": 38,
+          "by_seed": [
+            13,
+            9,
+            16
+          ]
+        },
+        "proper_chains": {
+          "total": 42,
+          "by_seed": [
+            15,
+            9,
+            18
+          ]
+        },
+        "terms_stops": {
+          "total": 9,
+          "by_seed": [
+            2,
+            0,
+            7
+          ]
+        },
+        "wrong_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fallback_proper": {
+          "total": 33,
+          "by_seed": [
+            13,
+            9,
+            11
+          ]
+        },
+        "moves_sum": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "moves_at_author_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "found_strict_canonical": {
+          "total": 9,
+          "by_seed": [
+            2,
+            0,
+            7
+          ]
+        },
+        "found_orbits": {
+          "total": 41,
+          "by_seed": [
+            14,
+            9,
+            18
+          ]
+        },
+        "econ_min_hit_chains": {
+          "total": 2,
+          "by_seed": [
+            2,
+            0,
+            0
+          ]
+        },
+        "found_strict_in_original_order": {
+          "total": 7,
+          "by_seed": [
+            2,
+            0,
+            5
+          ]
+        },
+        "cap_chains": 15300,
+        "successes_per_seed_denominator": 255,
+        "coverage_per_seed_denominator": 912,
+        "sampler_sec_by_seed": [
+          0.016255708993412554,
+          0.016414708108641207,
+          0.015034958021715283
+        ],
+        "multiplicity_1": {
+          "graphs": 80,
+          "orbits": 80,
+          "cov_all_obs": 0.0125,
+          "proper1": 0.0
+        },
+        "multiplicity_2\u20134": {
+          "graphs": 135,
+          "orbits": 388,
+          "cov_all_obs": 0.014604810996563574,
+          "proper1": 0.0049382716049382715
+        },
+        "multiplicity_5+": {
+          "graphs": 40,
+          "orbits": 444,
+          "cov_all_obs": 0.015765765765765764,
+          "proper1": 0.008333333333333333
+        }
+      },
+      "16": {
+        "proper_1": {
+          "total": 164,
+          "by_seed": [
+            59,
+            59,
+            46
+          ]
+        },
+        "proper_lowenergy": {
+          "total": 747,
+          "by_seed": [
+            249,
+            250,
+            248
+          ]
+        },
+        "proper_majority": {
+          "total": 610,
+          "by_seed": [
+            206,
+            195,
+            209
+          ]
+        },
+        "proper_any20": {
+          "total": 750,
+          "by_seed": [
+            251,
+            251,
+            248
+          ]
+        },
+        "proper_chains": {
+          "total": 3360,
+          "by_seed": [
+            1103,
+            1133,
+            1124
+          ]
+        },
+        "terms_stops": {
+          "total": 2914,
+          "by_seed": [
+            954,
+            980,
+            980
+          ]
+        },
+        "wrong_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fallback_proper": {
+          "total": 446,
+          "by_seed": [
+            149,
+            153,
+            144
+          ]
+        },
+        "moves_sum": {
+          "total": 228344,
+          "by_seed": [
+            76264,
+            75878,
+            76202
+          ]
+        },
+        "moves_at_author_stops": {
+          "total": 30168,
+          "by_seed": [
+            9928,
+            9958,
+            10282
+          ]
+        },
+        "found_strict_canonical": {
+          "total": 1572,
+          "by_seed": [
+            528,
+            523,
+            521
+          ]
+        },
+        "found_orbits": {
+          "total": 1744,
+          "by_seed": [
+            583,
+            580,
+            581
+          ]
+        },
+        "econ_min_hit_chains": {
+          "total": 1296,
+          "by_seed": [
+            439,
+            440,
+            417
+          ]
+        },
+        "found_strict_in_original_order": {
+          "total": 871,
+          "by_seed": [
+            279,
+            299,
+            293
+          ]
+        },
+        "cap_chains": 15300,
+        "successes_per_seed_denominator": 255,
+        "coverage_per_seed_denominator": 912,
+        "sampler_sec_by_seed": [
+          0.11355183308478445,
+          0.1083621249999851,
+          0.11044904193840921
+        ],
+        "multiplicity_1": {
+          "graphs": 80,
+          "orbits": 80,
+          "cov_all_obs": 0.9625,
+          "proper1": 0.12083333333333333
+        },
+        "multiplicity_2\u20134": {
+          "graphs": 135,
+          "orbits": 388,
+          "cov_all_obs": 0.7895189003436426,
+          "proper1": 0.21728395061728395
+        },
+        "multiplicity_5+": {
+          "graphs": 40,
+          "orbits": 444,
+          "cov_all_obs": 0.44594594594594594,
+          "proper1": 0.39166666666666666
+        }
+      },
+      "64": {
+        "proper_1": {
+          "total": 507,
+          "by_seed": [
+            156,
+            178,
+            173
+          ]
+        },
+        "proper_lowenergy": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_majority": {
+          "total": 729,
+          "by_seed": [
+            244,
+            240,
+            245
+          ]
+        },
+        "proper_any20": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_chains": {
+          "total": 10185,
+          "by_seed": [
+            3373,
+            3407,
+            3405
+          ]
+        },
+        "terms_stops": {
+          "total": 9845,
+          "by_seed": [
+            3259,
+            3300,
+            3286
+          ]
+        },
+        "wrong_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fallback_proper": {
+          "total": 340,
+          "by_seed": [
+            114,
+            107,
+            119
+          ]
+        },
+        "moves_sum": {
+          "total": 626782,
+          "by_seed": [
+            209322,
+            208288,
+            209172
+          ]
+        },
+        "moves_at_author_stops": {
+          "total": 277662,
+          "by_seed": [
+            91498,
+            93088,
+            93076
+          ]
+        },
+        "found_strict_canonical": {
+          "total": 2333,
+          "by_seed": [
+            774,
+            785,
+            774
+          ]
+        },
+        "found_orbits": {
+          "total": 2355,
+          "by_seed": [
+            778,
+            791,
+            786
+          ]
+        },
+        "econ_min_hit_chains": {
+          "total": 4803,
+          "by_seed": [
+            1627,
+            1596,
+            1580
+          ]
+        },
+        "found_strict_in_original_order": {
+          "total": 1188,
+          "by_seed": [
+            392,
+            401,
+            395
+          ]
+        },
+        "cap_chains": 15300,
+        "successes_per_seed_denominator": 255,
+        "coverage_per_seed_denominator": 912,
+        "sampler_sec_by_seed": [
+          0.2788065409986302,
+          0.2790693750139326,
+          0.2839052090421319
+        ],
+        "multiplicity_1": {
+          "graphs": 80,
+          "orbits": 80,
+          "cov_all_obs": 1.0,
+          "proper1": 0.5458333333333333
+        },
+        "multiplicity_2\u20134": {
+          "graphs": 135,
+          "orbits": 388,
+          "cov_all_obs": 0.988831615120275,
+          "proper1": 0.6938271604938272
+        },
+        "multiplicity_5+": {
+          "graphs": 40,
+          "orbits": 444,
+          "cov_all_obs": 0.7237237237237237,
+          "proper1": 0.7916666666666666
+        }
+      },
+      "256": {
+        "proper_1": {
+          "total": 731,
+          "by_seed": [
+            242,
+            245,
+            244
+          ]
+        },
+        "proper_lowenergy": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_majority": {
+          "total": 761,
+          "by_seed": [
+            254,
+            253,
+            254
+          ]
+        },
+        "proper_any20": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_chains": {
+          "total": 14561,
+          "by_seed": [
+            4861,
+            4834,
+            4866
+          ]
+        },
+        "terms_stops": {
+          "total": 14442,
+          "by_seed": [
+            4824,
+            4790,
+            4828
+          ]
+        },
+        "wrong_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fallback_proper": {
+          "total": 119,
+          "by_seed": [
+            37,
+            44,
+            38
+          ]
+        },
+        "moves_sum": {
+          "total": 1057832,
+          "by_seed": [
+            353100,
+            355058,
+            349674
+          ]
+        },
+        "moves_at_author_stops": {
+          "total": 838184,
+          "by_seed": [
+            282444,
+            275698,
+            280042
+          ]
+        },
+        "found_strict_canonical": {
+          "total": 2446,
+          "by_seed": [
+            811,
+            817,
+            818
+          ]
+        },
+        "found_orbits": {
+          "total": 2457,
+          "by_seed": [
+            812,
+            823,
+            822
+          ]
+        },
+        "econ_min_hit_chains": {
+          "total": 7505,
+          "by_seed": [
+            2562,
+            2476,
+            2467
+          ]
+        },
+        "found_strict_in_original_order": {
+          "total": 1183,
+          "by_seed": [
+            395,
+            392,
+            396
+          ]
+        },
+        "cap_chains": 15300,
+        "successes_per_seed_denominator": 255,
+        "coverage_per_seed_denominator": 912,
+        "sampler_sec_by_seed": [
+          0.516138624981977,
+          0.5344605839345604,
+          0.5185117910150439
+        ],
+        "multiplicity_1": {
+          "graphs": 80,
+          "orbits": 80,
+          "cov_all_obs": 1.0,
+          "proper1": 0.9208333333333333
+        },
+        "multiplicity_2\u20134": {
+          "graphs": 135,
+          "orbits": 388,
+          "cov_all_obs": 0.9965635738831615,
+          "proper1": 0.9679012345679012
+        },
+        "multiplicity_5+": {
+          "graphs": 40,
+          "orbits": 444,
+          "cov_all_obs": 0.7935435435435435,
+          "proper1": 0.9833333333333333
+        }
+      },
+      "1024": {
+        "proper_1": {
+          "total": 761,
+          "by_seed": [
+            253,
+            253,
+            255
+          ]
+        },
+        "proper_lowenergy": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_majority": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_any20": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_chains": {
+          "total": 15257,
+          "by_seed": [
+            5090,
+            5083,
+            5084
+          ]
+        },
+        "terms_stops": {
+          "total": 15257,
+          "by_seed": [
+            5090,
+            5083,
+            5084
+          ]
+        },
+        "wrong_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fallback_proper": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "moves_sum": {
+          "total": 1217941,
+          "by_seed": [
+            403485,
+            413791,
+            400665
+          ]
+        },
+        "moves_at_author_stops": {
+          "total": 1173909,
+          "by_seed": [
+            393245,
+            396383,
+            384281
+          ]
+        },
+        "found_strict_canonical": {
+          "total": 2450,
+          "by_seed": [
+            812,
+            818,
+            820
+          ]
+        },
+        "found_orbits": {
+          "total": 2460,
+          "by_seed": [
+            813,
+            823,
+            824
+          ]
+        },
+        "econ_min_hit_chains": {
+          "total": 8101,
+          "by_seed": [
+            2753,
+            2689,
+            2659
+          ]
+        },
+        "found_strict_in_original_order": {
+          "total": 1164,
+          "by_seed": [
+            386,
+            386,
+            392
+          ]
+        },
+        "cap_chains": 15300,
+        "successes_per_seed_denominator": 255,
+        "coverage_per_seed_denominator": 912,
+        "sampler_sec_by_seed": [
+          0.6653422920498997,
+          0.6631622919812799,
+          0.6647552920039743
+        ],
+        "multiplicity_1": {
+          "graphs": 80,
+          "orbits": 80,
+          "cov_all_obs": 1.0,
+          "proper1": 0.9916666666666667
+        },
+        "multiplicity_2\u20134": {
+          "graphs": 135,
+          "orbits": 388,
+          "cov_all_obs": 0.9965635738831615,
+          "proper1": 0.9950617283950617
+        },
+        "multiplicity_5+": {
+          "graphs": 40,
+          "orbits": 444,
+          "cov_all_obs": 0.7957957957957958,
+          "proper1": 1.0
+        }
+      }
+    },
+    "r3": {
+      "0": {
+        "proper_1": {
+          "total": 3,
+          "by_seed": [
+            0,
+            0,
+            3
+          ]
+        },
+        "proper_lowenergy": {
+          "total": 15,
+          "by_seed": [
+            3,
+            4,
+            8
+          ]
+        },
+        "proper_majority": {
+          "total": 15,
+          "by_seed": [
+            3,
+            4,
+            8
+          ]
+        },
+        "proper_any20": {
+          "total": 44,
+          "by_seed": [
+            12,
+            17,
+            15
+          ]
+        },
+        "proper_chains": {
+          "total": 45,
+          "by_seed": [
+            13,
+            17,
+            15
+          ]
+        },
+        "terms_stops": {
+          "total": 8,
+          "by_seed": [
+            2,
+            1,
+            5
+          ]
+        },
+        "wrong_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fallback_proper": {
+          "total": 37,
+          "by_seed": [
+            11,
+            16,
+            10
+          ]
+        },
+        "moves_sum": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "moves_at_author_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "found_strict_canonical": {
+          "total": 8,
+          "by_seed": [
+            2,
+            1,
+            5
+          ]
+        },
+        "found_orbits": {
+          "total": 45,
+          "by_seed": [
+            13,
+            17,
+            15
+          ]
+        },
+        "econ_min_hit_chains": {
+          "total": 6,
+          "by_seed": [
+            2,
+            1,
+            3
+          ]
+        },
+        "found_strict_in_original_order": {
+          "total": 7,
+          "by_seed": [
+            1,
+            1,
+            5
+          ]
+        },
+        "cap_chains": 15300,
+        "successes_per_seed_denominator": 255,
+        "coverage_per_seed_denominator": 912,
+        "sampler_sec_by_seed": [
+          0.014996791956946254,
+          0.016362749971449375,
+          0.015092208050191402
+        ],
+        "multiplicity_1": {
+          "graphs": 80,
+          "orbits": 80,
+          "cov_all_obs": 0.016666666666666666,
+          "proper1": 0.0
+        },
+        "multiplicity_2\u20134": {
+          "graphs": 135,
+          "orbits": 388,
+          "cov_all_obs": 0.020618556701030927,
+          "proper1": 0.0024691358024691358
+        },
+        "multiplicity_5+": {
+          "graphs": 40,
+          "orbits": 444,
+          "cov_all_obs": 0.012762762762762763,
+          "proper1": 0.016666666666666666
+        }
+      },
+      "16": {
+        "proper_1": {
+          "total": 169,
+          "by_seed": [
+            53,
+            51,
+            65
+          ]
+        },
+        "proper_lowenergy": {
+          "total": 738,
+          "by_seed": [
+            245,
+            246,
+            247
+          ]
+        },
+        "proper_majority": {
+          "total": 576,
+          "by_seed": [
+            193,
+            187,
+            196
+          ]
+        },
+        "proper_any20": {
+          "total": 743,
+          "by_seed": [
+            247,
+            247,
+            249
+          ]
+        },
+        "proper_chains": {
+          "total": 3369,
+          "by_seed": [
+            1114,
+            1091,
+            1164
+          ]
+        },
+        "terms_stops": {
+          "total": 2961,
+          "by_seed": [
+            981,
+            959,
+            1021
+          ]
+        },
+        "wrong_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fallback_proper": {
+          "total": 408,
+          "by_seed": [
+            133,
+            132,
+            143
+          ]
+        },
+        "moves_sum": {
+          "total": 228061,
+          "by_seed": [
+            75982,
+            76197,
+            75882
+          ]
+        },
+        "moves_at_author_stops": {
+          "total": 30637,
+          "by_seed": [
+            10078,
+            9941,
+            10618
+          ]
+        },
+        "found_strict_canonical": {
+          "total": 1606,
+          "by_seed": [
+            524,
+            533,
+            549
+          ]
+        },
+        "found_orbits": {
+          "total": 1741,
+          "by_seed": [
+            564,
+            577,
+            600
+          ]
+        },
+        "econ_min_hit_chains": {
+          "total": 1282,
+          "by_seed": [
+            430,
+            430,
+            422
+          ]
+        },
+        "found_strict_in_original_order": {
+          "total": 1483,
+          "by_seed": [
+            481,
+            496,
+            506
+          ]
+        },
+        "cap_chains": 15300,
+        "successes_per_seed_denominator": 255,
+        "coverage_per_seed_denominator": 912,
+        "sampler_sec_by_seed": [
+          0.11128733295481652,
+          0.11325649998616427,
+          0.10587099997792393
+        ],
+        "multiplicity_1": {
+          "graphs": 80,
+          "orbits": 80,
+          "cov_all_obs": 0.9375,
+          "proper1": 0.13333333333333333
+        },
+        "multiplicity_2\u20134": {
+          "graphs": 135,
+          "orbits": 388,
+          "cov_all_obs": 0.7835051546391752,
+          "proper1": 0.24444444444444444
+        },
+        "multiplicity_5+": {
+          "graphs": 40,
+          "orbits": 444,
+          "cov_all_obs": 0.45345345345345345,
+          "proper1": 0.31666666666666665
+        }
+      },
+      "64": {
+        "proper_1": {
+          "total": 513,
+          "by_seed": [
+            178,
+            163,
+            172
+          ]
+        },
+        "proper_lowenergy": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_majority": {
+          "total": 727,
+          "by_seed": [
+            238,
+            245,
+            244
+          ]
+        },
+        "proper_any20": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_chains": {
+          "total": 10098,
+          "by_seed": [
+            3331,
+            3345,
+            3422
+          ]
+        },
+        "terms_stops": {
+          "total": 9777,
+          "by_seed": [
+            3222,
+            3241,
+            3314
+          ]
+        },
+        "wrong_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fallback_proper": {
+          "total": 321,
+          "by_seed": [
+            109,
+            104,
+            108
+          ]
+        },
+        "moves_sum": {
+          "total": 626512,
+          "by_seed": [
+            209444,
+            210581,
+            206487
+          ]
+        },
+        "moves_at_author_stops": {
+          "total": 273040,
+          "by_seed": [
+            89252,
+            91605,
+            92183
+          ]
+        },
+        "found_strict_canonical": {
+          "total": 2361,
+          "by_seed": [
+            788,
+            786,
+            787
+          ]
+        },
+        "found_orbits": {
+          "total": 2373,
+          "by_seed": [
+            791,
+            789,
+            793
+          ]
+        },
+        "econ_min_hit_chains": {
+          "total": 4644,
+          "by_seed": [
+            1513,
+            1562,
+            1569
+          ]
+        },
+        "found_strict_in_original_order": {
+          "total": 2149,
+          "by_seed": [
+            719,
+            716,
+            714
+          ]
+        },
+        "cap_chains": 15300,
+        "successes_per_seed_denominator": 255,
+        "coverage_per_seed_denominator": 912,
+        "sampler_sec_by_seed": [
+          0.280375708010979,
+          0.28391237498726696,
+          0.28712150000501424
+        ],
+        "multiplicity_1": {
+          "graphs": 80,
+          "orbits": 80,
+          "cov_all_obs": 1.0,
+          "proper1": 0.5541666666666667
+        },
+        "multiplicity_2\u20134": {
+          "graphs": 135,
+          "orbits": 388,
+          "cov_all_obs": 0.9845360824742269,
+          "proper1": 0.7209876543209877
+        },
+        "multiplicity_5+": {
+          "graphs": 40,
+          "orbits": 444,
+          "cov_all_obs": 0.740990990990991,
+          "proper1": 0.7333333333333333
+        }
+      },
+      "256": {
+        "proper_1": {
+          "total": 712,
+          "by_seed": [
+            245,
+            233,
+            234
+          ]
+        },
+        "proper_lowenergy": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_majority": {
+          "total": 759,
+          "by_seed": [
+            253,
+            252,
+            254
+          ]
+        },
+        "proper_any20": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_chains": {
+          "total": 14394,
+          "by_seed": [
+            4806,
+            4799,
+            4789
+          ]
+        },
+        "terms_stops": {
+          "total": 14172,
+          "by_seed": [
+            4729,
+            4727,
+            4716
+          ]
+        },
+        "wrong_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fallback_proper": {
+          "total": 222,
+          "by_seed": [
+            77,
+            72,
+            73
+          ]
+        },
+        "moves_sum": {
+          "total": 1106084,
+          "by_seed": [
+            373160,
+            370230,
+            362694
+          ]
+        },
+        "moves_at_author_stops": {
+          "total": 817316,
+          "by_seed": [
+            278184,
+            274742,
+            264390
+          ]
+        },
+        "found_strict_canonical": {
+          "total": 2450,
+          "by_seed": [
+            823,
+            812,
+            815
+          ]
+        },
+        "found_orbits": {
+          "total": 2455,
+          "by_seed": [
+            824,
+            814,
+            817
+          ]
+        },
+        "econ_min_hit_chains": {
+          "total": 7310,
+          "by_seed": [
+            2445,
+            2445,
+            2420
+          ]
+        },
+        "found_strict_in_original_order": {
+          "total": 2194,
+          "by_seed": [
+            736,
+            727,
+            731
+          ]
+        },
+        "cap_chains": 15300,
+        "successes_per_seed_denominator": 255,
+        "coverage_per_seed_denominator": 912,
+        "sampler_sec_by_seed": [
+          0.5481304170098156,
+          0.5424762909533456,
+          0.5444777919910848
+        ],
+        "multiplicity_1": {
+          "graphs": 80,
+          "orbits": 80,
+          "cov_all_obs": 1.0,
+          "proper1": 0.8875
+        },
+        "multiplicity_2\u20134": {
+          "graphs": 135,
+          "orbits": 388,
+          "cov_all_obs": 0.9974226804123711,
+          "proper1": 0.9382716049382716
+        },
+        "multiplicity_5+": {
+          "graphs": 40,
+          "orbits": 444,
+          "cov_all_obs": 0.7912912912912913,
+          "proper1": 0.9916666666666667
+        }
+      },
+      "1024": {
+        "proper_1": {
+          "total": 760,
+          "by_seed": [
+            254,
+            255,
+            251
+          ]
+        },
+        "proper_lowenergy": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_majority": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_any20": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_chains": {
+          "total": 15212,
+          "by_seed": [
+            5074,
+            5069,
+            5069
+          ]
+        },
+        "terms_stops": {
+          "total": 15032,
+          "by_seed": [
+            5014,
+            5009,
+            5009
+          ]
+        },
+        "wrong_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fallback_proper": {
+          "total": 180,
+          "by_seed": [
+            60,
+            60,
+            60
+          ]
+        },
+        "moves_sum": {
+          "total": 1453628,
+          "by_seed": [
+            484182,
+            488210,
+            481236
+          ]
+        },
+        "moves_at_author_stops": {
+          "total": 1179196,
+          "by_seed": [
+            396118,
+            395026,
+            388052
+          ]
+        },
+        "found_strict_canonical": {
+          "total": 2447,
+          "by_seed": [
+            821,
+            812,
+            814
+          ]
+        },
+        "found_orbits": {
+          "total": 2452,
+          "by_seed": [
+            822,
+            814,
+            816
+          ]
+        },
+        "econ_min_hit_chains": {
+          "total": 7959,
+          "by_seed": [
+            2661,
+            2650,
+            2648
+          ]
+        },
+        "found_strict_in_original_order": {
+          "total": 2179,
+          "by_seed": [
+            730,
+            722,
+            727
+          ]
+        },
+        "cap_chains": 15300,
+        "successes_per_seed_denominator": 255,
+        "coverage_per_seed_denominator": 912,
+        "sampler_sec_by_seed": [
+          0.8130594999529421,
+          0.8183846669271588,
+          0.8242484170477837
+        ],
+        "multiplicity_1": {
+          "graphs": 80,
+          "orbits": 80,
+          "cov_all_obs": 1.0,
+          "proper1": 0.9916666666666667
+        },
+        "multiplicity_2\u20134": {
+          "graphs": 135,
+          "orbits": 388,
+          "cov_all_obs": 0.9957044673539519,
+          "proper1": 0.9925925925925926
+        },
+        "multiplicity_5+": {
+          "graphs": 40,
+          "orbits": 444,
+          "cov_all_obs": 0.7905405405405406,
+          "proper1": 1.0
+        }
+      }
+    },
+    "r4": {
+      "0": {
+        "proper_1": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "proper_lowenergy": {
+          "total": 16,
+          "by_seed": [
+            5,
+            5,
+            6
+          ]
+        },
+        "proper_majority": {
+          "total": 16,
+          "by_seed": [
+            5,
+            5,
+            6
+          ]
+        },
+        "proper_any20": {
+          "total": 50,
+          "by_seed": [
+            13,
+            23,
+            14
+          ]
+        },
+        "proper_chains": {
+          "total": 53,
+          "by_seed": [
+            14,
+            24,
+            15
+          ]
+        },
+        "terms_stops": {
+          "total": 7,
+          "by_seed": [
+            1,
+            2,
+            4
+          ]
+        },
+        "wrong_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fallback_proper": {
+          "total": 46,
+          "by_seed": [
+            13,
+            22,
+            11
+          ]
+        },
+        "moves_sum": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "moves_at_author_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "found_strict_canonical": {
+          "total": 7,
+          "by_seed": [
+            1,
+            2,
+            4
+          ]
+        },
+        "found_orbits": {
+          "total": 52,
+          "by_seed": [
+            14,
+            24,
+            14
+          ]
+        },
+        "econ_min_hit_chains": {
+          "total": 1,
+          "by_seed": [
+            0,
+            1,
+            0
+          ]
+        },
+        "found_strict_in_original_order": {
+          "total": 10,
+          "by_seed": [
+            2,
+            5,
+            3
+          ]
+        },
+        "cap_chains": 15300,
+        "successes_per_seed_denominator": 255,
+        "coverage_per_seed_denominator": 912,
+        "sampler_sec_by_seed": [
+          0.015678166993893683,
+          0.015953458030708134,
+          0.015339041012339294
+        ],
+        "multiplicity_1": {
+          "graphs": 80,
+          "orbits": 80,
+          "cov_all_obs": 0.025,
+          "proper1": 0.0
+        },
+        "multiplicity_2\u20134": {
+          "graphs": 135,
+          "orbits": 388,
+          "cov_all_obs": 0.020618556701030927,
+          "proper1": 0.0
+        },
+        "multiplicity_5+": {
+          "graphs": 40,
+          "orbits": 444,
+          "cov_all_obs": 0.016516516516516516,
+          "proper1": 0.0
+        }
+      },
+      "16": {
+        "proper_1": {
+          "total": 188,
+          "by_seed": [
+            65,
+            63,
+            60
+          ]
+        },
+        "proper_lowenergy": {
+          "total": 743,
+          "by_seed": [
+            250,
+            243,
+            250
+          ]
+        },
+        "proper_majority": {
+          "total": 592,
+          "by_seed": [
+            204,
+            184,
+            204
+          ]
+        },
+        "proper_any20": {
+          "total": 751,
+          "by_seed": [
+            253,
+            246,
+            252
+          ]
+        },
+        "proper_chains": {
+          "total": 3291,
+          "by_seed": [
+            1111,
+            1058,
+            1122
+          ]
+        },
+        "terms_stops": {
+          "total": 2860,
+          "by_seed": [
+            967,
+            918,
+            975
+          ]
+        },
+        "wrong_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fallback_proper": {
+          "total": 431,
+          "by_seed": [
+            144,
+            140,
+            147
+          ]
+        },
+        "moves_sum": {
+          "total": 228537,
+          "by_seed": [
+            76250,
+            76353,
+            75934
+          ]
+        },
+        "moves_at_author_stops": {
+          "total": 29497,
+          "by_seed": [
+            10122,
+            9441,
+            9934
+          ]
+        },
+        "found_strict_canonical": {
+          "total": 1587,
+          "by_seed": [
+            534,
+            525,
+            528
+          ]
+        },
+        "found_orbits": {
+          "total": 1729,
+          "by_seed": [
+            573,
+            577,
+            579
+          ]
+        },
+        "econ_min_hit_chains": {
+          "total": 1304,
+          "by_seed": [
+            452,
+            421,
+            431
+          ]
+        },
+        "found_strict_in_original_order": {
+          "total": 844,
+          "by_seed": [
+            276,
+            294,
+            274
+          ]
+        },
+        "cap_chains": 15300,
+        "successes_per_seed_denominator": 255,
+        "coverage_per_seed_denominator": 912,
+        "sampler_sec_by_seed": [
+          0.1075185410445556,
+          0.11109887494239956,
+          0.10374829091597348
+        ],
+        "multiplicity_1": {
+          "graphs": 80,
+          "orbits": 80,
+          "cov_all_obs": 0.9416666666666667,
+          "proper1": 0.175
+        },
+        "multiplicity_2\u20134": {
+          "graphs": 135,
+          "orbits": 388,
+          "cov_all_obs": 0.7843642611683849,
+          "proper1": 0.24691358024691357
+        },
+        "multiplicity_5+": {
+          "graphs": 40,
+          "orbits": 444,
+          "cov_all_obs": 0.44294294294294295,
+          "proper1": 0.38333333333333336
+        }
+      },
+      "64": {
+        "proper_1": {
+          "total": 535,
+          "by_seed": [
+            190,
+            168,
+            177
+          ]
+        },
+        "proper_lowenergy": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_majority": {
+          "total": 740,
+          "by_seed": [
+            248,
+            244,
+            248
+          ]
+        },
+        "proper_any20": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_chains": {
+          "total": 10049,
+          "by_seed": [
+            3348,
+            3313,
+            3388
+          ]
+        },
+        "terms_stops": {
+          "total": 9666,
+          "by_seed": [
+            3227,
+            3191,
+            3248
+          ]
+        },
+        "wrong_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fallback_proper": {
+          "total": 383,
+          "by_seed": [
+            121,
+            122,
+            140
+          ]
+        },
+        "moves_sum": {
+          "total": 631904,
+          "by_seed": [
+            210651,
+            212353,
+            208900
+          ]
+        },
+        "moves_at_author_stops": {
+          "total": 271328,
+          "by_seed": [
+            90779,
+            90177,
+            90372
+          ]
+        },
+        "found_strict_canonical": {
+          "total": 2317,
+          "by_seed": [
+            764,
+            780,
+            773
+          ]
+        },
+        "found_orbits": {
+          "total": 2339,
+          "by_seed": [
+            770,
+            789,
+            780
+          ]
+        },
+        "econ_min_hit_chains": {
+          "total": 4699,
+          "by_seed": [
+            1558,
+            1553,
+            1588
+          ]
+        },
+        "found_strict_in_original_order": {
+          "total": 1165,
+          "by_seed": [
+            381,
+            390,
+            394
+          ]
+        },
+        "cap_chains": 15300,
+        "successes_per_seed_denominator": 255,
+        "coverage_per_seed_denominator": 912,
+        "sampler_sec_by_seed": [
+          0.2762180420104414,
+          0.2900986250024289,
+          0.284834458027035
+        ],
+        "multiplicity_1": {
+          "graphs": 80,
+          "orbits": 80,
+          "cov_all_obs": 1.0,
+          "proper1": 0.575
+        },
+        "multiplicity_2\u20134": {
+          "graphs": 135,
+          "orbits": 388,
+          "cov_all_obs": 0.9845360824742269,
+          "proper1": 0.7555555555555555
+        },
+        "multiplicity_5+": {
+          "graphs": 40,
+          "orbits": 444,
+          "cov_all_obs": 0.7154654654654654,
+          "proper1": 0.7583333333333333
+        }
+      },
+      "256": {
+        "proper_1": {
+          "total": 727,
+          "by_seed": [
+            242,
+            242,
+            243
+          ]
+        },
+        "proper_lowenergy": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_majority": {
+          "total": 761,
+          "by_seed": [
+            253,
+            254,
+            254
+          ]
+        },
+        "proper_any20": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_chains": {
+          "total": 14490,
+          "by_seed": [
+            4828,
+            4828,
+            4834
+          ]
+        },
+        "terms_stops": {
+          "total": 14274,
+          "by_seed": [
+            4766,
+            4755,
+            4753
+          ]
+        },
+        "wrong_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fallback_proper": {
+          "total": 216,
+          "by_seed": [
+            62,
+            73,
+            81
+          ]
+        },
+        "moves_sum": {
+          "total": 1101423,
+          "by_seed": [
+            362565,
+            372175,
+            366683
+          ]
+        },
+        "moves_at_author_stops": {
+          "total": 838767,
+          "by_seed": [
+            277061,
+            283855,
+            277851
+          ]
+        },
+        "found_strict_canonical": {
+          "total": 2413,
+          "by_seed": [
+            801,
+            812,
+            800
+          ]
+        },
+        "found_orbits": {
+          "total": 2421,
+          "by_seed": [
+            803,
+            815,
+            803
+          ]
+        },
+        "econ_min_hit_chains": {
+          "total": 7472,
+          "by_seed": [
+            2485,
+            2482,
+            2505
+          ]
+        },
+        "found_strict_in_original_order": {
+          "total": 1181,
+          "by_seed": [
+            388,
+            399,
+            394
+          ]
+        },
+        "cap_chains": 15300,
+        "successes_per_seed_denominator": 255,
+        "coverage_per_seed_denominator": 912,
+        "sampler_sec_by_seed": [
+          0.5421909169526771,
+          0.5537189160240814,
+          0.5426263749832287
+        ],
+        "multiplicity_1": {
+          "graphs": 80,
+          "orbits": 80,
+          "cov_all_obs": 1.0,
+          "proper1": 0.9041666666666667
+        },
+        "multiplicity_2\u20134": {
+          "graphs": 135,
+          "orbits": 388,
+          "cov_all_obs": 0.993127147766323,
+          "proper1": 0.9654320987654321
+        },
+        "multiplicity_5+": {
+          "graphs": 40,
+          "orbits": 444,
+          "cov_all_obs": 0.7695195195195195,
+          "proper1": 0.9916666666666667
+        }
+      },
+      "1024": {
+        "proper_1": {
+          "total": 763,
+          "by_seed": [
+            255,
+            254,
+            254
+          ]
+        },
+        "proper_lowenergy": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_majority": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_any20": {
+          "total": 765,
+          "by_seed": [
+            255,
+            255,
+            255
+          ]
+        },
+        "proper_chains": {
+          "total": 15221,
+          "by_seed": [
+            5073,
+            5075,
+            5073
+          ]
+        },
+        "terms_stops": {
+          "total": 15098,
+          "by_seed": [
+            5033,
+            5034,
+            5031
+          ]
+        },
+        "wrong_stops": {
+          "total": 0,
+          "by_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fallback_proper": {
+          "total": 123,
+          "by_seed": [
+            40,
+            41,
+            42
+          ]
+        },
+        "moves_sum": {
+          "total": 1399248,
+          "by_seed": [
+            463119,
+            471121,
+            465008
+          ]
+        },
+        "moves_at_author_stops": {
+          "total": 1192400,
+          "by_seed": [
+            394511,
+            403537,
+            394352
+          ]
+        },
+        "found_strict_canonical": {
+          "total": 2414,
+          "by_seed": [
+            802,
+            812,
+            800
+          ]
+        },
+        "found_orbits": {
+          "total": 2422,
+          "by_seed": [
+            804,
+            815,
+            803
+          ]
+        },
+        "econ_min_hit_chains": {
+          "total": 8061,
+          "by_seed": [
+            2672,
+            2690,
+            2699
+          ]
+        },
+        "found_strict_in_original_order": {
+          "total": 1169,
+          "by_seed": [
+            385,
+            395,
+            389
+          ]
+        },
+        "cap_chains": 15300,
+        "successes_per_seed_denominator": 255,
+        "coverage_per_seed_denominator": 912,
+        "sampler_sec_by_seed": [
+          0.7783082920359448,
+          0.7938613329315558,
+          0.7784761670045555
+        ],
+        "multiplicity_1": {
+          "graphs": 80,
+          "orbits": 80,
+          "cov_all_obs": 1.0,
+          "proper1": 0.9916666666666667
+        },
+        "multiplicity_2\u20134": {
+          "graphs": 135,
+          "orbits": 388,
+          "cov_all_obs": 0.9905498281786942,
+          "proper1": 1.0
+        },
+        "multiplicity_5+": {
+          "graphs": 40,
+          "orbits": 444,
+          "cov_all_obs": 0.7725225225225225,
+          "proper1": 1.0
+        }
+      }
+    }
+  },
+  "paired": {
+    "clean_min_at_1e-9": {
+      "identity": 1.0,
+      "relabeled_mean": 1.0,
+      "by_view": {
+        "id": 1.0,
+        "r1": 1.0,
+        "r2": 1.0,
+        "r3": 1.0,
+        "r4": 1.0
+      },
+      "delta": 0.0,
+      "paired_graph_bootstrap_95_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "terms_orbit_recall": {
+      "identity": 0.9791666666666666,
+      "relabeled_mean": 0.9821820175438596,
+      "by_view": {
+        "id": 0.9791666666666666,
+        "r1": 0.9736842105263158,
+        "r2": 0.993421052631579,
+        "r3": 0.981359649122807,
+        "r4": 0.9802631578947368
+      },
+      "delta": 0.0030153508771929823,
+      "paired_graph_bootstrap_95_ci": [
+        -0.020182412993537582,
+        0.033001363508302566
+      ]
+    },
+    "first_proper_at_1024": {
+      "identity": 0.9947712418300653,
+      "relabeled_mean": 0.996078431372549,
+      "by_view": {
+        "id": 0.9947712418300653,
+        "r1": 0.9986928104575163,
+        "r2": 0.9947712418300653,
+        "r3": 0.9934640522875817,
+        "r4": 0.9973856209150328
+      },
+      "delta": 0.001307189542483659,
+      "paired_graph_bootstrap_95_ci": [
+        -0.003921568627450982,
+        0.007516339869281045
+      ]
+    },
+    "canonicalized_coverage_at_1024": {
+      "identity": 0.8896198830409358,
+      "relabeled_mean": 0.8899853801169589,
+      "by_view": {
+        "id": 0.8896198830409358,
+        "r1": 0.8793859649122807,
+        "r2": 0.8991228070175439,
+        "r3": 0.8961988304093567,
+        "r4": 0.8852339181286549
+      },
+      "delta": 0.0003654970760233852,
+      "paired_graph_bootstrap_95_ci": [
+        -0.01632339779622233,
+        0.017655935556165396
+      ]
+    }
+  },
+  "color_quotient": {
+    "id": {
+      "same_min_orbit": 255,
+      "compared_proper_orbit_pairs": 3016,
+      "reversed_order_pairs": 0,
+      "tied_in_one_view_pairs": 0,
+      "overlap_term_orbits": 893,
+      "union_term_orbits": 893,
+      "graphs_with_same_term_orbit_set": 255,
+      "tokens_unchanged": 255
+    },
+    "r1": {
+      "same_min_orbit": 141,
+      "compared_proper_orbit_pairs": 3016,
+      "reversed_order_pairs": 1433,
+      "tied_in_one_view_pairs": 0,
+      "overlap_term_orbits": 869,
+      "union_term_orbits": 912,
+      "graphs_with_same_term_orbit_set": 247,
+      "tokens_unchanged": 0
+    },
+    "r2": {
+      "same_min_orbit": 131,
+      "compared_proper_orbit_pairs": 3016,
+      "reversed_order_pairs": 1622,
+      "tied_in_one_view_pairs": 0,
+      "overlap_term_orbits": 887,
+      "union_term_orbits": 912,
+      "graphs_with_same_term_orbit_set": 249,
+      "tokens_unchanged": 0
+    },
+    "r3": {
+      "same_min_orbit": 156,
+      "compared_proper_orbit_pairs": 3016,
+      "reversed_order_pairs": 1196,
+      "tied_in_one_view_pairs": 0,
+      "overlap_term_orbits": 876,
+      "union_term_orbits": 912,
+      "graphs_with_same_term_orbit_set": 247,
+      "tokens_unchanged": 3
+    },
+    "r4": {
+      "same_min_orbit": 132,
+      "compared_proper_orbit_pairs": 3016,
+      "reversed_order_pairs": 1442,
+      "tied_in_one_view_pairs": 0,
+      "overlap_term_orbits": 875,
+      "union_term_orbits": 912,
+      "graphs_with_same_term_orbit_set": 244,
+      "tokens_unchanged": 0
+    }
+  },
+  "empty_terms_at_1024": [
+    {
+      "view": "r3",
+      "graph": 30,
+      "proper_pairs_only": 0,
+      "proper_vertices_only": 2,
+      "terms": 0,
+      "smallest_max_rule_excess_on_proper": 0.02714533545076847,
+      "min_is_proper": true,
+      "edges": 12,
+      "rank_of_min_anchor_orbit": 1,
+      "at_1024": {
+        "proper_1": [
+          1,
+          1,
+          1
+        ],
+        "proper_any20": [
+          1,
+          1,
+          1
+        ],
+        "proper_chains": [
+          20,
+          20,
+          20
+        ],
+        "terms_stops": [
+          0,
+          0,
+          0
+        ],
+        "moves_sum": [
+          20480,
+          20480,
+          20480
+        ],
+        "found_orbits": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "view": "r3",
+      "graph": 178,
+      "proper_pairs_only": 0,
+      "proper_vertices_only": 2,
+      "terms": 0,
+      "smallest_max_rule_excess_on_proper": 0.006742221536114812,
+      "min_is_proper": true,
+      "edges": 13,
+      "rank_of_min_anchor_orbit": 1,
+      "at_1024": {
+        "proper_1": [
+          1,
+          1,
+          1
+        ],
+        "proper_any20": [
+          1,
+          1,
+          1
+        ],
+        "proper_chains": [
+          20,
+          20,
+          20
+        ],
+        "terms_stops": [
+          0,
+          0,
+          0
+        ],
+        "moves_sum": [
+          20480,
+          20480,
+          20480
+        ],
+        "found_orbits": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "view": "r3",
+      "graph": 194,
+      "proper_pairs_only": 0,
+      "proper_vertices_only": 12,
+      "terms": 0,
+      "smallest_max_rule_excess_on_proper": 0.13247275725007057,
+      "min_is_proper": true,
+      "edges": 9,
+      "rank_of_min_anchor_orbit": 5,
+      "at_1024": {
+        "proper_1": [
+          1,
+          1,
+          1
+        ],
+        "proper_any20": [
+          1,
+          1,
+          1
+        ],
+        "proper_chains": [
+          20,
+          20,
+          20
+        ],
+        "terms_stops": [
+          0,
+          0,
+          0
+        ],
+        "moves_sum": [
+          20480,
+          20480,
+          20480
+        ],
+        "found_orbits": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "view": "r4",
+      "graph": 94,
+      "proper_pairs_only": 0,
+      "proper_vertices_only": 2,
+      "terms": 0,
+      "smallest_max_rule_excess_on_proper": 0.00019274954684078693,
+      "min_is_proper": true,
+      "edges": 13,
+      "rank_of_min_anchor_orbit": 1,
+      "at_1024": {
+        "proper_1": [
+          1,
+          1,
+          1
+        ],
+        "proper_any20": [
+          1,
+          1,
+          1
+        ],
+        "proper_chains": [
+          20,
+          20,
+          20
+        ],
+        "terms_stops": [
+          0,
+          0,
+          0
+        ],
+        "moves_sum": [
+          20480,
+          20480,
+          20480
+        ],
+        "found_orbits": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "view": "r4",
+      "graph": 144,
+      "proper_pairs_only": 0,
+      "proper_vertices_only": 2,
+      "terms": 0,
+      "smallest_max_rule_excess_on_proper": 0.0027354424819350243,
+      "min_is_proper": true,
+      "edges": 12,
+      "rank_of_min_anchor_orbit": 1,
+      "at_1024": {
+        "proper_1": [
+          1,
+          1,
+          1
+        ],
+        "proper_any20": [
+          1,
+          1,
+          1
+        ],
+        "proper_chains": [
+          20,
+          20,
+          20
+        ],
+        "terms_stops": [
+          0,
+          0,
+          0
+        ],
+        "moves_sum": [
+          20480,
+          20480,
+          20480
+        ],
+        "found_orbits": [
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "color_quotient_status": "secondary analysis; same preregistered graphs, views, settings and weights"
+}

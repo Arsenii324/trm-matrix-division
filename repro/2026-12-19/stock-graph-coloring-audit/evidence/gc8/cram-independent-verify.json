@@ -1,0 +1,28 @@
+{
+  "all_exact_view_graphs": 1275,
+  "all_group_rows": 19890,
+  "all_saved_chain_returns": 397800,
+  "all_test_graphs_exhaustively_chromatic_3": 255,
+  "implementation_sha256": "7618de4817916dddfcfd94bd6095222b6b63d9eb8b0def149460383e2ccb0dda",
+  "input_hashes_rechecked": true,
+  "native_replay": {
+    "0": {
+      "exact_prior_boards_and_moves": true,
+      "first_proper": 255,
+      "strict_coverage": 0.8848684210526315
+    },
+    "1": {
+      "exact_prior_boards_and_moves": true,
+      "first_proper": 255,
+      "strict_coverage": 0.8870614035087719
+    },
+    "2": {
+      "exact_prior_boards_and_moves": true,
+      "first_proper": 255,
+      "strict_coverage": 0.893640350877193
+    }
+  },
+  "raw_energy_recheck_max_abs": 0.0,
+  "sum_true_color_orbits": 912,
+  "wall_seconds": 2.2954380420269445
+}

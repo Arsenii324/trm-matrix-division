@@ -1,0 +1,18 @@
+{
+  "plan": "17596856bd36f1c00577470cc0c2c9c4ec3c36c2e4c4e90ec534ae0cdd16a44c",
+  "result": {
+    "29/conditional-snapshot-token-rms": "ad751ce613cbb01ddeff141f7b9153d65e13bbaa3c2663e7f62e7a1b3591b8e1",
+    "29/stock-dense": "43065e74d9b296927534529abb99d618e2feac866758841b600c2fffce21087e",
+    "53/conditional-snapshot-token-rms": "3d84dc24ffe3b9c90ac21be4cb987d01c4567e815c5f022c5828d8d8e86bb878",
+    "53/stock-dense": "439decbcc5af3f13cf2aeb3084bc6cce02d2b7e89fdae97fde039c1e79fedeb0"
+  },
+  "outer_compute_cpu_s": 3.2573339999999997,
+  "admission": {
+    "workspace_free_bytes": 25687465984,
+    "idle": 79.53,
+    "memory_free_pct": 67,
+    "therm": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+    "epoch": 1797656507.126251
+  },
+  "scope": "actual source training sensitivity, no optimization trajectory outside reversible one-call instrument"
+}
