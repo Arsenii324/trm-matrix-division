@@ -16,3 +16,5 @@ Python 3 + NumPy is enough for the standalone grading scripts. Run them from the
 - [R25 STRM TRAIN figures, raw T4/CPU readouts and observer sources](r25-strm-train/README.md)
 
 - [E11 through 512 steps: curves, raw trajectories, source and verifier](e11-steps-512/README.md)
+
+- [R25 STRM: initialization, example presentation and recurrence controls](r25-strm-causal-controls/README.md)

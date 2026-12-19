@@ -1,0 +1,31 @@
+{
+  "count_rows": 1980,
+  "files": {
+    "EVIDENCE.json": {
+      "bytes": 28043,
+      "sha256": "d7164b6f92e564beec889934bcd2ba389ae1fdd76534c5f633ad2dcab92be6a1"
+    },
+    "README.md": {
+      "bytes": 3184,
+      "sha256": "5794c427e77d389f9e46ccbd463ae57838ac077b933f323c2ffa1f27737b7620"
+    },
+    "by-cell.csv": {
+      "bytes": 93695,
+      "sha256": "945c284a918861a4d4aa142474f3d32090f6f64ab0762ebc9528340a1ba934a3"
+    },
+    "literal-words.npz": {
+      "bytes": 260612,
+      "sha256": "7d42ddfaef3659a27221444dbf49d4d3806952ce0b6b1f393cf4feb65048ebaf"
+    },
+    "train-tapes.npz": {
+      "bytes": 362866,
+      "sha256": "a0ad4adc40f780d739f8916500518bfee0d25a287ce23cd379facf2f966d2b45"
+    },
+    "verify.py": {
+      "bytes": 2842,
+      "sha256": "207278aaa2e65224357de86f051c3a05a04f05eabf5ed8e6cf87f5147de8f0e3"
+    }
+  },
+  "scope": "Fixed benign noiseless planted n24 synthetic GraphSTRM audits of two training-factor crosses. No held/chain, private identifiers, raw machine paths, credentials, optimizer state or checkpoints in this export.",
+  "unique_role_checkpoints": 21
+}
