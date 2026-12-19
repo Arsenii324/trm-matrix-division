@@ -14,7 +14,9 @@ This standard-library check measures satisfiability in a tiny synthetic 3-CNF sa
 
 ## Training on the GRAM three-coloring panels
 
-See the [six-page report in Russian](repro/2026-12-19/gram-coloring/pdf/SAPFIR_05A_coloring_local.pdf) and the [results, predictions and verification guide](repro/2026-12-19/gram-coloring/README.md). The archive covers 234 compact fits and 156 additional EBR controls. To regrade the saved answers with NumPy and NetworkX, run `python3 repro/2026-12-19/gram-coloring/verify.py`. Add `--data runs/gram/data` to use local GRAM arrays.
+See the [six-page report in Russian](repro/2026-12-19/gram-coloring/pdf/SAPFIR_05A_coloring_local.pdf) and the [results, predictions and verification guide](repro/2026-12-19/gram-coloring/README.md). The [final](repro/2026-12-19/gram-coloring/weights/final.zip) and [validation-selected](repro/2026-12-19/gram-coloring/weights/dev.zip) checkpoints cover 234 compact fits and 156 additional EBR controls.
+
+To regrade the saved answers with NumPy and NetworkX, run `python3 repro/2026-12-19/gram-coloring/verify.py`. Add `--replay` to recompute the predictions from all 780 checkpoints on CPU using the [pinned dependencies](repro/2026-12-19/gram-coloring/requirements.txt). Both modes accept `--data runs/gram/data` to use local GRAM arrays.
 
 The compact EBR and STRM adapters also support `gc8` and `gc10`. A separate compact two-state TRM uses the [GRAM reference modules](experiments/S05/gram/README.md). All three read the same rows of the adjacency matrix and return one color per vertex. The run uses no pretrained weights. These are small CPU experiments, with different configurations from the published large models.
 
