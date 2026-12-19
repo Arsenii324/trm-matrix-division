@@ -1,0 +1,582 @@
+{
+  "README.md": {
+    "bytes": 3802,
+    "sha256": "01dadd9fa3acfe5f8fe5d36632521ed14b55375f123a8161a0b7f874f451251c"
+  },
+  "panels/dev-m36.npz": {
+    "bytes": 20309,
+    "sha256": "1ac1ff0f4d9cf5ade97a1bbd398611ad5c0f679eac2f1b900574895cf6d934a4"
+  },
+  "panels/dev-m42.npz": {
+    "bytes": 22722,
+    "sha256": "ec65737b7ce8ae24643a1c3dd7757870bf33bd1b40c749432f18ff6b11d59d6a"
+  },
+  "panels/dev-m48.npz": {
+    "bytes": 25081,
+    "sha256": "36aaaa32897fcf2ad274d71129ab184794b2a1f926d033e212262f27aa240859"
+  },
+  "panels/train-m36.npz": {
+    "bytes": 20379,
+    "sha256": "3d4369515f2e7aca80ad9e826f02a7155ffc708b0ad3938bf635029834b3830f"
+  },
+  "panels/train-m42.npz": {
+    "bytes": 22674,
+    "sha256": "83f228818769c89b7ec93883e295b591fce55ced491444a472b0207bc1be2c05"
+  },
+  "panels/train-m48.npz": {
+    "bytes": 25083,
+    "sha256": "caf3dee2c04735137a9fe529b0299a6d6960ab5b3c1bd4bceb132c013cf55593"
+  },
+  "raw/dev-attention-s11-m36-pins0.npz": {
+    "bytes": 4465,
+    "sha256": "4806459bf2920575cb0c71482efa44ecb91d32948bfc77f12cd8e1286be31fb5"
+  },
+  "raw/dev-attention-s11-m36-pins16.npz": {
+    "bytes": 2161,
+    "sha256": "ba1dba1600d81885b612b12859f35174571a31ff04bdd5588c110d68510958e0"
+  },
+  "raw/dev-attention-s11-m36-pins8.npz": {
+    "bytes": 3157,
+    "sha256": "cbd73280a79f9d9198528ee39667f855bf6a1e7a371c4b1ff3e350c6f1851433"
+  },
+  "raw/dev-attention-s11-m42-pins0.npz": {
+    "bytes": 4476,
+    "sha256": "998e22b999833498353465e0586d58a8a26df37c9a02c68b2cbd26aa63f05f23"
+  },
+  "raw/dev-attention-s11-m42-pins16.npz": {
+    "bytes": 2190,
+    "sha256": "b9e3e9cf1b2eda5008852b3dd09f94a497d2c84860c6b3e9e3072465d792dc8a"
+  },
+  "raw/dev-attention-s11-m42-pins8.npz": {
+    "bytes": 3160,
+    "sha256": "57b5ee6eb51acf710a6036f903d7473f1c18944b93b0c209f6e470f90595d503"
+  },
+  "raw/dev-attention-s11-m48-pins0.npz": {
+    "bytes": 4484,
+    "sha256": "ae3f085b59535bfd5f723e6e61607ba373db3af3ae1ac7ce30e178c81b0be147"
+  },
+  "raw/dev-attention-s11-m48-pins16.npz": {
+    "bytes": 2174,
+    "sha256": "ff74711419663d5418a074b45aa8cbb2385e76bfb188958ed65a6b7af7ec3424"
+  },
+  "raw/dev-attention-s11-m48-pins8.npz": {
+    "bytes": 3156,
+    "sha256": "b3ad4861f0561c39e5f569902b62c7fe50c1f1ed6e942b999aac0e11a47b924c"
+  },
+  "raw/dev-attention-s29-m36-pins0.npz": {
+    "bytes": 4831,
+    "sha256": "2fb5f1a7fd3ef19d139d1737c0f04da2d73b390722678bb587187ee9fe8a9ac5"
+  },
+  "raw/dev-attention-s29-m36-pins16.npz": {
+    "bytes": 2714,
+    "sha256": "61cfe98b2dfb3ddbcc549162438d02e94ee77026139b4b46f18c0ae2b4537033"
+  },
+  "raw/dev-attention-s29-m36-pins8.npz": {
+    "bytes": 3903,
+    "sha256": "860a1e30223698488f5d1a29370ee7532c05f7d5efb07c4c311b61a046f6e1ce"
+  },
+  "raw/dev-attention-s29-m42-pins0.npz": {
+    "bytes": 4760,
+    "sha256": "aea4cba731b51a895ac98f689ec6a75ee6f1fd3e6ea8bd56d04f6750c3553f49"
+  },
+  "raw/dev-attention-s29-m42-pins16.npz": {
+    "bytes": 2751,
+    "sha256": "aff82dc2783c840721cb515f3857ba2657af06b1b0d741b2184a7a033dacb247"
+  },
+  "raw/dev-attention-s29-m42-pins8.npz": {
+    "bytes": 3918,
+    "sha256": "1f0d080cb81e50a4f29f9c93a9c5348bf3e4ba0e497f1bef6a6b56758504ea19"
+  },
+  "raw/dev-attention-s29-m48-pins0.npz": {
+    "bytes": 4845,
+    "sha256": "75c58522e50b742d4b84be30e2765f2d5681958ee5baa15134e3708e5a948aff"
+  },
+  "raw/dev-attention-s29-m48-pins16.npz": {
+    "bytes": 2720,
+    "sha256": "d2b9d8fc48fbb88e2932d5cf1d3f6dc7ad0f3bec001389b73f976314c2ce1cac"
+  },
+  "raw/dev-attention-s29-m48-pins8.npz": {
+    "bytes": 3881,
+    "sha256": "47232b258c86f42e5307d62a8d5dae2bed09d256863f387e493a438bb2687497"
+  },
+  "raw/dev-pairs-s11-m36-pins0.npz": {
+    "bytes": 2430,
+    "sha256": "6bbae24a18a6276b2fb4645763489f825497b4ef82067e851318830ad79b80be"
+  },
+  "raw/dev-pairs-s11-m36-pins16.npz": {
+    "bytes": 1818,
+    "sha256": "bfef4c5abde2fbc4e78405e88bd6470620ff87b00c649dc0b348fd5d716cddbb"
+  },
+  "raw/dev-pairs-s11-m36-pins8.npz": {
+    "bytes": 1922,
+    "sha256": "45f6e8bd9aa11a4d8c7bfa242281d2f5d009a67e3fbfee9657929c56489c2457"
+  },
+  "raw/dev-pairs-s11-m42-pins0.npz": {
+    "bytes": 2403,
+    "sha256": "c5c9868f91013f152c2ef7714e72a46919728175d8f2016d57f29dc5694d39cf"
+  },
+  "raw/dev-pairs-s11-m42-pins16.npz": {
+    "bytes": 1841,
+    "sha256": "9de817de325df94a367705acee12901dfcbb6518971525366eb9308cdd8e714a"
+  },
+  "raw/dev-pairs-s11-m42-pins8.npz": {
+    "bytes": 1887,
+    "sha256": "61ffe43c0e4f1f3d874679941553bf54ace6a2c4f7a4ae12762070aa605760e5"
+  },
+  "raw/dev-pairs-s11-m48-pins0.npz": {
+    "bytes": 2387,
+    "sha256": "1a945444ab3b306b8a52a7d510a5847d1e0523ca774fc9fd6a6a4190071dc512"
+  },
+  "raw/dev-pairs-s11-m48-pins16.npz": {
+    "bytes": 1832,
+    "sha256": "01d4642f4e583b999a8c1e8245f025e5525ba89f1f806ae44de2088d998332a7"
+  },
+  "raw/dev-pairs-s11-m48-pins8.npz": {
+    "bytes": 1879,
+    "sha256": "66bd6ec143fd0a5022b373bcba3be3a53a415780298ac752931e1770d0f65cfc"
+  },
+  "raw/dev-pairs-s29-m36-pins0.npz": {
+    "bytes": 2454,
+    "sha256": "d4740fee17cd90eb902eb24b60bf424ac92615ef6f31bf9ab4f6f71b34e8e105"
+  },
+  "raw/dev-pairs-s29-m36-pins16.npz": {
+    "bytes": 1822,
+    "sha256": "82acace44916a5fd2622a24690f76e1126866832bcbe4bc5e65db06cc420856a"
+  },
+  "raw/dev-pairs-s29-m36-pins8.npz": {
+    "bytes": 1955,
+    "sha256": "c6d20f910cce0c8f127d89add8810d7aa206bb223ac15002f3fd75772078951a"
+  },
+  "raw/dev-pairs-s29-m42-pins0.npz": {
+    "bytes": 2496,
+    "sha256": "cdc31593bef85ee4c9b052bdeceb49d35f613ca55fac9539951c236e39584f3b"
+  },
+  "raw/dev-pairs-s29-m42-pins16.npz": {
+    "bytes": 1841,
+    "sha256": "9de817de325df94a367705acee12901dfcbb6518971525366eb9308cdd8e714a"
+  },
+  "raw/dev-pairs-s29-m42-pins8.npz": {
+    "bytes": 1899,
+    "sha256": "b3d9f52402841d6786035bbe7f4bcc3a61df0e06e11070c09fbef42aed9d49f7"
+  },
+  "raw/dev-pairs-s29-m48-pins0.npz": {
+    "bytes": 2327,
+    "sha256": "3f38b16aa6e16fee8968af3e36486b52406bd959d6b6666c1d0f48806a927c2e"
+  },
+  "raw/dev-pairs-s29-m48-pins16.npz": {
+    "bytes": 1832,
+    "sha256": "01d4642f4e583b999a8c1e8245f025e5525ba89f1f806ae44de2088d998332a7"
+  },
+  "raw/dev-pairs-s29-m48-pins8.npz": {
+    "bytes": 1907,
+    "sha256": "a96a7500d3f74092447ea1b84d2512ea4f34f47d712f08dad24f0ff34007888d"
+  },
+  "raw/dev-strm-s11-m36-pins0.npz": {
+    "bytes": 2806,
+    "sha256": "aba63896a9d802f951c932beef8b0442960aca0c5ef81473b21bd48505953ddd"
+  },
+  "raw/dev-strm-s11-m36-pins16.npz": {
+    "bytes": 1863,
+    "sha256": "7013c6b2ec6eadb020569dac446cf3a619bcdee114ba26d2a79d47b49393001f"
+  },
+  "raw/dev-strm-s11-m36-pins8.npz": {
+    "bytes": 2459,
+    "sha256": "f75e111d0792275d2f972d053a886df09348f8fdb1f480c68120d0442d8891ac"
+  },
+  "raw/dev-strm-s11-m42-pins0.npz": {
+    "bytes": 2809,
+    "sha256": "04f35d7f7ded55b6226a96a8f888494cf879393005d7d3745c03409dd36009fb"
+  },
+  "raw/dev-strm-s11-m42-pins16.npz": {
+    "bytes": 1867,
+    "sha256": "986d86fa8f12f06b11c0a9bc71507a3c611388decbc513d0a5a846ab55fa56d5"
+  },
+  "raw/dev-strm-s11-m42-pins8.npz": {
+    "bytes": 2316,
+    "sha256": "497bc26e6c7d26c9c439a4be2c1c9637ccca843ae52df9cd8c538216606a0db0"
+  },
+  "raw/dev-strm-s11-m48-pins0.npz": {
+    "bytes": 2672,
+    "sha256": "051cc6879b6cf201c8a1ad3a206eb2580ed1878eea2bea37b826aefdefd4e8d3"
+  },
+  "raw/dev-strm-s11-m48-pins16.npz": {
+    "bytes": 1837,
+    "sha256": "0164ea5e3a72dfcdb04dcea866949f7675592a259f5fad1478dd2c55ceae9ff9"
+  },
+  "raw/dev-strm-s11-m48-pins8.npz": {
+    "bytes": 2242,
+    "sha256": "753a5163f68760b92be15f78a004c0ed533cb25962fcc7d945edf9476654f805"
+  },
+  "raw/dev-strm-s29-m36-pins0.npz": {
+    "bytes": 2775,
+    "sha256": "85397d1586d1600a211737e3fbc481afabc868507d2b87fff2410305924d3e51"
+  },
+  "raw/dev-strm-s29-m36-pins16.npz": {
+    "bytes": 1931,
+    "sha256": "298f7dac2512d7b7ae870e89dc823fe7c00f4ca1d6efba658f4b51b0bd197e9c"
+  },
+  "raw/dev-strm-s29-m36-pins8.npz": {
+    "bytes": 2697,
+    "sha256": "b710afd417f3cb8c882434e6a7545ce0b41e8281d8c4b4943d6948943765ed51"
+  },
+  "raw/dev-strm-s29-m42-pins0.npz": {
+    "bytes": 2835,
+    "sha256": "2a1d4ed1d599be42d1c6323b15411bc31c424027515eb9dbd1c747e354942b4d"
+  },
+  "raw/dev-strm-s29-m42-pins16.npz": {
+    "bytes": 1889,
+    "sha256": "87d0ea044e34cc635a109bdc489c09f0a7cb3df28c7ab1215f15865f78c7f99a"
+  },
+  "raw/dev-strm-s29-m42-pins8.npz": {
+    "bytes": 2421,
+    "sha256": "3e06c66a8518785341c181ff0c4ae50ba60ddbcaca427c9bddb648e175bdcf4f"
+  },
+  "raw/dev-strm-s29-m48-pins0.npz": {
+    "bytes": 2701,
+    "sha256": "fbcd762372dc62a6dadb73bee26144475328ae8b92bbd65d87995feda54a0f47"
+  },
+  "raw/dev-strm-s29-m48-pins16.npz": {
+    "bytes": 1886,
+    "sha256": "f7e6f72ffc314c59656e3930195c1c6605419a878f93af9ce1af3e24896cdd7a"
+  },
+  "raw/dev-strm-s29-m48-pins8.npz": {
+    "bytes": 2335,
+    "sha256": "fc21d496cd9ad51025af63bd9fa89ca7510e6617c2194a4ddfadc95300650958"
+  },
+  "raw/train-attention-s11-m36-pins0.npz": {
+    "bytes": 3552,
+    "sha256": "efc19e44efdf169b791c6dbe17fe3f80c42a94020f74d3e57fc5ceeb42e7d000"
+  },
+  "raw/train-attention-s11-m36-pins16.npz": {
+    "bytes": 2091,
+    "sha256": "4d749b46f45f145c660ea7152b5fc1fc8b93db97a465f1477ac2adf60b7e05bc"
+  },
+  "raw/train-attention-s11-m36-pins8.npz": {
+    "bytes": 2719,
+    "sha256": "fae5783e6914706f0d5af3b7efd487e0aede069080e60ed4f34611744dcab33b"
+  },
+  "raw/train-attention-s11-m42-pins0.npz": {
+    "bytes": 3660,
+    "sha256": "8528bebad1dc7c7575593ef0e5fe929d8a078dcac169db73e16a4b37645a1803"
+  },
+  "raw/train-attention-s11-m42-pins16.npz": {
+    "bytes": 2068,
+    "sha256": "82e4ee218e4b43fda78a49cd1ee084236faef5530d81072df2434a294c97ac32"
+  },
+  "raw/train-attention-s11-m42-pins8.npz": {
+    "bytes": 2773,
+    "sha256": "ee490f450c9101f2b97d332ca5c8a34734d0ff7949400f3ee282d90000420719"
+  },
+  "raw/train-attention-s11-m48-pins0.npz": {
+    "bytes": 3630,
+    "sha256": "2dbeb3e7278e7990e9641f67cade12db5570e248741c587ada6b247799a2d812"
+  },
+  "raw/train-attention-s11-m48-pins16.npz": {
+    "bytes": 2073,
+    "sha256": "045c89f0ef9afb6d308524e22344165fa807685c16c6bd6e99e1ea8a990a9144"
+  },
+  "raw/train-attention-s11-m48-pins8.npz": {
+    "bytes": 2740,
+    "sha256": "2ffe4ca51a5f3a1eec0cecabb001968a6afad4cf2fed93a13796dc2753cd97ef"
+  },
+  "raw/train-attention-s29-m36-pins0.npz": {
+    "bytes": 3805,
+    "sha256": "5d1f0523ccd052c5eaea452a7b9e450731dbb7c046ed8fed68a98f786d28ddfb"
+  },
+  "raw/train-attention-s29-m36-pins16.npz": {
+    "bytes": 2502,
+    "sha256": "8e4dbc8112d06b72cb03cc96ae24bf03ba31c34f25bbf7352d15d9b19463325f"
+  },
+  "raw/train-attention-s29-m36-pins8.npz": {
+    "bytes": 3244,
+    "sha256": "af1cfac9e6fe6b70a8ed9f791891f1e2c8ca844e908b01d93914ff734201b347"
+  },
+  "raw/train-attention-s29-m42-pins0.npz": {
+    "bytes": 3756,
+    "sha256": "34ae3f516154646c1e28432fa4c0cacde7354086c5681273cbc49fbcae776b08"
+  },
+  "raw/train-attention-s29-m42-pins16.npz": {
+    "bytes": 2448,
+    "sha256": "49558d9ec4e943ece1ff5ef9bacca47bc90563e7bcbe3404a8d496328858f8c0"
+  },
+  "raw/train-attention-s29-m42-pins8.npz": {
+    "bytes": 3176,
+    "sha256": "5891c85c0dfdd27925bc804dfd25b7d50392c32a674c19c6878259ff800e78f3"
+  },
+  "raw/train-attention-s29-m48-pins0.npz": {
+    "bytes": 3796,
+    "sha256": "78d36b8825615df3f4e6190376f92101582eeb7dd8e1366991639ef08a31797b"
+  },
+  "raw/train-attention-s29-m48-pins16.npz": {
+    "bytes": 2448,
+    "sha256": "498cc3d3c63d2b129a81bc905ac37f5b1311d06602ddbfe3ae696a3c8cd96219"
+  },
+  "raw/train-attention-s29-m48-pins8.npz": {
+    "bytes": 3170,
+    "sha256": "fb33e59d66361b8b817f0a856526515040c386bd0cf58de05fde3d9918d0733f"
+  },
+  "raw/train-pairs-s11-m36-pins0.npz": {
+    "bytes": 2455,
+    "sha256": "bbfa1cc6cdf41fe3bfb84a2a47bc885a146af9642631b776514338ff49076f39"
+  },
+  "raw/train-pairs-s11-m36-pins16.npz": {
+    "bytes": 1874,
+    "sha256": "5cf2dbc6aa85321cc0f7a2ad2e642fc1498a4594a9943d0acdfb93f2443cef61"
+  },
+  "raw/train-pairs-s11-m36-pins8.npz": {
+    "bytes": 1985,
+    "sha256": "bc5ef4f5c4fa92f43be37de4b583468b63e047c3e2d229d29c060ae9d50801ae"
+  },
+  "raw/train-pairs-s11-m42-pins0.npz": {
+    "bytes": 2369,
+    "sha256": "a84f1a8668b16cadd207b09f174f61ce209725af96b0e5abba01314965908f96"
+  },
+  "raw/train-pairs-s11-m42-pins16.npz": {
+    "bytes": 1853,
+    "sha256": "e8a0cd8a40f9c98881d4bf33606845ed8b5ff365d2102df1e6cab45f34ab6893"
+  },
+  "raw/train-pairs-s11-m42-pins8.npz": {
+    "bytes": 1929,
+    "sha256": "f2175072db1e747d0f73156c66353485e09f5afccd2c156e2ee2ac7f106f8297"
+  },
+  "raw/train-pairs-s11-m48-pins0.npz": {
+    "bytes": 2297,
+    "sha256": "2aebabda89c7a079e8348ed47e4e8ee9dbdb0960d79fcabdd5bbc704736f8d1e"
+  },
+  "raw/train-pairs-s11-m48-pins16.npz": {
+    "bytes": 1841,
+    "sha256": "35e083cd4f52be00308a3d1ed85f7d062fb72184138b969a9fdd1581f9c44cf1"
+  },
+  "raw/train-pairs-s11-m48-pins8.npz": {
+    "bytes": 1864,
+    "sha256": "60841365b74e2e1413042f806b64d03b76429885bc3c9cd008aa9999819b667d"
+  },
+  "raw/train-pairs-s29-m36-pins0.npz": {
+    "bytes": 2441,
+    "sha256": "c95d320c23d545e6c3ffcc7a5c546838a23a3297377fb3c20c162b9ae0c40109"
+  },
+  "raw/train-pairs-s29-m36-pins16.npz": {
+    "bytes": 1871,
+    "sha256": "5b19bb5d9c75f72ae5e0c75decf25232b0cdda618a69adb396338c2f14ce6020"
+  },
+  "raw/train-pairs-s29-m36-pins8.npz": {
+    "bytes": 2014,
+    "sha256": "b8493f5047b97f4888549a6212672c203911485ea0857488f17d8efdc841d9a7"
+  },
+  "raw/train-pairs-s29-m42-pins0.npz": {
+    "bytes": 2323,
+    "sha256": "68a44dbeabd51f8e368512f5f55b3eaca644e7bc8c9d71565e1e381c3af23f9a"
+  },
+  "raw/train-pairs-s29-m42-pins16.npz": {
+    "bytes": 1853,
+    "sha256": "e8a0cd8a40f9c98881d4bf33606845ed8b5ff365d2102df1e6cab45f34ab6893"
+  },
+  "raw/train-pairs-s29-m42-pins8.npz": {
+    "bytes": 1949,
+    "sha256": "87f7dcdc13fb44f5c7902ceec12304d66c70b3776ec74bd83022daf65b2cd21b"
+  },
+  "raw/train-pairs-s29-m48-pins0.npz": {
+    "bytes": 2148,
+    "sha256": "aa10d9ab297fa52abd34a6166d91d25c753d790b66883795db0db99ff4cc2cec"
+  },
+  "raw/train-pairs-s29-m48-pins16.npz": {
+    "bytes": 1841,
+    "sha256": "35e083cd4f52be00308a3d1ed85f7d062fb72184138b969a9fdd1581f9c44cf1"
+  },
+  "raw/train-pairs-s29-m48-pins8.npz": {
+    "bytes": 1892,
+    "sha256": "8a8a6c8db95e31934cdc9e76754bb7ca5d6ccb1437cf83e63758ad4e3b34663f"
+  },
+  "raw/train-strm-s11-m36-pins0.npz": {
+    "bytes": 2705,
+    "sha256": "bf840d5c5e1d4062e2d313f3d518f76f26b2fab531156ba234306efadb247984"
+  },
+  "raw/train-strm-s11-m36-pins16.npz": {
+    "bytes": 1910,
+    "sha256": "c8d04266a11b2f55415dec7d0b229544524138586c5713043dff04091f5209f2"
+  },
+  "raw/train-strm-s11-m36-pins8.npz": {
+    "bytes": 2443,
+    "sha256": "51c067ab1afd864d19bc6c66dd2e574631117a34d84d190ea5f2bf77533770fb"
+  },
+  "raw/train-strm-s11-m42-pins0.npz": {
+    "bytes": 2642,
+    "sha256": "7c48d5ad68555692f93498e3e7055c723ec563f6210cb5a078240804765a88c5"
+  },
+  "raw/train-strm-s11-m42-pins16.npz": {
+    "bytes": 1888,
+    "sha256": "0ba7fc46e785d7dcd038e2aaac3347fad45d37560f420a87038abbb40d6e0111"
+  },
+  "raw/train-strm-s11-m42-pins8.npz": {
+    "bytes": 2295,
+    "sha256": "08b73087bd4dc4c740b30d59d33a2b7f47dac4e8e9e7563bc3a345876d06c8a3"
+  },
+  "raw/train-strm-s11-m48-pins0.npz": {
+    "bytes": 2650,
+    "sha256": "f3f913cf8f8156324054b36ff4cd6b82ae6de4d96009ae47e854d52862bdd34c"
+  },
+  "raw/train-strm-s11-m48-pins16.npz": {
+    "bytes": 1855,
+    "sha256": "5a7adc871b0472989f875aa9dd93dd034a10d29961c66f5655d7987f10c71b77"
+  },
+  "raw/train-strm-s11-m48-pins8.npz": {
+    "bytes": 2174,
+    "sha256": "a0f645be708ab95129bd769b007121f18e39cda0e37b1479fa9a1d0b78a66474"
+  },
+  "raw/train-strm-s29-m36-pins0.npz": {
+    "bytes": 2313,
+    "sha256": "4403a06f5f8218066f53c6218c180336c846bdc4c5bbdcabf1cf61a04b6e8879"
+  },
+  "raw/train-strm-s29-m36-pins16.npz": {
+    "bytes": 1981,
+    "sha256": "48fd48dd015d8337125ce7ebe8e43e72ae0d38d0872e38c0f59596737ac405bb"
+  },
+  "raw/train-strm-s29-m36-pins8.npz": {
+    "bytes": 2603,
+    "sha256": "3a10350ca69eff99951e50799959d1431b25de65ef88e1d1d56dea4d0ffa3fc6"
+  },
+  "raw/train-strm-s29-m42-pins0.npz": {
+    "bytes": 2354,
+    "sha256": "4ba26467c1bb5bbd7dc87eeaf5ce502272c49ef0bf1ca85b8cf93e3935661771"
+  },
+  "raw/train-strm-s29-m42-pins16.npz": {
+    "bytes": 1907,
+    "sha256": "39df9cd739b0eae9404509d8e18cf9c17defdaba6872807cae8d57362a630478"
+  },
+  "raw/train-strm-s29-m42-pins8.npz": {
+    "bytes": 2478,
+    "sha256": "2d0ccb6c73d1bb4928a8466f4e203fad340ed37c5ec2a0ed03a8e6340669e889"
+  },
+  "raw/train-strm-s29-m48-pins0.npz": {
+    "bytes": 2319,
+    "sha256": "f491705e72752cfafbd913822884aa2bcaf79bde9fc3ca93e0d4d3f1019f7809"
+  },
+  "raw/train-strm-s29-m48-pins16.npz": {
+    "bytes": 1880,
+    "sha256": "2b90b6c17f898cd9bba3405a8cf7dab482f6394ae693ed792249fa444da14f3a"
+  },
+  "raw/train-strm-s29-m48-pins8.npz": {
+    "bytes": 2252,
+    "sha256": "f0feb04712a0ad9c7090c4f22768b05960e1b4ce929e83dcdb33c9a5b94af715"
+  },
+  "results/configuration.json": {
+    "bytes": 4446,
+    "sha256": "4d96307eb3d5a492115a40fc786d3db69165a12c77bbd3ef829e9a87e4aa884e"
+  },
+  "results/per_m.csv": {
+    "bytes": 60923,
+    "sha256": "1bd80946c4dbf0f858d8962c544a2c230b7586a7ca66efba26a977f615f5790c"
+  },
+  "results/pooled.csv": {
+    "bytes": 8763,
+    "sha256": "5724cecd1b64b596341a3e670b09b2c54c0963acabe242ea79708c1a8075b9f9"
+  },
+  "source/PUBLIC-SOURCE-MANIFEST.json": {
+    "bytes": 2778,
+    "sha256": "4a3456b4f2bea82d69783bd493efcf6211ca3937a08c7ccdd4b6e4ccb6db7ed8"
+  },
+  "source/public-src/ebrbench/models.py": {
+    "bytes": 7702,
+    "sha256": "5430e69cb20ca19ef0b8d7edfaed0c267859893f49d54b707a541482899553ba"
+  },
+  "source/public-src/ebrbench/tasks.py": {
+    "bytes": 5723,
+    "sha256": "a937457be5f941b02b16a4188a771c6892ba4c947177655b984948abc75abc93"
+  },
+  "source/public-src/ebrbench/vendor.py": {
+    "bytes": 2389,
+    "sha256": "746633b79d36c4f86e324fd1abf1c20fc4ee5ce3a697d745c10faab6e16f8fe0"
+  },
+  "source/public-src/experiments/E09/graph/net.py": {
+    "bytes": 8049,
+    "sha256": "002461b38541f1c9e814b932fbb0e095a73a7eab9e3d77179173604b55044898"
+  },
+  "source/public-src/experiments/E10/arms.py": {
+    "bytes": 4406,
+    "sha256": "0fcdda4309feed17e2dd753df52c9575b035e58a376d5459eef92c07f5f03a21"
+  },
+  "source/public-src/experiments/E10/pairs/context.py": {
+    "bytes": 1767,
+    "sha256": "149184069bdbcae3327fefe39d15d364c9a92d4a6514a3d891301a4ebee17332"
+  },
+  "source/public-src/experiments/S05/ebr/LICENSE": {
+    "bytes": 1072,
+    "sha256": "7b48b15432513ac245c415b483511b87f7eb7229e11628451465d8a1e3d7956b"
+  },
+  "source/public-src/experiments/S05/ebr/config/arch/ebr.yaml": {
+    "bytes": 1356,
+    "sha256": "68da47c0f4d8516494bd7bc8401e9d1d07a0d75609f4bdadc96e0701a724bbff"
+  },
+  "source/public-src/experiments/S05/ebr/models/__init__.py": {
+    "bytes": 915,
+    "sha256": "5d8baab7b1f6bf3bce8f1f20e60b752d06a04ce0e6fbeb47c7ae3424847b3380"
+  },
+  "source/public-src/experiments/S05/ebr/models/attention.py": {
+    "bytes": 11617,
+    "sha256": "92e09ee68ed1a97a3099f24be2d977acf425d3f418b5df2c8c4073e4acb3d62f"
+  },
+  "source/public-src/experiments/S05/ebr/models/energy.py": {
+    "bytes": 52866,
+    "sha256": "63d7f2de8575afed4aec7babb31867fbfe2759da62a58375cec1ea9a9e284db3"
+  },
+  "source/public-src/experiments/S05/ebr/models/fused_attn/__init__.py": {
+    "bytes": 226,
+    "sha256": "d4173d494c47519207e98dab17045c60728ef5b0bdfedcaf0f28a26a65e15427"
+  },
+  "source/public-src/experiments/S05/ebr/models/fused_attn/loader.py": {
+    "bytes": 1621,
+    "sha256": "a1ae22b7e0e958dc82dd0a7d33ca7ececde47539b65d1de32cbf61ad319920cc"
+  },
+  "source/public-src/experiments/S05/ebr/models/fused_attn/ops.py": {
+    "bytes": 7146,
+    "sha256": "9293781ca43862acf9f2ac0466415b1d269d91173ecf07dc7b7bd3d736fb2ea4"
+  },
+  "source/public-src/experiments/S05/ebr/models/fused_attn/reference.py": {
+    "bytes": 3209,
+    "sha256": "a41502d948a06f1b45019d35192e241087a4581729f1735c14a6baa9a07974bd"
+  },
+  "source/public-src/experiments/S05/ebr/models/fused_attn/rope_split.py": {
+    "bytes": 7032,
+    "sha256": "fd217bdc351ca34d8ab38487c6fa5527ef02c8fb936d1685d2fc7d3dd10a04cb"
+  },
+  "source/public-src/experiments/S05/ebr/models/fused_attn/rope_split_triton.py": {
+    "bytes": 5334,
+    "sha256": "75ce08d23b1dcf24b25bdbedfeb1513d96828a355ea3e4a39bec096db74119fa"
+  },
+  "source/public-src/experiments/S05/ebr/models/fused_attn/triton_kernels.py": {
+    "bytes": 30040,
+    "sha256": "2b616d61fb3552954330559695f03a26dcdb6b1f962b7837308a972ddffbdde1"
+  },
+  "source/public-src/experiments/S05/ebr/models/layers.py": {
+    "bytes": 7973,
+    "sha256": "f1b09f350a21e3ef3d5389ac69fc7858479f8e890084c6d9ba93f245858915c5"
+  },
+  "source/public-src/experiments/S05/ebr/models/losses.py": {
+    "bytes": 7791,
+    "sha256": "8329ca8561dfbdbbea6c9d069113e335266cb19c9709eec8a7f3ea5f571f3099"
+  },
+  "source/public-src/experiments/S05/ebr/models/sxm.py": {
+    "bytes": 6984,
+    "sha256": "4028ba0eb2da908fb5a00b0ea59dbfcc66312a5ad52ba0572333aae66b746742"
+  },
+  "source/public-src/repro/2026-12-19/e11-steps/evidence/run.py": {
+    "bytes": 8187,
+    "sha256": "3474b5d16d7d8edc6877019ec2c7bf8db4d520c779f431691ab86852c1519775"
+  },
+  "source/public-src/repro/2026-12-19/e11-steps/evidence/verify.py": {
+    "bytes": 10557,
+    "sha256": "bf5605e152e5362bb571704464430d62d43f637b6ef1326e210635f895ee28f7"
+  },
+  "source/runner_v1.py": {
+    "bytes": 49625,
+    "sha256": "58e2bdc99595f1a1bd30a0fcc44734dfe2902c4a891534d23f7e515aa3ac4b6e"
+  },
+  "source/runner_v2.py": {
+    "bytes": 49711,
+    "sha256": "e22d0032f9020a0f4f0d5cca6daec9cd0729b1766b7f1e2602616381390b4a39"
+  },
+  "verify_saved.py": {
+    "bytes": 4411,
+    "sha256": "d95000d1d8565282d64e599740ccfdfb87aa0f5507c18f2c280350cde2970537"
+  }
+}

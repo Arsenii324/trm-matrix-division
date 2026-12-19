@@ -1,0 +1,163 @@
+{
+  "B": 8,
+  "G": 8,
+  "case_generator_namespace": 191225,
+  "conditional_witness_bootstrapping": false,
+  "evaluation_alpha": {
+    "attention": 64,
+    "pairs": 48,
+    "strm": 0
+  },
+  "independent_cold_words": 51840,
+  "inference": "one contiguous path per view and row; paired EBR starts within view families",
+  "m": [
+    36,
+    42,
+    48
+  ],
+  "m_weights": [
+    1,
+    1,
+    3
+  ],
+  "physical_members_per_role_m_view": 96,
+  "role_counts": 540,
+  "roles": {
+    "s11-attention": {
+      "fit_640_to_1280_wall_s": 506.25628301899997,
+      "incremental_counters": {
+        "active_wall_s": 493.5717561669986,
+        "board_updates": 491688,
+        "cpu_s": 493.18216651899934,
+        "labels": 96256,
+        "module_invocations": 40974
+      },
+      "native_runner_sha": "e22d0032f9020a0f4f0d5cca6daec9cd0729b1766b7f1e2602616381390b4a39",
+      "physical_gpu": "Tesla T4",
+      "source_version": "v2",
+      "stack": {
+        "dtype": "float32",
+        "numpy": "2.1.3",
+        "torch": "2.11.0+cu130",
+        "torch_cuda": "13.0"
+      }
+    },
+    "s11-pairs": {
+      "fit_640_to_1280_wall_s": 135.28161626300005,
+      "incremental_counters": {
+        "active_wall_s": 124.61662499999909,
+        "board_updates": 491688,
+        "cpu_s": 124.35631304099978,
+        "labels": 96256,
+        "module_invocations": 40974
+      },
+      "native_runner_sha": "e22d0032f9020a0f4f0d5cca6daec9cd0729b1766b7f1e2602616381390b4a39",
+      "physical_gpu": "Tesla T4",
+      "source_version": "v2",
+      "stack": {
+        "dtype": "float32",
+        "numpy": "2.1.3",
+        "torch": "2.11.0+cu130",
+        "torch_cuda": "13.0"
+      }
+    },
+    "s11-strm": {
+      "fit_640_to_1280_wall_s": 125.4378932300001,
+      "incremental_counters": {
+        "active_wall_s": 113.58352496800285,
+        "board_updates": 163896,
+        "cpu_s": 113.55614600600019,
+        "labels": 96256,
+        "module_invocations": 20487
+      },
+      "native_runner_sha": "58e2bdc99595f1a1bd30a0fcc44734dfe2902c4a891534d23f7e515aa3ac4b6e",
+      "physical_gpu": "Tesla T4",
+      "source_version": "v1",
+      "stack": {
+        "dtype": "float32",
+        "numpy": "2.1.3",
+        "torch": "2.11.0+cu130",
+        "torch_cuda": "13.0"
+      }
+    },
+    "s29-attention": {
+      "fit_640_to_1280_wall_s": 526.976275814,
+      "incremental_counters": {
+        "active_wall_s": 514.2416088200002,
+        "board_updates": 493800,
+        "cpu_s": 513.8310423300011,
+        "labels": 96256,
+        "module_invocations": 41150
+      },
+      "native_runner_sha": "e22d0032f9020a0f4f0d5cca6daec9cd0729b1766b7f1e2602616381390b4a39",
+      "physical_gpu": "Tesla T4",
+      "source_version": "v2",
+      "stack": {
+        "dtype": "float32",
+        "numpy": "2.1.3",
+        "torch": "2.11.0+cu130",
+        "torch_cuda": "13.0"
+      }
+    },
+    "s29-pairs": {
+      "fit_640_to_1280_wall_s": 134.42948082600003,
+      "incremental_counters": {
+        "active_wall_s": 123.98779537899895,
+        "board_updates": 493800,
+        "cpu_s": 123.74065695600022,
+        "labels": 96256,
+        "module_invocations": 41150
+      },
+      "native_runner_sha": "e22d0032f9020a0f4f0d5cca6daec9cd0729b1766b7f1e2602616381390b4a39",
+      "physical_gpu": "Tesla T4",
+      "source_version": "v2",
+      "stack": {
+        "dtype": "float32",
+        "numpy": "2.1.3",
+        "torch": "2.11.0+cu130",
+        "torch_cuda": "13.0"
+      }
+    },
+    "s29-strm": {
+      "fit_640_to_1280_wall_s": 125.18541949699988,
+      "incremental_counters": {
+        "active_wall_s": 113.65955100399742,
+        "board_updates": 164600,
+        "cpu_s": 113.64821403899988,
+        "labels": 96256,
+        "module_invocations": 20575
+      },
+      "native_runner_sha": "58e2bdc99595f1a1bd30a0fcc44734dfe2902c4a891534d23f7e515aa3ac4b6e",
+      "physical_gpu": "Tesla T4",
+      "source_version": "v1",
+      "stack": {
+        "dtype": "float32",
+        "numpy": "2.1.3",
+        "torch": "2.11.0+cu130",
+        "torch_cuda": "13.0"
+      }
+    }
+  },
+  "scope": "V3 fixed public-source n24 \u00d7 81 ambient random noiseless planted parity; TRAIN and DEV only",
+  "seed_blocks": [
+    11,
+    29
+  ],
+  "source_commit": "563b42c5b1d4eef7cc82c81f3da2c56347b115b4",
+  "steps_after": 1280,
+  "steps_before": 640,
+  "train_K": [
+    28,
+    36
+  ],
+  "training_presentation_weights": [
+    20,
+    14,
+    6
+  ],
+  "view_pins": [
+    0,
+    8,
+    16
+  ]
+}
