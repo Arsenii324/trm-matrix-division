@@ -1,0 +1,6 @@
+batch 11 8 [0.4911, 0.329] 1.495
+batch 29 8 [0.4918, 0.3236] 1.507
+batch 53 8 [0.4907, 0.3246] 1.496
+one item strm [np.float64(3.887), np.float64(4.461)]
+one item pairs [np.float64(3.921), np.float64(4.607)]
+one-item bit mismatches 0 total 576 elapsed 43.08920570893679
