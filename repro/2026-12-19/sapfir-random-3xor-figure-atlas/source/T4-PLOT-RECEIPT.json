@@ -1,0 +1,28 @@
+{
+  "png": "04-t4-v3-random-train-dev.png",
+  "png_sha256": "d07c25aba70db8dbbd516353c72b30a1f45b871640b3dab3531b7702f59ffc0c",
+  "measured_K_by_role": {
+    "dev": [
+      8,
+      16,
+      32,
+      64,
+      96,
+      128
+    ],
+    "train": [
+      8,
+      16,
+      32,
+      64
+    ]
+  },
+  "checkpoint_updates": 1280,
+  "points": 180,
+  "bank": "V3 T4; TRAIN + DEV",
+  "original_counts_sha256": "6b77fb66f1014a853e0339f04b4c53a41e8da3968d2087252dc1fd5b7f647ff1",
+  "published_counts": "../../r25-v3-t4-i1280/results/pooled.csv",
+  "published_counts_sha256": "5724cecd1b64b596341a3e670b09b2c54c0963acabe242ea79708c1a8075b9f9",
+  "same_csv_rows_and_columns": true,
+  "byte_difference": "line endings only"
+}

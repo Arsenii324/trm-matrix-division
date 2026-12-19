@@ -1,0 +1,16 @@
+[
+  {
+    "input": "R26-s29-held-random-exact-to-K160.svg",
+    "input_sha256": "2b5c2c8aca7bb369bb03a7eb13d0313d26682b39b7f72a1a41756aaef7ba52d5",
+    "svg": "05-r26-held-random.ru.svg",
+    "svg_sha256": "21faef613991215099bd1cecdd02a52fc8929503ec03ffa67b2798620318e0ed",
+    "changed_text_nodes_only": 19
+  },
+  {
+    "input": "R26-s29-held-chain-pairs-to-K160.svg",
+    "input_sha256": "8202b14e39e355b3e2d2146a33bbde65124d9bd18a3266edaf34ef471d20a5c2",
+    "svg": "06-r26-held-chains.ru.svg",
+    "svg_sha256": "54087963c0e773b97444f3ffa2f3aa7e7f80d72342e2681405e07022646dc246",
+    "changed_text_nodes_only": 20
+  }
+]

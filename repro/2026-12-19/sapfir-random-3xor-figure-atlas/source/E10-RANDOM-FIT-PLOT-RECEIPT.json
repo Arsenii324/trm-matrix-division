@@ -1,0 +1,1 @@
+{"points_per_test": 22, "K": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 24, 32, 48, 64, 96, 128], "csv_sha256": "f7bbb2b43229c3cd3bbf21c8f9c8a62c26787b3e2fbd046670e3ae9ed73de7aa", "png_sha256": "e1c725bc01c2b328d20a0c06fce5bad69e88c2c841e6005c8ed664a157d298be", "train_only": "fresh original GraphSTRM random fit", "observed_bits": 10}

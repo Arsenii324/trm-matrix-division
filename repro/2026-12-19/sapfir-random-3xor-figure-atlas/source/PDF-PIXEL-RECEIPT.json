@@ -1,0 +1,75 @@
+{
+  "counts": {
+    "standalone_points": 44,
+    "t4_train_dev_rows": 180,
+    "r26_s29_aggregate_rows": 3024,
+    "r26_s29_plotted_points": 297
+  },
+  "atlas": {
+    "pdf_sha256": "7e54524f07f98bdb858362f1c49a1c2156283b1e436ad8dbb4aba1ea9ecac50b",
+    "pdf_bytes": 1369175,
+    "atlas_manifest_sha256": "dc9106925bd3c8aad49621fcca80e25f027318b74b2b6536a151e368a00697a9",
+    "pages": [
+      {
+        "page": 1,
+        "pixels_unchanged": true,
+        "figure_sha256": "a012fa8bfd5a32b74c7faa3eeb15cd446310eda0e7b36aa0f19b3648e0eb965e",
+        "pixel_size": [
+          1860,
+          1209
+        ],
+        "public_uri": "https://github.com/Arsenii324/trm-matrix-division/tree/b137ea64b0150accc45a8d1f04f463265f3aee16/repro/2026-12-19/r25-two-seed-anchor"
+      },
+      {
+        "page": 2,
+        "pixels_unchanged": true,
+        "figure_sha256": "e5c695a0cddaed94d61a3d8e29ae01cf406c1be6203a70441a3b9f67f29b7f72",
+        "pixel_size": [
+          1860,
+          1209
+        ],
+        "public_uri": "https://github.com/Arsenii324/trm-matrix-division/tree/b137ea64b0150accc45a8d1f04f463265f3aee16/repro/2026-12-19/r25-two-seed-anchor"
+      },
+      {
+        "page": 3,
+        "pixels_unchanged": true,
+        "figure_sha256": "359b074564afc14494e4234d50dd2264f97967a5499d1e964b4c845aea5d5e41",
+        "pixel_size": [
+          1860,
+          1209
+        ],
+        "public_uri": "https://github.com/Arsenii324/trm-matrix-division/tree/b137ea64b0150accc45a8d1f04f463265f3aee16/repro/2026-12-19/r25-two-seed-anchor"
+      },
+      {
+        "page": 4,
+        "pixels_unchanged": true,
+        "figure_sha256": "d07c25aba70db8dbbd516353c72b30a1f45b871640b3dab3531b7702f59ffc0c",
+        "pixel_size": [
+          1860,
+          1209
+        ],
+        "public_uri": "https://github.com/Arsenii324/trm-matrix-division/tree/50a1962ceba3c39bc9ffb1c7e57b7957cb526d33/repro/2026-12-19/r25-v3-t4-i1280"
+      },
+      {
+        "page": 5,
+        "pixels_unchanged": true,
+        "figure_sha256": "6595daae6497f79b2c865f9c8d66c4ee68719f2cb01e6e1c801abcd5fee62f88",
+        "pixel_size": [
+          2680,
+          1060
+        ],
+        "public_uri": null
+      },
+      {
+        "page": 6,
+        "pixels_unchanged": true,
+        "figure_sha256": "e09fb4c73f729158410b447c32a5499cf98c60f970dfcee9317212429a9a51ec",
+        "pixel_size": [
+          2900,
+          1576
+        ],
+        "public_uri": null
+      }
+    ]
+  }
+}

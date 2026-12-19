@@ -1,0 +1,97 @@
+{
+  "scope": "Static completed random-only SAPFIR figures; public rows and data-only plotting source. No model inputs, predictions, checkpoints or new inference.",
+  "files": {
+    "README.md": {
+      "bytes": 4622,
+      "sha256": "8b9fb1846f1bd5d0dc91586eaf4c99a0802424ce73a97a6ea6ddccd5fd816488"
+    },
+    "SAPFIR-random-3XOR-figure-atlas.pdf": {
+      "bytes": 1369175,
+      "sha256": "7e54524f07f98bdb858362f1c49a1c2156283b1e436ad8dbb4aba1ea9ecac50b"
+    },
+    "figures/04-t4-v3-random-train-dev.png": {
+      "bytes": 207519,
+      "sha256": "d07c25aba70db8dbbd516353c72b30a1f45b871640b3dab3531b7702f59ffc0c"
+    },
+    "figures/05-r26-held-random.ru.png": {
+      "bytes": 162200,
+      "sha256": "6595daae6497f79b2c865f9c8d66c4ee68719f2cb01e6e1c801abcd5fee62f88"
+    },
+    "figures/05-r26-held-random.ru.svg": {
+      "bytes": 26746,
+      "sha256": "21faef613991215099bd1cecdd02a52fc8929503ec03ffa67b2798620318e0ed"
+    },
+    "figures/06-r26-held-chains.ru.png": {
+      "bytes": 216839,
+      "sha256": "e09fb4c73f729158410b447c32a5499cf98c60f970dfcee9317212429a9a51ec"
+    },
+    "figures/06-r26-held-chains.ru.svg": {
+      "bytes": 68869,
+      "sha256": "54087963c0e773b97444f3ffa2f3aa7e7f80d72342e2681405e07022646dc246"
+    },
+    "figures/STRM-random-only-fixed16.png": {
+      "bytes": 143406,
+      "sha256": "e1c725bc01c2b328d20a0c06fce5bad69e88c2c841e6005c8ed664a157d298be"
+    },
+    "source/E10-RANDOM-FIT-ONLY-CURVES.csv": {
+      "bytes": 432,
+      "sha256": "f7bbb2b43229c3cd3bbf21c8f9c8a62c26787b3e2fbd046670e3ae9ed73de7aa"
+    },
+    "source/E10-RANDOM-FIT-PLOT-RECEIPT.json": {
+      "bytes": 349,
+      "sha256": "7f18019730a29482c1c75ea42dc236eee8061315d061662672da02fb772d8fce"
+    },
+    "source/PDF-PIXEL-RECEIPT.json": {
+      "bytes": 2450,
+      "sha256": "bc622ef2d30d15da3481e95b723eec065d7568fee320d0bd841bc361e8d6ef43"
+    },
+    "source/R26-HELD-ALL-K.csv": {
+      "bytes": 331181,
+      "sha256": "3f52b9be3b61573483d5ab84e6e88575a7b65721379a9d5c01966366e6bd0844"
+    },
+    "source/R26-LOCALIZATION-RECEIPT.json": {
+      "bytes": 624,
+      "sha256": "202947b00768b50922bda701fdbda95aaa19de6dafbcc1b20b06640c652c52e1"
+    },
+    "source/R26-PLOTTED-POINTS.csv": {
+      "bytes": 15452,
+      "sha256": "793ba78ca2e4ca6de8716bbae3c1beefa43858a3678ef4f2b8294a3994bdb141"
+    },
+    "source/T4-PLOT-RECEIPT.json": {
+      "bytes": 715,
+      "sha256": "7836daa2877d404c0506f3cdd0fc2a44950634b6c5fd3d5d5e522cfc19d6ac6e"
+    },
+    "source/atlas-pages.json": {
+      "bytes": 4073,
+      "sha256": "dc9106925bd3c8aad49621fcca80e25f027318b74b2b6536a151e368a00697a9"
+    },
+    "source/build_atlas.py": {
+      "bytes": 3394,
+      "sha256": "e2068c56628b558aff382984eb6b1ed842728361d3e22ac0b01c4645adcbfbe9"
+    },
+    "source/localize_r26_svgs.py": {
+      "bytes": 4186,
+      "sha256": "1657dcc3b3d5b44ba73070755b50a1beec078dda18a72ffe27010c49b18a7612"
+    },
+    "source/plot_e10_random_fit_only.py": {
+      "bytes": 3883,
+      "sha256": "8a21a3112603283244b9944653a81ca6eef6751dabf7f8652234cd5b99a95a25"
+    },
+    "source/plot_r26_s29_visibility.py": {
+      "bytes": 8944,
+      "sha256": "e69a3117294ef3ae0ee542582daaed79b74f0173b6c056950b3fdd70aee9f45e"
+    },
+    "source/plot_t4.py": {
+      "bytes": 4468,
+      "sha256": "63771ef8ce7227c0b65ce16e01ffe0551912892e463bda8489265e5ea74a0213"
+    },
+    "source/render_localized_r26.py": {
+      "bytes": 758,
+      "sha256": "6c9f535e5ffbc6ec9684fbb0829b523aa0b09807fb2ae225fca665d1951cb571"
+    },
+    "source/verify_atlas.py": {
+      "bytes": 5956,
+      "sha256": "c9d15655aea894edd908944af8ecfbe6c22a7fe872a8cc7cbd63a7a96812d315"
+    }
+  }
+}

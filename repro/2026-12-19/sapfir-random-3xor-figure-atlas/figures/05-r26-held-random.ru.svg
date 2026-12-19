@@ -1,0 +1,206 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="530" viewBox="0 0 1340 530" role="img">
+<title>R26: exact solutions on fresh random problems</title><desc>One fit seed (29), i2560. All three fitted from scratch on n12/m18 random formulas with 0 active givens.</desc>
+<rect width="1340" height="530" fill="#ffffff" />
+<g font-family="DejaVu Sans, sans-serif">
+<text x="44" y="42" fill="#142234" font-size="25" font-weight="700">R26: полные решения на новых случайных формулах</text>
+<text x="44" y="70" fill="#32445B" font-size="13">Один seed 29, i2560. Все три модели обучены с нуля на случайных n12/m18 без данных активных битов.</text>
+<rect x="47.6" y="94.6" width="14.8" height="14.8" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none" />
+<text x="70" y="107" fill="#184C95" font-size="13" font-weight="700">Graph STRM</text>
+<path d="M 250 95.3 L 256.7 102 L 250 108.7 L 243.3 102 Z" stroke="#A74720" stroke-width="1.8" fill="none" />
+<text x="265" y="107" fill="#A74720" font-size="13" font-weight="700">Graph Attention EBR</text>
+<circle cx="522" cy="102" r="2.8" stroke="#107257" stroke-width="1.8" fill="none" />
+<text x="537" y="107" fill="#107257" font-size="13" font-weight="700">Односостоянийная адаптация InfiLoop</text>
+<line x1="1084" y1="101" x2="1120" y2="101" stroke="#634586" stroke-width="1.8" stroke-dasharray="4 4" />
+<text x="1129" y="106" fill="#533675" font-size="13">K128 задан заранее</text>
+<line x1="42" y1="123" x2="1298" y2="123" stroke="#D6DEE9" stroke-width="1" />
+<text x="50" y="159" fill="#243246" font-size="16" font-weight="700">0 битов дано на тесте</text>
+<rect x="76" y="183" width="344" height="161" fill="#fafbfd" />
+<line x1="76" y1="344" x2="420" y2="344" stroke="#8797ad" stroke-width="1.3" />
+<text x="72" y="348" fill="#53647c" font-size="10" text-anchor="end">0%</text>
+<line x1="76" y1="303.75" x2="420" y2="303.75" stroke="#e1e7ee" stroke-width="1" />
+<text x="72" y="307.75" fill="#53647c" font-size="10" text-anchor="end">25%</text>
+<line x1="76" y1="263.5" x2="420" y2="263.5" stroke="#e1e7ee" stroke-width="1" />
+<text x="72" y="267.5" fill="#53647c" font-size="10" text-anchor="end">50%</text>
+<line x1="76" y1="223.25" x2="420" y2="223.25" stroke="#e1e7ee" stroke-width="1" />
+<text x="72" y="227.25" fill="#53647c" font-size="10" text-anchor="end">75%</text>
+<line x1="76" y1="183" x2="420" y2="183" stroke="#e1e7ee" stroke-width="1" />
+<text x="72" y="187" fill="#53647c" font-size="10" text-anchor="end">100%</text>
+<line x1="82" y1="183" x2="82" y2="344" stroke="#edf1f7" stroke-width="1" />
+<text x="82" y="367" fill="#53647c" font-size="11" text-anchor="middle">8</text>
+<text x="116.95" y="367" fill="#53647c" font-size="11" text-anchor="middle">24</text>
+<line x1="134.42" y1="183" x2="134.42" y2="344" stroke="#edf1f7" stroke-width="1" />
+<text x="169.37" y="367" fill="#53647c" font-size="11" text-anchor="middle">48</text>
+<line x1="204.32" y1="183" x2="204.32" y2="344" stroke="#edf1f7" stroke-width="1" />
+<text x="204.32" y="367" fill="#53647c" font-size="11" text-anchor="middle">64</text>
+<line x1="274.21" y1="183" x2="274.21" y2="344" stroke="#edf1f7" stroke-width="1" />
+<text x="274.21" y="367" fill="#53647c" font-size="11" text-anchor="middle">96</text>
+<line x1="344.11" y1="176" x2="344.11" y2="349" stroke="#634586" stroke-width="1.65" stroke-dasharray="4 4" />
+<text x="344.11" y="367" fill="#533675" font-size="11" text-anchor="middle" font-weight="700">128</text>
+<line x1="414" y1="183" x2="414" y2="344" stroke="#edf1f7" stroke-width="1" />
+<text x="414" y="367" fill="#53647c" font-size="11" text-anchor="middle">160</text>
+<rect x="74.4" y="336.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · random · 0 · whole · K8: 0/192</title></rect>
+<path d="M 82 337.1 L 88.9 344 L 82 350.9 L 75.1 344 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · random · 0 · whole · K8: 0/192</title></path>
+<circle cx="82" cy="344" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · random · 0 · whole · K8: 0/192</title></circle>
+<rect x="91.87" y="335.56" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · random · 0 · whole · K16: 1/192</title></rect>
+<path d="M 99.47 336.26 L 106.37 343.16 L 99.47 350.06 L 92.57 343.16 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · random · 0 · whole · K16: 1/192</title></path>
+<circle cx="99.47" cy="344" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · random · 0 · whole · K16: 0/192</title></circle>
+<rect x="109.35" y="336.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · random · 0 · whole · K24: 0/192</title></rect>
+<path d="M 116.95 337.1 L 123.85 344 L 116.95 350.9 L 110.05 344 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · random · 0 · whole · K24: 0/192</title></path>
+<circle cx="116.95" cy="344" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · random · 0 · whole · K24: 0/192</title></circle>
+<rect x="126.82" y="336.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · random · 0 · whole · K32: 0/192</title></rect>
+<path d="M 134.42 337.1 L 141.32 344 L 134.42 350.9 L 127.52 344 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · random · 0 · whole · K32: 0/192</title></path>
+<circle cx="134.42" cy="344" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · random · 0 · whole · K32: 0/192</title></circle>
+<rect x="161.77" y="336.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · random · 0 · whole · K48: 0/192</title></rect>
+<path d="M 169.37 337.1 L 176.27 344 L 169.37 350.9 L 162.47 344 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · random · 0 · whole · K48: 0/192</title></path>
+<circle cx="169.37" cy="344" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · random · 0 · whole · K48: 0/192</title></circle>
+<rect x="196.72" y="336.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · random · 0 · whole · K64: 0/192</title></rect>
+<path d="M 204.32 337.1 L 211.22 344 L 204.32 350.9 L 197.42 344 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · random · 0 · whole · K64: 0/192</title></path>
+<circle cx="204.32" cy="344" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · random · 0 · whole · K64: 0/192</title></circle>
+<rect x="266.61" y="336.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · random · 0 · whole · K96: 0/192</title></rect>
+<path d="M 274.21 337.1 L 281.11 344 L 274.21 350.9 L 267.31 344 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · random · 0 · whole · K96: 0/192</title></path>
+<circle cx="274.21" cy="344" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · random · 0 · whole · K96: 0/192</title></circle>
+<rect x="336.51" y="336.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · random · 0 · whole · K128: 0/192</title></rect>
+<path d="M 344.11 337.1 L 351.01 344 L 344.11 350.9 L 337.21 344 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · random · 0 · whole · K128: 0/192</title></path>
+<circle cx="344.11" cy="344" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · random · 0 · whole · K128: 0/192</title></circle>
+<rect x="406.4" y="336.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · random · 0 · whole · K160: 0/192</title></rect>
+<path d="M 414 337.1 L 420.9 344 L 414 350.9 L 407.1 344 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · random · 0 · whole · K160: 0/192</title></path>
+<circle cx="414" cy="344" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · random · 0 · whole · K160: 0/192</title></circle>
+<rect x="76" y="380" width="344" height="63" rx="5" fill="#f3f5f9" />
+<text x="87" y="398" fill="#243246" font-size="11" font-weight="700">K128, точные числа</text>
+<rect x="87.4" y="413.4" width="11.2" height="11.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none" />
+<text x="103" y="423" fill="#184C95" font-size="11" font-weight="700">0/192</text>
+<path d="M 165 414.1 L 169.9 419 L 165 423.9 L 160.1 419 Z" stroke="#A74720" stroke-width="1.8" fill="none" />
+<text x="175" y="423" fill="#A74720" font-size="11" font-weight="700">0/192</text>
+<circle cx="243" cy="419" r="1" stroke="#107257" stroke-width="1.8" fill="none" />
+<text x="253" y="423" fill="#107257" font-size="11" font-weight="700">0/192</text>
+<text x="87" y="205" fill="#40556e" font-size="11" font-weight="700">Все ненулевые точки</text>
+<text x="87" y="219" fill="#184C95" font-size="10">STRM: 1/192 при K16</text>
+<text x="87" y="233" fill="#A74720" font-size="10">Attention EBR: 1/192 при K16</text>
+<text x="475" y="159" fill="#243246" font-size="16" font-weight="700">4 бита дано на тесте</text>
+<rect x="501" y="183" width="344" height="161" fill="#fafbfd" />
+<line x1="501" y1="344" x2="845" y2="344" stroke="#8797ad" stroke-width="1.3" />
+<text x="497" y="348" fill="#53647c" font-size="10" text-anchor="end">0%</text>
+<line x1="501" y1="303.75" x2="845" y2="303.75" stroke="#e1e7ee" stroke-width="1" />
+<text x="497" y="307.75" fill="#53647c" font-size="10" text-anchor="end">25%</text>
+<line x1="501" y1="263.5" x2="845" y2="263.5" stroke="#e1e7ee" stroke-width="1" />
+<text x="497" y="267.5" fill="#53647c" font-size="10" text-anchor="end">50%</text>
+<line x1="501" y1="223.25" x2="845" y2="223.25" stroke="#e1e7ee" stroke-width="1" />
+<text x="497" y="227.25" fill="#53647c" font-size="10" text-anchor="end">75%</text>
+<line x1="501" y1="183" x2="845" y2="183" stroke="#e1e7ee" stroke-width="1" />
+<text x="497" y="187" fill="#53647c" font-size="10" text-anchor="end">100%</text>
+<line x1="507" y1="183" x2="507" y2="344" stroke="#edf1f7" stroke-width="1" />
+<text x="507" y="367" fill="#53647c" font-size="11" text-anchor="middle">8</text>
+<text x="541.95" y="367" fill="#53647c" font-size="11" text-anchor="middle">24</text>
+<line x1="559.42" y1="183" x2="559.42" y2="344" stroke="#edf1f7" stroke-width="1" />
+<text x="594.37" y="367" fill="#53647c" font-size="11" text-anchor="middle">48</text>
+<line x1="629.32" y1="183" x2="629.32" y2="344" stroke="#edf1f7" stroke-width="1" />
+<text x="629.32" y="367" fill="#53647c" font-size="11" text-anchor="middle">64</text>
+<line x1="699.21" y1="183" x2="699.21" y2="344" stroke="#edf1f7" stroke-width="1" />
+<text x="699.21" y="367" fill="#53647c" font-size="11" text-anchor="middle">96</text>
+<line x1="769.11" y1="176" x2="769.11" y2="349" stroke="#634586" stroke-width="1.65" stroke-dasharray="4 4" />
+<text x="769.11" y="367" fill="#533675" font-size="11" text-anchor="middle" font-weight="700">128</text>
+<line x1="839" y1="183" x2="839" y2="344" stroke="#edf1f7" stroke-width="1" />
+<text x="839" y="367" fill="#53647c" font-size="11" text-anchor="middle">160</text>
+<rect x="499.4" y="335.56" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · random · 4 · whole · K8: 1/192</title></rect>
+<path d="M 507 336.26 L 513.9 343.16 L 507 350.06 L 500.1 343.16 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · random · 4 · whole · K8: 1/192</title></path>
+<circle cx="507" cy="343.16" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · random · 4 · whole · K8: 1/192</title></circle>
+<rect x="516.87" y="334.72" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · random · 4 · whole · K16: 2/192</title></rect>
+<path d="M 524.47 336.26 L 531.37 343.16 L 524.47 350.06 L 517.57 343.16 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · random · 4 · whole · K16: 1/192</title></path>
+<circle cx="524.47" cy="344" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · random · 4 · whole · K16: 0/192</title></circle>
+<rect x="534.35" y="336.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · random · 4 · whole · K24: 0/192</title></rect>
+<path d="M 541.95 336.26 L 548.85 343.16 L 541.95 350.06 L 535.05 343.16 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · random · 4 · whole · K24: 1/192</title></path>
+<circle cx="541.95" cy="344" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · random · 4 · whole · K24: 0/192</title></circle>
+<rect x="551.82" y="336.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · random · 4 · whole · K32: 0/192</title></rect>
+<path d="M 559.42 336.26 L 566.32 343.16 L 559.42 350.06 L 552.52 343.16 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · random · 4 · whole · K32: 1/192</title></path>
+<circle cx="559.42" cy="344" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · random · 4 · whole · K32: 0/192</title></circle>
+<rect x="586.77" y="336.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · random · 4 · whole · K48: 0/192</title></rect>
+<path d="M 594.37 336.26 L 601.27 343.16 L 594.37 350.06 L 587.47 343.16 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · random · 4 · whole · K48: 1/192</title></path>
+<circle cx="594.37" cy="344" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · random · 4 · whole · K48: 0/192</title></circle>
+<rect x="621.72" y="336.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · random · 4 · whole · K64: 0/192</title></rect>
+<path d="M 629.32 337.1 L 636.22 344 L 629.32 350.9 L 622.42 344 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · random · 4 · whole · K64: 0/192</title></path>
+<circle cx="629.32" cy="344" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · random · 4 · whole · K64: 0/192</title></circle>
+<rect x="691.61" y="336.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · random · 4 · whole · K96: 0/192</title></rect>
+<path d="M 699.21 337.1 L 706.11 344 L 699.21 350.9 L 692.31 344 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · random · 4 · whole · K96: 0/192</title></path>
+<circle cx="699.21" cy="344" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · random · 4 · whole · K96: 0/192</title></circle>
+<rect x="761.51" y="334.72" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · random · 4 · whole · K128: 2/192</title></rect>
+<path d="M 769.11 336.26 L 776.01 343.16 L 769.11 350.06 L 762.21 343.16 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · random · 4 · whole · K128: 1/192</title></path>
+<circle cx="769.11" cy="344" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · random · 4 · whole · K128: 0/192</title></circle>
+<rect x="831.4" y="335.56" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · random · 4 · whole · K160: 1/192</title></rect>
+<path d="M 839 336.26 L 845.9 343.16 L 839 350.06 L 832.1 343.16 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · random · 4 · whole · K160: 1/192</title></path>
+<circle cx="839" cy="344" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · random · 4 · whole · K160: 0/192</title></circle>
+<rect x="501" y="380" width="344" height="63" rx="5" fill="#f3f5f9" />
+<text x="512" y="398" fill="#243246" font-size="11" font-weight="700">K128, точные числа</text>
+<rect x="512.4" y="413.4" width="11.2" height="11.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none" />
+<text x="528" y="423" fill="#184C95" font-size="11" font-weight="700">2/192</text>
+<path d="M 590 414.1 L 594.9 419 L 590 423.9 L 585.1 419 Z" stroke="#A74720" stroke-width="1.8" fill="none" />
+<text x="600" y="423" fill="#A74720" font-size="11" font-weight="700">1/192</text>
+<circle cx="668" cy="419" r="1" stroke="#107257" stroke-width="1.8" fill="none" />
+<text x="678" y="423" fill="#107257" font-size="11" font-weight="700">0/192</text>
+<text x="512" y="205" fill="#40556e" font-size="11" font-weight="700">Все ненулевые точки</text>
+<text x="512" y="219" fill="#184C95" font-size="10">STRM: 1/192 при K8,160; 2/192 при K16,128</text>
+<text x="512" y="233" fill="#A74720" font-size="10">Attention EBR: 1/192 при K8,16,24,32,48,128,160</text>
+<text x="512" y="247" fill="#107257" font-size="10">Адаптация InfiLoop: 1/192 при K8</text>
+<text x="900" y="159" fill="#243246" font-size="16" font-weight="700">8 битов дано на тесте</text>
+<rect x="926" y="183" width="344" height="161" fill="#fafbfd" />
+<line x1="926" y1="344" x2="1270" y2="344" stroke="#8797ad" stroke-width="1.3" />
+<text x="922" y="348" fill="#53647c" font-size="10" text-anchor="end">0%</text>
+<line x1="926" y1="303.75" x2="1270" y2="303.75" stroke="#e1e7ee" stroke-width="1" />
+<text x="922" y="307.75" fill="#53647c" font-size="10" text-anchor="end">25%</text>
+<line x1="926" y1="263.5" x2="1270" y2="263.5" stroke="#e1e7ee" stroke-width="1" />
+<text x="922" y="267.5" fill="#53647c" font-size="10" text-anchor="end">50%</text>
+<line x1="926" y1="223.25" x2="1270" y2="223.25" stroke="#e1e7ee" stroke-width="1" />
+<text x="922" y="227.25" fill="#53647c" font-size="10" text-anchor="end">75%</text>
+<line x1="926" y1="183" x2="1270" y2="183" stroke="#e1e7ee" stroke-width="1" />
+<text x="922" y="187" fill="#53647c" font-size="10" text-anchor="end">100%</text>
+<line x1="932" y1="183" x2="932" y2="344" stroke="#edf1f7" stroke-width="1" />
+<text x="932" y="367" fill="#53647c" font-size="11" text-anchor="middle">8</text>
+<text x="966.95" y="367" fill="#53647c" font-size="11" text-anchor="middle">24</text>
+<line x1="984.42" y1="183" x2="984.42" y2="344" stroke="#edf1f7" stroke-width="1" />
+<text x="1019.37" y="367" fill="#53647c" font-size="11" text-anchor="middle">48</text>
+<line x1="1054.32" y1="183" x2="1054.32" y2="344" stroke="#edf1f7" stroke-width="1" />
+<text x="1054.32" y="367" fill="#53647c" font-size="11" text-anchor="middle">64</text>
+<line x1="1124.21" y1="183" x2="1124.21" y2="344" stroke="#edf1f7" stroke-width="1" />
+<text x="1124.21" y="367" fill="#53647c" font-size="11" text-anchor="middle">96</text>
+<line x1="1194.11" y1="176" x2="1194.11" y2="349" stroke="#634586" stroke-width="1.65" stroke-dasharray="4 4" />
+<text x="1194.11" y="367" fill="#533675" font-size="11" text-anchor="middle" font-weight="700">128</text>
+<line x1="1264" y1="183" x2="1264" y2="344" stroke="#edf1f7" stroke-width="1" />
+<text x="1264" y="367" fill="#53647c" font-size="11" text-anchor="middle">160</text>
+<rect x="924.4" y="326.34" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · random · 8 · whole · K8: 12/192</title></rect>
+<path d="M 932 328.71 L 938.9 335.61 L 932 342.51 L 925.1 335.61 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · random · 8 · whole · K8: 10/192</title></path>
+<circle cx="932" cy="340.65" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · random · 8 · whole · K8: 4/192</title></circle>
+<rect x="941.87" y="328.85" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · random · 8 · whole · K16: 9/192</title></rect>
+<path d="M 949.47 330.39 L 956.37 337.29 L 949.47 344.19 L 942.57 337.29 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · random · 8 · whole · K16: 8/192</title></path>
+<circle cx="949.47" cy="338.13" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · random · 8 · whole · K16: 7/192</title></circle>
+<rect x="959.35" y="328.01" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · random · 8 · whole · K24: 10/192</title></rect>
+<path d="M 966.95 325.36 L 973.85 332.26 L 966.95 339.16 L 960.05 332.26 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · random · 8 · whole · K24: 14/192</title></path>
+<circle cx="966.95" cy="338.13" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · random · 8 · whole · K24: 7/192</title></circle>
+<rect x="976.82" y="328.01" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · random · 8 · whole · K32: 10/192</title></rect>
+<path d="M 984.42 329.55 L 991.32 336.45 L 984.42 343.35 L 977.52 336.45 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · random · 8 · whole · K32: 9/192</title></path>
+<circle cx="984.42" cy="338.13" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · random · 8 · whole · K32: 7/192</title></circle>
+<rect x="1011.77" y="328.01" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · random · 8 · whole · K48: 10/192</title></rect>
+<path d="M 1019.37 326.2 L 1026.27 333.1 L 1019.37 340 L 1012.47 333.1 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · random · 8 · whole · K48: 13/192</title></path>
+<circle cx="1019.37" cy="338.13" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · random · 8 · whole · K48: 7/192</title></circle>
+<rect x="1046.72" y="333.05" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · random · 8 · whole · K64: 4/192</title></rect>
+<path d="M 1054.32 327.88 L 1061.22 334.78 L 1054.32 341.68 L 1047.42 334.78 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · random · 8 · whole · K64: 11/192</title></path>
+<circle cx="1054.32" cy="338.13" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · random · 8 · whole · K64: 7/192</title></circle>
+<rect x="1116.61" y="325.5" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · random · 8 · whole · K96: 13/192</title></rect>
+<path d="M 1124.21 329.55 L 1131.11 336.45 L 1124.21 343.35 L 1117.31 336.45 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · random · 8 · whole · K96: 9/192</title></path>
+<circle cx="1124.21" cy="338.13" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · random · 8 · whole · K96: 7/192</title></circle>
+<rect x="1186.51" y="325.5" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · random · 8 · whole · K128: 13/192</title></rect>
+<path d="M 1194.11 324.52 L 1201.01 331.42 L 1194.11 338.32 L 1187.21 331.42 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · random · 8 · whole · K128: 15/192</title></path>
+<circle cx="1194.11" cy="338.13" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · random · 8 · whole · K128: 7/192</title></circle>
+<rect x="1256.4" y="325.5" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · random · 8 · whole · K160: 13/192</title></rect>
+<path d="M 1264 331.23 L 1270.9 338.13 L 1264 345.03 L 1257.1 338.13 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · random · 8 · whole · K160: 7/192</title></path>
+<circle cx="1264" cy="338.13" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · random · 8 · whole · K160: 7/192</title></circle>
+<rect x="926" y="380" width="344" height="63" rx="5" fill="#f3f5f9" />
+<text x="937" y="398" fill="#243246" font-size="11" font-weight="700">K128, точные числа</text>
+<rect x="937.4" y="413.4" width="11.2" height="11.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none" />
+<text x="953" y="423" fill="#184C95" font-size="11" font-weight="700">13/192</text>
+<path d="M 1015 414.1 L 1019.9 419 L 1015 423.9 L 1010.1 419 Z" stroke="#A74720" stroke-width="1.8" fill="none" />
+<text x="1025" y="423" fill="#A74720" font-size="11" font-weight="700">15/192</text>
+<circle cx="1093" cy="419" r="1" stroke="#107257" stroke-width="1.8" fill="none" />
+<text x="1103" y="423" fill="#107257" font-size="11" font-weight="700">7/192</text>
+<text x="670" y="479" fill="#243246" font-size="12" text-anchor="middle">Реальные шаги K · показаны все 9 измеренных точек</text>
+<text x="44" y="508" fill="#465970" font-size="11">192 формулы на режим видимости, те же у всех моделей. Совпадающие отметки — равные числа. Восстановлены только данные биты.</text>
+</g></svg>

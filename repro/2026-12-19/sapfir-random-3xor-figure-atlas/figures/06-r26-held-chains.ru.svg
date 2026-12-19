@@ -1,0 +1,505 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="788" viewBox="0 0 1450 788" role="img">
+<title>R26: exact chain pairs and the distant-bit diagnostic</title><desc>One fit seed (29), i2560, random-only training. Test pairs differ only in the first RHS; the same cases are used across arms.</desc>
+<rect width="1450" height="788" fill="#ffffff" />
+<g font-family="DejaVu Sans, sans-serif">
+<text x="44" y="42" fill="#142234" font-size="25" font-weight="700">R26: полные пары цепочек и правильный дальний бит</text>
+<text x="44" y="70" fill="#32445B" font-size="13">Один seed 29, i2560, обучение только на случайных формулах. В парах меняется только первая правая часть.</text>
+<rect x="47.6" y="94.6" width="14.8" height="14.8" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none" />
+<text x="70" y="107" fill="#184C95" font-size="13" font-weight="700">Graph STRM</text>
+<path d="M 250 95.3 L 256.7 102 L 250 108.7 L 243.3 102 Z" stroke="#A74720" stroke-width="1.8" fill="none" />
+<text x="265" y="107" fill="#A74720" font-size="13" font-weight="700">Graph Attention EBR</text>
+<circle cx="522" cy="102" r="2.8" stroke="#107257" stroke-width="1.8" fill="none" />
+<text x="537" y="107" fill="#107257" font-size="13" font-weight="700">Односостоянийная адаптация InfiLoop</text>
+<line x1="1194" y1="101" x2="1230" y2="101" stroke="#634586" stroke-width="1.8" stroke-dasharray="4 4" />
+<text x="1239" y="106" fill="#533675" font-size="13">K128 задан заранее</text>
+<line x1="42" y1="123" x2="1408" y2="123" stroke="#D6DEE9" stroke-width="1" />
+<text x="45" y="150" fill="#243246" font-size="17" font-weight="700">Обе версии решены целиком</text>
+<text x="49" y="178" fill="#243246" font-size="16" font-weight="700">H = 6</text>
+<rect x="75" y="202" width="277" height="127" fill="#fafbfd" />
+<line x1="75" y1="329" x2="352" y2="329" stroke="#8797ad" stroke-width="1.3" />
+<text x="71" y="333" fill="#53647c" font-size="10" text-anchor="end">0%</text>
+<line x1="75" y1="297.25" x2="352" y2="297.25" stroke="#e1e7ee" stroke-width="1" />
+<text x="71" y="301.25" fill="#53647c" font-size="10" text-anchor="end">25%</text>
+<line x1="75" y1="265.5" x2="352" y2="265.5" stroke="#e1e7ee" stroke-width="1" />
+<text x="71" y="269.5" fill="#53647c" font-size="10" text-anchor="end">50%</text>
+<line x1="75" y1="233.75" x2="352" y2="233.75" stroke="#e1e7ee" stroke-width="1" />
+<text x="71" y="237.75" fill="#53647c" font-size="10" text-anchor="end">75%</text>
+<line x1="75" y1="202" x2="352" y2="202" stroke="#e1e7ee" stroke-width="1" />
+<text x="71" y="206" fill="#53647c" font-size="10" text-anchor="end">100%</text>
+<line x1="81" y1="202" x2="81" y2="329" stroke="#edf1f7" stroke-width="1" />
+<text x="81" y="352" fill="#53647c" font-size="11" text-anchor="middle">8</text>
+<text x="108.89" y="352" fill="#53647c" font-size="11" text-anchor="middle">24</text>
+<line x1="122.84" y1="202" x2="122.84" y2="329" stroke="#edf1f7" stroke-width="1" />
+<text x="150.74" y="352" fill="#53647c" font-size="11" text-anchor="middle">48</text>
+<line x1="178.63" y1="202" x2="178.63" y2="329" stroke="#edf1f7" stroke-width="1" />
+<text x="178.63" y="352" fill="#53647c" font-size="11" text-anchor="middle">64</text>
+<line x1="234.42" y1="202" x2="234.42" y2="329" stroke="#edf1f7" stroke-width="1" />
+<text x="234.42" y="352" fill="#53647c" font-size="11" text-anchor="middle">96</text>
+<line x1="290.21" y1="195" x2="290.21" y2="334" stroke="#634586" stroke-width="1.65" stroke-dasharray="4 4" />
+<text x="290.21" y="352" fill="#533675" font-size="11" text-anchor="middle" font-weight="700">128</text>
+<line x1="346" y1="202" x2="346" y2="329" stroke="#edf1f7" stroke-width="1" />
+<text x="346" y="352" fill="#53647c" font-size="11" text-anchor="middle">160</text>
+<rect x="73.4" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H6 · paired · both_whole · K8: 0/192</title></rect>
+<path d="M 81 322.1 L 87.9 329 L 81 335.9 L 74.1 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H6 · paired · both_whole · K8: 0/192</title></path>
+<circle cx="81" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H6 · paired · both_whole · K8: 0/192</title></circle>
+<rect x="87.35" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H6 · paired · both_whole · K16: 0/192</title></rect>
+<path d="M 94.95 322.1 L 101.85 329 L 94.95 335.9 L 88.05 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H6 · paired · both_whole · K16: 0/192</title></path>
+<circle cx="94.95" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H6 · paired · both_whole · K16: 0/192</title></circle>
+<rect x="101.29" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H6 · paired · both_whole · K24: 0/192</title></rect>
+<path d="M 108.89 322.1 L 115.79 329 L 108.89 335.9 L 101.99 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H6 · paired · both_whole · K24: 0/192</title></path>
+<circle cx="108.89" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H6 · paired · both_whole · K24: 0/192</title></circle>
+<rect x="115.24" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H6 · paired · both_whole · K32: 0/192</title></rect>
+<path d="M 122.84 322.1 L 129.74 329 L 122.84 335.9 L 115.94 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H6 · paired · both_whole · K32: 0/192</title></path>
+<circle cx="122.84" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H6 · paired · both_whole · K32: 0/192</title></circle>
+<rect x="143.14" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H6 · paired · both_whole · K48: 0/192</title></rect>
+<path d="M 150.74 322.1 L 157.64 329 L 150.74 335.9 L 143.84 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H6 · paired · both_whole · K48: 0/192</title></path>
+<circle cx="150.74" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H6 · paired · both_whole · K48: 0/192</title></circle>
+<rect x="171.03" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H6 · paired · both_whole · K64: 0/192</title></rect>
+<path d="M 178.63 322.1 L 185.53 329 L 178.63 335.9 L 171.73 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H6 · paired · both_whole · K64: 0/192</title></path>
+<circle cx="178.63" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H6 · paired · both_whole · K64: 0/192</title></circle>
+<rect x="226.82" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H6 · paired · both_whole · K96: 0/192</title></rect>
+<path d="M 234.42 322.1 L 241.32 329 L 234.42 335.9 L 227.52 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H6 · paired · both_whole · K96: 0/192</title></path>
+<circle cx="234.42" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H6 · paired · both_whole · K96: 0/192</title></circle>
+<rect x="282.61" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H6 · paired · both_whole · K128: 0/192</title></rect>
+<path d="M 290.21 322.1 L 297.11 329 L 290.21 335.9 L 283.31 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H6 · paired · both_whole · K128: 0/192</title></path>
+<circle cx="290.21" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H6 · paired · both_whole · K128: 0/192</title></circle>
+<rect x="338.4" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H6 · paired · both_whole · K160: 0/192</title></rect>
+<path d="M 346 322.1 L 352.9 329 L 346 335.9 L 339.1 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H6 · paired · both_whole · K160: 0/192</title></path>
+<circle cx="346" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H6 · paired · both_whole · K160: 0/192</title></circle>
+<rect x="75" y="365" width="277" height="63" rx="5" fill="#f3f5f9" />
+<text x="86" y="383" fill="#243246" font-size="11" font-weight="700">K128, точные числа</text>
+<rect x="86.4" y="398.4" width="11.2" height="11.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none" />
+<text x="102" y="408" fill="#184C95" font-size="11" font-weight="700">0/192</text>
+<path d="M 164 399.1 L 168.9 404 L 164 408.9 L 159.1 404 Z" stroke="#A74720" stroke-width="1.8" fill="none" />
+<text x="174" y="408" fill="#A74720" font-size="11" font-weight="700">0/192</text>
+<circle cx="242" cy="404" r="1" stroke="#107257" stroke-width="1.8" fill="none" />
+<text x="252" y="408" fill="#107257" font-size="11" font-weight="700">0/192</text>
+<text x="213.5" y="228" fill="#40556e" font-size="12" text-anchor="middle" font-weight="700">Ноль на всех измеренных K</text>
+<text x="397" y="178" fill="#243246" font-size="16" font-weight="700">H = 12</text>
+<rect x="423" y="202" width="277" height="127" fill="#fafbfd" />
+<line x1="423" y1="329" x2="700" y2="329" stroke="#8797ad" stroke-width="1.3" />
+<text x="419" y="333" fill="#53647c" font-size="10" text-anchor="end">0%</text>
+<line x1="423" y1="297.25" x2="700" y2="297.25" stroke="#e1e7ee" stroke-width="1" />
+<text x="419" y="301.25" fill="#53647c" font-size="10" text-anchor="end">25%</text>
+<line x1="423" y1="265.5" x2="700" y2="265.5" stroke="#e1e7ee" stroke-width="1" />
+<text x="419" y="269.5" fill="#53647c" font-size="10" text-anchor="end">50%</text>
+<line x1="423" y1="233.75" x2="700" y2="233.75" stroke="#e1e7ee" stroke-width="1" />
+<text x="419" y="237.75" fill="#53647c" font-size="10" text-anchor="end">75%</text>
+<line x1="423" y1="202" x2="700" y2="202" stroke="#e1e7ee" stroke-width="1" />
+<text x="419" y="206" fill="#53647c" font-size="10" text-anchor="end">100%</text>
+<line x1="429" y1="202" x2="429" y2="329" stroke="#edf1f7" stroke-width="1" />
+<text x="429" y="352" fill="#53647c" font-size="11" text-anchor="middle">8</text>
+<text x="456.89" y="352" fill="#53647c" font-size="11" text-anchor="middle">24</text>
+<line x1="470.84" y1="202" x2="470.84" y2="329" stroke="#edf1f7" stroke-width="1" />
+<text x="498.74" y="352" fill="#53647c" font-size="11" text-anchor="middle">48</text>
+<line x1="526.63" y1="202" x2="526.63" y2="329" stroke="#edf1f7" stroke-width="1" />
+<text x="526.63" y="352" fill="#53647c" font-size="11" text-anchor="middle">64</text>
+<line x1="582.42" y1="202" x2="582.42" y2="329" stroke="#edf1f7" stroke-width="1" />
+<text x="582.42" y="352" fill="#53647c" font-size="11" text-anchor="middle">96</text>
+<line x1="638.21" y1="195" x2="638.21" y2="334" stroke="#634586" stroke-width="1.65" stroke-dasharray="4 4" />
+<text x="638.21" y="352" fill="#533675" font-size="11" text-anchor="middle" font-weight="700">128</text>
+<line x1="694" y1="202" x2="694" y2="329" stroke="#edf1f7" stroke-width="1" />
+<text x="694" y="352" fill="#53647c" font-size="11" text-anchor="middle">160</text>
+<rect x="421.4" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H12 · paired · both_whole · K8: 0/192</title></rect>
+<path d="M 429 322.1 L 435.9 329 L 429 335.9 L 422.1 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H12 · paired · both_whole · K8: 0/192</title></path>
+<circle cx="429" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H12 · paired · both_whole · K8: 0/192</title></circle>
+<rect x="435.35" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H12 · paired · both_whole · K16: 0/192</title></rect>
+<path d="M 442.95 322.1 L 449.85 329 L 442.95 335.9 L 436.05 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H12 · paired · both_whole · K16: 0/192</title></path>
+<circle cx="442.95" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H12 · paired · both_whole · K16: 0/192</title></circle>
+<rect x="449.29" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H12 · paired · both_whole · K24: 0/192</title></rect>
+<path d="M 456.89 322.1 L 463.79 329 L 456.89 335.9 L 449.99 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H12 · paired · both_whole · K24: 0/192</title></path>
+<circle cx="456.89" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H12 · paired · both_whole · K24: 0/192</title></circle>
+<rect x="463.24" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H12 · paired · both_whole · K32: 0/192</title></rect>
+<path d="M 470.84 322.1 L 477.74 329 L 470.84 335.9 L 463.94 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H12 · paired · both_whole · K32: 0/192</title></path>
+<circle cx="470.84" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H12 · paired · both_whole · K32: 0/192</title></circle>
+<rect x="491.14" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H12 · paired · both_whole · K48: 0/192</title></rect>
+<path d="M 498.74 322.1 L 505.64 329 L 498.74 335.9 L 491.84 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H12 · paired · both_whole · K48: 0/192</title></path>
+<circle cx="498.74" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H12 · paired · both_whole · K48: 0/192</title></circle>
+<rect x="519.03" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H12 · paired · both_whole · K64: 0/192</title></rect>
+<path d="M 526.63 322.1 L 533.53 329 L 526.63 335.9 L 519.73 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H12 · paired · both_whole · K64: 0/192</title></path>
+<circle cx="526.63" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H12 · paired · both_whole · K64: 0/192</title></circle>
+<rect x="574.82" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H12 · paired · both_whole · K96: 0/192</title></rect>
+<path d="M 582.42 322.1 L 589.32 329 L 582.42 335.9 L 575.52 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H12 · paired · both_whole · K96: 0/192</title></path>
+<circle cx="582.42" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H12 · paired · both_whole · K96: 0/192</title></circle>
+<rect x="630.61" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H12 · paired · both_whole · K128: 0/192</title></rect>
+<path d="M 638.21 322.1 L 645.11 329 L 638.21 335.9 L 631.31 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H12 · paired · both_whole · K128: 0/192</title></path>
+<circle cx="638.21" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H12 · paired · both_whole · K128: 0/192</title></circle>
+<rect x="686.4" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H12 · paired · both_whole · K160: 0/192</title></rect>
+<path d="M 694 322.1 L 700.9 329 L 694 335.9 L 687.1 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H12 · paired · both_whole · K160: 0/192</title></path>
+<circle cx="694" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H12 · paired · both_whole · K160: 0/192</title></circle>
+<rect x="423" y="365" width="277" height="63" rx="5" fill="#f3f5f9" />
+<text x="434" y="383" fill="#243246" font-size="11" font-weight="700">K128, точные числа</text>
+<rect x="434.4" y="398.4" width="11.2" height="11.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none" />
+<text x="450" y="408" fill="#184C95" font-size="11" font-weight="700">0/192</text>
+<path d="M 512 399.1 L 516.9 404 L 512 408.9 L 507.1 404 Z" stroke="#A74720" stroke-width="1.8" fill="none" />
+<text x="522" y="408" fill="#A74720" font-size="11" font-weight="700">0/192</text>
+<circle cx="590" cy="404" r="1" stroke="#107257" stroke-width="1.8" fill="none" />
+<text x="600" y="408" fill="#107257" font-size="11" font-weight="700">0/192</text>
+<text x="561.5" y="228" fill="#40556e" font-size="12" text-anchor="middle" font-weight="700">Ноль на всех измеренных K</text>
+<text x="745" y="178" fill="#243246" font-size="16" font-weight="700">H = 18</text>
+<rect x="771" y="202" width="277" height="127" fill="#fafbfd" />
+<line x1="771" y1="329" x2="1048" y2="329" stroke="#8797ad" stroke-width="1.3" />
+<text x="767" y="333" fill="#53647c" font-size="10" text-anchor="end">0%</text>
+<line x1="771" y1="297.25" x2="1048" y2="297.25" stroke="#e1e7ee" stroke-width="1" />
+<text x="767" y="301.25" fill="#53647c" font-size="10" text-anchor="end">25%</text>
+<line x1="771" y1="265.5" x2="1048" y2="265.5" stroke="#e1e7ee" stroke-width="1" />
+<text x="767" y="269.5" fill="#53647c" font-size="10" text-anchor="end">50%</text>
+<line x1="771" y1="233.75" x2="1048" y2="233.75" stroke="#e1e7ee" stroke-width="1" />
+<text x="767" y="237.75" fill="#53647c" font-size="10" text-anchor="end">75%</text>
+<line x1="771" y1="202" x2="1048" y2="202" stroke="#e1e7ee" stroke-width="1" />
+<text x="767" y="206" fill="#53647c" font-size="10" text-anchor="end">100%</text>
+<line x1="777" y1="202" x2="777" y2="329" stroke="#edf1f7" stroke-width="1" />
+<text x="777" y="352" fill="#53647c" font-size="11" text-anchor="middle">8</text>
+<text x="804.89" y="352" fill="#53647c" font-size="11" text-anchor="middle">24</text>
+<line x1="818.84" y1="202" x2="818.84" y2="329" stroke="#edf1f7" stroke-width="1" />
+<text x="846.74" y="352" fill="#53647c" font-size="11" text-anchor="middle">48</text>
+<line x1="874.63" y1="202" x2="874.63" y2="329" stroke="#edf1f7" stroke-width="1" />
+<text x="874.63" y="352" fill="#53647c" font-size="11" text-anchor="middle">64</text>
+<line x1="930.42" y1="202" x2="930.42" y2="329" stroke="#edf1f7" stroke-width="1" />
+<text x="930.42" y="352" fill="#53647c" font-size="11" text-anchor="middle">96</text>
+<line x1="986.21" y1="195" x2="986.21" y2="334" stroke="#634586" stroke-width="1.65" stroke-dasharray="4 4" />
+<text x="986.21" y="352" fill="#533675" font-size="11" text-anchor="middle" font-weight="700">128</text>
+<line x1="1042" y1="202" x2="1042" y2="329" stroke="#edf1f7" stroke-width="1" />
+<text x="1042" y="352" fill="#53647c" font-size="11" text-anchor="middle">160</text>
+<rect x="769.4" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H18 · paired · both_whole · K8: 0/192</title></rect>
+<path d="M 777 322.1 L 783.9 329 L 777 335.9 L 770.1 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H18 · paired · both_whole · K8: 0/192</title></path>
+<circle cx="777" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H18 · paired · both_whole · K8: 0/192</title></circle>
+<rect x="783.35" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H18 · paired · both_whole · K16: 0/192</title></rect>
+<path d="M 790.95 322.1 L 797.85 329 L 790.95 335.9 L 784.05 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H18 · paired · both_whole · K16: 0/192</title></path>
+<circle cx="790.95" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H18 · paired · both_whole · K16: 0/192</title></circle>
+<rect x="797.29" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H18 · paired · both_whole · K24: 0/192</title></rect>
+<path d="M 804.89 322.1 L 811.79 329 L 804.89 335.9 L 797.99 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H18 · paired · both_whole · K24: 0/192</title></path>
+<circle cx="804.89" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H18 · paired · both_whole · K24: 0/192</title></circle>
+<rect x="811.24" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H18 · paired · both_whole · K32: 0/192</title></rect>
+<path d="M 818.84 322.1 L 825.74 329 L 818.84 335.9 L 811.94 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H18 · paired · both_whole · K32: 0/192</title></path>
+<circle cx="818.84" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H18 · paired · both_whole · K32: 0/192</title></circle>
+<rect x="839.14" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H18 · paired · both_whole · K48: 0/192</title></rect>
+<path d="M 846.74 322.1 L 853.64 329 L 846.74 335.9 L 839.84 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H18 · paired · both_whole · K48: 0/192</title></path>
+<circle cx="846.74" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H18 · paired · both_whole · K48: 0/192</title></circle>
+<rect x="867.03" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H18 · paired · both_whole · K64: 0/192</title></rect>
+<path d="M 874.63 322.1 L 881.53 329 L 874.63 335.9 L 867.73 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H18 · paired · both_whole · K64: 0/192</title></path>
+<circle cx="874.63" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H18 · paired · both_whole · K64: 0/192</title></circle>
+<rect x="922.82" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H18 · paired · both_whole · K96: 0/192</title></rect>
+<path d="M 930.42 322.1 L 937.32 329 L 930.42 335.9 L 923.52 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H18 · paired · both_whole · K96: 0/192</title></path>
+<circle cx="930.42" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H18 · paired · both_whole · K96: 0/192</title></circle>
+<rect x="978.61" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H18 · paired · both_whole · K128: 0/192</title></rect>
+<path d="M 986.21 322.1 L 993.11 329 L 986.21 335.9 L 979.31 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H18 · paired · both_whole · K128: 0/192</title></path>
+<circle cx="986.21" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H18 · paired · both_whole · K128: 0/192</title></circle>
+<rect x="1034.4" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H18 · paired · both_whole · K160: 0/192</title></rect>
+<path d="M 1042 322.1 L 1048.9 329 L 1042 335.9 L 1035.1 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H18 · paired · both_whole · K160: 0/192</title></path>
+<circle cx="1042" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H18 · paired · both_whole · K160: 0/192</title></circle>
+<rect x="771" y="365" width="277" height="63" rx="5" fill="#f3f5f9" />
+<text x="782" y="383" fill="#243246" font-size="11" font-weight="700">K128, точные числа</text>
+<rect x="782.4" y="398.4" width="11.2" height="11.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none" />
+<text x="798" y="408" fill="#184C95" font-size="11" font-weight="700">0/192</text>
+<path d="M 860 399.1 L 864.9 404 L 860 408.9 L 855.1 404 Z" stroke="#A74720" stroke-width="1.8" fill="none" />
+<text x="870" y="408" fill="#A74720" font-size="11" font-weight="700">0/192</text>
+<circle cx="938" cy="404" r="1" stroke="#107257" stroke-width="1.8" fill="none" />
+<text x="948" y="408" fill="#107257" font-size="11" font-weight="700">0/192</text>
+<text x="909.5" y="228" fill="#40556e" font-size="12" text-anchor="middle" font-weight="700">Ноль на всех измеренных K</text>
+<text x="1093" y="178" fill="#243246" font-size="16" font-weight="700">H = 24</text>
+<rect x="1119" y="202" width="277" height="127" fill="#fafbfd" />
+<line x1="1119" y1="329" x2="1396" y2="329" stroke="#8797ad" stroke-width="1.3" />
+<text x="1115" y="333" fill="#53647c" font-size="10" text-anchor="end">0%</text>
+<line x1="1119" y1="297.25" x2="1396" y2="297.25" stroke="#e1e7ee" stroke-width="1" />
+<text x="1115" y="301.25" fill="#53647c" font-size="10" text-anchor="end">25%</text>
+<line x1="1119" y1="265.5" x2="1396" y2="265.5" stroke="#e1e7ee" stroke-width="1" />
+<text x="1115" y="269.5" fill="#53647c" font-size="10" text-anchor="end">50%</text>
+<line x1="1119" y1="233.75" x2="1396" y2="233.75" stroke="#e1e7ee" stroke-width="1" />
+<text x="1115" y="237.75" fill="#53647c" font-size="10" text-anchor="end">75%</text>
+<line x1="1119" y1="202" x2="1396" y2="202" stroke="#e1e7ee" stroke-width="1" />
+<text x="1115" y="206" fill="#53647c" font-size="10" text-anchor="end">100%</text>
+<line x1="1125" y1="202" x2="1125" y2="329" stroke="#edf1f7" stroke-width="1" />
+<text x="1125" y="352" fill="#53647c" font-size="11" text-anchor="middle">8</text>
+<text x="1152.89" y="352" fill="#53647c" font-size="11" text-anchor="middle">24</text>
+<line x1="1166.84" y1="202" x2="1166.84" y2="329" stroke="#edf1f7" stroke-width="1" />
+<text x="1194.74" y="352" fill="#53647c" font-size="11" text-anchor="middle">48</text>
+<line x1="1222.63" y1="202" x2="1222.63" y2="329" stroke="#edf1f7" stroke-width="1" />
+<text x="1222.63" y="352" fill="#53647c" font-size="11" text-anchor="middle">64</text>
+<line x1="1278.42" y1="202" x2="1278.42" y2="329" stroke="#edf1f7" stroke-width="1" />
+<text x="1278.42" y="352" fill="#53647c" font-size="11" text-anchor="middle">96</text>
+<line x1="1334.21" y1="195" x2="1334.21" y2="334" stroke="#634586" stroke-width="1.65" stroke-dasharray="4 4" />
+<text x="1334.21" y="352" fill="#533675" font-size="11" text-anchor="middle" font-weight="700">128</text>
+<line x1="1390" y1="202" x2="1390" y2="329" stroke="#edf1f7" stroke-width="1" />
+<text x="1390" y="352" fill="#53647c" font-size="11" text-anchor="middle">160</text>
+<rect x="1117.4" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H24 · paired · both_whole · K8: 0/192</title></rect>
+<path d="M 1125 322.1 L 1131.9 329 L 1125 335.9 L 1118.1 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H24 · paired · both_whole · K8: 0/192</title></path>
+<circle cx="1125" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H24 · paired · both_whole · K8: 0/192</title></circle>
+<rect x="1131.35" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H24 · paired · both_whole · K16: 0/192</title></rect>
+<path d="M 1138.95 322.1 L 1145.85 329 L 1138.95 335.9 L 1132.05 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H24 · paired · both_whole · K16: 0/192</title></path>
+<circle cx="1138.95" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H24 · paired · both_whole · K16: 0/192</title></circle>
+<rect x="1145.29" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H24 · paired · both_whole · K24: 0/192</title></rect>
+<path d="M 1152.89 322.1 L 1159.79 329 L 1152.89 335.9 L 1145.99 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H24 · paired · both_whole · K24: 0/192</title></path>
+<circle cx="1152.89" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H24 · paired · both_whole · K24: 0/192</title></circle>
+<rect x="1159.24" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H24 · paired · both_whole · K32: 0/192</title></rect>
+<path d="M 1166.84 322.1 L 1173.74 329 L 1166.84 335.9 L 1159.94 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H24 · paired · both_whole · K32: 0/192</title></path>
+<circle cx="1166.84" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H24 · paired · both_whole · K32: 0/192</title></circle>
+<rect x="1187.14" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H24 · paired · both_whole · K48: 0/192</title></rect>
+<path d="M 1194.74 322.1 L 1201.64 329 L 1194.74 335.9 L 1187.84 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H24 · paired · both_whole · K48: 0/192</title></path>
+<circle cx="1194.74" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H24 · paired · both_whole · K48: 0/192</title></circle>
+<rect x="1215.03" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H24 · paired · both_whole · K64: 0/192</title></rect>
+<path d="M 1222.63 322.1 L 1229.53 329 L 1222.63 335.9 L 1215.73 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H24 · paired · both_whole · K64: 0/192</title></path>
+<circle cx="1222.63" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H24 · paired · both_whole · K64: 0/192</title></circle>
+<rect x="1270.82" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H24 · paired · both_whole · K96: 0/192</title></rect>
+<path d="M 1278.42 322.1 L 1285.32 329 L 1278.42 335.9 L 1271.52 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H24 · paired · both_whole · K96: 0/192</title></path>
+<circle cx="1278.42" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H24 · paired · both_whole · K96: 0/192</title></circle>
+<rect x="1326.61" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H24 · paired · both_whole · K128: 0/192</title></rect>
+<path d="M 1334.21 322.1 L 1341.11 329 L 1334.21 335.9 L 1327.31 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H24 · paired · both_whole · K128: 0/192</title></path>
+<circle cx="1334.21" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H24 · paired · both_whole · K128: 0/192</title></circle>
+<rect x="1382.4" y="321.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H24 · paired · both_whole · K160: 0/192</title></rect>
+<path d="M 1390 322.1 L 1396.9 329 L 1390 335.9 L 1383.1 329 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H24 · paired · both_whole · K160: 0/192</title></path>
+<circle cx="1390" cy="329" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H24 · paired · both_whole · K160: 0/192</title></circle>
+<rect x="1119" y="365" width="277" height="63" rx="5" fill="#f3f5f9" />
+<text x="1130" y="383" fill="#243246" font-size="11" font-weight="700">K128, точные числа</text>
+<rect x="1130.4" y="398.4" width="11.2" height="11.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none" />
+<text x="1146" y="408" fill="#184C95" font-size="11" font-weight="700">0/192</text>
+<path d="M 1208 399.1 L 1212.9 404 L 1208 408.9 L 1203.1 404 Z" stroke="#A74720" stroke-width="1.8" fill="none" />
+<text x="1218" y="408" fill="#A74720" font-size="11" font-weight="700">0/192</text>
+<circle cx="1286" cy="404" r="1" stroke="#107257" stroke-width="1.8" fill="none" />
+<text x="1296" y="408" fill="#107257" font-size="11" font-weight="700">0/192</text>
+<text x="1257.5" y="228" fill="#40556e" font-size="12" text-anchor="middle" font-weight="700">Ноль на всех измеренных K</text>
+<text x="45" y="442" fill="#243246" font-size="17" font-weight="700">Оба дальних бита верны (не полные решения)</text>
+<text x="49" y="470" fill="#243246" font-size="16" font-weight="700">H = 6</text>
+<rect x="75" y="494" width="277" height="127" fill="#fafbfd" />
+<line x1="75" y1="621" x2="352" y2="621" stroke="#8797ad" stroke-width="1.3" />
+<text x="71" y="625" fill="#53647c" font-size="10" text-anchor="end">0%</text>
+<line x1="75" y1="589.25" x2="352" y2="589.25" stroke="#e1e7ee" stroke-width="1" />
+<text x="71" y="593.25" fill="#53647c" font-size="10" text-anchor="end">25%</text>
+<line x1="75" y1="557.5" x2="352" y2="557.5" stroke="#e1e7ee" stroke-width="1" />
+<text x="71" y="561.5" fill="#53647c" font-size="10" text-anchor="end">50%</text>
+<line x1="75" y1="525.75" x2="352" y2="525.75" stroke="#e1e7ee" stroke-width="1" />
+<text x="71" y="529.75" fill="#53647c" font-size="10" text-anchor="end">75%</text>
+<line x1="75" y1="494" x2="352" y2="494" stroke="#e1e7ee" stroke-width="1" />
+<text x="71" y="498" fill="#53647c" font-size="10" text-anchor="end">100%</text>
+<line x1="81" y1="494" x2="81" y2="621" stroke="#edf1f7" stroke-width="1" />
+<text x="81" y="644" fill="#53647c" font-size="11" text-anchor="middle">8</text>
+<text x="108.89" y="644" fill="#53647c" font-size="11" text-anchor="middle">24</text>
+<line x1="122.84" y1="494" x2="122.84" y2="621" stroke="#edf1f7" stroke-width="1" />
+<text x="150.74" y="644" fill="#53647c" font-size="11" text-anchor="middle">48</text>
+<line x1="178.63" y1="494" x2="178.63" y2="621" stroke="#edf1f7" stroke-width="1" />
+<text x="178.63" y="644" fill="#53647c" font-size="11" text-anchor="middle">64</text>
+<line x1="234.42" y1="494" x2="234.42" y2="621" stroke="#edf1f7" stroke-width="1" />
+<text x="234.42" y="644" fill="#53647c" font-size="11" text-anchor="middle">96</text>
+<line x1="290.21" y1="487" x2="290.21" y2="626" stroke="#634586" stroke-width="1.65" stroke-dasharray="4 4" />
+<text x="290.21" y="644" fill="#533675" font-size="11" text-anchor="middle" font-weight="700">128</text>
+<line x1="346" y1="494" x2="346" y2="621" stroke="#edf1f7" stroke-width="1" />
+<text x="346" y="644" fill="#53647c" font-size="11" text-anchor="middle">160</text>
+<rect x="73.4" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H6 · paired · both_far · K8: 0/192</title></rect>
+<path d="M 81 606.16 L 87.9 613.06 L 81 619.96 L 74.1 613.06 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H6 · paired · both_far · K8: 12/192</title></path>
+<circle cx="81" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H6 · paired · both_far · K8: 0/192</title></circle>
+<rect x="87.35" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H6 · paired · both_far · K16: 0/192</title></rect>
+<path d="M 94.95 596.9 L 101.85 603.8 L 94.95 610.7 L 88.05 603.8 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H6 · paired · both_far · K16: 26/192</title></path>
+<circle cx="94.95" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H6 · paired · both_far · K16: 0/192</title></circle>
+<rect x="101.29" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H6 · paired · both_far · K24: 0/192</title></rect>
+<path d="M 108.89 589.63 L 115.79 596.53 L 108.89 603.43 L 101.99 596.53 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H6 · paired · both_far · K24: 37/192</title></path>
+<circle cx="108.89" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H6 · paired · both_far · K24: 0/192</title></circle>
+<rect x="115.24" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H6 · paired · both_far · K32: 0/192</title></rect>
+<path d="M 122.84 586.32 L 129.74 593.22 L 122.84 600.12 L 115.94 593.22 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H6 · paired · both_far · K32: 42/192</title></path>
+<circle cx="122.84" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H6 · paired · both_far · K32: 0/192</title></circle>
+<rect x="143.14" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H6 · paired · both_far · K48: 0/192</title></rect>
+<path d="M 150.74 588.96 L 157.64 595.86 L 150.74 602.76 L 143.84 595.86 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H6 · paired · both_far · K48: 38/192</title></path>
+<circle cx="150.74" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H6 · paired · both_far · K48: 0/192</title></circle>
+<rect x="171.03" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H6 · paired · both_far · K64: 0/192</title></rect>
+<path d="M 178.63 594.26 L 185.53 601.16 L 178.63 608.06 L 171.73 601.16 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H6 · paired · both_far · K64: 30/192</title></path>
+<circle cx="178.63" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H6 · paired · both_far · K64: 0/192</title></circle>
+<rect x="226.82" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H6 · paired · both_far · K96: 0/192</title></rect>
+<path d="M 234.42 590.95 L 241.32 597.85 L 234.42 604.75 L 227.52 597.85 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H6 · paired · both_far · K96: 35/192</title></path>
+<circle cx="234.42" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H6 · paired · both_far · K96: 0/192</title></circle>
+<rect x="282.61" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H6 · paired · both_far · K128: 0/192</title></rect>
+<path d="M 290.21 585.66 L 297.11 592.56 L 290.21 599.46 L 283.31 592.56 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H6 · paired · both_far · K128: 43/192</title></path>
+<circle cx="290.21" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H6 · paired · both_far · K128: 0/192</title></circle>
+<rect x="338.4" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H6 · paired · both_far · K160: 0/192</title></rect>
+<path d="M 346 590.29 L 352.9 597.19 L 346 604.09 L 339.1 597.19 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H6 · paired · both_far · K160: 36/192</title></path>
+<circle cx="346" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H6 · paired · both_far · K160: 0/192</title></circle>
+<rect x="75" y="657" width="277" height="63" rx="5" fill="#f3f5f9" />
+<text x="86" y="675" fill="#243246" font-size="11" font-weight="700">K128, точные числа</text>
+<rect x="86.4" y="690.4" width="11.2" height="11.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none" />
+<text x="102" y="700" fill="#184C95" font-size="11" font-weight="700">0/192</text>
+<path d="M 164 691.1 L 168.9 696 L 164 700.9 L 159.1 696 Z" stroke="#A74720" stroke-width="1.8" fill="none" />
+<text x="174" y="700" fill="#A74720" font-size="11" font-weight="700">43/192</text>
+<circle cx="242" cy="696" r="1" stroke="#107257" stroke-width="1.8" fill="none" />
+<text x="252" y="700" fill="#107257" font-size="11" font-weight="700">0/192</text>
+<text x="397" y="470" fill="#243246" font-size="16" font-weight="700">H = 12</text>
+<rect x="423" y="494" width="277" height="127" fill="#fafbfd" />
+<line x1="423" y1="621" x2="700" y2="621" stroke="#8797ad" stroke-width="1.3" />
+<text x="419" y="625" fill="#53647c" font-size="10" text-anchor="end">0%</text>
+<line x1="423" y1="589.25" x2="700" y2="589.25" stroke="#e1e7ee" stroke-width="1" />
+<text x="419" y="593.25" fill="#53647c" font-size="10" text-anchor="end">25%</text>
+<line x1="423" y1="557.5" x2="700" y2="557.5" stroke="#e1e7ee" stroke-width="1" />
+<text x="419" y="561.5" fill="#53647c" font-size="10" text-anchor="end">50%</text>
+<line x1="423" y1="525.75" x2="700" y2="525.75" stroke="#e1e7ee" stroke-width="1" />
+<text x="419" y="529.75" fill="#53647c" font-size="10" text-anchor="end">75%</text>
+<line x1="423" y1="494" x2="700" y2="494" stroke="#e1e7ee" stroke-width="1" />
+<text x="419" y="498" fill="#53647c" font-size="10" text-anchor="end">100%</text>
+<line x1="429" y1="494" x2="429" y2="621" stroke="#edf1f7" stroke-width="1" />
+<text x="429" y="644" fill="#53647c" font-size="11" text-anchor="middle">8</text>
+<text x="456.89" y="644" fill="#53647c" font-size="11" text-anchor="middle">24</text>
+<line x1="470.84" y1="494" x2="470.84" y2="621" stroke="#edf1f7" stroke-width="1" />
+<text x="498.74" y="644" fill="#53647c" font-size="11" text-anchor="middle">48</text>
+<line x1="526.63" y1="494" x2="526.63" y2="621" stroke="#edf1f7" stroke-width="1" />
+<text x="526.63" y="644" fill="#53647c" font-size="11" text-anchor="middle">64</text>
+<line x1="582.42" y1="494" x2="582.42" y2="621" stroke="#edf1f7" stroke-width="1" />
+<text x="582.42" y="644" fill="#53647c" font-size="11" text-anchor="middle">96</text>
+<line x1="638.21" y1="487" x2="638.21" y2="626" stroke="#634586" stroke-width="1.65" stroke-dasharray="4 4" />
+<text x="638.21" y="644" fill="#533675" font-size="11" text-anchor="middle" font-weight="700">128</text>
+<line x1="694" y1="494" x2="694" y2="621" stroke="#edf1f7" stroke-width="1" />
+<text x="694" y="644" fill="#53647c" font-size="11" text-anchor="middle">160</text>
+<rect x="421.4" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H12 · paired · both_far · K8: 0/192</title></rect>
+<path d="M 429 612.78 L 435.9 619.68 L 429 626.58 L 422.1 619.68 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H12 · paired · both_far · K8: 2/192</title></path>
+<circle cx="429" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H12 · paired · both_far · K8: 0/192</title></circle>
+<rect x="435.35" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H12 · paired · both_far · K16: 0/192</title></rect>
+<path d="M 442.95 596.24 L 449.85 603.14 L 442.95 610.04 L 436.05 603.14 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H12 · paired · both_far · K16: 27/192</title></path>
+<circle cx="442.95" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H12 · paired · both_far · K16: 0/192</title></circle>
+<rect x="449.29" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H12 · paired · both_far · K24: 0/192</title></rect>
+<path d="M 456.89 585.66 L 463.79 592.56 L 456.89 599.46 L 449.99 592.56 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H12 · paired · both_far · K24: 43/192</title></path>
+<circle cx="456.89" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H12 · paired · both_far · K24: 0/192</title></circle>
+<rect x="463.24" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H12 · paired · both_far · K32: 0/192</title></rect>
+<path d="M 470.84 590.95 L 477.74 597.85 L 470.84 604.75 L 463.94 597.85 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H12 · paired · both_far · K32: 35/192</title></path>
+<circle cx="470.84" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H12 · paired · both_far · K32: 0/192</title></circle>
+<rect x="491.14" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H12 · paired · both_far · K48: 0/192</title></rect>
+<path d="M 498.74 591.61 L 505.64 598.51 L 498.74 605.41 L 491.84 598.51 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H12 · paired · both_far · K48: 34/192</title></path>
+<circle cx="498.74" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H12 · paired · both_far · K48: 0/192</title></circle>
+<rect x="519.03" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H12 · paired · both_far · K64: 0/192</title></rect>
+<path d="M 526.63 594.26 L 533.53 601.16 L 526.63 608.06 L 519.73 601.16 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H12 · paired · both_far · K64: 30/192</title></path>
+<circle cx="526.63" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H12 · paired · both_far · K64: 0/192</title></circle>
+<rect x="574.82" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H12 · paired · both_far · K96: 0/192</title></rect>
+<path d="M 582.42 585.66 L 589.32 592.56 L 582.42 599.46 L 575.52 592.56 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H12 · paired · both_far · K96: 43/192</title></path>
+<circle cx="582.42" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H12 · paired · both_far · K96: 0/192</title></circle>
+<rect x="630.61" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H12 · paired · both_far · K128: 0/192</title></rect>
+<path d="M 638.21 582.35 L 645.11 589.25 L 638.21 596.15 L 631.31 589.25 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H12 · paired · both_far · K128: 48/192</title></path>
+<circle cx="638.21" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H12 · paired · both_far · K128: 0/192</title></circle>
+<rect x="686.4" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H12 · paired · both_far · K160: 0/192</title></rect>
+<path d="M 694 592.93 L 700.9 599.83 L 694 606.73 L 687.1 599.83 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H12 · paired · both_far · K160: 32/192</title></path>
+<circle cx="694" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H12 · paired · both_far · K160: 0/192</title></circle>
+<rect x="423" y="657" width="277" height="63" rx="5" fill="#f3f5f9" />
+<text x="434" y="675" fill="#243246" font-size="11" font-weight="700">K128, точные числа</text>
+<rect x="434.4" y="690.4" width="11.2" height="11.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none" />
+<text x="450" y="700" fill="#184C95" font-size="11" font-weight="700">0/192</text>
+<path d="M 512 691.1 L 516.9 696 L 512 700.9 L 507.1 696 Z" stroke="#A74720" stroke-width="1.8" fill="none" />
+<text x="522" y="700" fill="#A74720" font-size="11" font-weight="700">48/192</text>
+<circle cx="590" cy="696" r="1" stroke="#107257" stroke-width="1.8" fill="none" />
+<text x="600" y="700" fill="#107257" font-size="11" font-weight="700">0/192</text>
+<text x="745" y="470" fill="#243246" font-size="16" font-weight="700">H = 18</text>
+<rect x="771" y="494" width="277" height="127" fill="#fafbfd" />
+<line x1="771" y1="621" x2="1048" y2="621" stroke="#8797ad" stroke-width="1.3" />
+<text x="767" y="625" fill="#53647c" font-size="10" text-anchor="end">0%</text>
+<line x1="771" y1="589.25" x2="1048" y2="589.25" stroke="#e1e7ee" stroke-width="1" />
+<text x="767" y="593.25" fill="#53647c" font-size="10" text-anchor="end">25%</text>
+<line x1="771" y1="557.5" x2="1048" y2="557.5" stroke="#e1e7ee" stroke-width="1" />
+<text x="767" y="561.5" fill="#53647c" font-size="10" text-anchor="end">50%</text>
+<line x1="771" y1="525.75" x2="1048" y2="525.75" stroke="#e1e7ee" stroke-width="1" />
+<text x="767" y="529.75" fill="#53647c" font-size="10" text-anchor="end">75%</text>
+<line x1="771" y1="494" x2="1048" y2="494" stroke="#e1e7ee" stroke-width="1" />
+<text x="767" y="498" fill="#53647c" font-size="10" text-anchor="end">100%</text>
+<line x1="777" y1="494" x2="777" y2="621" stroke="#edf1f7" stroke-width="1" />
+<text x="777" y="644" fill="#53647c" font-size="11" text-anchor="middle">8</text>
+<text x="804.89" y="644" fill="#53647c" font-size="11" text-anchor="middle">24</text>
+<line x1="818.84" y1="494" x2="818.84" y2="621" stroke="#edf1f7" stroke-width="1" />
+<text x="846.74" y="644" fill="#53647c" font-size="11" text-anchor="middle">48</text>
+<line x1="874.63" y1="494" x2="874.63" y2="621" stroke="#edf1f7" stroke-width="1" />
+<text x="874.63" y="644" fill="#53647c" font-size="11" text-anchor="middle">64</text>
+<line x1="930.42" y1="494" x2="930.42" y2="621" stroke="#edf1f7" stroke-width="1" />
+<text x="930.42" y="644" fill="#53647c" font-size="11" text-anchor="middle">96</text>
+<line x1="986.21" y1="487" x2="986.21" y2="626" stroke="#634586" stroke-width="1.65" stroke-dasharray="4 4" />
+<text x="986.21" y="644" fill="#533675" font-size="11" text-anchor="middle" font-weight="700">128</text>
+<line x1="1042" y1="494" x2="1042" y2="621" stroke="#edf1f7" stroke-width="1" />
+<text x="1042" y="644" fill="#53647c" font-size="11" text-anchor="middle">160</text>
+<rect x="769.4" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H18 · paired · both_far · K8: 0/192</title></rect>
+<path d="M 777 612.78 L 783.9 619.68 L 777 626.58 L 770.1 619.68 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H18 · paired · both_far · K8: 2/192</title></path>
+<circle cx="777" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H18 · paired · both_far · K8: 0/192</title></circle>
+<rect x="783.35" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H18 · paired · both_far · K16: 0/192</title></rect>
+<path d="M 790.95 589.63 L 797.85 596.53 L 790.95 603.43 L 784.05 596.53 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H18 · paired · both_far · K16: 37/192</title></path>
+<circle cx="790.95" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H18 · paired · both_far · K16: 0/192</title></circle>
+<rect x="797.29" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H18 · paired · both_far · K24: 0/192</title></rect>
+<path d="M 804.89 591.61 L 811.79 598.51 L 804.89 605.41 L 797.99 598.51 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H18 · paired · both_far · K24: 34/192</title></path>
+<circle cx="804.89" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H18 · paired · both_far · K24: 0/192</title></circle>
+<rect x="811.24" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H18 · paired · both_far · K32: 0/192</title></rect>
+<path d="M 818.84 587.64 L 825.74 594.54 L 818.84 601.44 L 811.94 594.54 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H18 · paired · both_far · K32: 40/192</title></path>
+<circle cx="818.84" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H18 · paired · both_far · K32: 0/192</title></circle>
+<rect x="839.14" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H18 · paired · both_far · K48: 0/192</title></rect>
+<path d="M 846.74 592.27 L 853.64 599.17 L 846.74 606.07 L 839.84 599.17 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H18 · paired · both_far · K48: 33/192</title></path>
+<circle cx="846.74" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H18 · paired · both_far · K48: 0/192</title></circle>
+<rect x="867.03" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H18 · paired · both_far · K64: 0/192</title></rect>
+<path d="M 874.63 591.61 L 881.53 598.51 L 874.63 605.41 L 867.73 598.51 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H18 · paired · both_far · K64: 34/192</title></path>
+<circle cx="874.63" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H18 · paired · both_far · K64: 0/192</title></circle>
+<rect x="922.82" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H18 · paired · both_far · K96: 0/192</title></rect>
+<path d="M 930.42 585.66 L 937.32 592.56 L 930.42 599.46 L 923.52 592.56 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H18 · paired · both_far · K96: 43/192</title></path>
+<circle cx="930.42" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H18 · paired · both_far · K96: 0/192</title></circle>
+<rect x="978.61" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H18 · paired · both_far · K128: 0/192</title></rect>
+<path d="M 986.21 586.32 L 993.11 593.22 L 986.21 600.12 L 979.31 593.22 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H18 · paired · both_far · K128: 42/192</title></path>
+<circle cx="986.21" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H18 · paired · both_far · K128: 0/192</title></circle>
+<rect x="1034.4" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H18 · paired · both_far · K160: 0/192</title></rect>
+<path d="M 1042 587.64 L 1048.9 594.54 L 1042 601.44 L 1035.1 594.54 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H18 · paired · both_far · K160: 40/192</title></path>
+<circle cx="1042" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H18 · paired · both_far · K160: 0/192</title></circle>
+<rect x="771" y="657" width="277" height="63" rx="5" fill="#f3f5f9" />
+<text x="782" y="675" fill="#243246" font-size="11" font-weight="700">K128, точные числа</text>
+<rect x="782.4" y="690.4" width="11.2" height="11.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none" />
+<text x="798" y="700" fill="#184C95" font-size="11" font-weight="700">0/192</text>
+<path d="M 860 691.1 L 864.9 696 L 860 700.9 L 855.1 696 Z" stroke="#A74720" stroke-width="1.8" fill="none" />
+<text x="870" y="700" fill="#A74720" font-size="11" font-weight="700">42/192</text>
+<circle cx="938" cy="696" r="1" stroke="#107257" stroke-width="1.8" fill="none" />
+<text x="948" y="700" fill="#107257" font-size="11" font-weight="700">0/192</text>
+<text x="1093" y="470" fill="#243246" font-size="16" font-weight="700">H = 24</text>
+<rect x="1119" y="494" width="277" height="127" fill="#fafbfd" />
+<line x1="1119" y1="621" x2="1396" y2="621" stroke="#8797ad" stroke-width="1.3" />
+<text x="1115" y="625" fill="#53647c" font-size="10" text-anchor="end">0%</text>
+<line x1="1119" y1="589.25" x2="1396" y2="589.25" stroke="#e1e7ee" stroke-width="1" />
+<text x="1115" y="593.25" fill="#53647c" font-size="10" text-anchor="end">25%</text>
+<line x1="1119" y1="557.5" x2="1396" y2="557.5" stroke="#e1e7ee" stroke-width="1" />
+<text x="1115" y="561.5" fill="#53647c" font-size="10" text-anchor="end">50%</text>
+<line x1="1119" y1="525.75" x2="1396" y2="525.75" stroke="#e1e7ee" stroke-width="1" />
+<text x="1115" y="529.75" fill="#53647c" font-size="10" text-anchor="end">75%</text>
+<line x1="1119" y1="494" x2="1396" y2="494" stroke="#e1e7ee" stroke-width="1" />
+<text x="1115" y="498" fill="#53647c" font-size="10" text-anchor="end">100%</text>
+<line x1="1125" y1="494" x2="1125" y2="621" stroke="#edf1f7" stroke-width="1" />
+<text x="1125" y="644" fill="#53647c" font-size="11" text-anchor="middle">8</text>
+<text x="1152.89" y="644" fill="#53647c" font-size="11" text-anchor="middle">24</text>
+<line x1="1166.84" y1="494" x2="1166.84" y2="621" stroke="#edf1f7" stroke-width="1" />
+<text x="1194.74" y="644" fill="#53647c" font-size="11" text-anchor="middle">48</text>
+<line x1="1222.63" y1="494" x2="1222.63" y2="621" stroke="#edf1f7" stroke-width="1" />
+<text x="1222.63" y="644" fill="#53647c" font-size="11" text-anchor="middle">64</text>
+<line x1="1278.42" y1="494" x2="1278.42" y2="621" stroke="#edf1f7" stroke-width="1" />
+<text x="1278.42" y="644" fill="#53647c" font-size="11" text-anchor="middle">96</text>
+<line x1="1334.21" y1="487" x2="1334.21" y2="626" stroke="#634586" stroke-width="1.65" stroke-dasharray="4 4" />
+<text x="1334.21" y="644" fill="#533675" font-size="11" text-anchor="middle" font-weight="700">128</text>
+<line x1="1390" y1="494" x2="1390" y2="621" stroke="#edf1f7" stroke-width="1" />
+<text x="1390" y="644" fill="#53647c" font-size="11" text-anchor="middle">160</text>
+<rect x="1117.4" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H24 · paired · both_far · K8: 0/192</title></rect>
+<path d="M 1125 612.78 L 1131.9 619.68 L 1125 626.58 L 1118.1 619.68 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H24 · paired · both_far · K8: 2/192</title></path>
+<circle cx="1125" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H24 · paired · both_far · K8: 0/192</title></circle>
+<rect x="1131.35" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H24 · paired · both_far · K16: 0/192</title></rect>
+<path d="M 1138.95 597.56 L 1145.85 604.46 L 1138.95 611.36 L 1132.05 604.46 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H24 · paired · both_far · K16: 25/192</title></path>
+<circle cx="1138.95" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H24 · paired · both_far · K16: 0/192</title></circle>
+<rect x="1145.29" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H24 · paired · both_far · K24: 0/192</title></rect>
+<path d="M 1152.89 592.93 L 1159.79 599.83 L 1152.89 606.73 L 1145.99 599.83 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H24 · paired · both_far · K24: 32/192</title></path>
+<circle cx="1152.89" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H24 · paired · both_far · K24: 0/192</title></circle>
+<rect x="1159.24" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H24 · paired · both_far · K32: 0/192</title></rect>
+<path d="M 1166.84 593.59 L 1173.74 600.49 L 1166.84 607.39 L 1159.94 600.49 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H24 · paired · both_far · K32: 31/192</title></path>
+<circle cx="1166.84" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H24 · paired · both_far · K32: 0/192</title></circle>
+<rect x="1187.14" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H24 · paired · both_far · K48: 0/192</title></rect>
+<path d="M 1194.74 588.3 L 1201.64 595.2 L 1194.74 602.1 L 1187.84 595.2 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H24 · paired · both_far · K48: 39/192</title></path>
+<circle cx="1194.74" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H24 · paired · both_far · K48: 0/192</title></circle>
+<rect x="1215.03" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H24 · paired · both_far · K64: 0/192</title></rect>
+<path d="M 1222.63 587.64 L 1229.53 594.54 L 1222.63 601.44 L 1215.73 594.54 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H24 · paired · both_far · K64: 40/192</title></path>
+<circle cx="1222.63" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H24 · paired · both_far · K64: 0/192</title></circle>
+<rect x="1270.82" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H24 · paired · both_far · K96: 0/192</title></rect>
+<path d="M 1278.42 595.58 L 1285.32 602.48 L 1278.42 609.38 L 1271.52 602.48 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H24 · paired · both_far · K96: 28/192</title></path>
+<circle cx="1278.42" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H24 · paired · both_far · K96: 0/192</title></circle>
+<rect x="1326.61" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H24 · paired · both_far · K128: 0/192</title></rect>
+<path d="M 1334.21 588.3 L 1341.11 595.2 L 1334.21 602.1 L 1327.31 595.2 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H24 · paired · both_far · K128: 39/192</title></path>
+<circle cx="1334.21" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H24 · paired · both_far · K128: 0/192</title></circle>
+<rect x="1382.4" y="613.4" width="15.2" height="15.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none"><title>Graph STRM · chain-H24 · paired · both_far · K160: 0/192</title></rect>
+<path d="M 1390 590.95 L 1396.9 597.85 L 1390 604.75 L 1383.1 597.85 Z" stroke="#A74720" stroke-width="1.8" fill="none"><title>Graph Attention EBR · chain-H24 · paired · both_far · K160: 35/192</title></path>
+<circle cx="1390" cy="621" r="3" stroke="#107257" stroke-width="1.8" fill="none"><title>One-state InfiLoop-style adaptation · chain-H24 · paired · both_far · K160: 0/192</title></circle>
+<rect x="1119" y="657" width="277" height="63" rx="5" fill="#f3f5f9" />
+<text x="1130" y="675" fill="#243246" font-size="11" font-weight="700">K128, точные числа</text>
+<rect x="1130.4" y="690.4" width="11.2" height="11.2" rx="1.5" stroke="#184C95" stroke-width="1.8" fill="none" />
+<text x="1146" y="700" fill="#184C95" font-size="11" font-weight="700">0/192</text>
+<path d="M 1208 691.1 L 1212.9 696 L 1208 700.9 L 1203.1 696 Z" stroke="#A74720" stroke-width="1.8" fill="none" />
+<text x="1218" y="700" fill="#A74720" font-size="11" font-weight="700">39/192</text>
+<circle cx="1286" cy="696" r="1" stroke="#107257" stroke-width="1.8" fill="none" />
+<text x="1296" y="700" fill="#107257" font-size="11" font-weight="700">0/192</text>
+<text x="725" y="749" fill="#243246" font-size="12" text-anchor="middle">Реальные шаги K · только 9 измеренных точек</text>
+<text x="44" y="774" fill="#465970" font-size="11">192 пары на длину: обе версии должны быть верны. Результаты разных длин не объединяем.</text>
+</g></svg>
