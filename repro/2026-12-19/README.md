@@ -18,3 +18,5 @@ Python 3 + NumPy is enough for the standalone grading scripts. Run them from the
 - [E11 through 512 steps: curves, raw trajectories, source and verifier](e11-steps-512/README.md)
 
 - [R25 STRM: initialization, example presentation and recurrence controls](r25-strm-causal-controls/README.md)
+
+- [R25 from-scratch two-seed anchor: all plots, metrics, and raw predictions](r25-two-seed-anchor/README.md)

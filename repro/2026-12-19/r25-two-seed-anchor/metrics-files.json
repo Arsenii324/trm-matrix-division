@@ -1,0 +1,22 @@
+[
+  {
+    "file": "metrics.csv.gz",
+    "uncompressed_sha256": "306237a2c7e23afd719f3f7eb2dd301cda76d410b0082034cc6e0f0f49dc211b",
+    "size": 334085
+  },
+  {
+    "file": "matched-width.csv.gz",
+    "uncompressed_sha256": "dea20565113ba3f521c0ec2b483f9832dac7842a6391e85c9c22c62b2a5bfb6e",
+    "size": 2160
+  },
+  {
+    "file": "native-work.csv.gz",
+    "uncompressed_sha256": "0e8e30530a4310ea534089595419ead4bc346481dee8b1c654c52e18fd0a24c5",
+    "size": 2942
+  },
+  {
+    "file": "temporal-pairs.csv.gz",
+    "uncompressed_sha256": "07116060efce3cb5472be44e6ec624b1ac9e1b1a4bf987c2cd1c79c134fa34af",
+    "size": 29920
+  }
+]

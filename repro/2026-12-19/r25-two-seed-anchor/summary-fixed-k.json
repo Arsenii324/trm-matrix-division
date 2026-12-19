@@ -1,0 +1,3559 @@
+{
+  "chain_main_width_fixed_fit_counts": {
+    "(12, 128, 'attention', '29')": {
+      "both_far": 19,
+      "both_far_flip": 35,
+      "both_whole": 0
+    },
+    "(12, 128, 'attention', '53')": {
+      "both_far": 17,
+      "both_far_flip": 38,
+      "both_whole": 0
+    },
+    "(12, 128, 'pairs', '29')": {
+      "both_far": 30,
+      "both_far_flip": 30,
+      "both_whole": 29
+    },
+    "(12, 128, 'pairs', '53')": {
+      "both_far": 31,
+      "both_far_flip": 31,
+      "both_whole": 20
+    },
+    "(12, 128, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(12, 128, 'strm', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(12, 160, 'attention', '29')": {
+      "both_far": 19,
+      "both_far_flip": 40,
+      "both_whole": 0
+    },
+    "(12, 160, 'attention', '53')": {
+      "both_far": 22,
+      "both_far_flip": 43,
+      "both_whole": 0
+    },
+    "(12, 160, 'pairs', '29')": {
+      "both_far": 30,
+      "both_far_flip": 30,
+      "both_whole": 30
+    },
+    "(12, 160, 'pairs', '53')": {
+      "both_far": 30,
+      "both_far_flip": 31,
+      "both_whole": 18
+    },
+    "(12, 160, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(12, 160, 'strm', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(12, 32, 'attention', '29')": {
+      "both_far": 17,
+      "both_far_flip": 31,
+      "both_whole": 0
+    },
+    "(12, 32, 'attention', '53')": {
+      "both_far": 27,
+      "both_far_flip": 47,
+      "both_whole": 0
+    },
+    "(12, 32, 'pairs', '29')": {
+      "both_far": 13,
+      "both_far_flip": 13,
+      "both_whole": 9
+    },
+    "(12, 32, 'pairs', '53')": {
+      "both_far": 9,
+      "both_far_flip": 9,
+      "both_whole": 2
+    },
+    "(12, 32, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(12, 32, 'strm', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(12, 64, 'attention', '29')": {
+      "both_far": 17,
+      "both_far_flip": 25,
+      "both_whole": 0
+    },
+    "(12, 64, 'attention', '53')": {
+      "both_far": 16,
+      "both_far_flip": 40,
+      "both_whole": 0
+    },
+    "(12, 64, 'pairs', '29')": {
+      "both_far": 17,
+      "both_far_flip": 17,
+      "both_whole": 17
+    },
+    "(12, 64, 'pairs', '53')": {
+      "both_far": 23,
+      "both_far_flip": 23,
+      "both_whole": 15
+    },
+    "(12, 64, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(12, 64, 'strm', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(18, 128, 'attention', '29')": {
+      "both_far": 16,
+      "both_far_flip": 33,
+      "both_whole": 0
+    },
+    "(18, 128, 'attention', '53')": {
+      "both_far": 16,
+      "both_far_flip": 36,
+      "both_whole": 0
+    },
+    "(18, 128, 'pairs', '29')": {
+      "both_far": 7,
+      "both_far_flip": 7,
+      "both_whole": 5
+    },
+    "(18, 128, 'pairs', '53')": {
+      "both_far": 6,
+      "both_far_flip": 6,
+      "both_whole": 2
+    },
+    "(18, 128, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(18, 128, 'strm', '53')": {
+      "both_far": 0,
+      "both_far_flip": 1,
+      "both_whole": 0
+    },
+    "(18, 160, 'attention', '29')": {
+      "both_far": 17,
+      "both_far_flip": 35,
+      "both_whole": 0
+    },
+    "(18, 160, 'attention', '53')": {
+      "both_far": 12,
+      "both_far_flip": 32,
+      "both_whole": 0
+    },
+    "(18, 160, 'pairs', '29')": {
+      "both_far": 8,
+      "both_far_flip": 8,
+      "both_whole": 7
+    },
+    "(18, 160, 'pairs', '53')": {
+      "both_far": 8,
+      "both_far_flip": 8,
+      "both_whole": 2
+    },
+    "(18, 160, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(18, 160, 'strm', '53')": {
+      "both_far": 0,
+      "both_far_flip": 1,
+      "both_whole": 0
+    },
+    "(18, 32, 'attention', '29')": {
+      "both_far": 7,
+      "both_far_flip": 18,
+      "both_whole": 0
+    },
+    "(18, 32, 'attention', '53')": {
+      "both_far": 15,
+      "both_far_flip": 35,
+      "both_whole": 0
+    },
+    "(18, 32, 'pairs', '29')": {
+      "both_far": 1,
+      "both_far_flip": 1,
+      "both_whole": 0
+    },
+    "(18, 32, 'pairs', '53')": {
+      "both_far": 2,
+      "both_far_flip": 2,
+      "both_whole": 0
+    },
+    "(18, 32, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(18, 32, 'strm', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(18, 64, 'attention', '29')": {
+      "both_far": 13,
+      "both_far_flip": 31,
+      "both_whole": 0
+    },
+    "(18, 64, 'attention', '53')": {
+      "both_far": 25,
+      "both_far_flip": 44,
+      "both_whole": 0
+    },
+    "(18, 64, 'pairs', '29')": {
+      "both_far": 1,
+      "both_far_flip": 1,
+      "both_whole": 1
+    },
+    "(18, 64, 'pairs', '53')": {
+      "both_far": 2,
+      "both_far_flip": 2,
+      "both_whole": 0
+    },
+    "(18, 64, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(18, 64, 'strm', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(24, 128, 'attention', '29')": {
+      "both_far": 15,
+      "both_far_flip": 35,
+      "both_whole": 0
+    },
+    "(24, 128, 'attention', '53')": {
+      "both_far": 23,
+      "both_far_flip": 47,
+      "both_whole": 0
+    },
+    "(24, 128, 'pairs', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(24, 128, 'pairs', '53')": {
+      "both_far": 2,
+      "both_far_flip": 2,
+      "both_whole": 0
+    },
+    "(24, 128, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(24, 128, 'strm', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(24, 160, 'attention', '29')": {
+      "both_far": 14,
+      "both_far_flip": 33,
+      "both_whole": 0
+    },
+    "(24, 160, 'attention', '53')": {
+      "both_far": 21,
+      "both_far_flip": 41,
+      "both_whole": 0
+    },
+    "(24, 160, 'pairs', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(24, 160, 'pairs', '53')": {
+      "both_far": 2,
+      "both_far_flip": 2,
+      "both_whole": 0
+    },
+    "(24, 160, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(24, 160, 'strm', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(24, 32, 'attention', '29')": {
+      "both_far": 19,
+      "both_far_flip": 29,
+      "both_whole": 0
+    },
+    "(24, 32, 'attention', '53')": {
+      "both_far": 18,
+      "both_far_flip": 45,
+      "both_whole": 0
+    },
+    "(24, 32, 'pairs', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(24, 32, 'pairs', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(24, 32, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(24, 32, 'strm', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(24, 64, 'attention', '29')": {
+      "both_far": 16,
+      "both_far_flip": 41,
+      "both_whole": 0
+    },
+    "(24, 64, 'attention', '53')": {
+      "both_far": 24,
+      "both_far_flip": 37,
+      "both_whole": 0
+    },
+    "(24, 64, 'pairs', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(24, 64, 'pairs', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(24, 64, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(24, 64, 'strm', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(30, 128, 'attention', '29')": {
+      "both_far": 18,
+      "both_far_flip": 34,
+      "both_whole": 0
+    },
+    "(30, 128, 'attention', '53')": {
+      "both_far": 26,
+      "both_far_flip": 43,
+      "both_whole": 0
+    },
+    "(30, 128, 'pairs', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(30, 128, 'pairs', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(30, 128, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(30, 128, 'strm', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(30, 160, 'attention', '29')": {
+      "both_far": 15,
+      "both_far_flip": 41,
+      "both_whole": 0
+    },
+    "(30, 160, 'attention', '53')": {
+      "both_far": 16,
+      "both_far_flip": 33,
+      "both_whole": 0
+    },
+    "(30, 160, 'pairs', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(30, 160, 'pairs', '53')": {
+      "both_far": 1,
+      "both_far_flip": 1,
+      "both_whole": 0
+    },
+    "(30, 160, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(30, 160, 'strm', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(30, 32, 'attention', '29')": {
+      "both_far": 9,
+      "both_far_flip": 26,
+      "both_whole": 0
+    },
+    "(30, 32, 'attention', '53')": {
+      "both_far": 16,
+      "both_far_flip": 32,
+      "both_whole": 0
+    },
+    "(30, 32, 'pairs', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(30, 32, 'pairs', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(30, 32, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(30, 32, 'strm', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(30, 64, 'attention', '29')": {
+      "both_far": 9,
+      "both_far_flip": 31,
+      "both_whole": 0
+    },
+    "(30, 64, 'attention', '53')": {
+      "both_far": 24,
+      "both_far_flip": 45,
+      "both_whole": 0
+    },
+    "(30, 64, 'pairs', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(30, 64, 'pairs', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(30, 64, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(30, 64, 'strm', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(36, 128, 'attention', '29')": {
+      "both_far": 19,
+      "both_far_flip": 39,
+      "both_whole": 0
+    },
+    "(36, 128, 'attention', '53')": {
+      "both_far": 18,
+      "both_far_flip": 40,
+      "both_whole": 0
+    },
+    "(36, 128, 'pairs', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(36, 128, 'pairs', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(36, 128, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(36, 128, 'strm', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(36, 160, 'attention', '29')": {
+      "both_far": 17,
+      "both_far_flip": 47,
+      "both_whole": 0
+    },
+    "(36, 160, 'attention', '53')": {
+      "both_far": 17,
+      "both_far_flip": 33,
+      "both_whole": 0
+    },
+    "(36, 160, 'pairs', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(36, 160, 'pairs', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(36, 160, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(36, 160, 'strm', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(36, 32, 'attention', '29')": {
+      "both_far": 8,
+      "both_far_flip": 16,
+      "both_whole": 0
+    },
+    "(36, 32, 'attention', '53')": {
+      "both_far": 23,
+      "both_far_flip": 36,
+      "both_whole": 0
+    },
+    "(36, 32, 'pairs', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(36, 32, 'pairs', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(36, 32, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(36, 32, 'strm', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(36, 64, 'attention', '29')": {
+      "both_far": 11,
+      "both_far_flip": 19,
+      "both_whole": 0
+    },
+    "(36, 64, 'attention', '53')": {
+      "both_far": 14,
+      "both_far_flip": 26,
+      "both_whole": 0
+    },
+    "(36, 64, 'pairs', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(36, 64, 'pairs', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(36, 64, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(36, 64, 'strm', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(48, 128, 'attention', '29')": {
+      "both_far": 17,
+      "both_far_flip": 39,
+      "both_whole": 0
+    },
+    "(48, 128, 'attention', '53')": {
+      "both_far": 26,
+      "both_far_flip": 48,
+      "both_whole": 0
+    },
+    "(48, 128, 'pairs', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(48, 128, 'pairs', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(48, 128, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(48, 128, 'strm', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(48, 160, 'attention', '29')": {
+      "both_far": 19,
+      "both_far_flip": 36,
+      "both_whole": 0
+    },
+    "(48, 160, 'attention', '53')": {
+      "both_far": 21,
+      "both_far_flip": 44,
+      "both_whole": 0
+    },
+    "(48, 160, 'pairs', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(48, 160, 'pairs', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(48, 160, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(48, 160, 'strm', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(48, 32, 'attention', '29')": {
+      "both_far": 14,
+      "both_far_flip": 23,
+      "both_whole": 0
+    },
+    "(48, 32, 'attention', '53')": {
+      "both_far": 21,
+      "both_far_flip": 49,
+      "both_whole": 0
+    },
+    "(48, 32, 'pairs', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(48, 32, 'pairs', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(48, 32, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(48, 32, 'strm', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(48, 64, 'attention', '29')": {
+      "both_far": 18,
+      "both_far_flip": 34,
+      "both_whole": 0
+    },
+    "(48, 64, 'attention', '53')": {
+      "both_far": 19,
+      "both_far_flip": 40,
+      "both_whole": 0
+    },
+    "(48, 64, 'pairs', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(48, 64, 'pairs', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(48, 64, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(48, 64, 'strm', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(6, 128, 'attention', '29')": {
+      "both_far": 20,
+      "both_far_flip": 37,
+      "both_whole": 0
+    },
+    "(6, 128, 'attention', '53')": {
+      "both_far": 18,
+      "both_far_flip": 34,
+      "both_whole": 0
+    },
+    "(6, 128, 'pairs', '29')": {
+      "both_far": 122,
+      "both_far_flip": 122,
+      "both_whole": 122
+    },
+    "(6, 128, 'pairs', '53')": {
+      "both_far": 107,
+      "both_far_flip": 107,
+      "both_whole": 103
+    },
+    "(6, 128, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(6, 128, 'strm', '53')": {
+      "both_far": 6,
+      "both_far_flip": 8,
+      "both_whole": 1
+    },
+    "(6, 160, 'attention', '29')": {
+      "both_far": 19,
+      "both_far_flip": 37,
+      "both_whole": 0
+    },
+    "(6, 160, 'attention', '53')": {
+      "both_far": 21,
+      "both_far_flip": 45,
+      "both_whole": 0
+    },
+    "(6, 160, 'pairs', '29')": {
+      "both_far": 123,
+      "both_far_flip": 123,
+      "both_whole": 123
+    },
+    "(6, 160, 'pairs', '53')": {
+      "both_far": 108,
+      "both_far_flip": 108,
+      "both_whole": 105
+    },
+    "(6, 160, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(6, 160, 'strm', '53')": {
+      "both_far": 6,
+      "both_far_flip": 8,
+      "both_whole": 1
+    },
+    "(6, 32, 'attention', '29')": {
+      "both_far": 17,
+      "both_far_flip": 33,
+      "both_whole": 0
+    },
+    "(6, 32, 'attention', '53')": {
+      "both_far": 23,
+      "both_far_flip": 38,
+      "both_whole": 0
+    },
+    "(6, 32, 'pairs', '29')": {
+      "both_far": 126,
+      "both_far_flip": 126,
+      "both_whole": 126
+    },
+    "(6, 32, 'pairs', '53')": {
+      "both_far": 101,
+      "both_far_flip": 101,
+      "both_whole": 101
+    },
+    "(6, 32, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(6, 32, 'strm', '53')": {
+      "both_far": 1,
+      "both_far_flip": 1,
+      "both_whole": 0
+    },
+    "(6, 64, 'attention', '29')": {
+      "both_far": 16,
+      "both_far_flip": 38,
+      "both_whole": 0
+    },
+    "(6, 64, 'attention', '53')": {
+      "both_far": 12,
+      "both_far_flip": 32,
+      "both_whole": 0
+    },
+    "(6, 64, 'pairs', '29')": {
+      "both_far": 121,
+      "both_far_flip": 121,
+      "both_whole": 121
+    },
+    "(6, 64, 'pairs', '53')": {
+      "both_far": 101,
+      "both_far_flip": 101,
+      "both_whole": 99
+    },
+    "(6, 64, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(6, 64, 'strm', '53')": {
+      "both_far": 11,
+      "both_far_flip": 14,
+      "both_whole": 3
+    },
+    "(64, 128, 'attention', '29')": {
+      "both_far": 21,
+      "both_far_flip": 42,
+      "both_whole": 0
+    },
+    "(64, 128, 'attention', '53')": {
+      "both_far": 9,
+      "both_far_flip": 27,
+      "both_whole": 0
+    },
+    "(64, 128, 'pairs', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(64, 128, 'pairs', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(64, 128, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(64, 128, 'strm', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(64, 160, 'attention', '29')": {
+      "both_far": 13,
+      "both_far_flip": 32,
+      "both_whole": 0
+    },
+    "(64, 160, 'attention', '53')": {
+      "both_far": 13,
+      "both_far_flip": 39,
+      "both_whole": 0
+    },
+    "(64, 160, 'pairs', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(64, 160, 'pairs', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(64, 160, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(64, 160, 'strm', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(64, 32, 'attention', '29')": {
+      "both_far": 12,
+      "both_far_flip": 27,
+      "both_whole": 0
+    },
+    "(64, 32, 'attention', '53')": {
+      "both_far": 7,
+      "both_far_flip": 24,
+      "both_whole": 0
+    },
+    "(64, 32, 'pairs', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(64, 32, 'pairs', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(64, 32, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(64, 32, 'strm', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(64, 64, 'attention', '29')": {
+      "both_far": 19,
+      "both_far_flip": 38,
+      "both_whole": 0
+    },
+    "(64, 64, 'attention', '53')": {
+      "both_far": 16,
+      "both_far_flip": 32,
+      "both_whole": 0
+    },
+    "(64, 64, 'pairs', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(64, 64, 'pairs', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(64, 64, 'strm', '29')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    },
+    "(64, 64, 'strm', '53')": {
+      "both_far": 0,
+      "both_far_flip": 0,
+      "both_whole": 0
+    }
+  },
+  "metrics_sha": "306237a2c7e23afd719f3f7eb2dd301cda76d410b0082034cc6e0f0f49dc211b",
+  "random_eq_m_fixed_fit_counts": {
+    "(12, 0, 128, 'attention', '29')": [
+      0,
+      576,
+      [
+        [
+          18,
+          0
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          24,
+          0
+        ]
+      ]
+    ],
+    "(12, 0, 128, 'attention', '53')": [
+      0,
+      576,
+      [
+        [
+          18,
+          0
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          24,
+          0
+        ]
+      ]
+    ],
+    "(12, 0, 128, 'pairs', '29')": [
+      6,
+      576,
+      [
+        [
+          18,
+          3
+        ],
+        [
+          21,
+          2
+        ],
+        [
+          24,
+          1
+        ]
+      ]
+    ],
+    "(12, 0, 128, 'pairs', '53')": [
+      1,
+      576,
+      [
+        [
+          18,
+          1
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          24,
+          0
+        ]
+      ]
+    ],
+    "(12, 0, 128, 'strm', '29')": [
+      0,
+      576,
+      [
+        [
+          18,
+          0
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          24,
+          0
+        ]
+      ]
+    ],
+    "(12, 0, 128, 'strm', '53')": [
+      0,
+      576,
+      [
+        [
+          18,
+          0
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          24,
+          0
+        ]
+      ]
+    ],
+    "(12, 0, 160, 'attention', '29')": [
+      0,
+      576,
+      [
+        [
+          18,
+          0
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          24,
+          0
+        ]
+      ]
+    ],
+    "(12, 0, 160, 'attention', '53')": [
+      0,
+      576,
+      [
+        [
+          18,
+          0
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          24,
+          0
+        ]
+      ]
+    ],
+    "(12, 0, 160, 'pairs', '29')": [
+      6,
+      576,
+      [
+        [
+          18,
+          3
+        ],
+        [
+          21,
+          2
+        ],
+        [
+          24,
+          1
+        ]
+      ]
+    ],
+    "(12, 0, 160, 'pairs', '53')": [
+      1,
+      576,
+      [
+        [
+          18,
+          1
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          24,
+          0
+        ]
+      ]
+    ],
+    "(12, 0, 160, 'strm', '29')": [
+      0,
+      576,
+      [
+        [
+          18,
+          0
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          24,
+          0
+        ]
+      ]
+    ],
+    "(12, 0, 160, 'strm', '53')": [
+      0,
+      576,
+      [
+        [
+          18,
+          0
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          24,
+          0
+        ]
+      ]
+    ],
+    "(12, 0, 32, 'attention', '29')": [
+      0,
+      576,
+      [
+        [
+          18,
+          0
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          24,
+          0
+        ]
+      ]
+    ],
+    "(12, 0, 32, 'attention', '53')": [
+      0,
+      576,
+      [
+        [
+          18,
+          0
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          24,
+          0
+        ]
+      ]
+    ],
+    "(12, 0, 32, 'pairs', '29')": [
+      7,
+      576,
+      [
+        [
+          18,
+          4
+        ],
+        [
+          21,
+          2
+        ],
+        [
+          24,
+          1
+        ]
+      ]
+    ],
+    "(12, 0, 32, 'pairs', '53')": [
+      0,
+      576,
+      [
+        [
+          18,
+          0
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          24,
+          0
+        ]
+      ]
+    ],
+    "(12, 0, 32, 'strm', '29')": [
+      0,
+      576,
+      [
+        [
+          18,
+          0
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          24,
+          0
+        ]
+      ]
+    ],
+    "(12, 0, 32, 'strm', '53')": [
+      0,
+      576,
+      [
+        [
+          18,
+          0
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          24,
+          0
+        ]
+      ]
+    ],
+    "(12, 0, 64, 'attention', '29')": [
+      0,
+      576,
+      [
+        [
+          18,
+          0
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          24,
+          0
+        ]
+      ]
+    ],
+    "(12, 0, 64, 'attention', '53')": [
+      0,
+      576,
+      [
+        [
+          18,
+          0
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          24,
+          0
+        ]
+      ]
+    ],
+    "(12, 0, 64, 'pairs', '29')": [
+      6,
+      576,
+      [
+        [
+          18,
+          3
+        ],
+        [
+          21,
+          2
+        ],
+        [
+          24,
+          1
+        ]
+      ]
+    ],
+    "(12, 0, 64, 'pairs', '53')": [
+      1,
+      576,
+      [
+        [
+          18,
+          1
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          24,
+          0
+        ]
+      ]
+    ],
+    "(12, 0, 64, 'strm', '29')": [
+      0,
+      576,
+      [
+        [
+          18,
+          0
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          24,
+          0
+        ]
+      ]
+    ],
+    "(12, 0, 64, 'strm', '53')": [
+      0,
+      576,
+      [
+        [
+          18,
+          0
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          24,
+          0
+        ]
+      ]
+    ],
+    "(12, 4, 128, 'attention', '29')": [
+      1,
+      576,
+      [
+        [
+          18,
+          0
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          24,
+          1
+        ]
+      ]
+    ],
+    "(12, 4, 128, 'attention', '53')": [
+      4,
+      576,
+      [
+        [
+          18,
+          3
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          24,
+          0
+        ]
+      ]
+    ],
+    "(12, 4, 128, 'pairs', '29')": [
+      519,
+      576,
+      [
+        [
+          18,
+          164
+        ],
+        [
+          21,
+          176
+        ],
+        [
+          24,
+          179
+        ]
+      ]
+    ],
+    "(12, 4, 128, 'pairs', '53')": [
+      512,
+      576,
+      [
+        [
+          18,
+          166
+        ],
+        [
+          21,
+          172
+        ],
+        [
+          24,
+          174
+        ]
+      ]
+    ],
+    "(12, 4, 128, 'strm', '29')": [
+      271,
+      576,
+      [
+        [
+          18,
+          73
+        ],
+        [
+          21,
+          97
+        ],
+        [
+          24,
+          101
+        ]
+      ]
+    ],
+    "(12, 4, 128, 'strm', '53')": [
+      461,
+      576,
+      [
+        [
+          18,
+          149
+        ],
+        [
+          21,
+          151
+        ],
+        [
+          24,
+          161
+        ]
+      ]
+    ],
+    "(12, 4, 160, 'attention', '29')": [
+      2,
+      576,
+      [
+        [
+          18,
+          1
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          24,
+          0
+        ]
+      ]
+    ],
+    "(12, 4, 160, 'attention', '53')": [
+      2,
+      576,
+      [
+        [
+          18,
+          1
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          24,
+          1
+        ]
+      ]
+    ],
+    "(12, 4, 160, 'pairs', '29')": [
+      519,
+      576,
+      [
+        [
+          18,
+          164
+        ],
+        [
+          21,
+          176
+        ],
+        [
+          24,
+          179
+        ]
+      ]
+    ],
+    "(12, 4, 160, 'pairs', '53')": [
+      512,
+      576,
+      [
+        [
+          18,
+          166
+        ],
+        [
+          21,
+          172
+        ],
+        [
+          24,
+          174
+        ]
+      ]
+    ],
+    "(12, 4, 160, 'strm', '29')": [
+      264,
+      576,
+      [
+        [
+          18,
+          70
+        ],
+        [
+          21,
+          95
+        ],
+        [
+          24,
+          99
+        ]
+      ]
+    ],
+    "(12, 4, 160, 'strm', '53')": [
+      459,
+      576,
+      [
+        [
+          18,
+          147
+        ],
+        [
+          21,
+          151
+        ],
+        [
+          24,
+          161
+        ]
+      ]
+    ],
+    "(12, 4, 32, 'attention', '29')": [
+      1,
+      576,
+      [
+        [
+          18,
+          1
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          24,
+          0
+        ]
+      ]
+    ],
+    "(12, 4, 32, 'attention', '53')": [
+      1,
+      576,
+      [
+        [
+          18,
+          0
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          24,
+          1
+        ]
+      ]
+    ],
+    "(12, 4, 32, 'pairs', '29')": [
+      517,
+      576,
+      [
+        [
+          18,
+          164
+        ],
+        [
+          21,
+          173
+        ],
+        [
+          24,
+          180
+        ]
+      ]
+    ],
+    "(12, 4, 32, 'pairs', '53')": [
+      513,
+      576,
+      [
+        [
+          18,
+          167
+        ],
+        [
+          21,
+          170
+        ],
+        [
+          24,
+          176
+        ]
+      ]
+    ],
+    "(12, 4, 32, 'strm', '29')": [
+      309,
+      576,
+      [
+        [
+          18,
+          82
+        ],
+        [
+          21,
+          105
+        ],
+        [
+          24,
+          122
+        ]
+      ]
+    ],
+    "(12, 4, 32, 'strm', '53')": [
+      409,
+      576,
+      [
+        [
+          18,
+          127
+        ],
+        [
+          21,
+          142
+        ],
+        [
+          24,
+          140
+        ]
+      ]
+    ],
+    "(12, 4, 64, 'attention', '29')": [
+      1,
+      576,
+      [
+        [
+          18,
+          0
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          24,
+          0
+        ]
+      ]
+    ],
+    "(12, 4, 64, 'attention', '53')": [
+      2,
+      576,
+      [
+        [
+          18,
+          0
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          24,
+          2
+        ]
+      ]
+    ],
+    "(12, 4, 64, 'pairs', '29')": [
+      519,
+      576,
+      [
+        [
+          18,
+          164
+        ],
+        [
+          21,
+          177
+        ],
+        [
+          24,
+          178
+        ]
+      ]
+    ],
+    "(12, 4, 64, 'pairs', '53')": [
+      514,
+      576,
+      [
+        [
+          18,
+          166
+        ],
+        [
+          21,
+          173
+        ],
+        [
+          24,
+          175
+        ]
+      ]
+    ],
+    "(12, 4, 64, 'strm', '29')": [
+      311,
+      576,
+      [
+        [
+          18,
+          86
+        ],
+        [
+          21,
+          106
+        ],
+        [
+          24,
+          119
+        ]
+      ]
+    ],
+    "(12, 4, 64, 'strm', '53')": [
+      449,
+      576,
+      [
+        [
+          18,
+          140
+        ],
+        [
+          21,
+          150
+        ],
+        [
+          24,
+          159
+        ]
+      ]
+    ],
+    "(12, 8, 128, 'attention', '29')": [
+      36,
+      576,
+      [
+        [
+          18,
+          12
+        ],
+        [
+          21,
+          12
+        ],
+        [
+          24,
+          12
+        ]
+      ]
+    ],
+    "(12, 8, 128, 'attention', '53')": [
+      38,
+      576,
+      [
+        [
+          18,
+          14
+        ],
+        [
+          21,
+          11
+        ],
+        [
+          24,
+          13
+        ]
+      ]
+    ],
+    "(12, 8, 128, 'pairs', '29')": [
+      575,
+      576,
+      [
+        [
+          18,
+          191
+        ],
+        [
+          21,
+          192
+        ],
+        [
+          24,
+          192
+        ]
+      ]
+    ],
+    "(12, 8, 128, 'pairs', '53')": [
+      575,
+      576,
+      [
+        [
+          18,
+          191
+        ],
+        [
+          21,
+          192
+        ],
+        [
+          24,
+          192
+        ]
+      ]
+    ],
+    "(12, 8, 128, 'strm', '29')": [
+      489,
+      576,
+      [
+        [
+          18,
+          154
+        ],
+        [
+          21,
+          162
+        ],
+        [
+          24,
+          173
+        ]
+      ]
+    ],
+    "(12, 8, 128, 'strm', '53')": [
+      553,
+      576,
+      [
+        [
+          18,
+          185
+        ],
+        [
+          21,
+          182
+        ],
+        [
+          24,
+          186
+        ]
+      ]
+    ],
+    "(12, 8, 160, 'attention', '29')": [
+      34,
+      576,
+      [
+        [
+          18,
+          9
+        ],
+        [
+          21,
+          13
+        ],
+        [
+          24,
+          12
+        ]
+      ]
+    ],
+    "(12, 8, 160, 'attention', '53')": [
+      25,
+      576,
+      [
+        [
+          18,
+          5
+        ],
+        [
+          21,
+          17
+        ],
+        [
+          24,
+          3
+        ]
+      ]
+    ],
+    "(12, 8, 160, 'pairs', '29')": [
+      575,
+      576,
+      [
+        [
+          18,
+          191
+        ],
+        [
+          21,
+          192
+        ],
+        [
+          24,
+          192
+        ]
+      ]
+    ],
+    "(12, 8, 160, 'pairs', '53')": [
+      575,
+      576,
+      [
+        [
+          18,
+          191
+        ],
+        [
+          21,
+          192
+        ],
+        [
+          24,
+          192
+        ]
+      ]
+    ],
+    "(12, 8, 160, 'strm', '29')": [
+      485,
+      576,
+      [
+        [
+          18,
+          152
+        ],
+        [
+          21,
+          161
+        ],
+        [
+          24,
+          172
+        ]
+      ]
+    ],
+    "(12, 8, 160, 'strm', '53')": [
+      553,
+      576,
+      [
+        [
+          18,
+          185
+        ],
+        [
+          21,
+          182
+        ],
+        [
+          24,
+          186
+        ]
+      ]
+    ],
+    "(12, 8, 32, 'attention', '29')": [
+      40,
+      576,
+      [
+        [
+          18,
+          13
+        ],
+        [
+          21,
+          16
+        ],
+        [
+          24,
+          11
+        ]
+      ]
+    ],
+    "(12, 8, 32, 'attention', '53')": [
+      41,
+      576,
+      [
+        [
+          18,
+          16
+        ],
+        [
+          21,
+          11
+        ],
+        [
+          24,
+          14
+        ]
+      ]
+    ],
+    "(12, 8, 32, 'pairs', '29')": [
+      575,
+      576,
+      [
+        [
+          18,
+          191
+        ],
+        [
+          21,
+          192
+        ],
+        [
+          24,
+          192
+        ]
+      ]
+    ],
+    "(12, 8, 32, 'pairs', '53')": [
+      575,
+      576,
+      [
+        [
+          18,
+          191
+        ],
+        [
+          21,
+          192
+        ],
+        [
+          24,
+          192
+        ]
+      ]
+    ],
+    "(12, 8, 32, 'strm', '29')": [
+      501,
+      576,
+      [
+        [
+          18,
+          160
+        ],
+        [
+          21,
+          168
+        ],
+        [
+          24,
+          173
+        ]
+      ]
+    ],
+    "(12, 8, 32, 'strm', '53')": [
+      552,
+      576,
+      [
+        [
+          18,
+          183
+        ],
+        [
+          21,
+          182
+        ],
+        [
+          24,
+          187
+        ]
+      ]
+    ],
+    "(12, 8, 64, 'attention', '29')": [
+      37,
+      576,
+      [
+        [
+          18,
+          12
+        ],
+        [
+          21,
+          14
+        ],
+        [
+          24,
+          11
+        ]
+      ]
+    ],
+    "(12, 8, 64, 'attention', '53')": [
+      41,
+      576,
+      [
+        [
+          18,
+          9
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          24,
+          10
+        ]
+      ]
+    ],
+    "(12, 8, 64, 'pairs', '29')": [
+      575,
+      576,
+      [
+        [
+          18,
+          191
+        ],
+        [
+          21,
+          192
+        ],
+        [
+          24,
+          192
+        ]
+      ]
+    ],
+    "(12, 8, 64, 'pairs', '53')": [
+      575,
+      576,
+      [
+        [
+          18,
+          191
+        ],
+        [
+          21,
+          192
+        ],
+        [
+          24,
+          192
+        ]
+      ]
+    ],
+    "(12, 8, 64, 'strm', '29')": [
+      500,
+      576,
+      [
+        [
+          18,
+          158
+        ],
+        [
+          21,
+          170
+        ],
+        [
+          24,
+          172
+        ]
+      ]
+    ],
+    "(12, 8, 64, 'strm', '53')": [
+      556,
+      576,
+      [
+        [
+          18,
+          186
+        ],
+        [
+          21,
+          183
+        ],
+        [
+          24,
+          187
+        ]
+      ]
+    ],
+    "(24, 0, 128, 'attention', '29')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 0, 128, 'attention', '53')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 0, 128, 'pairs', '29')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 0, 128, 'pairs', '53')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 0, 128, 'strm', '29')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 0, 128, 'strm', '53')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 0, 160, 'attention', '29')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 0, 160, 'attention', '53')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 0, 160, 'pairs', '29')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 0, 160, 'pairs', '53')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 0, 160, 'strm', '29')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 0, 160, 'strm', '53')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 0, 32, 'attention', '29')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 0, 32, 'attention', '53')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 0, 32, 'pairs', '29')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 0, 32, 'pairs', '53')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 0, 32, 'strm', '29')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 0, 32, 'strm', '53')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 0, 64, 'attention', '29')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 0, 64, 'attention', '53')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 0, 64, 'pairs', '29')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 0, 64, 'pairs', '53')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 0, 64, 'strm', '29')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 0, 64, 'strm', '53')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 16, 128, 'attention', '29')": [
+      3,
+      576,
+      [
+        [
+          36,
+          2
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          1
+        ]
+      ]
+    ],
+    "(24, 16, 128, 'attention', '53')": [
+      1,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          1
+        ]
+      ]
+    ],
+    "(24, 16, 128, 'pairs', '29')": [
+      574,
+      576,
+      [
+        [
+          36,
+          192
+        ],
+        [
+          42,
+          190
+        ],
+        [
+          48,
+          192
+        ]
+      ]
+    ],
+    "(24, 16, 128, 'pairs', '53')": [
+      571,
+      576,
+      [
+        [
+          36,
+          190
+        ],
+        [
+          42,
+          189
+        ],
+        [
+          48,
+          192
+        ]
+      ]
+    ],
+    "(24, 16, 128, 'strm', '29')": [
+      401,
+      576,
+      [
+        [
+          36,
+          123
+        ],
+        [
+          42,
+          129
+        ],
+        [
+          48,
+          149
+        ]
+      ]
+    ],
+    "(24, 16, 128, 'strm', '53')": [
+      512,
+      576,
+      [
+        [
+          36,
+          159
+        ],
+        [
+          42,
+          173
+        ],
+        [
+          48,
+          180
+        ]
+      ]
+    ],
+    "(24, 16, 160, 'attention', '29')": [
+      4,
+      576,
+      [
+        [
+          36,
+          1
+        ],
+        [
+          42,
+          1
+        ],
+        [
+          48,
+          2
+        ]
+      ]
+    ],
+    "(24, 16, 160, 'attention', '53')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 16, 160, 'pairs', '29')": [
+      574,
+      576,
+      [
+        [
+          36,
+          192
+        ],
+        [
+          42,
+          190
+        ],
+        [
+          48,
+          192
+        ]
+      ]
+    ],
+    "(24, 16, 160, 'pairs', '53')": [
+      571,
+      576,
+      [
+        [
+          36,
+          190
+        ],
+        [
+          42,
+          189
+        ],
+        [
+          48,
+          192
+        ]
+      ]
+    ],
+    "(24, 16, 160, 'strm', '29')": [
+      385,
+      576,
+      [
+        [
+          36,
+          121
+        ],
+        [
+          42,
+          120
+        ],
+        [
+          48,
+          144
+        ]
+      ]
+    ],
+    "(24, 16, 160, 'strm', '53')": [
+      510,
+      576,
+      [
+        [
+          36,
+          158
+        ],
+        [
+          42,
+          173
+        ],
+        [
+          48,
+          179
+        ]
+      ]
+    ],
+    "(24, 16, 32, 'attention', '29')": [
+      1,
+      576,
+      [
+        [
+          36,
+          1
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 16, 32, 'attention', '53')": [
+      5,
+      576,
+      [
+        [
+          36,
+          2
+        ],
+        [
+          42,
+          1
+        ],
+        [
+          48,
+          2
+        ]
+      ]
+    ],
+    "(24, 16, 32, 'pairs', '29')": [
+      574,
+      576,
+      [
+        [
+          36,
+          192
+        ],
+        [
+          42,
+          190
+        ],
+        [
+          48,
+          192
+        ]
+      ]
+    ],
+    "(24, 16, 32, 'pairs', '53')": [
+      571,
+      576,
+      [
+        [
+          36,
+          190
+        ],
+        [
+          42,
+          189
+        ],
+        [
+          48,
+          192
+        ]
+      ]
+    ],
+    "(24, 16, 32, 'strm', '29')": [
+      434,
+      576,
+      [
+        [
+          36,
+          128
+        ],
+        [
+          42,
+          144
+        ],
+        [
+          48,
+          162
+        ]
+      ]
+    ],
+    "(24, 16, 32, 'strm', '53')": [
+      526,
+      576,
+      [
+        [
+          36,
+          167
+        ],
+        [
+          42,
+          176
+        ],
+        [
+          48,
+          183
+        ]
+      ]
+    ],
+    "(24, 16, 64, 'attention', '29')": [
+      1,
+      576,
+      [
+        [
+          36,
+          1
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 16, 64, 'attention', '53')": [
+      2,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          1
+        ],
+        [
+          48,
+          1
+        ]
+      ]
+    ],
+    "(24, 16, 64, 'pairs', '29')": [
+      574,
+      576,
+      [
+        [
+          36,
+          192
+        ],
+        [
+          42,
+          190
+        ],
+        [
+          48,
+          192
+        ]
+      ]
+    ],
+    "(24, 16, 64, 'pairs', '53')": [
+      571,
+      576,
+      [
+        [
+          36,
+          190
+        ],
+        [
+          42,
+          189
+        ],
+        [
+          48,
+          192
+        ]
+      ]
+    ],
+    "(24, 16, 64, 'strm', '29')": [
+      424,
+      576,
+      [
+        [
+          36,
+          130
+        ],
+        [
+          42,
+          136
+        ],
+        [
+          48,
+          158
+        ]
+      ]
+    ],
+    "(24, 16, 64, 'strm', '53')": [
+      521,
+      576,
+      [
+        [
+          36,
+          163
+        ],
+        [
+          42,
+          176
+        ],
+        [
+          48,
+          182
+        ]
+      ]
+    ],
+    "(24, 8, 128, 'attention', '29')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 8, 128, 'attention', '53')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 8, 128, 'pairs', '29')": [
+      446,
+      576,
+      [
+        [
+          36,
+          129
+        ],
+        [
+          42,
+          147
+        ],
+        [
+          48,
+          170
+        ]
+      ]
+    ],
+    "(24, 8, 128, 'pairs', '53')": [
+      422,
+      576,
+      [
+        [
+          36,
+          121
+        ],
+        [
+          42,
+          134
+        ],
+        [
+          48,
+          167
+        ]
+      ]
+    ],
+    "(24, 8, 128, 'strm', '29')": [
+      130,
+      576,
+      [
+        [
+          36,
+          20
+        ],
+        [
+          42,
+          43
+        ],
+        [
+          48,
+          67
+        ]
+      ]
+    ],
+    "(24, 8, 128, 'strm', '53')": [
+      389,
+      576,
+      [
+        [
+          36,
+          111
+        ],
+        [
+          42,
+          132
+        ],
+        [
+          48,
+          146
+        ]
+      ]
+    ],
+    "(24, 8, 160, 'attention', '29')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 8, 160, 'attention', '53')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 8, 160, 'pairs', '29')": [
+      446,
+      576,
+      [
+        [
+          36,
+          129
+        ],
+        [
+          42,
+          147
+        ],
+        [
+          48,
+          170
+        ]
+      ]
+    ],
+    "(24, 8, 160, 'pairs', '53')": [
+      421,
+      576,
+      [
+        [
+          36,
+          121
+        ],
+        [
+          42,
+          133
+        ],
+        [
+          48,
+          167
+        ]
+      ]
+    ],
+    "(24, 8, 160, 'strm', '29')": [
+      115,
+      576,
+      [
+        [
+          36,
+          22
+        ],
+        [
+          42,
+          34
+        ],
+        [
+          48,
+          59
+        ]
+      ]
+    ],
+    "(24, 8, 160, 'strm', '53')": [
+      388,
+      576,
+      [
+        [
+          36,
+          110
+        ],
+        [
+          42,
+          131
+        ],
+        [
+          48,
+          147
+        ]
+      ]
+    ],
+    "(24, 8, 32, 'attention', '29')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 8, 32, 'attention', '53')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 8, 32, 'pairs', '29')": [
+      443,
+      576,
+      [
+        [
+          36,
+          126
+        ],
+        [
+          42,
+          147
+        ],
+        [
+          48,
+          170
+        ]
+      ]
+    ],
+    "(24, 8, 32, 'pairs', '53')": [
+      422,
+      576,
+      [
+        [
+          36,
+          120
+        ],
+        [
+          42,
+          135
+        ],
+        [
+          48,
+          167
+        ]
+      ]
+    ],
+    "(24, 8, 32, 'strm', '29')": [
+      162,
+      576,
+      [
+        [
+          36,
+          30
+        ],
+        [
+          42,
+          56
+        ],
+        [
+          48,
+          76
+        ]
+      ]
+    ],
+    "(24, 8, 32, 'strm', '53')": [
+      356,
+      576,
+      [
+        [
+          36,
+          89
+        ],
+        [
+          42,
+          124
+        ],
+        [
+          48,
+          143
+        ]
+      ]
+    ],
+    "(24, 8, 64, 'attention', '29')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 8, 64, 'attention', '53')": [
+      0,
+      576,
+      [
+        [
+          36,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          48,
+          0
+        ]
+      ]
+    ],
+    "(24, 8, 64, 'pairs', '29')": [
+      447,
+      576,
+      [
+        [
+          36,
+          130
+        ],
+        [
+          42,
+          147
+        ],
+        [
+          48,
+          170
+        ]
+      ]
+    ],
+    "(24, 8, 64, 'pairs', '53')": [
+      426,
+      576,
+      [
+        [
+          36,
+          123
+        ],
+        [
+          42,
+          135
+        ],
+        [
+          48,
+          168
+        ]
+      ]
+    ],
+    "(24, 8, 64, 'strm', '29')": [
+      165,
+      576,
+      [
+        [
+          36,
+          30
+        ],
+        [
+          42,
+          54
+        ],
+        [
+          48,
+          81
+        ]
+      ]
+    ],
+    "(24, 8, 64, 'strm', '53')": [
+      382,
+      576,
+      [
+        [
+          36,
+          102
+        ],
+        [
+          42,
+          134
+        ],
+        [
+          48,
+          146
+        ]
+      ]
+    ]
+  }
+}
