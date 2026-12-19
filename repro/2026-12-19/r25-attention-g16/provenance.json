@@ -1,0 +1,82 @@
+{
+  "data": [
+    {
+      "cases": 48,
+      "export": "inputs/train-m36.npz",
+      "full_bank_sha256": "15928e57b2a42459790f61f1d8886cbf56f4a65670cbb0f8b039ff23cacf6631",
+      "m": 36,
+      "role": "train",
+      "sha256": "c90b656a0dfd4434b277f7ac4fa3b411643576a0ba87e2d24d3f7c8e7a3f0b18"
+    },
+    {
+      "cases": 48,
+      "export": "inputs/train-m42.npz",
+      "full_bank_sha256": "bba66b478181a18dc2d8dac9b75e8afc06ddec2e9930947935ac2b0d43926565",
+      "m": 42,
+      "role": "train",
+      "sha256": "86bd0c47e8437117c338935b9c3c8538d646f1f2afb33e54c73d2477959a082b"
+    },
+    {
+      "cases": 48,
+      "export": "inputs/train-m48.npz",
+      "full_bank_sha256": "4d91fcdeeb7f43f484a21175ba9a5ccafa242c3dca98150f6b723a1b9a95ba6c",
+      "m": 48,
+      "role": "train",
+      "sha256": "93fabd66abd75de12e3cbef9921e31b83da1b651b17bf5b494d893299b45a1ac"
+    },
+    {
+      "cases": 48,
+      "export": "inputs/dev-m36.npz",
+      "full_bank_sha256": "471ee4c3861de24c77e26cd6d77ba7e6f809a1ee6b0c133ec833134ffa956c60",
+      "m": 36,
+      "role": "dev",
+      "sha256": "ba1aad2a6d4b297d8b390914dce1f454c0525821c83815ec79aa57bbb0af84b7"
+    },
+    {
+      "cases": 48,
+      "export": "inputs/dev-m42.npz",
+      "full_bank_sha256": "824c0cb0361ee18f9377240e1ef5cf02185feb8642b22dbe3832871c89f2247a",
+      "m": 42,
+      "role": "dev",
+      "sha256": "e053baa2500e2a93c8187881d8ef51e6496d42703933dd78fd8245b482e54912"
+    },
+    {
+      "cases": 48,
+      "export": "inputs/dev-m48.npz",
+      "full_bank_sha256": "48d6f2a3c50050a7eb00ef9de7602490e7dae252f0e645f1527f019317b3722c",
+      "m": 48,
+      "role": "dev",
+      "sha256": "db4ce203d08b538a7202f9f3eb41470cc40bce5a694b5ee807824308102366e6"
+    }
+  ],
+  "frozen_observer_alpha": 64,
+  "native_source_pub_sha256": "6f9f83cc1a68f596de99e9793f73ebcb3939aa4372a46c4effbef1f593997141",
+  "only_config_delta": {
+    "grad_cycles": [
+      8,
+      16
+    ]
+  },
+  "optimizer_cpu_seconds_i1280": {
+    "G16": 728.24,
+    "G8": 662.986
+  },
+  "paired_geometry_not_independent_per_age_or_cap": true,
+  "raw_files": 16,
+  "role": "TRAIN/DEV previously measured; no held",
+  "same_init_tensor_sha256": "32490b685159debbfa2f052fb42efe8f3f09ea30d461f5596d61ddd8ba4302cb",
+  "source_result_sha256": {
+    "R25-ATT-G16-TERMINAL-FINDINGS.json": "914cde488db055df29b032c02c68d086c845fb422a4d69eb043a0b4dda9775e1",
+    "cold/i1280/COLD.json": "21549d9d44dcb5581c7bd156f4fb2dbbec90d2799628df97a396928b57938b05",
+    "execution/COMPLETE.json": "9a7b5ad3d6d0572bfe9a56f3638f759767c6e95fca129ce10d6959ea0e1c0f33",
+    "paired/i1280.json": "4783fb948fdfb05d528d1c6b159b74f9da63a46f8255b72cb3c6f015d995f517"
+  },
+  "stored_words": 69120,
+  "tape_sha256": "403a1c5faf434198760e4db9314785c1d4ba995d7825d59e7230d36bc2984b70",
+  "task": "fixed n24/W81 noiseless synthetic demonstration only",
+  "train_K": [
+    28,
+    36
+  ],
+  "train_batch": 8
+}
