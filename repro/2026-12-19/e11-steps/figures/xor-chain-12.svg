@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="575" viewBox="0 0 920 575">
+<rect width="920" height="575" rx="0" fill="#ffffff"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="48" y="44" text-anchor="start" font-size="30" fill="#19283c" font-weight="700">3-XORSAT: цепочка из 12 уравнений</text>
+<text x="48" y="75" text-anchor="start" font-size="17" fill="#485a6f" font-weight="400">Доля пар, где оба полных ответа удовлетворяют своим уравнениям</text>
+<line x1="51" y1="111" x2="82" y2="111" stroke="#184B8C" stroke-width="3.7" stroke-dasharray=""/>
+<text x="90" y="117" text-anchor="start" font-size="16" fill="#19283c" font-weight="400">STRM</text>
+<line x1="227" y1="111" x2="258" y2="111" stroke="#A23F14" stroke-width="3.7" stroke-dasharray="9 5"/>
+<text x="266" y="117" text-anchor="start" font-size="16" fill="#19283c" font-weight="400">EBR с вниманием</text>
+<line x1="471" y1="111" x2="502" y2="111" stroke="#14806D" stroke-width="3.7" stroke-dasharray="2 5"/>
+<text x="510" y="117" text-anchor="start" font-size="16" fill="#19283c" font-weight="400">Парный EBR</text>
+<line x1="90" y1="449.0" x2="874" y2="449.0" stroke="#DBE3EC" stroke-width="1" stroke-dasharray=""/>
+<text x="80" y="454.0" text-anchor="end" font-size="14" fill="#566779" font-weight="400">0%</text>
+<line x1="90" y1="389.6" x2="874" y2="389.6" stroke="#DBE3EC" stroke-width="1" stroke-dasharray=""/>
+<text x="80" y="394.6" text-anchor="end" font-size="14" fill="#566779" font-weight="400">20%</text>
+<line x1="90" y1="330.2" x2="874" y2="330.2" stroke="#DBE3EC" stroke-width="1" stroke-dasharray=""/>
+<text x="80" y="335.2" text-anchor="end" font-size="14" fill="#566779" font-weight="400">40%</text>
+<line x1="90" y1="270.8" x2="874" y2="270.8" stroke="#DBE3EC" stroke-width="1" stroke-dasharray=""/>
+<text x="80" y="275.8" text-anchor="end" font-size="14" fill="#566779" font-weight="400">60%</text>
+<line x1="90" y1="211.39999999999998" x2="874" y2="211.39999999999998" stroke="#DBE3EC" stroke-width="1" stroke-dasharray=""/>
+<text x="80" y="216.39999999999998" text-anchor="end" font-size="14" fill="#566779" font-weight="400">80%</text>
+<line x1="90" y1="152.0" x2="874" y2="152.0" stroke="#DBE3EC" stroke-width="1" stroke-dasharray=""/>
+<text x="80" y="157.0" text-anchor="end" font-size="14" fill="#566779" font-weight="400">100%</text>
+<line x1="90" y1="152" x2="90" y2="449" stroke="#93A3B5" stroke-width="1" stroke-dasharray=""/>
+<line x1="90" y1="449" x2="874" y2="449" stroke="#93A3B5" stroke-width="1" stroke-dasharray=""/>
+<line x1="90.0" y1="449" x2="90.0" y2="453" stroke="#93A3B5" stroke-width="1" stroke-dasharray=""/>
+<text x="90.0" y="472" text-anchor="middle" font-size="14" fill="#566779" font-weight="400">1</text>
+<line x1="177.11111111111111" y1="449" x2="177.11111111111111" y2="453" stroke="#93A3B5" stroke-width="1" stroke-dasharray=""/>
+<text x="177.11111111111111" y="472" text-anchor="middle" font-size="14" fill="#566779" font-weight="400">8</text>
+<line x1="276.66666666666663" y1="449" x2="276.66666666666663" y2="453" stroke="#93A3B5" stroke-width="1" stroke-dasharray=""/>
+<text x="276.66666666666663" y="472" text-anchor="middle" font-size="14" fill="#566779" font-weight="400">16</text>
+<line x1="376.22222222222223" y1="449" x2="376.22222222222223" y2="453" stroke="#93A3B5" stroke-width="1" stroke-dasharray=""/>
+<text x="376.22222222222223" y="472" text-anchor="middle" font-size="14" fill="#566779" font-weight="400">24</text>
+<line x1="475.77777777777777" y1="449" x2="475.77777777777777" y2="453" stroke="#93A3B5" stroke-width="1" stroke-dasharray=""/>
+<text x="475.77777777777777" y="472" text-anchor="middle" font-size="14" fill="#566779" font-weight="400">32</text>
+<line x1="575.3333333333333" y1="449" x2="575.3333333333333" y2="453" stroke="#93A3B5" stroke-width="1" stroke-dasharray=""/>
+<text x="575.3333333333333" y="472" text-anchor="middle" font-size="14" fill="#566779" font-weight="400">40</text>
+<line x1="674.8888888888889" y1="449" x2="674.8888888888889" y2="453" stroke="#93A3B5" stroke-width="1" stroke-dasharray=""/>
+<text x="674.8888888888889" y="472" text-anchor="middle" font-size="14" fill="#566779" font-weight="400">48</text>
+<line x1="774.4444444444445" y1="449" x2="774.4444444444445" y2="453" stroke="#93A3B5" stroke-width="1" stroke-dasharray=""/>
+<text x="774.4444444444445" y="472" text-anchor="middle" font-size="14" fill="#566779" font-weight="400">56</text>
+<line x1="874.0" y1="449" x2="874.0" y2="453" stroke="#93A3B5" stroke-width="1" stroke-dasharray=""/>
+<text x="874.0" y="472" text-anchor="middle" font-size="14" fill="#566779" font-weight="400">64</text>
+<polyline points="90.00,449.00 102.44,449.00 114.89,449.00 127.33,449.00 139.78,449.00 152.22,449.00 164.67,449.00 177.11,449.00 189.56,449.00 202.00,449.00 214.44,449.00 226.89,447.45 239.33,391.77 251.78,314.42 264.22,251.00 276.67,229.34 289.11,207.69 301.56,193.77 314.00,189.12 326.44,182.94 338.89,179.84 351.33,179.84 363.78,178.30 376.22,176.75 388.67,175.20 401.11,175.20 413.56,175.20 426.00,175.20 438.44,175.20 450.89,175.20 463.33,175.20 475.78,175.20 488.22,175.20 500.67,175.20 513.11,175.20 525.56,175.20 538.00,175.20 550.44,175.20 562.89,178.30 575.33,184.48 587.78,189.12 600.22,193.77 612.67,195.31 625.11,195.31 637.56,198.41 650.00,199.95 662.44,201.50 674.89,203.05 687.33,204.59 699.78,201.50 712.22,203.05 724.67,203.05 737.11,207.69 749.56,209.23 762.00,210.78 774.44,218.52 786.89,220.06 799.33,223.16 811.78,224.70 824.22,224.70 836.67,224.70 849.11,226.25 861.56,229.34 874.00,230.89" fill="none" stroke="#184B8C" stroke-width="3.1" stroke-dasharray="" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="90.00,449.00 102.44,449.00 114.89,449.00 127.33,449.00 139.78,449.00 152.22,449.00 164.67,449.00 177.11,449.00 189.56,447.45 202.00,445.91 214.44,439.72 226.89,436.62 239.33,428.89 251.78,431.98 264.22,421.16 276.67,424.25 289.11,411.88 301.56,414.97 314.00,410.33 326.44,411.88 338.89,402.59 351.33,404.14 363.78,399.50 376.22,402.59 388.67,396.41 401.11,402.59 413.56,396.41 426.00,402.59 438.44,397.95 450.89,402.59 463.33,397.95 475.78,405.69 488.22,396.41 500.67,402.59 513.11,397.95 525.56,404.14 538.00,397.95 550.44,404.14 562.89,399.50 575.33,402.59 587.78,399.50 600.22,401.05 612.67,394.86 625.11,401.05 637.56,396.41 650.00,401.05 662.44,396.41 674.89,401.05 687.33,394.86 699.78,397.95 712.22,394.86 724.67,396.41 737.11,394.86 749.56,396.41 762.00,393.31 774.44,396.41 786.89,393.31 799.33,394.86 811.78,393.31 824.22,394.86 836.67,394.86 849.11,399.50 861.56,393.31 874.00,399.50" fill="none" stroke="#A23F14" stroke-width="3.1" stroke-dasharray="9 5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="90.00,449.00 102.44,449.00 114.89,449.00 127.33,449.00 139.78,449.00 152.22,449.00 164.67,449.00 177.11,449.00 189.56,449.00 202.00,449.00 214.44,449.00 226.89,449.00 239.33,449.00 251.78,447.45 264.22,449.00 276.67,447.45 289.11,442.81 301.56,439.72 314.00,431.98 326.44,424.25 338.89,414.97 351.33,410.33 363.78,405.69 376.22,405.69 388.67,396.41 401.11,384.03 413.56,382.48 426.00,376.30 438.44,370.11 450.89,360.83 463.33,350.00 475.78,339.17 488.22,337.62 500.67,329.89 513.11,323.70 525.56,319.06 538.00,314.42 550.44,312.88 562.89,306.69 575.33,305.14 587.78,300.50 600.22,298.95 612.67,294.31 625.11,292.77 637.56,289.67 650.00,286.58 662.44,281.94 674.89,278.84 687.33,278.84 699.78,278.84 712.22,277.30 724.67,274.20 737.11,271.11 749.56,264.92 762.00,260.28 774.44,257.19 786.89,252.55 799.33,249.45 811.78,249.45 824.22,247.91 836.67,247.91 849.11,246.36 861.56,244.81 874.00,243.27" fill="none" stroke="#14806D" stroke-width="3.1" stroke-dasharray="2 5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="276.67" cy="229.34" r="3" fill="#184B8C"/>
+<circle cx="475.78" cy="175.20" r="3" fill="#184B8C"/>
+<circle cx="674.89" cy="203.05" r="3" fill="#184B8C"/>
+<circle cx="874.00" cy="230.89" r="3" fill="#184B8C"/>
+<circle cx="276.67" cy="424.25" r="3" fill="#A23F14"/>
+<circle cx="475.78" cy="405.69" r="3" fill="#A23F14"/>
+<circle cx="674.89" cy="401.05" r="3" fill="#A23F14"/>
+<circle cx="874.00" cy="399.50" r="3" fill="#A23F14"/>
+<circle cx="276.67" cy="447.45" r="3" fill="#14806D"/>
+<circle cx="475.78" cy="339.17" r="3" fill="#14806D"/>
+<circle cx="674.89" cy="278.84" r="3" fill="#14806D"/>
+<circle cx="874.00" cy="243.27" r="3" fill="#14806D"/>
+<text x="482.0" y="504" text-anchor="middle" font-size="17" fill="#19283c" font-weight="700">Внутренний шаг модели</text>
+<text x="48" y="548" text-anchor="start" font-size="15" fill="#566779" font-weight="400">64 пары × 3 набора весов на метод · одна траектория, без перезапусков</text>
+</g></svg>

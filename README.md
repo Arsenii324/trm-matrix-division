@@ -23,3 +23,8 @@ The selected upstream files in `experiments/S05/` retain their respective licens
 - [Tiny Recursive Models](https://github.com/SamsungSAILMontreal/TinyRecursiveModels), architectural reference.
 - [Energy-Based Reasoners](https://github.com/wwillchen/ebr/tree/5036bda850a3db12f0db381935d1a4cbbfda9c30), MIT.
 - [CRAM](https://github.com/Prefrontal-AI/CRAM/tree/62bbe830c7d6f87f2ba18f30a28039258b986454), Apache 2.0.
+
+## Longer rollout results
+
+- [E11 plots, exact K=64/128 tables, and plotting code](repro/2026-12-19/e11-steps/README.md)
+- [R64 summary source, detailed report, and counts](repro/2026-12-19/r64-results/README.md)

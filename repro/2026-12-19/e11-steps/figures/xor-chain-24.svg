@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="575" viewBox="0 0 920 575">
+<rect width="920" height="575" rx="0" fill="#ffffff"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="48" y="44" text-anchor="start" font-size="30" fill="#19283c" font-weight="700">3-XORSAT: цепочка из 24 уравнений</text>
+<text x="48" y="75" text-anchor="start" font-size="17" fill="#485a6f" font-weight="400">Доля пар, где оба полных ответа удовлетворяют своим уравнениям</text>
+<line x1="51" y1="111" x2="82" y2="111" stroke="#184B8C" stroke-width="3.7" stroke-dasharray=""/>
+<text x="90" y="117" text-anchor="start" font-size="16" fill="#19283c" font-weight="400">STRM</text>
+<line x1="227" y1="111" x2="258" y2="111" stroke="#A23F14" stroke-width="3.7" stroke-dasharray="9 5"/>
+<text x="266" y="117" text-anchor="start" font-size="16" fill="#19283c" font-weight="400">EBR с вниманием</text>
+<line x1="471" y1="111" x2="502" y2="111" stroke="#14806D" stroke-width="3.7" stroke-dasharray="2 5"/>
+<text x="510" y="117" text-anchor="start" font-size="16" fill="#19283c" font-weight="400">Парный EBR</text>
+<line x1="90" y1="449.0" x2="874" y2="449.0" stroke="#DBE3EC" stroke-width="1" stroke-dasharray=""/>
+<text x="80" y="454.0" text-anchor="end" font-size="14" fill="#566779" font-weight="400">0%</text>
+<line x1="90" y1="389.6" x2="874" y2="389.6" stroke="#DBE3EC" stroke-width="1" stroke-dasharray=""/>
+<text x="80" y="394.6" text-anchor="end" font-size="14" fill="#566779" font-weight="400">20%</text>
+<line x1="90" y1="330.2" x2="874" y2="330.2" stroke="#DBE3EC" stroke-width="1" stroke-dasharray=""/>
+<text x="80" y="335.2" text-anchor="end" font-size="14" fill="#566779" font-weight="400">40%</text>
+<line x1="90" y1="270.8" x2="874" y2="270.8" stroke="#DBE3EC" stroke-width="1" stroke-dasharray=""/>
+<text x="80" y="275.8" text-anchor="end" font-size="14" fill="#566779" font-weight="400">60%</text>
+<line x1="90" y1="211.39999999999998" x2="874" y2="211.39999999999998" stroke="#DBE3EC" stroke-width="1" stroke-dasharray=""/>
+<text x="80" y="216.39999999999998" text-anchor="end" font-size="14" fill="#566779" font-weight="400">80%</text>
+<line x1="90" y1="152.0" x2="874" y2="152.0" stroke="#DBE3EC" stroke-width="1" stroke-dasharray=""/>
+<text x="80" y="157.0" text-anchor="end" font-size="14" fill="#566779" font-weight="400">100%</text>
+<line x1="90" y1="152" x2="90" y2="449" stroke="#93A3B5" stroke-width="1" stroke-dasharray=""/>
+<line x1="90" y1="449" x2="874" y2="449" stroke="#93A3B5" stroke-width="1" stroke-dasharray=""/>
+<line x1="90.0" y1="449" x2="90.0" y2="453" stroke="#93A3B5" stroke-width="1" stroke-dasharray=""/>
+<text x="90.0" y="472" text-anchor="middle" font-size="14" fill="#566779" font-weight="400">1</text>
+<line x1="177.11111111111111" y1="449" x2="177.11111111111111" y2="453" stroke="#93A3B5" stroke-width="1" stroke-dasharray=""/>
+<text x="177.11111111111111" y="472" text-anchor="middle" font-size="14" fill="#566779" font-weight="400">8</text>
+<line x1="276.66666666666663" y1="449" x2="276.66666666666663" y2="453" stroke="#93A3B5" stroke-width="1" stroke-dasharray=""/>
+<text x="276.66666666666663" y="472" text-anchor="middle" font-size="14" fill="#566779" font-weight="400">16</text>
+<line x1="376.22222222222223" y1="449" x2="376.22222222222223" y2="453" stroke="#93A3B5" stroke-width="1" stroke-dasharray=""/>
+<text x="376.22222222222223" y="472" text-anchor="middle" font-size="14" fill="#566779" font-weight="400">24</text>
+<line x1="475.77777777777777" y1="449" x2="475.77777777777777" y2="453" stroke="#93A3B5" stroke-width="1" stroke-dasharray=""/>
+<text x="475.77777777777777" y="472" text-anchor="middle" font-size="14" fill="#566779" font-weight="400">32</text>
+<line x1="575.3333333333333" y1="449" x2="575.3333333333333" y2="453" stroke="#93A3B5" stroke-width="1" stroke-dasharray=""/>
+<text x="575.3333333333333" y="472" text-anchor="middle" font-size="14" fill="#566779" font-weight="400">40</text>
+<line x1="674.8888888888889" y1="449" x2="674.8888888888889" y2="453" stroke="#93A3B5" stroke-width="1" stroke-dasharray=""/>
+<text x="674.8888888888889" y="472" text-anchor="middle" font-size="14" fill="#566779" font-weight="400">48</text>
+<line x1="774.4444444444445" y1="449" x2="774.4444444444445" y2="453" stroke="#93A3B5" stroke-width="1" stroke-dasharray=""/>
+<text x="774.4444444444445" y="472" text-anchor="middle" font-size="14" fill="#566779" font-weight="400">56</text>
+<line x1="874.0" y1="449" x2="874.0" y2="453" stroke="#93A3B5" stroke-width="1" stroke-dasharray=""/>
+<text x="874.0" y="472" text-anchor="middle" font-size="14" fill="#566779" font-weight="400">64</text>
+<polyline points="90.00,449.00 102.44,449.00 114.89,449.00 127.33,449.00 139.78,449.00 152.22,449.00 164.67,449.00 177.11,449.00 189.56,449.00 202.00,449.00 214.44,449.00 226.89,449.00 239.33,449.00 251.78,449.00 264.22,449.00 276.67,449.00 289.11,449.00 301.56,449.00 314.00,449.00 326.44,449.00 338.89,449.00 351.33,449.00 363.78,449.00 376.22,449.00 388.67,449.00 401.11,449.00 413.56,449.00 426.00,449.00 438.44,449.00 450.89,447.45 463.33,447.45 475.78,447.45 488.22,442.81 500.67,442.81 513.11,439.72 525.56,442.81 538.00,442.81 550.44,441.27 562.89,441.27 575.33,439.72 587.78,439.72 600.22,438.17 612.67,439.72 625.11,439.72 637.56,436.62 650.00,436.62 662.44,436.62 674.89,435.08 687.33,433.53 699.78,433.53 712.22,435.08 724.67,433.53 737.11,431.98 749.56,428.89 762.00,430.44 774.44,427.34 786.89,430.44 799.33,430.44 811.78,427.34 824.22,427.34 836.67,427.34 849.11,427.34 861.56,427.34 874.00,427.34" fill="none" stroke="#184B8C" stroke-width="3.1" stroke-dasharray="" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="90.00,449.00 102.44,449.00 114.89,449.00 127.33,449.00 139.78,449.00 152.22,449.00 164.67,449.00 177.11,449.00 189.56,449.00 202.00,449.00 214.44,449.00 226.89,449.00 239.33,449.00 251.78,449.00 264.22,449.00 276.67,449.00 289.11,449.00 301.56,449.00 314.00,449.00 326.44,449.00 338.89,449.00 351.33,449.00 363.78,449.00 376.22,449.00 388.67,449.00 401.11,449.00 413.56,449.00 426.00,449.00 438.44,449.00 450.89,449.00 463.33,449.00 475.78,449.00 488.22,449.00 500.67,449.00 513.11,449.00 525.56,449.00 538.00,449.00 550.44,449.00 562.89,449.00 575.33,449.00 587.78,449.00 600.22,449.00 612.67,449.00 625.11,449.00 637.56,449.00 650.00,449.00 662.44,449.00 674.89,449.00 687.33,449.00 699.78,449.00 712.22,449.00 724.67,449.00 737.11,449.00 749.56,449.00 762.00,449.00 774.44,449.00 786.89,449.00 799.33,449.00 811.78,449.00 824.22,449.00 836.67,449.00 849.11,449.00 861.56,449.00 874.00,449.00" fill="none" stroke="#A23F14" stroke-width="3.1" stroke-dasharray="9 5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="90.00,449.00 102.44,449.00 114.89,449.00 127.33,449.00 139.78,449.00 152.22,449.00 164.67,449.00 177.11,449.00 189.56,449.00 202.00,449.00 214.44,449.00 226.89,449.00 239.33,449.00 251.78,449.00 264.22,449.00 276.67,449.00 289.11,449.00 301.56,449.00 314.00,449.00 326.44,449.00 338.89,449.00 351.33,449.00 363.78,449.00 376.22,449.00 388.67,449.00 401.11,449.00 413.56,449.00 426.00,449.00 438.44,449.00 450.89,449.00 463.33,449.00 475.78,449.00 488.22,449.00 500.67,449.00 513.11,449.00 525.56,449.00 538.00,449.00 550.44,449.00 562.89,449.00 575.33,449.00 587.78,449.00 600.22,449.00 612.67,449.00 625.11,449.00 637.56,449.00 650.00,449.00 662.44,449.00 674.89,449.00 687.33,449.00 699.78,449.00 712.22,449.00 724.67,449.00 737.11,449.00 749.56,449.00 762.00,449.00 774.44,449.00 786.89,449.00 799.33,449.00 811.78,449.00 824.22,449.00 836.67,449.00 849.11,449.00 861.56,449.00 874.00,449.00" fill="none" stroke="#14806D" stroke-width="3.1" stroke-dasharray="2 5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="475.78" cy="447.45" r="3" fill="#184B8C"/>
+<circle cx="674.89" cy="435.08" r="3" fill="#184B8C"/>
+<circle cx="874.00" cy="427.34" r="3" fill="#184B8C"/>
+<text x="482.0" y="504" text-anchor="middle" font-size="17" fill="#19283c" font-weight="700">Внутренний шаг модели</text>
+<text x="48" y="548" text-anchor="start" font-size="15" fill="#566779" font-weight="400">64 пары × 3 набора весов на метод · одна траектория, без перезапусков</text>
+</g></svg>

@@ -1,0 +1,1351 @@
+model,fit_slot,stratum,update_unit,K_per_chain,chains,n,correct,pct,raw_correct,metric
+strm-RAW,1,all,block,4,1,576,6,1.04166667,0,witness
+strm-RAW,1,all,block,8,1,576,7,1.21527778,3,witness
+strm-RAW,1,all,block,16,1,576,10,1.73611111,2,witness
+strm-RAW,1,all,block,32,1,576,9,1.56250000,2,witness
+strm-RAW,1,all,block,64,1,576,2,0.34722222,0,witness
+strm-RAW,1,fan1,block,4,1,48,0,0.00000000,0,witness
+strm-RAW,1,fan1,block,8,1,48,1,2.08333333,0,witness
+strm-RAW,1,fan1,block,16,1,48,3,6.25000000,0,witness
+strm-RAW,1,fan1,block,32,1,48,2,4.16666667,0,witness
+strm-RAW,1,fan1,block,64,1,48,0,0.00000000,0,witness
+strm-RAW,1,fan2,block,4,1,48,1,2.08333333,0,witness
+strm-RAW,1,fan2,block,8,1,48,0,0.00000000,0,witness
+strm-RAW,1,fan2,block,16,1,48,1,2.08333333,0,witness
+strm-RAW,1,fan2,block,32,1,48,0,0.00000000,0,witness
+strm-RAW,1,fan2,block,64,1,48,0,0.00000000,0,witness
+strm-RAW,1,fan3,block,4,1,48,1,2.08333333,0,witness
+strm-RAW,1,fan3,block,8,1,48,1,2.08333333,0,witness
+strm-RAW,1,fan3,block,16,1,48,1,2.08333333,0,witness
+strm-RAW,1,fan3,block,32,1,48,1,2.08333333,0,witness
+strm-RAW,1,fan3,block,64,1,48,0,0.00000000,0,witness
+strm-RAW,1,fan4,block,4,1,48,0,0.00000000,0,witness
+strm-RAW,1,fan4,block,8,1,48,0,0.00000000,0,witness
+strm-RAW,1,fan4,block,16,1,48,0,0.00000000,0,witness
+strm-RAW,1,fan4,block,32,1,48,1,2.08333333,0,witness
+strm-RAW,1,fan4,block,64,1,48,0,0.00000000,0,witness
+strm-RAW,1,fan6,block,4,1,48,0,0.00000000,0,witness
+strm-RAW,1,fan6,block,8,1,48,0,0.00000000,0,witness
+strm-RAW,1,fan6,block,16,1,48,1,2.08333333,0,witness
+strm-RAW,1,fan6,block,32,1,48,0,0.00000000,0,witness
+strm-RAW,1,fan6,block,64,1,48,0,0.00000000,0,witness
+strm-RAW,1,given10,block,4,1,336,6,1.78571429,0,witness
+strm-RAW,1,given10,block,8,1,336,4,1.19047619,0,witness
+strm-RAW,1,given10,block,16,1,336,8,2.38095238,0,witness
+strm-RAW,1,given10,block,32,1,336,7,2.08333333,0,witness
+strm-RAW,1,given10,block,64,1,336,2,0.59523810,0,witness
+strm-RAW,1,pair2,block,4,1,48,1,2.08333333,0,witness
+strm-RAW,1,pair2,block,8,1,48,1,2.08333333,0,witness
+strm-RAW,1,pair2,block,16,1,48,1,2.08333333,0,witness
+strm-RAW,1,pair2,block,32,1,48,1,2.08333333,0,witness
+strm-RAW,1,pair2,block,64,1,48,1,2.08333333,0,witness
+strm-RAW,1,pair4,block,4,1,48,3,6.25000000,0,witness
+strm-RAW,1,pair4,block,8,1,48,1,2.08333333,0,witness
+strm-RAW,1,pair4,block,16,1,48,1,2.08333333,0,witness
+strm-RAW,1,pair4,block,32,1,48,2,4.16666667,0,witness
+strm-RAW,1,pair4,block,64,1,48,1,2.08333333,0,witness
+strm-RAW,1,rnd11,block,4,1,48,0,0.00000000,0,witness
+strm-RAW,1,rnd11,block,8,1,48,0,0.00000000,0,witness
+strm-RAW,1,rnd11,block,16,1,48,0,0.00000000,0,witness
+strm-RAW,1,rnd11,block,32,1,48,0,0.00000000,0,witness
+strm-RAW,1,rnd11,block,64,1,48,0,0.00000000,0,witness
+strm-RAW,1,rnd14,block,4,1,48,0,0.00000000,0,witness
+strm-RAW,1,rnd14,block,8,1,48,0,0.00000000,0,witness
+strm-RAW,1,rnd14,block,16,1,48,0,0.00000000,0,witness
+strm-RAW,1,rnd14,block,32,1,48,0,0.00000000,0,witness
+strm-RAW,1,rnd14,block,64,1,48,0,0.00000000,0,witness
+strm-RAW,1,rnd17,block,4,1,48,0,0.00000000,0,witness
+strm-RAW,1,rnd17,block,8,1,48,0,0.00000000,0,witness
+strm-RAW,1,rnd17,block,16,1,48,0,0.00000000,0,witness
+strm-RAW,1,rnd17,block,32,1,48,1,2.08333333,1,witness
+strm-RAW,1,rnd17,block,64,1,48,0,0.00000000,0,witness
+strm-RAW,1,rnd20,block,4,1,48,0,0.00000000,0,witness
+strm-RAW,1,rnd20,block,8,1,48,0,0.00000000,0,witness
+strm-RAW,1,rnd20,block,16,1,48,0,0.00000000,0,witness
+strm-RAW,1,rnd20,block,32,1,48,0,0.00000000,0,witness
+strm-RAW,1,rnd20,block,64,1,48,0,0.00000000,0,witness
+strm-RAW,1,rnd8,block,4,1,48,0,0.00000000,0,witness
+strm-RAW,1,rnd8,block,8,1,48,3,6.25000000,3,witness
+strm-RAW,1,rnd8,block,16,1,48,2,4.16666667,2,witness
+strm-RAW,1,rnd8,block,32,1,48,1,2.08333333,1,witness
+strm-RAW,1,rnd8,block,64,1,48,0,0.00000000,0,witness
+strm-RAW,1,unpin,block,4,1,240,0,0.00000000,0,witness
+strm-RAW,1,unpin,block,8,1,240,3,1.25000000,3,witness
+strm-RAW,1,unpin,block,16,1,240,2,0.83333333,2,witness
+strm-RAW,1,unpin,block,32,1,240,2,0.83333333,2,witness
+strm-RAW,1,unpin,block,64,1,240,0,0.00000000,0,witness
+strm-RAW,2,all,block,4,1,576,11,1.90972222,3,witness
+strm-RAW,2,all,block,8,1,576,5,0.86805556,0,witness
+strm-RAW,2,all,block,16,1,576,8,1.38888889,1,witness
+strm-RAW,2,all,block,32,1,576,7,1.21527778,1,witness
+strm-RAW,2,all,block,64,1,576,7,1.21527778,1,witness
+strm-RAW,2,fan1,block,4,1,48,0,0.00000000,0,witness
+strm-RAW,2,fan1,block,8,1,48,1,2.08333333,0,witness
+strm-RAW,2,fan1,block,16,1,48,1,2.08333333,0,witness
+strm-RAW,2,fan1,block,32,1,48,0,0.00000000,0,witness
+strm-RAW,2,fan1,block,64,1,48,0,0.00000000,0,witness
+strm-RAW,2,fan2,block,4,1,48,0,0.00000000,0,witness
+strm-RAW,2,fan2,block,8,1,48,0,0.00000000,0,witness
+strm-RAW,2,fan2,block,16,1,48,1,2.08333333,0,witness
+strm-RAW,2,fan2,block,32,1,48,0,0.00000000,0,witness
+strm-RAW,2,fan2,block,64,1,48,0,0.00000000,0,witness
+strm-RAW,2,fan3,block,4,1,48,0,0.00000000,0,witness
+strm-RAW,2,fan3,block,8,1,48,0,0.00000000,0,witness
+strm-RAW,2,fan3,block,16,1,48,0,0.00000000,0,witness
+strm-RAW,2,fan3,block,32,1,48,0,0.00000000,0,witness
+strm-RAW,2,fan3,block,64,1,48,0,0.00000000,0,witness
+strm-RAW,2,fan4,block,4,1,48,1,2.08333333,0,witness
+strm-RAW,2,fan4,block,8,1,48,0,0.00000000,0,witness
+strm-RAW,2,fan4,block,16,1,48,2,4.16666667,0,witness
+strm-RAW,2,fan4,block,32,1,48,0,0.00000000,0,witness
+strm-RAW,2,fan4,block,64,1,48,0,0.00000000,0,witness
+strm-RAW,2,fan6,block,4,1,48,0,0.00000000,0,witness
+strm-RAW,2,fan6,block,8,1,48,1,2.08333333,0,witness
+strm-RAW,2,fan6,block,16,1,48,1,2.08333333,0,witness
+strm-RAW,2,fan6,block,32,1,48,0,0.00000000,0,witness
+strm-RAW,2,fan6,block,64,1,48,0,0.00000000,0,witness
+strm-RAW,2,given10,block,4,1,336,8,2.38095238,0,witness
+strm-RAW,2,given10,block,8,1,336,5,1.48809524,0,witness
+strm-RAW,2,given10,block,16,1,336,7,2.08333333,0,witness
+strm-RAW,2,given10,block,32,1,336,6,1.78571429,0,witness
+strm-RAW,2,given10,block,64,1,336,6,1.78571429,0,witness
+strm-RAW,2,pair2,block,4,1,48,1,2.08333333,0,witness
+strm-RAW,2,pair2,block,8,1,48,2,4.16666667,0,witness
+strm-RAW,2,pair2,block,16,1,48,0,0.00000000,0,witness
+strm-RAW,2,pair2,block,32,1,48,3,6.25000000,0,witness
+strm-RAW,2,pair2,block,64,1,48,3,6.25000000,0,witness
+strm-RAW,2,pair4,block,4,1,48,6,12.50000000,0,witness
+strm-RAW,2,pair4,block,8,1,48,1,2.08333333,0,witness
+strm-RAW,2,pair4,block,16,1,48,2,4.16666667,0,witness
+strm-RAW,2,pair4,block,32,1,48,3,6.25000000,0,witness
+strm-RAW,2,pair4,block,64,1,48,3,6.25000000,0,witness
+strm-RAW,2,rnd11,block,4,1,48,0,0.00000000,0,witness
+strm-RAW,2,rnd11,block,8,1,48,0,0.00000000,0,witness
+strm-RAW,2,rnd11,block,16,1,48,0,0.00000000,0,witness
+strm-RAW,2,rnd11,block,32,1,48,0,0.00000000,0,witness
+strm-RAW,2,rnd11,block,64,1,48,0,0.00000000,0,witness
+strm-RAW,2,rnd14,block,4,1,48,0,0.00000000,0,witness
+strm-RAW,2,rnd14,block,8,1,48,0,0.00000000,0,witness
+strm-RAW,2,rnd14,block,16,1,48,1,2.08333333,1,witness
+strm-RAW,2,rnd14,block,32,1,48,0,0.00000000,0,witness
+strm-RAW,2,rnd14,block,64,1,48,0,0.00000000,0,witness
+strm-RAW,2,rnd17,block,4,1,48,0,0.00000000,0,witness
+strm-RAW,2,rnd17,block,8,1,48,0,0.00000000,0,witness
+strm-RAW,2,rnd17,block,16,1,48,0,0.00000000,0,witness
+strm-RAW,2,rnd17,block,32,1,48,0,0.00000000,0,witness
+strm-RAW,2,rnd17,block,64,1,48,0,0.00000000,0,witness
+strm-RAW,2,rnd20,block,4,1,48,0,0.00000000,0,witness
+strm-RAW,2,rnd20,block,8,1,48,0,0.00000000,0,witness
+strm-RAW,2,rnd20,block,16,1,48,0,0.00000000,0,witness
+strm-RAW,2,rnd20,block,32,1,48,0,0.00000000,0,witness
+strm-RAW,2,rnd20,block,64,1,48,0,0.00000000,0,witness
+strm-RAW,2,rnd8,block,4,1,48,3,6.25000000,3,witness
+strm-RAW,2,rnd8,block,8,1,48,0,0.00000000,0,witness
+strm-RAW,2,rnd8,block,16,1,48,0,0.00000000,0,witness
+strm-RAW,2,rnd8,block,32,1,48,1,2.08333333,1,witness
+strm-RAW,2,rnd8,block,64,1,48,1,2.08333333,1,witness
+strm-RAW,2,unpin,block,4,1,240,3,1.25000000,3,witness
+strm-RAW,2,unpin,block,8,1,240,0,0.00000000,0,witness
+strm-RAW,2,unpin,block,16,1,240,1,0.41666667,1,witness
+strm-RAW,2,unpin,block,32,1,240,1,0.41666667,1,witness
+strm-RAW,2,unpin,block,64,1,240,1,0.41666667,1,witness
+strm-RAW,3,all,block,4,1,576,9,1.56250000,0,witness
+strm-RAW,3,all,block,8,1,576,10,1.73611111,0,witness
+strm-RAW,3,all,block,16,1,576,6,1.04166667,0,witness
+strm-RAW,3,all,block,32,1,576,6,1.04166667,0,witness
+strm-RAW,3,all,block,64,1,576,7,1.21527778,1,witness
+strm-RAW,3,fan1,block,4,1,48,0,0.00000000,0,witness
+strm-RAW,3,fan1,block,8,1,48,0,0.00000000,0,witness
+strm-RAW,3,fan1,block,16,1,48,0,0.00000000,0,witness
+strm-RAW,3,fan1,block,32,1,48,0,0.00000000,0,witness
+strm-RAW,3,fan1,block,64,1,48,0,0.00000000,0,witness
+strm-RAW,3,fan2,block,4,1,48,0,0.00000000,0,witness
+strm-RAW,3,fan2,block,8,1,48,1,2.08333333,0,witness
+strm-RAW,3,fan2,block,16,1,48,0,0.00000000,0,witness
+strm-RAW,3,fan2,block,32,1,48,0,0.00000000,0,witness
+strm-RAW,3,fan2,block,64,1,48,0,0.00000000,0,witness
+strm-RAW,3,fan3,block,4,1,48,0,0.00000000,0,witness
+strm-RAW,3,fan3,block,8,1,48,0,0.00000000,0,witness
+strm-RAW,3,fan3,block,16,1,48,0,0.00000000,0,witness
+strm-RAW,3,fan3,block,32,1,48,0,0.00000000,0,witness
+strm-RAW,3,fan3,block,64,1,48,0,0.00000000,0,witness
+strm-RAW,3,fan4,block,4,1,48,1,2.08333333,0,witness
+strm-RAW,3,fan4,block,8,1,48,0,0.00000000,0,witness
+strm-RAW,3,fan4,block,16,1,48,0,0.00000000,0,witness
+strm-RAW,3,fan4,block,32,1,48,0,0.00000000,0,witness
+strm-RAW,3,fan4,block,64,1,48,0,0.00000000,0,witness
+strm-RAW,3,fan6,block,4,1,48,2,4.16666667,0,witness
+strm-RAW,3,fan6,block,8,1,48,1,2.08333333,0,witness
+strm-RAW,3,fan6,block,16,1,48,0,0.00000000,0,witness
+strm-RAW,3,fan6,block,32,1,48,0,0.00000000,0,witness
+strm-RAW,3,fan6,block,64,1,48,0,0.00000000,0,witness
+strm-RAW,3,given10,block,4,1,336,9,2.67857143,0,witness
+strm-RAW,3,given10,block,8,1,336,10,2.97619048,0,witness
+strm-RAW,3,given10,block,16,1,336,6,1.78571429,0,witness
+strm-RAW,3,given10,block,32,1,336,6,1.78571429,0,witness
+strm-RAW,3,given10,block,64,1,336,6,1.78571429,0,witness
+strm-RAW,3,pair2,block,4,1,48,2,4.16666667,0,witness
+strm-RAW,3,pair2,block,8,1,48,2,4.16666667,0,witness
+strm-RAW,3,pair2,block,16,1,48,3,6.25000000,0,witness
+strm-RAW,3,pair2,block,32,1,48,3,6.25000000,0,witness
+strm-RAW,3,pair2,block,64,1,48,3,6.25000000,0,witness
+strm-RAW,3,pair4,block,4,1,48,4,8.33333333,0,witness
+strm-RAW,3,pair4,block,8,1,48,6,12.50000000,0,witness
+strm-RAW,3,pair4,block,16,1,48,3,6.25000000,0,witness
+strm-RAW,3,pair4,block,32,1,48,3,6.25000000,0,witness
+strm-RAW,3,pair4,block,64,1,48,3,6.25000000,0,witness
+strm-RAW,3,rnd11,block,4,1,48,0,0.00000000,0,witness
+strm-RAW,3,rnd11,block,8,1,48,0,0.00000000,0,witness
+strm-RAW,3,rnd11,block,16,1,48,0,0.00000000,0,witness
+strm-RAW,3,rnd11,block,32,1,48,0,0.00000000,0,witness
+strm-RAW,3,rnd11,block,64,1,48,1,2.08333333,1,witness
+strm-RAW,3,rnd14,block,4,1,48,0,0.00000000,0,witness
+strm-RAW,3,rnd14,block,8,1,48,0,0.00000000,0,witness
+strm-RAW,3,rnd14,block,16,1,48,0,0.00000000,0,witness
+strm-RAW,3,rnd14,block,32,1,48,0,0.00000000,0,witness
+strm-RAW,3,rnd14,block,64,1,48,0,0.00000000,0,witness
+strm-RAW,3,rnd17,block,4,1,48,0,0.00000000,0,witness
+strm-RAW,3,rnd17,block,8,1,48,0,0.00000000,0,witness
+strm-RAW,3,rnd17,block,16,1,48,0,0.00000000,0,witness
+strm-RAW,3,rnd17,block,32,1,48,0,0.00000000,0,witness
+strm-RAW,3,rnd17,block,64,1,48,0,0.00000000,0,witness
+strm-RAW,3,rnd20,block,4,1,48,0,0.00000000,0,witness
+strm-RAW,3,rnd20,block,8,1,48,0,0.00000000,0,witness
+strm-RAW,3,rnd20,block,16,1,48,0,0.00000000,0,witness
+strm-RAW,3,rnd20,block,32,1,48,0,0.00000000,0,witness
+strm-RAW,3,rnd20,block,64,1,48,0,0.00000000,0,witness
+strm-RAW,3,rnd8,block,4,1,48,0,0.00000000,0,witness
+strm-RAW,3,rnd8,block,8,1,48,0,0.00000000,0,witness
+strm-RAW,3,rnd8,block,16,1,48,0,0.00000000,0,witness
+strm-RAW,3,rnd8,block,32,1,48,0,0.00000000,0,witness
+strm-RAW,3,rnd8,block,64,1,48,0,0.00000000,0,witness
+strm-RAW,3,unpin,block,4,1,240,0,0.00000000,0,witness
+strm-RAW,3,unpin,block,8,1,240,0,0.00000000,0,witness
+strm-RAW,3,unpin,block,16,1,240,0,0.00000000,0,witness
+strm-RAW,3,unpin,block,32,1,240,0,0.00000000,0,witness
+strm-RAW,3,unpin,block,64,1,240,1,0.41666667,1,witness
+strm-FULL,1,all,block,4,1,576,134,23.26388889,4,witness
+strm-FULL,1,all,block,8,1,576,102,17.70833333,0,witness
+strm-FULL,1,all,block,16,1,576,40,6.94444444,1,witness
+strm-FULL,1,all,block,32,1,576,13,2.25694444,1,witness
+strm-FULL,1,all,block,64,1,576,9,1.56250000,1,witness
+strm-FULL,1,fan1,block,4,1,48,48,100.00000000,0,witness
+strm-FULL,1,fan1,block,8,1,48,44,91.66666667,0,witness
+strm-FULL,1,fan1,block,16,1,48,20,41.66666667,0,witness
+strm-FULL,1,fan1,block,32,1,48,4,8.33333333,0,witness
+strm-FULL,1,fan1,block,64,1,48,1,2.08333333,0,witness
+strm-FULL,1,fan2,block,4,1,48,15,31.25000000,0,witness
+strm-FULL,1,fan2,block,8,1,48,11,22.91666667,0,witness
+strm-FULL,1,fan2,block,16,1,48,2,4.16666667,0,witness
+strm-FULL,1,fan2,block,32,1,48,0,0.00000000,0,witness
+strm-FULL,1,fan2,block,64,1,48,0,0.00000000,0,witness
+strm-FULL,1,fan3,block,4,1,48,10,20.83333333,0,witness
+strm-FULL,1,fan3,block,8,1,48,8,16.66666667,0,witness
+strm-FULL,1,fan3,block,16,1,48,5,10.41666667,0,witness
+strm-FULL,1,fan3,block,32,1,48,0,0.00000000,0,witness
+strm-FULL,1,fan3,block,64,1,48,1,2.08333333,0,witness
+strm-FULL,1,fan4,block,4,1,48,11,22.91666667,0,witness
+strm-FULL,1,fan4,block,8,1,48,9,18.75000000,0,witness
+strm-FULL,1,fan4,block,16,1,48,2,4.16666667,0,witness
+strm-FULL,1,fan4,block,32,1,48,0,0.00000000,0,witness
+strm-FULL,1,fan4,block,64,1,48,0,0.00000000,0,witness
+strm-FULL,1,fan6,block,4,1,48,8,16.66666667,0,witness
+strm-FULL,1,fan6,block,8,1,48,4,8.33333333,0,witness
+strm-FULL,1,fan6,block,16,1,48,1,2.08333333,0,witness
+strm-FULL,1,fan6,block,32,1,48,0,0.00000000,0,witness
+strm-FULL,1,fan6,block,64,1,48,0,0.00000000,0,witness
+strm-FULL,1,given10,block,4,1,336,130,38.69047619,0,witness
+strm-FULL,1,given10,block,8,1,336,102,30.35714286,0,witness
+strm-FULL,1,given10,block,16,1,336,39,11.60714286,0,witness
+strm-FULL,1,given10,block,32,1,336,12,3.57142857,0,witness
+strm-FULL,1,given10,block,64,1,336,8,2.38095238,0,witness
+strm-FULL,1,pair2,block,4,1,48,17,35.41666667,0,witness
+strm-FULL,1,pair2,block,8,1,48,12,25.00000000,0,witness
+strm-FULL,1,pair2,block,16,1,48,2,4.16666667,0,witness
+strm-FULL,1,pair2,block,32,1,48,3,6.25000000,0,witness
+strm-FULL,1,pair2,block,64,1,48,3,6.25000000,0,witness
+strm-FULL,1,pair4,block,4,1,48,21,43.75000000,0,witness
+strm-FULL,1,pair4,block,8,1,48,14,29.16666667,0,witness
+strm-FULL,1,pair4,block,16,1,48,7,14.58333333,0,witness
+strm-FULL,1,pair4,block,32,1,48,5,10.41666667,0,witness
+strm-FULL,1,pair4,block,64,1,48,3,6.25000000,0,witness
+strm-FULL,1,rnd11,block,4,1,48,0,0.00000000,0,witness
+strm-FULL,1,rnd11,block,8,1,48,0,0.00000000,0,witness
+strm-FULL,1,rnd11,block,16,1,48,0,0.00000000,0,witness
+strm-FULL,1,rnd11,block,32,1,48,0,0.00000000,0,witness
+strm-FULL,1,rnd11,block,64,1,48,0,0.00000000,0,witness
+strm-FULL,1,rnd14,block,4,1,48,0,0.00000000,0,witness
+strm-FULL,1,rnd14,block,8,1,48,0,0.00000000,0,witness
+strm-FULL,1,rnd14,block,16,1,48,0,0.00000000,0,witness
+strm-FULL,1,rnd14,block,32,1,48,0,0.00000000,0,witness
+strm-FULL,1,rnd14,block,64,1,48,0,0.00000000,0,witness
+strm-FULL,1,rnd17,block,4,1,48,0,0.00000000,0,witness
+strm-FULL,1,rnd17,block,8,1,48,0,0.00000000,0,witness
+strm-FULL,1,rnd17,block,16,1,48,1,2.08333333,1,witness
+strm-FULL,1,rnd17,block,32,1,48,0,0.00000000,0,witness
+strm-FULL,1,rnd17,block,64,1,48,0,0.00000000,0,witness
+strm-FULL,1,rnd20,block,4,1,48,0,0.00000000,0,witness
+strm-FULL,1,rnd20,block,8,1,48,0,0.00000000,0,witness
+strm-FULL,1,rnd20,block,16,1,48,0,0.00000000,0,witness
+strm-FULL,1,rnd20,block,32,1,48,0,0.00000000,0,witness
+strm-FULL,1,rnd20,block,64,1,48,0,0.00000000,0,witness
+strm-FULL,1,rnd8,block,4,1,48,4,8.33333333,4,witness
+strm-FULL,1,rnd8,block,8,1,48,0,0.00000000,0,witness
+strm-FULL,1,rnd8,block,16,1,48,0,0.00000000,0,witness
+strm-FULL,1,rnd8,block,32,1,48,1,2.08333333,1,witness
+strm-FULL,1,rnd8,block,64,1,48,1,2.08333333,1,witness
+strm-FULL,1,unpin,block,4,1,240,4,1.66666667,4,witness
+strm-FULL,1,unpin,block,8,1,240,0,0.00000000,0,witness
+strm-FULL,1,unpin,block,16,1,240,1,0.41666667,1,witness
+strm-FULL,1,unpin,block,32,1,240,1,0.41666667,1,witness
+strm-FULL,1,unpin,block,64,1,240,1,0.41666667,1,witness
+strm-FULL,2,all,block,4,1,576,108,18.75000000,5,witness
+strm-FULL,2,all,block,8,1,576,106,18.40277778,1,witness
+strm-FULL,2,all,block,16,1,576,92,15.97222222,2,witness
+strm-FULL,2,all,block,32,1,576,75,13.02083333,1,witness
+strm-FULL,2,all,block,64,1,576,52,9.02777778,1,witness
+strm-FULL,2,fan1,block,4,1,48,48,100.00000000,0,witness
+strm-FULL,2,fan1,block,8,1,48,47,97.91666667,0,witness
+strm-FULL,2,fan1,block,16,1,48,43,89.58333333,0,witness
+strm-FULL,2,fan1,block,32,1,48,35,72.91666667,0,witness
+strm-FULL,2,fan1,block,64,1,48,23,47.91666667,0,witness
+strm-FULL,2,fan2,block,4,1,48,11,22.91666667,1,witness
+strm-FULL,2,fan2,block,8,1,48,9,18.75000000,0,witness
+strm-FULL,2,fan2,block,16,1,48,6,12.50000000,1,witness
+strm-FULL,2,fan2,block,32,1,48,5,10.41666667,0,witness
+strm-FULL,2,fan2,block,64,1,48,2,4.16666667,0,witness
+strm-FULL,2,fan3,block,4,1,48,6,12.50000000,0,witness
+strm-FULL,2,fan3,block,8,1,48,9,18.75000000,0,witness
+strm-FULL,2,fan3,block,16,1,48,6,12.50000000,0,witness
+strm-FULL,2,fan3,block,32,1,48,6,12.50000000,0,witness
+strm-FULL,2,fan3,block,64,1,48,4,8.33333333,0,witness
+strm-FULL,2,fan4,block,4,1,48,10,20.83333333,0,witness
+strm-FULL,2,fan4,block,8,1,48,10,20.83333333,1,witness
+strm-FULL,2,fan4,block,16,1,48,9,18.75000000,1,witness
+strm-FULL,2,fan4,block,32,1,48,7,14.58333333,1,witness
+strm-FULL,2,fan4,block,64,1,48,6,12.50000000,1,witness
+strm-FULL,2,fan6,block,4,1,48,2,4.16666667,0,witness
+strm-FULL,2,fan6,block,8,1,48,4,8.33333333,0,witness
+strm-FULL,2,fan6,block,16,1,48,3,6.25000000,0,witness
+strm-FULL,2,fan6,block,32,1,48,3,6.25000000,0,witness
+strm-FULL,2,fan6,block,64,1,48,2,4.16666667,0,witness
+strm-FULL,2,given10,block,4,1,336,107,31.84523810,4,witness
+strm-FULL,2,given10,block,8,1,336,106,31.54761905,1,witness
+strm-FULL,2,given10,block,16,1,336,92,27.38095238,2,witness
+strm-FULL,2,given10,block,32,1,336,75,22.32142857,1,witness
+strm-FULL,2,given10,block,64,1,336,52,15.47619048,1,witness
+strm-FULL,2,pair2,block,4,1,48,10,20.83333333,1,witness
+strm-FULL,2,pair2,block,8,1,48,7,14.58333333,0,witness
+strm-FULL,2,pair2,block,16,1,48,5,10.41666667,0,witness
+strm-FULL,2,pair2,block,32,1,48,4,8.33333333,0,witness
+strm-FULL,2,pair2,block,64,1,48,4,8.33333333,0,witness
+strm-FULL,2,pair4,block,4,1,48,20,41.66666667,2,witness
+strm-FULL,2,pair4,block,8,1,48,20,41.66666667,0,witness
+strm-FULL,2,pair4,block,16,1,48,20,41.66666667,0,witness
+strm-FULL,2,pair4,block,32,1,48,15,31.25000000,0,witness
+strm-FULL,2,pair4,block,64,1,48,11,22.91666667,0,witness
+strm-FULL,2,rnd11,block,4,1,48,0,0.00000000,0,witness
+strm-FULL,2,rnd11,block,8,1,48,0,0.00000000,0,witness
+strm-FULL,2,rnd11,block,16,1,48,0,0.00000000,0,witness
+strm-FULL,2,rnd11,block,32,1,48,0,0.00000000,0,witness
+strm-FULL,2,rnd11,block,64,1,48,0,0.00000000,0,witness
+strm-FULL,2,rnd14,block,4,1,48,0,0.00000000,0,witness
+strm-FULL,2,rnd14,block,8,1,48,0,0.00000000,0,witness
+strm-FULL,2,rnd14,block,16,1,48,0,0.00000000,0,witness
+strm-FULL,2,rnd14,block,32,1,48,0,0.00000000,0,witness
+strm-FULL,2,rnd14,block,64,1,48,0,0.00000000,0,witness
+strm-FULL,2,rnd17,block,4,1,48,0,0.00000000,0,witness
+strm-FULL,2,rnd17,block,8,1,48,0,0.00000000,0,witness
+strm-FULL,2,rnd17,block,16,1,48,0,0.00000000,0,witness
+strm-FULL,2,rnd17,block,32,1,48,0,0.00000000,0,witness
+strm-FULL,2,rnd17,block,64,1,48,0,0.00000000,0,witness
+strm-FULL,2,rnd20,block,4,1,48,0,0.00000000,0,witness
+strm-FULL,2,rnd20,block,8,1,48,0,0.00000000,0,witness
+strm-FULL,2,rnd20,block,16,1,48,0,0.00000000,0,witness
+strm-FULL,2,rnd20,block,32,1,48,0,0.00000000,0,witness
+strm-FULL,2,rnd20,block,64,1,48,0,0.00000000,0,witness
+strm-FULL,2,rnd8,block,4,1,48,1,2.08333333,1,witness
+strm-FULL,2,rnd8,block,8,1,48,0,0.00000000,0,witness
+strm-FULL,2,rnd8,block,16,1,48,0,0.00000000,0,witness
+strm-FULL,2,rnd8,block,32,1,48,0,0.00000000,0,witness
+strm-FULL,2,rnd8,block,64,1,48,0,0.00000000,0,witness
+strm-FULL,2,unpin,block,4,1,240,1,0.41666667,1,witness
+strm-FULL,2,unpin,block,8,1,240,0,0.00000000,0,witness
+strm-FULL,2,unpin,block,16,1,240,0,0.00000000,0,witness
+strm-FULL,2,unpin,block,32,1,240,0,0.00000000,0,witness
+strm-FULL,2,unpin,block,64,1,240,0,0.00000000,0,witness
+strm-FULL,3,all,block,4,1,576,113,19.61805556,4,witness
+strm-FULL,3,all,block,8,1,576,106,18.40277778,2,witness
+strm-FULL,3,all,block,16,1,576,73,12.67361111,1,witness
+strm-FULL,3,all,block,32,1,576,42,7.29166667,0,witness
+strm-FULL,3,all,block,64,1,576,38,6.59722222,0,witness
+strm-FULL,3,fan1,block,4,1,48,46,95.83333333,2,witness
+strm-FULL,3,fan1,block,8,1,48,46,95.83333333,1,witness
+strm-FULL,3,fan1,block,16,1,48,43,89.58333333,1,witness
+strm-FULL,3,fan1,block,32,1,48,31,64.58333333,0,witness
+strm-FULL,3,fan1,block,64,1,48,25,52.08333333,0,witness
+strm-FULL,3,fan2,block,4,1,48,14,29.16666667,0,witness
+strm-FULL,3,fan2,block,8,1,48,15,31.25000000,0,witness
+strm-FULL,3,fan2,block,16,1,48,6,12.50000000,0,witness
+strm-FULL,3,fan2,block,32,1,48,1,2.08333333,0,witness
+strm-FULL,3,fan2,block,64,1,48,3,6.25000000,0,witness
+strm-FULL,3,fan3,block,4,1,48,8,16.66666667,0,witness
+strm-FULL,3,fan3,block,8,1,48,8,16.66666667,0,witness
+strm-FULL,3,fan3,block,16,1,48,5,10.41666667,0,witness
+strm-FULL,3,fan3,block,32,1,48,3,6.25000000,0,witness
+strm-FULL,3,fan3,block,64,1,48,4,8.33333333,0,witness
+strm-FULL,3,fan4,block,4,1,48,6,12.50000000,0,witness
+strm-FULL,3,fan4,block,8,1,48,6,12.50000000,0,witness
+strm-FULL,3,fan4,block,16,1,48,3,6.25000000,0,witness
+strm-FULL,3,fan4,block,32,1,48,0,0.00000000,0,witness
+strm-FULL,3,fan4,block,64,1,48,0,0.00000000,0,witness
+strm-FULL,3,fan6,block,4,1,48,4,8.33333333,0,witness
+strm-FULL,3,fan6,block,8,1,48,4,8.33333333,0,witness
+strm-FULL,3,fan6,block,16,1,48,2,4.16666667,0,witness
+strm-FULL,3,fan6,block,32,1,48,3,6.25000000,0,witness
+strm-FULL,3,fan6,block,64,1,48,0,0.00000000,0,witness
+strm-FULL,3,given10,block,4,1,336,111,33.03571429,2,witness
+strm-FULL,3,given10,block,8,1,336,105,31.25000000,1,witness
+strm-FULL,3,given10,block,16,1,336,73,21.72619048,1,witness
+strm-FULL,3,given10,block,32,1,336,42,12.50000000,0,witness
+strm-FULL,3,given10,block,64,1,336,38,11.30952381,0,witness
+strm-FULL,3,pair2,block,4,1,48,12,25.00000000,0,witness
+strm-FULL,3,pair2,block,8,1,48,12,25.00000000,0,witness
+strm-FULL,3,pair2,block,16,1,48,5,10.41666667,0,witness
+strm-FULL,3,pair2,block,32,1,48,2,4.16666667,0,witness
+strm-FULL,3,pair2,block,64,1,48,3,6.25000000,0,witness
+strm-FULL,3,pair4,block,4,1,48,21,43.75000000,0,witness
+strm-FULL,3,pair4,block,8,1,48,14,29.16666667,0,witness
+strm-FULL,3,pair4,block,16,1,48,9,18.75000000,0,witness
+strm-FULL,3,pair4,block,32,1,48,2,4.16666667,0,witness
+strm-FULL,3,pair4,block,64,1,48,3,6.25000000,0,witness
+strm-FULL,3,rnd11,block,4,1,48,0,0.00000000,0,witness
+strm-FULL,3,rnd11,block,8,1,48,1,2.08333333,1,witness
+strm-FULL,3,rnd11,block,16,1,48,0,0.00000000,0,witness
+strm-FULL,3,rnd11,block,32,1,48,0,0.00000000,0,witness
+strm-FULL,3,rnd11,block,64,1,48,0,0.00000000,0,witness
+strm-FULL,3,rnd14,block,4,1,48,0,0.00000000,0,witness
+strm-FULL,3,rnd14,block,8,1,48,0,0.00000000,0,witness
+strm-FULL,3,rnd14,block,16,1,48,0,0.00000000,0,witness
+strm-FULL,3,rnd14,block,32,1,48,0,0.00000000,0,witness
+strm-FULL,3,rnd14,block,64,1,48,0,0.00000000,0,witness
+strm-FULL,3,rnd17,block,4,1,48,0,0.00000000,0,witness
+strm-FULL,3,rnd17,block,8,1,48,0,0.00000000,0,witness
+strm-FULL,3,rnd17,block,16,1,48,0,0.00000000,0,witness
+strm-FULL,3,rnd17,block,32,1,48,0,0.00000000,0,witness
+strm-FULL,3,rnd17,block,64,1,48,0,0.00000000,0,witness
+strm-FULL,3,rnd20,block,4,1,48,0,0.00000000,0,witness
+strm-FULL,3,rnd20,block,8,1,48,0,0.00000000,0,witness
+strm-FULL,3,rnd20,block,16,1,48,0,0.00000000,0,witness
+strm-FULL,3,rnd20,block,32,1,48,0,0.00000000,0,witness
+strm-FULL,3,rnd20,block,64,1,48,0,0.00000000,0,witness
+strm-FULL,3,rnd8,block,4,1,48,2,4.16666667,2,witness
+strm-FULL,3,rnd8,block,8,1,48,0,0.00000000,0,witness
+strm-FULL,3,rnd8,block,16,1,48,0,0.00000000,0,witness
+strm-FULL,3,rnd8,block,32,1,48,0,0.00000000,0,witness
+strm-FULL,3,rnd8,block,64,1,48,0,0.00000000,0,witness
+strm-FULL,3,unpin,block,4,1,240,2,0.83333333,2,witness
+strm-FULL,3,unpin,block,8,1,240,1,0.41666667,1,witness
+strm-FULL,3,unpin,block,16,1,240,0,0.00000000,0,witness
+strm-FULL,3,unpin,block,32,1,240,0,0.00000000,0,witness
+strm-FULL,3,unpin,block,64,1,240,0,0.00000000,0,witness
+ebr-RAW,1,all,latent-gradient,4,1,576,11,1.90972222,0,witness
+ebr-RAW,1,all,latent-gradient,8,1,576,6,1.04166667,0,witness
+ebr-RAW,1,all,latent-gradient,16,1,576,12,2.08333333,0,witness
+ebr-RAW,1,all,latent-gradient,32,1,576,6,1.04166667,0,witness
+ebr-RAW,1,all,latent-gradient,64,1,576,4,0.69444444,0,witness
+ebr-RAW,1,all,latent-gradient,16,4,576,6,1.04166667,,chosen_witness; pool oracle 31
+ebr-RAW,1,fan1,latent-gradient,4,1,48,2,4.16666667,0,witness
+ebr-RAW,1,fan1,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-RAW,1,fan1,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-RAW,1,fan1,latent-gradient,32,1,48,1,2.08333333,0,witness
+ebr-RAW,1,fan1,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-RAW,1,fan1,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 0
+ebr-RAW,1,fan2,latent-gradient,4,1,48,1,2.08333333,0,witness
+ebr-RAW,1,fan2,latent-gradient,8,1,48,1,2.08333333,0,witness
+ebr-RAW,1,fan2,latent-gradient,16,1,48,1,2.08333333,0,witness
+ebr-RAW,1,fan2,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-RAW,1,fan2,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-RAW,1,fan2,latent-gradient,16,4,48,1,2.08333333,,chosen_witness; pool oracle 2
+ebr-RAW,1,fan3,latent-gradient,4,1,48,1,2.08333333,0,witness
+ebr-RAW,1,fan3,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-RAW,1,fan3,latent-gradient,16,1,48,2,4.16666667,0,witness
+ebr-RAW,1,fan3,latent-gradient,32,1,48,1,2.08333333,0,witness
+ebr-RAW,1,fan3,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-RAW,1,fan3,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 6
+ebr-RAW,1,fan4,latent-gradient,4,1,48,1,2.08333333,0,witness
+ebr-RAW,1,fan4,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-RAW,1,fan4,latent-gradient,16,1,48,1,2.08333333,0,witness
+ebr-RAW,1,fan4,latent-gradient,32,1,48,1,2.08333333,0,witness
+ebr-RAW,1,fan4,latent-gradient,64,1,48,1,2.08333333,0,witness
+ebr-RAW,1,fan4,latent-gradient,16,4,48,2,4.16666667,,chosen_witness; pool oracle 3
+ebr-RAW,1,fan6,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-RAW,1,fan6,latent-gradient,8,1,48,2,4.16666667,0,witness
+ebr-RAW,1,fan6,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-RAW,1,fan6,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-RAW,1,fan6,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-RAW,1,fan6,latent-gradient,16,4,48,1,2.08333333,,chosen_witness; pool oracle 1
+ebr-RAW,1,given10,latent-gradient,4,1,336,11,3.27380952,0,witness
+ebr-RAW,1,given10,latent-gradient,8,1,336,6,1.78571429,0,witness
+ebr-RAW,1,given10,latent-gradient,16,1,336,12,3.57142857,0,witness
+ebr-RAW,1,given10,latent-gradient,32,1,336,6,1.78571429,0,witness
+ebr-RAW,1,given10,latent-gradient,64,1,336,4,1.19047619,0,witness
+ebr-RAW,1,given10,latent-gradient,16,4,336,6,1.78571429,,chosen_witness; pool oracle 30
+ebr-RAW,1,pair2,latent-gradient,4,1,48,1,2.08333333,0,witness
+ebr-RAW,1,pair2,latent-gradient,8,1,48,2,4.16666667,0,witness
+ebr-RAW,1,pair2,latent-gradient,16,1,48,3,6.25000000,0,witness
+ebr-RAW,1,pair2,latent-gradient,32,1,48,1,2.08333333,0,witness
+ebr-RAW,1,pair2,latent-gradient,64,1,48,1,2.08333333,0,witness
+ebr-RAW,1,pair2,latent-gradient,16,4,48,2,4.16666667,,chosen_witness; pool oracle 7
+ebr-RAW,1,pair4,latent-gradient,4,1,48,5,10.41666667,0,witness
+ebr-RAW,1,pair4,latent-gradient,8,1,48,1,2.08333333,0,witness
+ebr-RAW,1,pair4,latent-gradient,16,1,48,5,10.41666667,0,witness
+ebr-RAW,1,pair4,latent-gradient,32,1,48,2,4.16666667,0,witness
+ebr-RAW,1,pair4,latent-gradient,64,1,48,2,4.16666667,0,witness
+ebr-RAW,1,pair4,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 11
+ebr-RAW,1,rnd11,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-RAW,1,rnd11,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-RAW,1,rnd11,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-RAW,1,rnd11,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-RAW,1,rnd11,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-RAW,1,rnd11,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 0
+ebr-RAW,1,rnd14,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-RAW,1,rnd14,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-RAW,1,rnd14,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-RAW,1,rnd14,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-RAW,1,rnd14,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-RAW,1,rnd14,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 0
+ebr-RAW,1,rnd17,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-RAW,1,rnd17,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-RAW,1,rnd17,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-RAW,1,rnd17,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-RAW,1,rnd17,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-RAW,1,rnd17,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 0
+ebr-RAW,1,rnd20,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-RAW,1,rnd20,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-RAW,1,rnd20,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-RAW,1,rnd20,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-RAW,1,rnd20,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-RAW,1,rnd20,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 0
+ebr-RAW,1,rnd8,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-RAW,1,rnd8,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-RAW,1,rnd8,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-RAW,1,rnd8,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-RAW,1,rnd8,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-RAW,1,rnd8,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 1
+ebr-RAW,1,unpin,latent-gradient,4,1,240,0,0.00000000,0,witness
+ebr-RAW,1,unpin,latent-gradient,8,1,240,0,0.00000000,0,witness
+ebr-RAW,1,unpin,latent-gradient,16,1,240,0,0.00000000,0,witness
+ebr-RAW,1,unpin,latent-gradient,32,1,240,0,0.00000000,0,witness
+ebr-RAW,1,unpin,latent-gradient,64,1,240,0,0.00000000,0,witness
+ebr-RAW,1,unpin,latent-gradient,16,4,240,0,0.00000000,,chosen_witness; pool oracle 1
+ebr-RAW,2,all,latent-gradient,4,1,576,8,1.38888889,0,witness
+ebr-RAW,2,all,latent-gradient,8,1,576,7,1.21527778,0,witness
+ebr-RAW,2,all,latent-gradient,16,1,576,9,1.56250000,0,witness
+ebr-RAW,2,all,latent-gradient,32,1,576,7,1.21527778,0,witness
+ebr-RAW,2,all,latent-gradient,64,1,576,6,1.04166667,0,witness
+ebr-RAW,2,all,latent-gradient,16,4,576,8,1.38888889,,chosen_witness; pool oracle 29
+ebr-RAW,2,fan1,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-RAW,2,fan1,latent-gradient,8,1,48,1,2.08333333,0,witness
+ebr-RAW,2,fan1,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-RAW,2,fan1,latent-gradient,32,1,48,1,2.08333333,0,witness
+ebr-RAW,2,fan1,latent-gradient,64,1,48,2,4.16666667,0,witness
+ebr-RAW,2,fan1,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 1
+ebr-RAW,2,fan2,latent-gradient,4,1,48,1,2.08333333,0,witness
+ebr-RAW,2,fan2,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-RAW,2,fan2,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-RAW,2,fan2,latent-gradient,32,1,48,1,2.08333333,0,witness
+ebr-RAW,2,fan2,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-RAW,2,fan2,latent-gradient,16,4,48,1,2.08333333,,chosen_witness; pool oracle 2
+ebr-RAW,2,fan3,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-RAW,2,fan3,latent-gradient,8,1,48,1,2.08333333,0,witness
+ebr-RAW,2,fan3,latent-gradient,16,1,48,2,4.16666667,0,witness
+ebr-RAW,2,fan3,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-RAW,2,fan3,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-RAW,2,fan3,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 5
+ebr-RAW,2,fan4,latent-gradient,4,1,48,1,2.08333333,0,witness
+ebr-RAW,2,fan4,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-RAW,2,fan4,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-RAW,2,fan4,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-RAW,2,fan4,latent-gradient,64,1,48,2,4.16666667,0,witness
+ebr-RAW,2,fan4,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 1
+ebr-RAW,2,fan6,latent-gradient,4,1,48,1,2.08333333,0,witness
+ebr-RAW,2,fan6,latent-gradient,8,1,48,1,2.08333333,0,witness
+ebr-RAW,2,fan6,latent-gradient,16,1,48,2,4.16666667,0,witness
+ebr-RAW,2,fan6,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-RAW,2,fan6,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-RAW,2,fan6,latent-gradient,16,4,48,1,2.08333333,,chosen_witness; pool oracle 3
+ebr-RAW,2,given10,latent-gradient,4,1,336,8,2.38095238,0,witness
+ebr-RAW,2,given10,latent-gradient,8,1,336,7,2.08333333,0,witness
+ebr-RAW,2,given10,latent-gradient,16,1,336,9,2.67857143,0,witness
+ebr-RAW,2,given10,latent-gradient,32,1,336,7,2.08333333,0,witness
+ebr-RAW,2,given10,latent-gradient,64,1,336,6,1.78571429,0,witness
+ebr-RAW,2,given10,latent-gradient,16,4,336,8,2.38095238,,chosen_witness; pool oracle 28
+ebr-RAW,2,pair2,latent-gradient,4,1,48,2,4.16666667,0,witness
+ebr-RAW,2,pair2,latent-gradient,8,1,48,1,2.08333333,0,witness
+ebr-RAW,2,pair2,latent-gradient,16,1,48,1,2.08333333,0,witness
+ebr-RAW,2,pair2,latent-gradient,32,1,48,2,4.16666667,0,witness
+ebr-RAW,2,pair2,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-RAW,2,pair2,latent-gradient,16,4,48,2,4.16666667,,chosen_witness; pool oracle 5
+ebr-RAW,2,pair4,latent-gradient,4,1,48,3,6.25000000,0,witness
+ebr-RAW,2,pair4,latent-gradient,8,1,48,3,6.25000000,0,witness
+ebr-RAW,2,pair4,latent-gradient,16,1,48,4,8.33333333,0,witness
+ebr-RAW,2,pair4,latent-gradient,32,1,48,3,6.25000000,0,witness
+ebr-RAW,2,pair4,latent-gradient,64,1,48,2,4.16666667,0,witness
+ebr-RAW,2,pair4,latent-gradient,16,4,48,4,8.33333333,,chosen_witness; pool oracle 11
+ebr-RAW,2,rnd11,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-RAW,2,rnd11,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-RAW,2,rnd11,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-RAW,2,rnd11,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-RAW,2,rnd11,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-RAW,2,rnd11,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 0
+ebr-RAW,2,rnd14,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-RAW,2,rnd14,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-RAW,2,rnd14,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-RAW,2,rnd14,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-RAW,2,rnd14,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-RAW,2,rnd14,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 0
+ebr-RAW,2,rnd17,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-RAW,2,rnd17,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-RAW,2,rnd17,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-RAW,2,rnd17,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-RAW,2,rnd17,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-RAW,2,rnd17,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 0
+ebr-RAW,2,rnd20,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-RAW,2,rnd20,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-RAW,2,rnd20,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-RAW,2,rnd20,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-RAW,2,rnd20,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-RAW,2,rnd20,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 0
+ebr-RAW,2,rnd8,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-RAW,2,rnd8,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-RAW,2,rnd8,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-RAW,2,rnd8,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-RAW,2,rnd8,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-RAW,2,rnd8,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 1
+ebr-RAW,2,unpin,latent-gradient,4,1,240,0,0.00000000,0,witness
+ebr-RAW,2,unpin,latent-gradient,8,1,240,0,0.00000000,0,witness
+ebr-RAW,2,unpin,latent-gradient,16,1,240,0,0.00000000,0,witness
+ebr-RAW,2,unpin,latent-gradient,32,1,240,0,0.00000000,0,witness
+ebr-RAW,2,unpin,latent-gradient,64,1,240,0,0.00000000,0,witness
+ebr-RAW,2,unpin,latent-gradient,16,4,240,0,0.00000000,,chosen_witness; pool oracle 1
+ebr-RAW,3,all,latent-gradient,4,1,576,9,1.56250000,0,witness
+ebr-RAW,3,all,latent-gradient,8,1,576,11,1.90972222,0,witness
+ebr-RAW,3,all,latent-gradient,16,1,576,8,1.38888889,0,witness
+ebr-RAW,3,all,latent-gradient,32,1,576,6,1.04166667,0,witness
+ebr-RAW,3,all,latent-gradient,64,1,576,5,0.86805556,1,witness
+ebr-RAW,3,all,latent-gradient,16,4,576,11,1.90972222,,chosen_witness; pool oracle 26
+ebr-RAW,3,fan1,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-RAW,3,fan1,latent-gradient,8,1,48,1,2.08333333,0,witness
+ebr-RAW,3,fan1,latent-gradient,16,1,48,1,2.08333333,0,witness
+ebr-RAW,3,fan1,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-RAW,3,fan1,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-RAW,3,fan1,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 3
+ebr-RAW,3,fan2,latent-gradient,4,1,48,1,2.08333333,0,witness
+ebr-RAW,3,fan2,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-RAW,3,fan2,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-RAW,3,fan2,latent-gradient,32,1,48,1,2.08333333,0,witness
+ebr-RAW,3,fan2,latent-gradient,64,1,48,1,2.08333333,0,witness
+ebr-RAW,3,fan2,latent-gradient,16,4,48,1,2.08333333,,chosen_witness; pool oracle 2
+ebr-RAW,3,fan3,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-RAW,3,fan3,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-RAW,3,fan3,latent-gradient,16,1,48,1,2.08333333,0,witness
+ebr-RAW,3,fan3,latent-gradient,32,1,48,1,2.08333333,0,witness
+ebr-RAW,3,fan3,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-RAW,3,fan3,latent-gradient,16,4,48,2,4.16666667,,chosen_witness; pool oracle 4
+ebr-RAW,3,fan4,latent-gradient,4,1,48,1,2.08333333,0,witness
+ebr-RAW,3,fan4,latent-gradient,8,1,48,2,4.16666667,0,witness
+ebr-RAW,3,fan4,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-RAW,3,fan4,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-RAW,3,fan4,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-RAW,3,fan4,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 0
+ebr-RAW,3,fan6,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-RAW,3,fan6,latent-gradient,8,1,48,2,4.16666667,0,witness
+ebr-RAW,3,fan6,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-RAW,3,fan6,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-RAW,3,fan6,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-RAW,3,fan6,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 2
+ebr-RAW,3,given10,latent-gradient,4,1,336,9,2.67857143,0,witness
+ebr-RAW,3,given10,latent-gradient,8,1,336,11,3.27380952,0,witness
+ebr-RAW,3,given10,latent-gradient,16,1,336,8,2.38095238,0,witness
+ebr-RAW,3,given10,latent-gradient,32,1,336,6,1.78571429,0,witness
+ebr-RAW,3,given10,latent-gradient,64,1,336,4,1.19047619,0,witness
+ebr-RAW,3,given10,latent-gradient,16,4,336,10,2.97619048,,chosen_witness; pool oracle 25
+ebr-RAW,3,pair2,latent-gradient,4,1,48,3,6.25000000,0,witness
+ebr-RAW,3,pair2,latent-gradient,8,1,48,4,8.33333333,0,witness
+ebr-RAW,3,pair2,latent-gradient,16,1,48,2,4.16666667,0,witness
+ebr-RAW,3,pair2,latent-gradient,32,1,48,1,2.08333333,0,witness
+ebr-RAW,3,pair2,latent-gradient,64,1,48,2,4.16666667,0,witness
+ebr-RAW,3,pair2,latent-gradient,16,4,48,3,6.25000000,,chosen_witness; pool oracle 5
+ebr-RAW,3,pair4,latent-gradient,4,1,48,4,8.33333333,0,witness
+ebr-RAW,3,pair4,latent-gradient,8,1,48,2,4.16666667,0,witness
+ebr-RAW,3,pair4,latent-gradient,16,1,48,4,8.33333333,0,witness
+ebr-RAW,3,pair4,latent-gradient,32,1,48,3,6.25000000,0,witness
+ebr-RAW,3,pair4,latent-gradient,64,1,48,1,2.08333333,0,witness
+ebr-RAW,3,pair4,latent-gradient,16,4,48,4,8.33333333,,chosen_witness; pool oracle 9
+ebr-RAW,3,rnd11,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-RAW,3,rnd11,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-RAW,3,rnd11,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-RAW,3,rnd11,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-RAW,3,rnd11,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-RAW,3,rnd11,latent-gradient,16,4,48,1,2.08333333,,chosen_witness; pool oracle 1
+ebr-RAW,3,rnd14,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-RAW,3,rnd14,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-RAW,3,rnd14,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-RAW,3,rnd14,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-RAW,3,rnd14,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-RAW,3,rnd14,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 0
+ebr-RAW,3,rnd17,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-RAW,3,rnd17,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-RAW,3,rnd17,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-RAW,3,rnd17,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-RAW,3,rnd17,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-RAW,3,rnd17,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 0
+ebr-RAW,3,rnd20,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-RAW,3,rnd20,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-RAW,3,rnd20,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-RAW,3,rnd20,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-RAW,3,rnd20,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-RAW,3,rnd20,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 0
+ebr-RAW,3,rnd8,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-RAW,3,rnd8,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-RAW,3,rnd8,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-RAW,3,rnd8,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-RAW,3,rnd8,latent-gradient,64,1,48,1,2.08333333,1,witness
+ebr-RAW,3,rnd8,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 0
+ebr-RAW,3,unpin,latent-gradient,4,1,240,0,0.00000000,0,witness
+ebr-RAW,3,unpin,latent-gradient,8,1,240,0,0.00000000,0,witness
+ebr-RAW,3,unpin,latent-gradient,16,1,240,0,0.00000000,0,witness
+ebr-RAW,3,unpin,latent-gradient,32,1,240,0,0.00000000,0,witness
+ebr-RAW,3,unpin,latent-gradient,64,1,240,1,0.41666667,1,witness
+ebr-RAW,3,unpin,latent-gradient,16,4,240,1,0.41666667,,chosen_witness; pool oracle 1
+ebr-FULL,1,all,latent-gradient,4,1,576,63,10.93750000,3,witness
+ebr-FULL,1,all,latent-gradient,8,1,576,53,9.20138889,3,witness
+ebr-FULL,1,all,latent-gradient,16,1,576,47,8.15972222,1,witness
+ebr-FULL,1,all,latent-gradient,32,1,576,53,9.20138889,1,witness
+ebr-FULL,1,all,latent-gradient,64,1,576,44,7.63888889,1,witness
+ebr-FULL,1,all,latent-gradient,16,4,576,45,7.81250000,,chosen_witness; pool oracle 97
+ebr-FULL,1,fan1,latent-gradient,4,1,48,30,62.50000000,0,witness
+ebr-FULL,1,fan1,latent-gradient,8,1,48,23,47.91666667,1,witness
+ebr-FULL,1,fan1,latent-gradient,16,1,48,20,41.66666667,0,witness
+ebr-FULL,1,fan1,latent-gradient,32,1,48,29,60.41666667,0,witness
+ebr-FULL,1,fan1,latent-gradient,64,1,48,28,58.33333333,0,witness
+ebr-FULL,1,fan1,latent-gradient,16,4,48,24,50.00000000,,chosen_witness; pool oracle 43
+ebr-FULL,1,fan2,latent-gradient,4,1,48,6,12.50000000,0,witness
+ebr-FULL,1,fan2,latent-gradient,8,1,48,4,8.33333333,0,witness
+ebr-FULL,1,fan2,latent-gradient,16,1,48,4,8.33333333,0,witness
+ebr-FULL,1,fan2,latent-gradient,32,1,48,2,4.16666667,0,witness
+ebr-FULL,1,fan2,latent-gradient,64,1,48,3,6.25000000,0,witness
+ebr-FULL,1,fan2,latent-gradient,16,4,48,4,8.33333333,,chosen_witness; pool oracle 8
+ebr-FULL,1,fan3,latent-gradient,4,1,48,5,10.41666667,0,witness
+ebr-FULL,1,fan3,latent-gradient,8,1,48,5,10.41666667,0,witness
+ebr-FULL,1,fan3,latent-gradient,16,1,48,4,8.33333333,0,witness
+ebr-FULL,1,fan3,latent-gradient,32,1,48,3,6.25000000,0,witness
+ebr-FULL,1,fan3,latent-gradient,64,1,48,3,6.25000000,0,witness
+ebr-FULL,1,fan3,latent-gradient,16,4,48,4,8.33333333,,chosen_witness; pool oracle 7
+ebr-FULL,1,fan4,latent-gradient,4,1,48,2,4.16666667,0,witness
+ebr-FULL,1,fan4,latent-gradient,8,1,48,2,4.16666667,0,witness
+ebr-FULL,1,fan4,latent-gradient,16,1,48,2,4.16666667,0,witness
+ebr-FULL,1,fan4,latent-gradient,32,1,48,2,4.16666667,0,witness
+ebr-FULL,1,fan4,latent-gradient,64,1,48,2,4.16666667,0,witness
+ebr-FULL,1,fan4,latent-gradient,16,4,48,1,2.08333333,,chosen_witness; pool oracle 6
+ebr-FULL,1,fan6,latent-gradient,4,1,48,2,4.16666667,0,witness
+ebr-FULL,1,fan6,latent-gradient,8,1,48,3,6.25000000,0,witness
+ebr-FULL,1,fan6,latent-gradient,16,1,48,1,2.08333333,0,witness
+ebr-FULL,1,fan6,latent-gradient,32,1,48,2,4.16666667,0,witness
+ebr-FULL,1,fan6,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-FULL,1,fan6,latent-gradient,16,4,48,1,2.08333333,,chosen_witness; pool oracle 4
+ebr-FULL,1,given10,latent-gradient,4,1,336,60,17.85714286,0,witness
+ebr-FULL,1,given10,latent-gradient,8,1,336,51,15.17857143,1,witness
+ebr-FULL,1,given10,latent-gradient,16,1,336,46,13.69047619,0,witness
+ebr-FULL,1,given10,latent-gradient,32,1,336,52,15.47619048,0,witness
+ebr-FULL,1,given10,latent-gradient,64,1,336,43,12.79761905,0,witness
+ebr-FULL,1,given10,latent-gradient,16,4,336,45,13.39285714,,chosen_witness; pool oracle 95
+ebr-FULL,1,pair2,latent-gradient,4,1,48,6,12.50000000,0,witness
+ebr-FULL,1,pair2,latent-gradient,8,1,48,5,10.41666667,0,witness
+ebr-FULL,1,pair2,latent-gradient,16,1,48,7,14.58333333,0,witness
+ebr-FULL,1,pair2,latent-gradient,32,1,48,8,16.66666667,0,witness
+ebr-FULL,1,pair2,latent-gradient,64,1,48,3,6.25000000,0,witness
+ebr-FULL,1,pair2,latent-gradient,16,4,48,5,10.41666667,,chosen_witness; pool oracle 10
+ebr-FULL,1,pair4,latent-gradient,4,1,48,9,18.75000000,0,witness
+ebr-FULL,1,pair4,latent-gradient,8,1,48,9,18.75000000,0,witness
+ebr-FULL,1,pair4,latent-gradient,16,1,48,8,16.66666667,0,witness
+ebr-FULL,1,pair4,latent-gradient,32,1,48,6,12.50000000,0,witness
+ebr-FULL,1,pair4,latent-gradient,64,1,48,4,8.33333333,0,witness
+ebr-FULL,1,pair4,latent-gradient,16,4,48,6,12.50000000,,chosen_witness; pool oracle 17
+ebr-FULL,1,rnd11,latent-gradient,4,1,48,1,2.08333333,1,witness
+ebr-FULL,1,rnd11,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-FULL,1,rnd11,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-FULL,1,rnd11,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-FULL,1,rnd11,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-FULL,1,rnd11,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 0
+ebr-FULL,1,rnd14,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-FULL,1,rnd14,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-FULL,1,rnd14,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-FULL,1,rnd14,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-FULL,1,rnd14,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-FULL,1,rnd14,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 0
+ebr-FULL,1,rnd17,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-FULL,1,rnd17,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-FULL,1,rnd17,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-FULL,1,rnd17,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-FULL,1,rnd17,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-FULL,1,rnd17,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 0
+ebr-FULL,1,rnd20,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-FULL,1,rnd20,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-FULL,1,rnd20,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-FULL,1,rnd20,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-FULL,1,rnd20,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-FULL,1,rnd20,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 0
+ebr-FULL,1,rnd8,latent-gradient,4,1,48,2,4.16666667,2,witness
+ebr-FULL,1,rnd8,latent-gradient,8,1,48,2,4.16666667,2,witness
+ebr-FULL,1,rnd8,latent-gradient,16,1,48,1,2.08333333,1,witness
+ebr-FULL,1,rnd8,latent-gradient,32,1,48,1,2.08333333,1,witness
+ebr-FULL,1,rnd8,latent-gradient,64,1,48,1,2.08333333,1,witness
+ebr-FULL,1,rnd8,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 2
+ebr-FULL,1,unpin,latent-gradient,4,1,240,3,1.25000000,3,witness
+ebr-FULL,1,unpin,latent-gradient,8,1,240,2,0.83333333,2,witness
+ebr-FULL,1,unpin,latent-gradient,16,1,240,1,0.41666667,1,witness
+ebr-FULL,1,unpin,latent-gradient,32,1,240,1,0.41666667,1,witness
+ebr-FULL,1,unpin,latent-gradient,64,1,240,1,0.41666667,1,witness
+ebr-FULL,1,unpin,latent-gradient,16,4,240,0,0.00000000,,chosen_witness; pool oracle 2
+ebr-FULL,2,all,latent-gradient,4,1,576,55,9.54861111,0,witness
+ebr-FULL,2,all,latent-gradient,8,1,576,41,7.11805556,1,witness
+ebr-FULL,2,all,latent-gradient,16,1,576,44,7.63888889,1,witness
+ebr-FULL,2,all,latent-gradient,32,1,576,28,4.86111111,1,witness
+ebr-FULL,2,all,latent-gradient,64,1,576,29,5.03472222,1,witness
+ebr-FULL,2,all,latent-gradient,16,4,576,39,6.77083333,,chosen_witness; pool oracle 87
+ebr-FULL,2,fan1,latent-gradient,4,1,48,33,68.75000000,0,witness
+ebr-FULL,2,fan1,latent-gradient,8,1,48,24,50.00000000,0,witness
+ebr-FULL,2,fan1,latent-gradient,16,1,48,22,45.83333333,0,witness
+ebr-FULL,2,fan1,latent-gradient,32,1,48,16,33.33333333,0,witness
+ebr-FULL,2,fan1,latent-gradient,64,1,48,15,31.25000000,0,witness
+ebr-FULL,2,fan1,latent-gradient,16,4,48,19,39.58333333,,chosen_witness; pool oracle 37
+ebr-FULL,2,fan2,latent-gradient,4,1,48,5,10.41666667,0,witness
+ebr-FULL,2,fan2,latent-gradient,8,1,48,4,8.33333333,0,witness
+ebr-FULL,2,fan2,latent-gradient,16,1,48,4,8.33333333,0,witness
+ebr-FULL,2,fan2,latent-gradient,32,1,48,2,4.16666667,0,witness
+ebr-FULL,2,fan2,latent-gradient,64,1,48,2,4.16666667,0,witness
+ebr-FULL,2,fan2,latent-gradient,16,4,48,3,6.25000000,,chosen_witness; pool oracle 6
+ebr-FULL,2,fan3,latent-gradient,4,1,48,2,4.16666667,0,witness
+ebr-FULL,2,fan3,latent-gradient,8,1,48,3,6.25000000,0,witness
+ebr-FULL,2,fan3,latent-gradient,16,1,48,3,6.25000000,0,witness
+ebr-FULL,2,fan3,latent-gradient,32,1,48,1,2.08333333,0,witness
+ebr-FULL,2,fan3,latent-gradient,64,1,48,2,4.16666667,0,witness
+ebr-FULL,2,fan3,latent-gradient,16,4,48,3,6.25000000,,chosen_witness; pool oracle 9
+ebr-FULL,2,fan4,latent-gradient,4,1,48,3,6.25000000,0,witness
+ebr-FULL,2,fan4,latent-gradient,8,1,48,3,6.25000000,0,witness
+ebr-FULL,2,fan4,latent-gradient,16,1,48,3,6.25000000,0,witness
+ebr-FULL,2,fan4,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-FULL,2,fan4,latent-gradient,64,1,48,1,2.08333333,0,witness
+ebr-FULL,2,fan4,latent-gradient,16,4,48,2,4.16666667,,chosen_witness; pool oracle 5
+ebr-FULL,2,fan6,latent-gradient,4,1,48,2,4.16666667,0,witness
+ebr-FULL,2,fan6,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-FULL,2,fan6,latent-gradient,16,1,48,1,2.08333333,0,witness
+ebr-FULL,2,fan6,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-FULL,2,fan6,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-FULL,2,fan6,latent-gradient,16,4,48,2,4.16666667,,chosen_witness; pool oracle 3
+ebr-FULL,2,given10,latent-gradient,4,1,336,55,16.36904762,0,witness
+ebr-FULL,2,given10,latent-gradient,8,1,336,40,11.90476190,0,witness
+ebr-FULL,2,given10,latent-gradient,16,1,336,43,12.79761905,0,witness
+ebr-FULL,2,given10,latent-gradient,32,1,336,27,8.03571429,0,witness
+ebr-FULL,2,given10,latent-gradient,64,1,336,28,8.33333333,0,witness
+ebr-FULL,2,given10,latent-gradient,16,4,336,38,11.30952381,,chosen_witness; pool oracle 85
+ebr-FULL,2,pair2,latent-gradient,4,1,48,3,6.25000000,0,witness
+ebr-FULL,2,pair2,latent-gradient,8,1,48,2,4.16666667,0,witness
+ebr-FULL,2,pair2,latent-gradient,16,1,48,4,8.33333333,0,witness
+ebr-FULL,2,pair2,latent-gradient,32,1,48,4,8.33333333,0,witness
+ebr-FULL,2,pair2,latent-gradient,64,1,48,3,6.25000000,0,witness
+ebr-FULL,2,pair2,latent-gradient,16,4,48,5,10.41666667,,chosen_witness; pool oracle 11
+ebr-FULL,2,pair4,latent-gradient,4,1,48,7,14.58333333,0,witness
+ebr-FULL,2,pair4,latent-gradient,8,1,48,4,8.33333333,0,witness
+ebr-FULL,2,pair4,latent-gradient,16,1,48,6,12.50000000,0,witness
+ebr-FULL,2,pair4,latent-gradient,32,1,48,4,8.33333333,0,witness
+ebr-FULL,2,pair4,latent-gradient,64,1,48,5,10.41666667,0,witness
+ebr-FULL,2,pair4,latent-gradient,16,4,48,4,8.33333333,,chosen_witness; pool oracle 14
+ebr-FULL,2,rnd11,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-FULL,2,rnd11,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-FULL,2,rnd11,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-FULL,2,rnd11,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-FULL,2,rnd11,latent-gradient,64,1,48,1,2.08333333,1,witness
+ebr-FULL,2,rnd11,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 0
+ebr-FULL,2,rnd14,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-FULL,2,rnd14,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-FULL,2,rnd14,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-FULL,2,rnd14,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-FULL,2,rnd14,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-FULL,2,rnd14,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 0
+ebr-FULL,2,rnd17,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-FULL,2,rnd17,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-FULL,2,rnd17,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-FULL,2,rnd17,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-FULL,2,rnd17,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-FULL,2,rnd17,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 0
+ebr-FULL,2,rnd20,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-FULL,2,rnd20,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-FULL,2,rnd20,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-FULL,2,rnd20,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-FULL,2,rnd20,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-FULL,2,rnd20,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 0
+ebr-FULL,2,rnd8,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-FULL,2,rnd8,latent-gradient,8,1,48,1,2.08333333,1,witness
+ebr-FULL,2,rnd8,latent-gradient,16,1,48,1,2.08333333,1,witness
+ebr-FULL,2,rnd8,latent-gradient,32,1,48,1,2.08333333,1,witness
+ebr-FULL,2,rnd8,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-FULL,2,rnd8,latent-gradient,16,4,48,1,2.08333333,,chosen_witness; pool oracle 2
+ebr-FULL,2,unpin,latent-gradient,4,1,240,0,0.00000000,0,witness
+ebr-FULL,2,unpin,latent-gradient,8,1,240,1,0.41666667,1,witness
+ebr-FULL,2,unpin,latent-gradient,16,1,240,1,0.41666667,1,witness
+ebr-FULL,2,unpin,latent-gradient,32,1,240,1,0.41666667,1,witness
+ebr-FULL,2,unpin,latent-gradient,64,1,240,1,0.41666667,1,witness
+ebr-FULL,2,unpin,latent-gradient,16,4,240,1,0.41666667,,chosen_witness; pool oracle 2
+ebr-FULL,3,all,latent-gradient,4,1,576,46,7.98611111,1,witness
+ebr-FULL,3,all,latent-gradient,8,1,576,38,6.59722222,1,witness
+ebr-FULL,3,all,latent-gradient,16,1,576,38,6.59722222,1,witness
+ebr-FULL,3,all,latent-gradient,32,1,576,29,5.03472222,0,witness
+ebr-FULL,3,all,latent-gradient,64,1,576,29,5.03472222,1,witness
+ebr-FULL,3,all,latent-gradient,16,4,576,32,5.55555556,,chosen_witness; pool oracle 79
+ebr-FULL,3,fan1,latent-gradient,4,1,48,26,54.16666667,0,witness
+ebr-FULL,3,fan1,latent-gradient,8,1,48,24,50.00000000,0,witness
+ebr-FULL,3,fan1,latent-gradient,16,1,48,21,43.75000000,0,witness
+ebr-FULL,3,fan1,latent-gradient,32,1,48,15,31.25000000,0,witness
+ebr-FULL,3,fan1,latent-gradient,64,1,48,13,27.08333333,0,witness
+ebr-FULL,3,fan1,latent-gradient,16,4,48,11,22.91666667,,chosen_witness; pool oracle 36
+ebr-FULL,3,fan2,latent-gradient,4,1,48,4,8.33333333,0,witness
+ebr-FULL,3,fan2,latent-gradient,8,1,48,4,8.33333333,0,witness
+ebr-FULL,3,fan2,latent-gradient,16,1,48,2,4.16666667,0,witness
+ebr-FULL,3,fan2,latent-gradient,32,1,48,3,6.25000000,0,witness
+ebr-FULL,3,fan2,latent-gradient,64,1,48,1,2.08333333,0,witness
+ebr-FULL,3,fan2,latent-gradient,16,4,48,2,4.16666667,,chosen_witness; pool oracle 7
+ebr-FULL,3,fan3,latent-gradient,4,1,48,4,8.33333333,0,witness
+ebr-FULL,3,fan3,latent-gradient,8,1,48,2,4.16666667,0,witness
+ebr-FULL,3,fan3,latent-gradient,16,1,48,5,10.41666667,0,witness
+ebr-FULL,3,fan3,latent-gradient,32,1,48,3,6.25000000,0,witness
+ebr-FULL,3,fan3,latent-gradient,64,1,48,4,8.33333333,0,witness
+ebr-FULL,3,fan3,latent-gradient,16,4,48,4,8.33333333,,chosen_witness; pool oracle 8
+ebr-FULL,3,fan4,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-FULL,3,fan4,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-FULL,3,fan4,latent-gradient,16,1,48,1,2.08333333,0,witness
+ebr-FULL,3,fan4,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-FULL,3,fan4,latent-gradient,64,1,48,2,4.16666667,0,witness
+ebr-FULL,3,fan4,latent-gradient,16,4,48,3,6.25000000,,chosen_witness; pool oracle 3
+ebr-FULL,3,fan6,latent-gradient,4,1,48,2,4.16666667,0,witness
+ebr-FULL,3,fan6,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-FULL,3,fan6,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-FULL,3,fan6,latent-gradient,32,1,48,1,2.08333333,0,witness
+ebr-FULL,3,fan6,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-FULL,3,fan6,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 1
+ebr-FULL,3,given10,latent-gradient,4,1,336,45,13.39285714,0,witness
+ebr-FULL,3,given10,latent-gradient,8,1,336,37,11.01190476,0,witness
+ebr-FULL,3,given10,latent-gradient,16,1,336,37,11.01190476,0,witness
+ebr-FULL,3,given10,latent-gradient,32,1,336,29,8.63095238,0,witness
+ebr-FULL,3,given10,latent-gradient,64,1,336,28,8.33333333,0,witness
+ebr-FULL,3,given10,latent-gradient,16,4,336,29,8.63095238,,chosen_witness; pool oracle 74
+ebr-FULL,3,pair2,latent-gradient,4,1,48,2,4.16666667,0,witness
+ebr-FULL,3,pair2,latent-gradient,8,1,48,4,8.33333333,0,witness
+ebr-FULL,3,pair2,latent-gradient,16,1,48,2,4.16666667,0,witness
+ebr-FULL,3,pair2,latent-gradient,32,1,48,3,6.25000000,0,witness
+ebr-FULL,3,pair2,latent-gradient,64,1,48,4,8.33333333,0,witness
+ebr-FULL,3,pair2,latent-gradient,16,4,48,1,2.08333333,,chosen_witness; pool oracle 8
+ebr-FULL,3,pair4,latent-gradient,4,1,48,7,14.58333333,0,witness
+ebr-FULL,3,pair4,latent-gradient,8,1,48,3,6.25000000,0,witness
+ebr-FULL,3,pair4,latent-gradient,16,1,48,6,12.50000000,0,witness
+ebr-FULL,3,pair4,latent-gradient,32,1,48,4,8.33333333,0,witness
+ebr-FULL,3,pair4,latent-gradient,64,1,48,4,8.33333333,0,witness
+ebr-FULL,3,pair4,latent-gradient,16,4,48,8,16.66666667,,chosen_witness; pool oracle 11
+ebr-FULL,3,rnd11,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-FULL,3,rnd11,latent-gradient,8,1,48,1,2.08333333,1,witness
+ebr-FULL,3,rnd11,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-FULL,3,rnd11,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-FULL,3,rnd11,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-FULL,3,rnd11,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 2
+ebr-FULL,3,rnd14,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-FULL,3,rnd14,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-FULL,3,rnd14,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-FULL,3,rnd14,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-FULL,3,rnd14,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-FULL,3,rnd14,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 0
+ebr-FULL,3,rnd17,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-FULL,3,rnd17,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-FULL,3,rnd17,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-FULL,3,rnd17,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-FULL,3,rnd17,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-FULL,3,rnd17,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 0
+ebr-FULL,3,rnd20,latent-gradient,4,1,48,0,0.00000000,0,witness
+ebr-FULL,3,rnd20,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-FULL,3,rnd20,latent-gradient,16,1,48,0,0.00000000,0,witness
+ebr-FULL,3,rnd20,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-FULL,3,rnd20,latent-gradient,64,1,48,0,0.00000000,0,witness
+ebr-FULL,3,rnd20,latent-gradient,16,4,48,0,0.00000000,,chosen_witness; pool oracle 0
+ebr-FULL,3,rnd8,latent-gradient,4,1,48,1,2.08333333,1,witness
+ebr-FULL,3,rnd8,latent-gradient,8,1,48,0,0.00000000,0,witness
+ebr-FULL,3,rnd8,latent-gradient,16,1,48,1,2.08333333,1,witness
+ebr-FULL,3,rnd8,latent-gradient,32,1,48,0,0.00000000,0,witness
+ebr-FULL,3,rnd8,latent-gradient,64,1,48,1,2.08333333,1,witness
+ebr-FULL,3,rnd8,latent-gradient,16,4,48,3,6.25000000,,chosen_witness; pool oracle 3
+ebr-FULL,3,unpin,latent-gradient,4,1,240,1,0.41666667,1,witness
+ebr-FULL,3,unpin,latent-gradient,8,1,240,1,0.41666667,1,witness
+ebr-FULL,3,unpin,latent-gradient,16,1,240,1,0.41666667,1,witness
+ebr-FULL,3,unpin,latent-gradient,32,1,240,0,0.00000000,0,witness
+ebr-FULL,3,unpin,latent-gradient,64,1,240,1,0.41666667,1,witness
+ebr-FULL,3,unpin,latent-gradient,16,4,240,3,1.25000000,,chosen_witness; pool oracle 5
+cram,1,all,gibbs,32,1,576,22,3.81944444,,witness selected; first=22; available=22
+cram,1,all,gibbs,64,1,576,24,4.16666667,,witness selected; first=24; available=24
+cram,1,all,gibbs,96,1,576,24,4.16666667,,witness selected; first=24; available=24
+cram,1,all,gibbs,192,1,576,24,4.16666667,,witness selected; first=24; available=24
+cram,1,given10,gibbs,32,1,336,22,6.54761905,,witness selected; first=22; available=22
+cram,1,given10,gibbs,64,1,336,24,7.14285714,,witness selected; first=24; available=24
+cram,1,given10,gibbs,96,1,336,24,7.14285714,,witness selected; first=24; available=24
+cram,1,given10,gibbs,192,1,336,24,7.14285714,,witness selected; first=24; available=24
+cram,1,unpin,gibbs,32,1,240,0,0.00000000,,witness selected; first=0; available=0
+cram,1,unpin,gibbs,64,1,240,0,0.00000000,,witness selected; first=0; available=0
+cram,1,unpin,gibbs,96,1,240,0,0.00000000,,witness selected; first=0; available=0
+cram,1,unpin,gibbs,192,1,240,0,0.00000000,,witness selected; first=0; available=0
+cram,1,fan1,gibbs,32,1,48,4,8.33333333,,witness selected; first=4; available=4
+cram,1,fan1,gibbs,64,1,48,4,8.33333333,,witness selected; first=4; available=4
+cram,1,fan1,gibbs,96,1,48,4,8.33333333,,witness selected; first=4; available=4
+cram,1,fan1,gibbs,192,1,48,4,8.33333333,,witness selected; first=4; available=4
+cram,1,fan3,gibbs,32,1,48,4,8.33333333,,witness selected; first=4; available=4
+cram,1,fan3,gibbs,64,1,48,4,8.33333333,,witness selected; first=4; available=4
+cram,1,fan3,gibbs,96,1,48,4,8.33333333,,witness selected; first=4; available=4
+cram,1,fan3,gibbs,192,1,48,4,8.33333333,,witness selected; first=4; available=4
+cram,1,fan6,gibbs,32,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,1,fan6,gibbs,64,1,48,1,2.08333333,,witness selected; first=1; available=1
+cram,1,fan6,gibbs,96,1,48,1,2.08333333,,witness selected; first=1; available=1
+cram,1,fan6,gibbs,192,1,48,1,2.08333333,,witness selected; first=1; available=1
+cram,1,pair2,gibbs,32,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,1,pair2,gibbs,64,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,1,pair2,gibbs,96,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,1,pair2,gibbs,192,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,1,pair4,gibbs,32,1,48,7,14.58333333,,witness selected; first=7; available=7
+cram,1,pair4,gibbs,64,1,48,7,14.58333333,,witness selected; first=7; available=7
+cram,1,pair4,gibbs,96,1,48,7,14.58333333,,witness selected; first=7; available=7
+cram,1,pair4,gibbs,192,1,48,7,14.58333333,,witness selected; first=7; available=7
+cram,1,rnd8,gibbs,32,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,1,rnd8,gibbs,64,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,1,rnd8,gibbs,96,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,1,rnd8,gibbs,192,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,1,rnd14,gibbs,32,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,1,rnd14,gibbs,64,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,1,rnd14,gibbs,96,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,1,rnd14,gibbs,192,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,1,rnd20,gibbs,32,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,1,rnd20,gibbs,64,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,1,rnd20,gibbs,96,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,1,rnd20,gibbs,192,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,1,fan2,gibbs,32,1,48,3,6.25000000,,witness selected; first=3; available=3
+cram,1,fan2,gibbs,64,1,48,3,6.25000000,,witness selected; first=3; available=3
+cram,1,fan2,gibbs,96,1,48,3,6.25000000,,witness selected; first=3; available=3
+cram,1,fan2,gibbs,192,1,48,3,6.25000000,,witness selected; first=3; available=3
+cram,1,fan4,gibbs,32,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,1,fan4,gibbs,64,1,48,3,6.25000000,,witness selected; first=3; available=3
+cram,1,fan4,gibbs,96,1,48,3,6.25000000,,witness selected; first=3; available=3
+cram,1,fan4,gibbs,192,1,48,3,6.25000000,,witness selected; first=3; available=3
+cram,1,rnd11,gibbs,32,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,1,rnd11,gibbs,64,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,1,rnd11,gibbs,96,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,1,rnd11,gibbs,192,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,1,rnd17,gibbs,32,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,1,rnd17,gibbs,64,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,1,rnd17,gibbs,96,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,1,rnd17,gibbs,192,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,2,all,gibbs,32,1,576,26,4.51388889,,witness selected; first=26; available=26
+cram,2,all,gibbs,64,1,576,26,4.51388889,,witness selected; first=26; available=26
+cram,2,all,gibbs,96,1,576,26,4.51388889,,witness selected; first=26; available=26
+cram,2,all,gibbs,192,1,576,26,4.51388889,,witness selected; first=26; available=26
+cram,2,given10,gibbs,32,1,336,25,7.44047619,,witness selected; first=25; available=25
+cram,2,given10,gibbs,64,1,336,25,7.44047619,,witness selected; first=25; available=25
+cram,2,given10,gibbs,96,1,336,25,7.44047619,,witness selected; first=25; available=25
+cram,2,given10,gibbs,192,1,336,25,7.44047619,,witness selected; first=25; available=25
+cram,2,unpin,gibbs,32,1,240,1,0.41666667,,witness selected; first=1; available=1
+cram,2,unpin,gibbs,64,1,240,1,0.41666667,,witness selected; first=1; available=1
+cram,2,unpin,gibbs,96,1,240,1,0.41666667,,witness selected; first=1; available=1
+cram,2,unpin,gibbs,192,1,240,1,0.41666667,,witness selected; first=1; available=1
+cram,2,fan1,gibbs,32,1,48,3,6.25000000,,witness selected; first=3; available=3
+cram,2,fan1,gibbs,64,1,48,3,6.25000000,,witness selected; first=3; available=3
+cram,2,fan1,gibbs,96,1,48,4,8.33333333,,witness selected; first=4; available=4
+cram,2,fan1,gibbs,192,1,48,4,8.33333333,,witness selected; first=4; available=4
+cram,2,fan3,gibbs,32,1,48,1,2.08333333,,witness selected; first=1; available=1
+cram,2,fan3,gibbs,64,1,48,1,2.08333333,,witness selected; first=1; available=1
+cram,2,fan3,gibbs,96,1,48,1,2.08333333,,witness selected; first=1; available=1
+cram,2,fan3,gibbs,192,1,48,1,2.08333333,,witness selected; first=1; available=1
+cram,2,fan6,gibbs,32,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,2,fan6,gibbs,64,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,2,fan6,gibbs,96,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,2,fan6,gibbs,192,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,2,pair2,gibbs,32,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,2,pair2,gibbs,64,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,2,pair2,gibbs,96,1,48,1,2.08333333,,witness selected; first=1; available=1
+cram,2,pair2,gibbs,192,1,48,1,2.08333333,,witness selected; first=1; available=1
+cram,2,pair4,gibbs,32,1,48,11,22.91666667,,witness selected; first=11; available=11
+cram,2,pair4,gibbs,64,1,48,11,22.91666667,,witness selected; first=11; available=11
+cram,2,pair4,gibbs,96,1,48,11,22.91666667,,witness selected; first=11; available=11
+cram,2,pair4,gibbs,192,1,48,11,22.91666667,,witness selected; first=11; available=11
+cram,2,rnd8,gibbs,32,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,2,rnd8,gibbs,64,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,2,rnd8,gibbs,96,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,2,rnd8,gibbs,192,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,2,rnd14,gibbs,32,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,2,rnd14,gibbs,64,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,2,rnd14,gibbs,96,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,2,rnd14,gibbs,192,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,2,rnd20,gibbs,32,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,2,rnd20,gibbs,64,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,2,rnd20,gibbs,96,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,2,rnd20,gibbs,192,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,2,fan2,gibbs,32,1,48,4,8.33333333,,witness selected; first=4; available=4
+cram,2,fan2,gibbs,64,1,48,4,8.33333333,,witness selected; first=4; available=4
+cram,2,fan2,gibbs,96,1,48,4,8.33333333,,witness selected; first=4; available=4
+cram,2,fan2,gibbs,192,1,48,4,8.33333333,,witness selected; first=4; available=4
+cram,2,fan4,gibbs,32,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,2,fan4,gibbs,64,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,2,fan4,gibbs,96,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,2,fan4,gibbs,192,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,2,rnd11,gibbs,32,1,48,1,2.08333333,,witness selected; first=1; available=1
+cram,2,rnd11,gibbs,64,1,48,1,2.08333333,,witness selected; first=1; available=1
+cram,2,rnd11,gibbs,96,1,48,1,2.08333333,,witness selected; first=1; available=1
+cram,2,rnd11,gibbs,192,1,48,1,2.08333333,,witness selected; first=1; available=1
+cram,2,rnd17,gibbs,32,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,2,rnd17,gibbs,64,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,2,rnd17,gibbs,96,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,2,rnd17,gibbs,192,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,3,all,gibbs,32,1,576,17,2.95138889,,witness selected; first=17; available=17
+cram,3,all,gibbs,64,1,576,19,3.29861111,,witness selected; first=19; available=19
+cram,3,all,gibbs,96,1,576,19,3.29861111,,witness selected; first=19; available=19
+cram,3,all,gibbs,192,1,576,19,3.29861111,,witness selected; first=19; available=19
+cram,3,given10,gibbs,32,1,336,17,5.05952381,,witness selected; first=17; available=17
+cram,3,given10,gibbs,64,1,336,18,5.35714286,,witness selected; first=18; available=18
+cram,3,given10,gibbs,96,1,336,18,5.35714286,,witness selected; first=18; available=18
+cram,3,given10,gibbs,192,1,336,18,5.35714286,,witness selected; first=18; available=18
+cram,3,unpin,gibbs,32,1,240,0,0.00000000,,witness selected; first=0; available=0
+cram,3,unpin,gibbs,64,1,240,1,0.41666667,,witness selected; first=1; available=1
+cram,3,unpin,gibbs,96,1,240,1,0.41666667,,witness selected; first=1; available=1
+cram,3,unpin,gibbs,192,1,240,1,0.41666667,,witness selected; first=1; available=1
+cram,3,fan1,gibbs,32,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,3,fan1,gibbs,64,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,3,fan1,gibbs,96,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,3,fan1,gibbs,192,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,3,fan3,gibbs,32,1,48,3,6.25000000,,witness selected; first=3; available=3
+cram,3,fan3,gibbs,64,1,48,3,6.25000000,,witness selected; first=3; available=3
+cram,3,fan3,gibbs,96,1,48,3,6.25000000,,witness selected; first=3; available=3
+cram,3,fan3,gibbs,192,1,48,3,6.25000000,,witness selected; first=3; available=3
+cram,3,fan6,gibbs,32,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,3,fan6,gibbs,64,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,3,fan6,gibbs,96,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,3,fan6,gibbs,192,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,3,pair2,gibbs,32,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,3,pair2,gibbs,64,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,3,pair2,gibbs,96,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,3,pair2,gibbs,192,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,3,pair4,gibbs,32,1,48,5,10.41666667,,witness selected; first=5; available=5
+cram,3,pair4,gibbs,64,1,48,6,12.50000000,,witness selected; first=6; available=6
+cram,3,pair4,gibbs,96,1,48,6,12.50000000,,witness selected; first=6; available=6
+cram,3,pair4,gibbs,192,1,48,6,12.50000000,,witness selected; first=6; available=6
+cram,3,rnd8,gibbs,32,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,3,rnd8,gibbs,64,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,3,rnd8,gibbs,96,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,3,rnd8,gibbs,192,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,3,rnd14,gibbs,32,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,3,rnd14,gibbs,64,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,3,rnd14,gibbs,96,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,3,rnd14,gibbs,192,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,3,rnd20,gibbs,32,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,3,rnd20,gibbs,64,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,3,rnd20,gibbs,96,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,3,rnd20,gibbs,192,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,3,fan2,gibbs,32,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,3,fan2,gibbs,64,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,3,fan2,gibbs,96,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,3,fan2,gibbs,192,1,48,2,4.16666667,,witness selected; first=2; available=2
+cram,3,fan4,gibbs,32,1,48,1,2.08333333,,witness selected; first=1; available=1
+cram,3,fan4,gibbs,64,1,48,1,2.08333333,,witness selected; first=1; available=1
+cram,3,fan4,gibbs,96,1,48,1,2.08333333,,witness selected; first=1; available=1
+cram,3,fan4,gibbs,192,1,48,1,2.08333333,,witness selected; first=1; available=1
+cram,3,rnd11,gibbs,32,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,3,rnd11,gibbs,64,1,48,1,2.08333333,,witness selected; first=1; available=1
+cram,3,rnd11,gibbs,96,1,48,1,2.08333333,,witness selected; first=1; available=1
+cram,3,rnd11,gibbs,192,1,48,1,2.08333333,,witness selected; first=1; available=1
+cram,3,rnd17,gibbs,32,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,3,rnd17,gibbs,64,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,3,rnd17,gibbs,96,1,48,0,0.00000000,,witness selected; first=0; available=0
+cram,3,rnd17,gibbs,192,1,48,0,0.00000000,,witness selected; first=0; available=0
+ems,1,all,activation-gradient,4,4,576,76,13.19444444,,witness selected; first=22; available=77
+ems,1,all,activation-gradient,25,4,576,120,20.83333333,,witness selected; first=38; available=120
+ems,1,all,activation-gradient,64,4,576,148,25.69444444,,witness selected; first=47; available=148
+ems,1,all,activation-gradient,100,4,576,153,26.56250000,,witness selected; first=53; available=153
+ems,1,given10,activation-gradient,4,4,336,75,22.32142857,,witness selected; first=22; available=76
+ems,1,given10,activation-gradient,25,4,336,107,31.84523810,,witness selected; first=35; available=107
+ems,1,given10,activation-gradient,64,4,336,120,35.71428571,,witness selected; first=41; available=120
+ems,1,given10,activation-gradient,100,4,336,122,36.30952381,,witness selected; first=46; available=122
+ems,1,unpin,activation-gradient,4,4,240,1,0.41666667,,witness selected; first=0; available=1
+ems,1,unpin,activation-gradient,25,4,240,13,5.41666667,,witness selected; first=3; available=13
+ems,1,unpin,activation-gradient,64,4,240,28,11.66666667,,witness selected; first=6; available=28
+ems,1,unpin,activation-gradient,100,4,240,31,12.91666667,,witness selected; first=7; available=31
+ems,1,fan1,activation-gradient,4,4,48,16,33.33333333,,witness selected; first=5; available=16
+ems,1,fan1,activation-gradient,25,4,48,21,43.75000000,,witness selected; first=7; available=21
+ems,1,fan1,activation-gradient,64,4,48,21,43.75000000,,witness selected; first=7; available=21
+ems,1,fan1,activation-gradient,100,4,48,21,43.75000000,,witness selected; first=7; available=21
+ems,1,fan3,activation-gradient,4,4,48,6,12.50000000,,witness selected; first=1; available=6
+ems,1,fan3,activation-gradient,25,4,48,10,20.83333333,,witness selected; first=1; available=10
+ems,1,fan3,activation-gradient,64,4,48,12,25.00000000,,witness selected; first=4; available=12
+ems,1,fan3,activation-gradient,100,4,48,12,25.00000000,,witness selected; first=5; available=12
+ems,1,fan6,activation-gradient,4,4,48,8,16.66666667,,witness selected; first=2; available=9
+ems,1,fan6,activation-gradient,25,4,48,13,27.08333333,,witness selected; first=2; available=13
+ems,1,fan6,activation-gradient,64,4,48,13,27.08333333,,witness selected; first=2; available=13
+ems,1,fan6,activation-gradient,100,4,48,13,27.08333333,,witness selected; first=2; available=13
+ems,1,pair2,activation-gradient,4,4,48,15,31.25000000,,witness selected; first=4; available=15
+ems,1,pair2,activation-gradient,25,4,48,19,39.58333333,,witness selected; first=8; available=19
+ems,1,pair2,activation-gradient,64,4,48,23,47.91666667,,witness selected; first=9; available=23
+ems,1,pair2,activation-gradient,100,4,48,24,50.00000000,,witness selected; first=11; available=24
+ems,1,pair4,activation-gradient,4,4,48,16,33.33333333,,witness selected; first=3; available=16
+ems,1,pair4,activation-gradient,25,4,48,21,43.75000000,,witness selected; first=8; available=21
+ems,1,pair4,activation-gradient,64,4,48,26,54.16666667,,witness selected; first=9; available=26
+ems,1,pair4,activation-gradient,100,4,48,27,56.25000000,,witness selected; first=11; available=27
+ems,1,rnd8,activation-gradient,4,4,48,0,0.00000000,,witness selected; first=0; available=0
+ems,1,rnd8,activation-gradient,25,4,48,8,16.66666667,,witness selected; first=2; available=8
+ems,1,rnd8,activation-gradient,64,4,48,19,39.58333333,,witness selected; first=5; available=19
+ems,1,rnd8,activation-gradient,100,4,48,20,41.66666667,,witness selected; first=5; available=20
+ems,1,rnd14,activation-gradient,4,4,48,0,0.00000000,,witness selected; first=0; available=0
+ems,1,rnd14,activation-gradient,25,4,48,1,2.08333333,,witness selected; first=0; available=1
+ems,1,rnd14,activation-gradient,64,4,48,1,2.08333333,,witness selected; first=0; available=1
+ems,1,rnd14,activation-gradient,100,4,48,2,4.16666667,,witness selected; first=0; available=2
+ems,1,rnd20,activation-gradient,4,4,48,0,0.00000000,,witness selected; first=0; available=0
+ems,1,rnd20,activation-gradient,25,4,48,0,0.00000000,,witness selected; first=0; available=0
+ems,1,rnd20,activation-gradient,64,4,48,1,2.08333333,,witness selected; first=0; available=1
+ems,1,rnd20,activation-gradient,100,4,48,1,2.08333333,,witness selected; first=0; available=1
+ems,1,fan2,activation-gradient,4,4,48,7,14.58333333,,witness selected; first=4; available=7
+ems,1,fan2,activation-gradient,25,4,48,9,18.75000000,,witness selected; first=4; available=9
+ems,1,fan2,activation-gradient,64,4,48,9,18.75000000,,witness selected; first=4; available=9
+ems,1,fan2,activation-gradient,100,4,48,9,18.75000000,,witness selected; first=4; available=9
+ems,1,fan4,activation-gradient,4,4,48,7,14.58333333,,witness selected; first=3; available=7
+ems,1,fan4,activation-gradient,25,4,48,14,29.16666667,,witness selected; first=5; available=14
+ems,1,fan4,activation-gradient,64,4,48,16,33.33333333,,witness selected; first=6; available=16
+ems,1,fan4,activation-gradient,100,4,48,16,33.33333333,,witness selected; first=6; available=16
+ems,1,rnd11,activation-gradient,4,4,48,1,2.08333333,,witness selected; first=0; available=1
+ems,1,rnd11,activation-gradient,25,4,48,4,8.33333333,,witness selected; first=1; available=4
+ems,1,rnd11,activation-gradient,64,4,48,7,14.58333333,,witness selected; first=1; available=7
+ems,1,rnd11,activation-gradient,100,4,48,8,16.66666667,,witness selected; first=2; available=8
+ems,1,rnd17,activation-gradient,4,4,48,0,0.00000000,,witness selected; first=0; available=0
+ems,1,rnd17,activation-gradient,25,4,48,0,0.00000000,,witness selected; first=0; available=0
+ems,1,rnd17,activation-gradient,64,4,48,0,0.00000000,,witness selected; first=0; available=0
+ems,1,rnd17,activation-gradient,100,4,48,0,0.00000000,,witness selected; first=0; available=0
+ems,2,all,activation-gradient,4,4,576,67,11.63194444,,witness selected; first=13; available=67
+ems,2,all,activation-gradient,25,4,576,120,20.83333333,,witness selected; first=33; available=120
+ems,2,all,activation-gradient,64,4,576,148,25.69444444,,witness selected; first=45; available=151
+ems,2,all,activation-gradient,100,4,576,153,26.56250000,,witness selected; first=48; available=156
+ems,2,given10,activation-gradient,4,4,336,65,19.34523810,,witness selected; first=13; available=65
+ems,2,given10,activation-gradient,25,4,336,111,33.03571429,,witness selected; first=30; available=111
+ems,2,given10,activation-gradient,64,4,336,128,38.09523810,,witness selected; first=41; available=131
+ems,2,given10,activation-gradient,100,4,336,130,38.69047619,,witness selected; first=42; available=133
+ems,2,unpin,activation-gradient,4,4,240,2,0.83333333,,witness selected; first=0; available=2
+ems,2,unpin,activation-gradient,25,4,240,9,3.75000000,,witness selected; first=3; available=9
+ems,2,unpin,activation-gradient,64,4,240,20,8.33333333,,witness selected; first=4; available=20
+ems,2,unpin,activation-gradient,100,4,240,23,9.58333333,,witness selected; first=6; available=23
+ems,2,fan1,activation-gradient,4,4,48,8,16.66666667,,witness selected; first=3; available=8
+ems,2,fan1,activation-gradient,25,4,48,17,35.41666667,,witness selected; first=6; available=17
+ems,2,fan1,activation-gradient,64,4,48,17,35.41666667,,witness selected; first=6; available=17
+ems,2,fan1,activation-gradient,100,4,48,17,35.41666667,,witness selected; first=6; available=17
+ems,2,fan3,activation-gradient,4,4,48,7,14.58333333,,witness selected; first=4; available=7
+ems,2,fan3,activation-gradient,25,4,48,11,22.91666667,,witness selected; first=5; available=11
+ems,2,fan3,activation-gradient,64,4,48,14,29.16666667,,witness selected; first=8; available=14
+ems,2,fan3,activation-gradient,100,4,48,15,31.25000000,,witness selected; first=8; available=15
+ems,2,fan6,activation-gradient,4,4,48,2,4.16666667,,witness selected; first=0; available=2
+ems,2,fan6,activation-gradient,25,4,48,11,22.91666667,,witness selected; first=2; available=11
+ems,2,fan6,activation-gradient,64,4,48,11,22.91666667,,witness selected; first=3; available=11
+ems,2,fan6,activation-gradient,100,4,48,11,22.91666667,,witness selected; first=3; available=11
+ems,2,pair2,activation-gradient,4,4,48,11,22.91666667,,witness selected; first=2; available=11
+ems,2,pair2,activation-gradient,25,4,48,17,35.41666667,,witness selected; first=3; available=17
+ems,2,pair2,activation-gradient,64,4,48,21,43.75000000,,witness selected; first=4; available=21
+ems,2,pair2,activation-gradient,100,4,48,21,43.75000000,,witness selected; first=4; available=21
+ems,2,pair4,activation-gradient,4,4,48,17,35.41666667,,witness selected; first=1; available=17
+ems,2,pair4,activation-gradient,25,4,48,32,66.66666667,,witness selected; first=8; available=32
+ems,2,pair4,activation-gradient,64,4,48,34,70.83333333,,witness selected; first=10; available=37
+ems,2,pair4,activation-gradient,100,4,48,34,70.83333333,,witness selected; first=10; available=37
+ems,2,rnd8,activation-gradient,4,4,48,1,2.08333333,,witness selected; first=0; available=1
+ems,2,rnd8,activation-gradient,25,4,48,4,8.33333333,,witness selected; first=1; available=4
+ems,2,rnd8,activation-gradient,64,4,48,11,22.91666667,,witness selected; first=1; available=11
+ems,2,rnd8,activation-gradient,100,4,48,12,25.00000000,,witness selected; first=2; available=12
+ems,2,rnd14,activation-gradient,4,4,48,0,0.00000000,,witness selected; first=0; available=0
+ems,2,rnd14,activation-gradient,25,4,48,0,0.00000000,,witness selected; first=0; available=0
+ems,2,rnd14,activation-gradient,64,4,48,0,0.00000000,,witness selected; first=0; available=0
+ems,2,rnd14,activation-gradient,100,4,48,1,2.08333333,,witness selected; first=1; available=1
+ems,2,rnd20,activation-gradient,4,4,48,1,2.08333333,,witness selected; first=0; available=1
+ems,2,rnd20,activation-gradient,25,4,48,1,2.08333333,,witness selected; first=0; available=1
+ems,2,rnd20,activation-gradient,64,4,48,1,2.08333333,,witness selected; first=0; available=1
+ems,2,rnd20,activation-gradient,100,4,48,1,2.08333333,,witness selected; first=0; available=1
+ems,2,fan2,activation-gradient,4,4,48,10,20.83333333,,witness selected; first=1; available=10
+ems,2,fan2,activation-gradient,25,4,48,12,25.00000000,,witness selected; first=3; available=12
+ems,2,fan2,activation-gradient,64,4,48,16,33.33333333,,witness selected; first=6; available=16
+ems,2,fan2,activation-gradient,100,4,48,17,35.41666667,,witness selected; first=7; available=17
+ems,2,fan4,activation-gradient,4,4,48,10,20.83333333,,witness selected; first=2; available=10
+ems,2,fan4,activation-gradient,25,4,48,11,22.91666667,,witness selected; first=3; available=11
+ems,2,fan4,activation-gradient,64,4,48,15,31.25000000,,witness selected; first=4; available=15
+ems,2,fan4,activation-gradient,100,4,48,15,31.25000000,,witness selected; first=4; available=15
+ems,2,rnd11,activation-gradient,4,4,48,0,0.00000000,,witness selected; first=0; available=0
+ems,2,rnd11,activation-gradient,25,4,48,3,6.25000000,,witness selected; first=1; available=3
+ems,2,rnd11,activation-gradient,64,4,48,7,14.58333333,,witness selected; first=2; available=7
+ems,2,rnd11,activation-gradient,100,4,48,8,16.66666667,,witness selected; first=2; available=8
+ems,2,rnd17,activation-gradient,4,4,48,0,0.00000000,,witness selected; first=0; available=0
+ems,2,rnd17,activation-gradient,25,4,48,1,2.08333333,,witness selected; first=1; available=1
+ems,2,rnd17,activation-gradient,64,4,48,1,2.08333333,,witness selected; first=1; available=1
+ems,2,rnd17,activation-gradient,100,4,48,1,2.08333333,,witness selected; first=1; available=1
+ems,3,all,activation-gradient,4,4,576,79,13.71527778,,witness selected; first=27; available=80
+ems,3,all,activation-gradient,25,4,576,117,20.31250000,,witness selected; first=40; available=117
+ems,3,all,activation-gradient,64,4,576,136,23.61111111,,witness selected; first=46; available=136
+ems,3,all,activation-gradient,100,4,576,142,24.65277778,,witness selected; first=47; available=142
+ems,3,given10,activation-gradient,4,4,336,75,22.32142857,,witness selected; first=26; available=76
+ems,3,given10,activation-gradient,25,4,336,109,32.44047619,,witness selected; first=38; available=109
+ems,3,given10,activation-gradient,64,4,336,122,36.30952381,,witness selected; first=42; available=122
+ems,3,given10,activation-gradient,100,4,336,124,36.90476190,,witness selected; first=42; available=124
+ems,3,unpin,activation-gradient,4,4,240,4,1.66666667,,witness selected; first=1; available=4
+ems,3,unpin,activation-gradient,25,4,240,8,3.33333333,,witness selected; first=2; available=8
+ems,3,unpin,activation-gradient,64,4,240,14,5.83333333,,witness selected; first=4; available=14
+ems,3,unpin,activation-gradient,100,4,240,18,7.50000000,,witness selected; first=5; available=18
+ems,3,fan1,activation-gradient,4,4,48,9,18.75000000,,witness selected; first=3; available=9
+ems,3,fan1,activation-gradient,25,4,48,17,35.41666667,,witness selected; first=5; available=17
+ems,3,fan1,activation-gradient,64,4,48,17,35.41666667,,witness selected; first=5; available=17
+ems,3,fan1,activation-gradient,100,4,48,17,35.41666667,,witness selected; first=5; available=17
+ems,3,fan3,activation-gradient,4,4,48,8,16.66666667,,witness selected; first=2; available=8
+ems,3,fan3,activation-gradient,25,4,48,11,22.91666667,,witness selected; first=3; available=11
+ems,3,fan3,activation-gradient,64,4,48,12,25.00000000,,witness selected; first=3; available=12
+ems,3,fan3,activation-gradient,100,4,48,13,27.08333333,,witness selected; first=3; available=13
+ems,3,fan6,activation-gradient,4,4,48,8,16.66666667,,witness selected; first=4; available=8
+ems,3,fan6,activation-gradient,25,4,48,12,25.00000000,,witness selected; first=4; available=12
+ems,3,fan6,activation-gradient,64,4,48,14,29.16666667,,witness selected; first=4; available=14
+ems,3,fan6,activation-gradient,100,4,48,15,31.25000000,,witness selected; first=4; available=15
+ems,3,pair2,activation-gradient,4,4,48,10,20.83333333,,witness selected; first=2; available=10
+ems,3,pair2,activation-gradient,25,4,48,13,27.08333333,,witness selected; first=3; available=13
+ems,3,pair2,activation-gradient,64,4,48,16,33.33333333,,witness selected; first=5; available=16
+ems,3,pair2,activation-gradient,100,4,48,16,33.33333333,,witness selected; first=5; available=16
+ems,3,pair4,activation-gradient,4,4,48,25,52.08333333,,witness selected; first=10; available=25
+ems,3,pair4,activation-gradient,25,4,48,30,62.50000000,,witness selected; first=14; available=30
+ems,3,pair4,activation-gradient,64,4,48,35,72.91666667,,witness selected; first=16; available=35
+ems,3,pair4,activation-gradient,100,4,48,35,72.91666667,,witness selected; first=16; available=35
+ems,3,rnd8,activation-gradient,4,4,48,3,6.25000000,,witness selected; first=0; available=3
+ems,3,rnd8,activation-gradient,25,4,48,7,14.58333333,,witness selected; first=1; available=7
+ems,3,rnd8,activation-gradient,64,4,48,10,20.83333333,,witness selected; first=3; available=10
+ems,3,rnd8,activation-gradient,100,4,48,14,29.16666667,,witness selected; first=4; available=14
+ems,3,rnd14,activation-gradient,4,4,48,0,0.00000000,,witness selected; first=0; available=0
+ems,3,rnd14,activation-gradient,25,4,48,0,0.00000000,,witness selected; first=0; available=0
+ems,3,rnd14,activation-gradient,64,4,48,0,0.00000000,,witness selected; first=0; available=0
+ems,3,rnd14,activation-gradient,100,4,48,0,0.00000000,,witness selected; first=0; available=0
+ems,3,rnd20,activation-gradient,4,4,48,0,0.00000000,,witness selected; first=0; available=0
+ems,3,rnd20,activation-gradient,25,4,48,0,0.00000000,,witness selected; first=0; available=0
+ems,3,rnd20,activation-gradient,64,4,48,0,0.00000000,,witness selected; first=0; available=0
+ems,3,rnd20,activation-gradient,100,4,48,0,0.00000000,,witness selected; first=0; available=0
+ems,3,fan2,activation-gradient,4,4,48,6,12.50000000,,witness selected; first=4; available=7
+ems,3,fan2,activation-gradient,25,4,48,12,25.00000000,,witness selected; first=5; available=12
+ems,3,fan2,activation-gradient,64,4,48,13,27.08333333,,witness selected; first=5; available=13
+ems,3,fan2,activation-gradient,100,4,48,13,27.08333333,,witness selected; first=5; available=13
+ems,3,fan4,activation-gradient,4,4,48,9,18.75000000,,witness selected; first=1; available=9
+ems,3,fan4,activation-gradient,25,4,48,14,29.16666667,,witness selected; first=4; available=14
+ems,3,fan4,activation-gradient,64,4,48,15,31.25000000,,witness selected; first=4; available=15
+ems,3,fan4,activation-gradient,100,4,48,15,31.25000000,,witness selected; first=4; available=15
+ems,3,rnd11,activation-gradient,4,4,48,1,2.08333333,,witness selected; first=1; available=1
+ems,3,rnd11,activation-gradient,25,4,48,1,2.08333333,,witness selected; first=1; available=1
+ems,3,rnd11,activation-gradient,64,4,48,3,6.25000000,,witness selected; first=1; available=3
+ems,3,rnd11,activation-gradient,100,4,48,3,6.25000000,,witness selected; first=1; available=3
+ems,3,rnd17,activation-gradient,4,4,48,0,0.00000000,,witness selected; first=0; available=0
+ems,3,rnd17,activation-gradient,25,4,48,0,0.00000000,,witness selected; first=0; available=0
+ems,3,rnd17,activation-gradient,64,4,48,1,2.08333333,,witness selected; first=0; available=1
+ems,3,rnd17,activation-gradient,100,4,48,1,2.08333333,,witness selected; first=0; available=1

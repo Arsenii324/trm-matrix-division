@@ -1,0 +1,92 @@
+{
+  "files": {
+    "K128-notes.ru.md": {
+      "bytes": 5665,
+      "sha256": "ca355d9714919b21a12d19decac87f737690ce055873c04c72e5994175bfc885"
+    },
+    "README.md": {
+      "bytes": 1766,
+      "sha256": "864a1362adc9dfd0fd78518448413bc08c68a6f3554dc0b5d95823fcf0a3e21e"
+    },
+    "STRM-initialization-erratum.ru.md": {
+      "bytes": 1533,
+      "sha256": "fb195ad3693bc7c45e50ed9ec0e6df34c35fdab9ad2683e3d1d2818c0d0589f6"
+    },
+    "figures/xor-chain-12-steps-128.png": {
+      "bytes": 134188,
+      "sha256": "e080858e052899353db9f22b53dd7f71fd6f5407f99cea1f3ab558c91d3dff81"
+    },
+    "figures/xor-chain-12-steps-128.svg": {
+      "bytes": 11662,
+      "sha256": "cca9fc7e2a54189d40448dad824818c0f7068d4ed2e048fb1ce487533ed3c4f9"
+    },
+    "figures/xor-chain-12.png": {
+      "bytes": 125657,
+      "sha256": "8e4f6d5161a413a5fd008a3432c4caa50436e1ed0fea63bc95679d229dac995f"
+    },
+    "figures/xor-chain-12.svg": {
+      "bytes": 8857,
+      "sha256": "e3bccd2d5c8b25fe2c44eef7b516e9a48b427311f930bef63b9a31e28bbe62a1"
+    },
+    "figures/xor-chain-24-steps-128.png": {
+      "bytes": 104168,
+      "sha256": "6b1d7d23982a1e1f53625cfa2674f0ed37e5e357a4773759ac5974397829a64a"
+    },
+    "figures/xor-chain-24-steps-128.svg": {
+      "bytes": 11332,
+      "sha256": "8800741c11f694ae54c89f752be236d2b14b684174e5c3b3caf4704b672e064e"
+    },
+    "figures/xor-chain-24.png": {
+      "bytes": 97025,
+      "sha256": "c7a5399dac902fbbb1c338acd4464b45394583975f42392587a3de660473d6f1"
+    },
+    "figures/xor-chain-24.svg": {
+      "bytes": 8362,
+      "sha256": "34bb247ff2ee6e23c41d1f65d06185bdf3861485087782da8404e08b4f29aba5"
+    },
+    "figures/xor-chain-64-steps-128.png": {
+      "bytes": 99868,
+      "sha256": "718715dc658fa4070840b34d03613128d89013cb444ac3061241c934a808dae5"
+    },
+    "figures/xor-chain-64-steps-128.svg": {
+      "bytes": 5495,
+      "sha256": "328c1bf38d1e1195f7a4df29982efcde67644cab717195b4e156054b21bfe2af"
+    },
+    "figures/xor-chain-64.png": {
+      "bytes": 97574,
+      "sha256": "aa18f76d020e6a6fc1cd53ce4c86b8c22244e8e75e74c7f4245bb1c00b354fdc"
+    },
+    "figures/xor-chain-64.svg": {
+      "bytes": 5375,
+      "sha256": "a284c4e9a1341ca20f28843967a572411caaef5da795946816218f6eb611a75e"
+    },
+    "plot_128.py": {
+      "bytes": 3258,
+      "sha256": "2ea67e5bd939d8e40cf5b2118615097bb1d179de81813efe668601a80a243d7d"
+    },
+    "plot_64.py": {
+      "bytes": 3332,
+      "sha256": "fdd5bc4713eb52095417b3cd701a9b0ad55179f0d3f883d95870ef9182c46ce2"
+    },
+    "propagation-by-distance-64.csv": {
+      "bytes": 595075,
+      "sha256": "f555926d335724b4c31d5576149020faec1987a27098763389f7365f95b5e84e"
+    },
+    "whole-by-step-128.ru.md": {
+      "bytes": 22860,
+      "sha256": "a4b82a46b481baf0ebd90c6185426c19c94c8dc8914bc5029496c3dda0c867af"
+    },
+    "whole-by-step-64.ru.md": {
+      "bytes": 12590,
+      "sha256": "6f351c975ae5f3dda35466bab9bc2b66f26b8672a6eb829709a2ba13feedca4a"
+    },
+    "whole-far-steps-128.csv": {
+      "bytes": 46490,
+      "sha256": "6c1bf2b5765614c31fec27bf12176df7fb4113be31020112c8cca66f7a22f9eb"
+    },
+    "wide-chain-notes.ru.md": {
+      "bytes": 8481,
+      "sha256": "817dd730a2b925d1dbbc960b940150a6de612f16c1402673502a5e1eaf32af6b"
+    }
+  }
+}

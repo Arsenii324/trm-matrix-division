@@ -1,0 +1,48 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 1089,
+      "sha256": "d8c9312757613e8b216fb47c01340985c2e836ca87ce14c6be8eb83330da2f1f"
+    },
+    "detail.ru.md": {
+      "bytes": 22093,
+      "sha256": "8b9bd512a3aff4eb31a346f6c339468f90dacb09ae78ed55569c07779ee212a4"
+    },
+    "source/binary-class/cold64.py": {
+      "bytes": 8739,
+      "sha256": "ae8329f52604af90e51e076ac4404441d9bf4993ed7e5f3a7993c908200624c8"
+    },
+    "source/binary-class/portable_class64.py": {
+      "bytes": 3372,
+      "sha256": "b9d7ded14afc9cfe814a4f918660e522b4a340e97642054cf60e734e4dbd1949"
+    },
+    "source/binary-cram/source.py": {
+      "bytes": 6930,
+      "sha256": "c136e30743b4156ceee5867568aeb4aa2be56187c36af54e1f8d1d640e7b42e5"
+    },
+    "source/horn/one-pair211/cold_pair211.py": {
+      "bytes": 3572,
+      "sha256": "94c18b808f4a26e4533472b83843f33b77d3a9869f940925c28038c5cab8d0a9"
+    },
+    "source/xor-core/cold-native.py": {
+      "bytes": 4809,
+      "sha256": "977c0e8a3fcdcffe91c86c4c75545fe1401e7c63454f611b470e2295a85ae5b3"
+    },
+    "source/xor-core/r64.py": {
+      "bytes": 9973,
+      "sha256": "123a0a4a3b716ebd661bf55eb3218eda1fe73e8b84d0b344594beac749a759d9"
+    },
+    "summary.ru.md": {
+      "bytes": 4125,
+      "sha256": "2c881617ed86747024c28f1d915525581306386d7f3e35f0ff955e8bb09b8ea2"
+    },
+    "xor-budget.csv": {
+      "bytes": 92152,
+      "sha256": "5aef5eb18ffc677a3799f1418ecb9d448ba97ac0360738a1beb1cb5abbe126bb"
+    },
+    "xor-chain-length.csv": {
+      "bytes": 88807,
+      "sha256": "a1baf8a22fafa060c56f1c3d09c2c001ae6afd132420c72222a2426383e03a99"
+    }
+  }
+}
