@@ -17,9 +17,6 @@ credentials*.json
 token*.json
 /local/
 /notes/
-/artifacts/
-/runs/
-/data/
 /AGENTS.md
 /STATE.md
 wandb/
@@ -36,11 +33,50 @@ frozen/
 *.tar
 *.tar.gz
 
-# Local-only credentials and generated state (do not track)
+# Local-only credentials and generated state (do not track).
+# Source, configs, Markdown and small checked evidence are not hidden by a
+# top-level /artifacts/, /runs/, /data/ or /experiments/ rule.
 .envrc
 .secrets/
 *.ckpt
 *.sqlite3
+
+
+# Tool state and non-result run coordination. Keep scientific sources beside runs.
+**/.git/
+**/.ssh/
+**/.codex/
+**/.claude/
+**/.auth/
+**/site-packages/
+**/node_modules/
+**/.cache/
+*.pid
+*.pidfile
+*.lease
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+**/owner.lock
+**/supervision.lock
+**/mailbox/
+**/.mailbox/
+**/ebr-handoff/
+**/.ebr-handoff/
+**/private-notes/
+**/worktrees/
+/runs/active/
+/runs/raw/
+/artifacts/research-archive/
+/artifacts/**/native-fits/
+/artifacts/**/native-eval/
+/data/download-cache/
+/data/raw-downloads/
+/research/native-owner-crosswalk-2026-12-19.md
+/research/overnight-owner-2026-12-19.md
+/research/overnight-owners-2026-12-19.md
+/research/native-codex-monitoring-catalogue-2026-12-19.ru.md
+/scripts/ebr-handoff
 
 # Audited bounded research evidence; no blanket exception for scratch or data
 !/repro/2026-12-19/binary-2sat/returns.npz
@@ -92,3 +128,6 @@ frozen/
 !/repro/2026-12-19/e11-steps/evidence/returns/H12-K1-128-sign-bits.npz
 !/repro/2026-12-19/e11-steps/evidence/returns/H24-K1-128-sign-bits.npz
 !/repro/2026-12-19/e11-steps/evidence/returns/H64-K1-128-sign-bits.npz
+
+# L19 bounded fixed-path archive: exact primary and companion words, fixture inputs and receipts.
+!/repro/2026-12-19/l19-length-scaling/words-and-fixtures.zip

@@ -1,0 +1,112 @@
+{
+  "synthetic_QA_only": false,
+  "input_sha256": "a50ea9810add9a3bbf7f1d7e7f2c512b3586aa8f7cb3d7407c64480d373cced9",
+  "panel": "main",
+  "main_rows": 3402,
+  "models": [
+    "strm",
+    "attention",
+    "pairs"
+  ],
+  "train_h": [
+    6,
+    12,
+    24
+  ],
+  "test_h": [
+    6,
+    12,
+    18,
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    64,
+    66,
+    72
+  ],
+  "caps": {
+    "equal": 128,
+    "scaled": "2*test_h"
+  },
+  "preselected_k_response_h": [
+    12
+  ],
+  "metrics": [
+    "full",
+    "far"
+  ],
+  "pairs_by_test_h": {
+    "6": 48,
+    "12": 48,
+    "18": 48,
+    "24": 48,
+    "30": 48,
+    "36": 48,
+    "42": 48,
+    "48": 48,
+    "54": 48,
+    "60": 48,
+    "64": 48,
+    "66": 48,
+    "72": 48
+  },
+  "seeds_by_model_train_h": {
+    "strm:6": [
+      11,
+      29,
+      53
+    ],
+    "strm:12": [
+      11,
+      29,
+      53
+    ],
+    "strm:24": [
+      11,
+      29,
+      53
+    ],
+    "attention:6": [
+      11,
+      29,
+      53
+    ],
+    "attention:12": [
+      11,
+      29,
+      53
+    ],
+    "attention:24": [
+      11,
+      29,
+      53
+    ],
+    "pairs:6": [
+      11,
+      29,
+      53
+    ],
+    "pairs:12": [
+      11,
+      29,
+      53
+    ],
+    "pairs:24": [
+      11,
+      29,
+      53
+    ]
+  },
+  "files": {
+    "full-by-test-h.png": "993124fcb1030a4f027fd7574ecde5cfabab784cc799340cb80e54ba58aff441",
+    "full-by-ratio.png": "a13e88ab8bc6aeea7a5eeb2962fc272ae9edc496d717e3342234ef7ef6d937a4",
+    "full-k-response-h12.png": "5dbc896e24a595dd0138f128e03a69e462fededd28cbba7b53e64da4dc0cfa5a",
+    "far-by-test-h.png": "07af027e1f93daea978a3b5b4cd11476c1fc0e87484c90602f6432605ddd2034",
+    "far-by-ratio.png": "47a58cdfb69739286878c7fe79d4188950a6806fac26a0c0f641c84fb880d079",
+    "far-k-response-h12.png": "e4d3f450cdfba44a5336e6aee27eecbde0220b339fdac54f29f8d1ce0194a46d"
+  }
+}

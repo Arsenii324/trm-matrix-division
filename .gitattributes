@@ -1,0 +1,4 @@
+# Historical source bytes are bound by experiment receipts. Do not normalize
+# the single archived trailing-space / final-blank-line quirks in these files.
+experiments/L19/l19_eval.py whitespace=-blank-at-eol,blank-at-eof,space-before-tab
+experiments/L19/plot_l19.py whitespace=blank-at-eol,-blank-at-eof,space-before-tab

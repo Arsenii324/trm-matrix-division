@@ -29,3 +29,4 @@ The selected upstream files in `experiments/S05/` retain their respective licens
 - [E11 plots, exact K=64/128 tables, and plotting code](repro/2026-12-19/e11-steps/README.md)
 - [R64 summary source, detailed report, and counts](repro/2026-12-19/r64-results/README.md)
 - [E18 pinned-chain tuning, aggregate curves, timing and source](repro/2026-12-19/e18-pinned/README.md)
+- [L19 fixed-path length scaling, saved raw words, and independent grader](repro/2026-12-19/l19-length-scaling/README.md)

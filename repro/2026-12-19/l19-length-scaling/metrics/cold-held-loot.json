@@ -1,0 +1,2325 @@
+{
+  "csv_sha": "a50ea9810add9a3bbf7f1d7e7f2c512b3586aa8f7cb3d7407c64480d373cced9",
+  "predictions": "arithmetic mean of the other TWO linear interpolations in log H or log(H/Htrain), exact common range",
+  "results": {
+    "attention-far-K128": {
+      "abs_equal_fold_rmse_pp": 12.661094569642533,
+      "folds": {
+        "12": {
+          "eligible_H": [
+            12,
+            18,
+            24,
+            30,
+            36
+          ],
+          "obs_10_to_90_pp": 3,
+          "other_train_lengths": [
+            6,
+            24
+          ],
+          "points": {
+            "12": {
+              "abs_prediction_pp": 67.01388888888889,
+              "measured_pp": 93.75,
+              "ratio_prediction_pp": 62.5,
+              "squared_error_abs": 714.8196373456792,
+              "squared_error_ratio": 976.5625
+            },
+            "18": {
+              "abs_prediction_pp": 36.111111111111114,
+              "measured_pp": 61.111111111111114,
+              "ratio_prediction_pp": 47.84408853515623,
+              "squared_error_abs": 625.0,
+              "squared_error_ratio": 176.01388803089654
+            },
+            "24": {
+              "abs_prediction_pp": 16.666666666666664,
+              "measured_pp": 42.361111111111114,
+              "ratio_prediction_pp": 42.708333333333336,
+              "squared_error_abs": 660.2044753086423,
+              "squared_error_ratio": 0.12056327160493772
+            },
+            "30": {
+              "abs_prediction_pp": 11.458333333333334,
+              "measured_pp": 13.194444444444445,
+              "ratio_prediction_pp": 28.516402505109387,
+              "squared_error_abs": 3.0140817901234556,
+              "squared_error_ratio": 234.7623988127754
+            },
+            "36": {
+              "abs_prediction_pp": 4.166666666666667,
+              "measured_pp": 4.861111111111111,
+              "ratio_prediction_pp": 18.40277777777778,
+              "squared_error_abs": 0.4822530864197521,
+              "squared_error_ratio": 183.37673611111114
+            }
+          },
+          "rmse_abs_pp": 20.01759449849489,
+          "rmse_ratio_pp": 17.72476282620666,
+          "target_points": 5
+        },
+        "24": {
+          "eligible_H": [
+            24,
+            30,
+            36,
+            42,
+            48,
+            54,
+            60,
+            64,
+            66,
+            72
+          ],
+          "obs_10_to_90_pp": 2,
+          "other_train_lengths": [
+            6,
+            12
+          ],
+          "points": {
+            "24": {
+              "abs_prediction_pp": 24.305555555555557,
+              "measured_pp": 27.083333333333332,
+              "ratio_prediction_pp": 95.83333333333334,
+              "squared_error_abs": 7.716049382716034,
+              "squared_error_ratio": 4726.562500000002
+            },
+            "30": {
+              "abs_prediction_pp": 9.027777777777779,
+              "measured_pp": 18.055555555555557,
+              "ratio_prediction_pp": 83.94579965691243,
+              "squared_error_abs": 81.50077160493828,
+              "squared_error_ratio": 4341.524267736394
+            },
+            "36": {
+              "abs_prediction_pp": 2.4305555555555554,
+              "measured_pp": 8.333333333333334,
+              "ratio_prediction_pp": 74.23297742404512,
+              "squared_error_abs": 34.84278549382717,
+              "squared_error_ratio": 4342.763091282485
+            },
+            "42": {
+              "abs_prediction_pp": 2.0833333333333335,
+              "measured_pp": 7.638888888888889,
+              "ratio_prediction_pp": 67.2017968033611,
+              "squared_error_abs": 30.864197530864196,
+              "squared_error_ratio": 3547.7399992278974
+            },
+            "48": {
+              "abs_prediction_pp": 0.6944444444444444,
+              "measured_pp": 5.555555555555555,
+              "ratio_prediction_pp": 61.111111111111114,
+              "squared_error_abs": 23.6304012345679,
+              "squared_error_ratio": 3086.41975308642
+            },
+            "54": {
+              "abs_prediction_pp": 0.3472222222222222,
+              "measured_pp": 4.861111111111111,
+              "ratio_prediction_pp": 46.655616447508926,
+              "squared_error_abs": 20.375192901234563,
+              "squared_error_ratio": 1746.7806763141857
+            },
+            "60": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 2.7777777777777777,
+              "ratio_prediction_pp": 33.72473583844272,
+              "squared_error_abs": 7.716049382716049,
+              "squared_error_ratio": 957.7142132085547
+            },
+            "64": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 3.4722222222222223,
+              "ratio_prediction_pp": 28.546861574361966,
+              "squared_error_abs": 12.056327160493828,
+              "squared_error_ratio": 628.7375386398751
+            },
+            "66": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 2.7777777777777777,
+              "ratio_prediction_pp": 26.07807585282323,
+              "squared_error_abs": 7.716049382716049,
+              "squared_error_ratio": 542.9038903859667
+            },
+            "72": {
+              "abs_prediction_pp": 0.3472222222222222,
+              "measured_pp": 3.4722222222222223,
+              "ratio_prediction_pp": 19.09722222222222,
+              "squared_error_abs": 9.765625,
+              "squared_error_ratio": 244.140625
+            }
+          },
+          "rmse_abs_pp": 4.85987087353228,
+          "rmse_ratio_pp": 49.15820028731908,
+          "target_points": 10
+        },
+        "6": {
+          "eligible_H": [
+            6,
+            12,
+            18
+          ],
+          "obs_10_to_90_pp": 2,
+          "other_train_lengths": [
+            12,
+            24
+          ],
+          "points": {
+            "12": {
+              "abs_prediction_pp": 73.95833333333333,
+              "measured_pp": 79.86111111111111,
+              "ratio_prediction_pp": 23.958333333333336,
+              "squared_error_abs": 34.84278549382725,
+              "squared_error_ratio": 3125.120563271605
+            },
+            "18": {
+              "abs_prediction_pp": 50.0,
+              "measured_pp": 33.333333333333336,
+              "ratio_prediction_pp": 4.166666666666666,
+              "squared_error_abs": 277.7777777777777,
+              "squared_error_ratio": 850.6944444444447
+            },
+            "6": {
+              "abs_prediction_pp": 83.68055555555556,
+              "measured_pp": 97.91666666666667,
+              "ratio_prediction_pp": 60.416666666666664,
+              "squared_error_abs": 202.66685956790133,
+              "squared_error_ratio": 1406.2500000000005
+            }
+          },
+          "rmse_abs_pp": 13.105818336900425,
+          "rmse_ratio_pp": 42.35589296944031,
+          "target_points": 3
+        }
+      },
+      "ratio_equal_fold_rmse_pp": 36.41295202765535,
+      "ratio_minus_abs_pp": 23.751857458012818
+    },
+    "attention-far-K2H": {
+      "abs_equal_fold_rmse_pp": 11.35246701815032,
+      "folds": {
+        "12": {
+          "eligible_H": [
+            12,
+            18,
+            24,
+            30,
+            36
+          ],
+          "obs_10_to_90_pp": 4,
+          "other_train_lengths": [
+            6,
+            24
+          ],
+          "points": {
+            "12": {
+              "abs_prediction_pp": 57.986111111111114,
+              "measured_pp": 88.88888888888889,
+              "ratio_prediction_pp": 57.638888888888886,
+              "squared_error_abs": 954.9816743827157,
+              "squared_error_ratio": 976.5625
+            },
+            "18": {
+              "abs_prediction_pp": 27.77777777777778,
+              "measured_pp": 49.30555555555556,
+              "ratio_prediction_pp": 45.753967004373635,
+              "squared_error_abs": 463.44521604938274,
+              "squared_error_ratio": 12.613781236886505
+            },
+            "24": {
+              "abs_prediction_pp": 11.458333333333332,
+              "measured_pp": 33.333333333333336,
+              "ratio_prediction_pp": 36.11111111111111,
+              "squared_error_abs": 478.51562500000017,
+              "squared_error_ratio": 7.716049382716014
+            },
+            "30": {
+              "abs_prediction_pp": 6.597222222222222,
+              "measured_pp": 11.11111111111111,
+              "ratio_prediction_pp": 24.454610240970236,
+              "squared_error_abs": 20.375192901234563,
+              "squared_error_ratio": 178.04896902855126
+            },
+            "36": {
+              "abs_prediction_pp": 5.555555555555555,
+              "measured_pp": 4.166666666666667,
+              "ratio_prediction_pp": 14.583333333333332,
+              "squared_error_abs": 1.929012345679011,
+              "squared_error_ratio": 108.5069444444444
+            }
+          },
+          "rmse_abs_pp": 19.592073502715387,
+          "rmse_ratio_pp": 16.0215370304637,
+          "target_points": 5
+        },
+        "24": {
+          "eligible_H": [
+            24,
+            30,
+            36,
+            42,
+            48,
+            54,
+            60,
+            64,
+            66,
+            72
+          ],
+          "obs_10_to_90_pp": 3,
+          "other_train_lengths": [
+            6,
+            12
+          ],
+          "points": {
+            "24": {
+              "abs_prediction_pp": 18.40277777777778,
+              "measured_pp": 19.444444444444443,
+              "ratio_prediction_pp": 92.36111111111111,
+              "squared_error_abs": 1.0850694444444395,
+              "squared_error_ratio": 5316.840277777778
+            },
+            "30": {
+              "abs_prediction_pp": 6.597222222222222,
+              "measured_pp": 11.11111111111111,
+              "ratio_prediction_pp": 77.22130859066922,
+              "squared_error_abs": 20.375192901234563,
+              "squared_error_ratio": 4370.558210786172
+            },
+            "36": {
+              "abs_prediction_pp": 2.0833333333333335,
+              "measured_pp": 11.11111111111111,
+              "ratio_prediction_pp": 64.85118922659586,
+              "squared_error_abs": 81.50077160493825,
+              "squared_error_ratio": 2887.9959958584027
+            },
+            "42": {
+              "abs_prediction_pp": 1.7361111111111112,
+              "measured_pp": 5.555555555555555,
+              "ratio_prediction_pp": 57.63759148166133,
+              "squared_error_abs": 14.588155864197528,
+              "squared_error_ratio": 2712.5384662081724
+            },
+            "48": {
+              "abs_prediction_pp": 0.6944444444444444,
+              "measured_pp": 2.7777777777777777,
+              "ratio_prediction_pp": 51.388888888888886,
+              "squared_error_abs": 4.340277777777777,
+              "squared_error_ratio": 2363.04012345679
+            },
+            "54": {
+              "abs_prediction_pp": 0.3472222222222222,
+              "measured_pp": 4.166666666666667,
+              "ratio_prediction_pp": 39.37134037357251,
+              "squared_error_abs": 14.588155864197532,
+              "squared_error_ratio": 1239.3690508097077
+            },
+            "60": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 2.7777777777777777,
+              "ratio_prediction_pp": 28.621276907636904,
+              "squared_error_abs": 7.716049382716049,
+              "squared_error_ratio": 667.8864472750294
+            },
+            "64": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 3.4722222222222223,
+              "ratio_prediction_pp": 24.02083082401141,
+              "squared_error_abs": 12.056327160493828,
+              "squared_error_ratio": 422.2453154695246
+            },
+            "66": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 2.0833333333333335,
+              "ratio_prediction_pp": 21.827360101334495,
+              "squared_error_abs": 4.340277777777779,
+              "squared_error_ratio": 389.82659301554645
+            },
+            "72": {
+              "abs_prediction_pp": 0.3472222222222222,
+              "measured_pp": 2.0833333333333335,
+              "ratio_prediction_pp": 15.625,
+              "squared_error_abs": 3.014081790123457,
+              "squared_error_ratio": 183.3767361111111
+            }
+          },
+          "rmse_abs_pp": 4.0448035745620725,
+          "rmse_ratio_pp": 45.33616350858135,
+          "target_points": 10
+        },
+        "6": {
+          "eligible_H": [
+            6,
+            12,
+            18
+          ],
+          "obs_10_to_90_pp": 2,
+          "other_train_lengths": [
+            12,
+            24
+          ],
+          "points": {
+            "12": {
+              "abs_prediction_pp": 67.70833333333333,
+              "measured_pp": 69.44444444444444,
+              "ratio_prediction_pp": 18.055555555555557,
+              "squared_error_abs": 3.0140817901234676,
+              "squared_error_ratio": 2640.8179012345677
+            },
+            "18": {
+              "abs_prediction_pp": 38.888888888888886,
+              "measured_pp": 27.083333333333332,
+              "ratio_prediction_pp": 3.125,
+              "squared_error_abs": 139.3711419753086,
+              "squared_error_ratio": 574.0017361111111
+            },
+            "6": {
+              "abs_prediction_pp": 82.29166666666666,
+              "measured_pp": 95.83333333333333,
+              "ratio_prediction_pp": 54.166666666666664,
+              "squared_error_abs": 183.37673611111123,
+              "squared_error_ratio": 1736.1111111111109
+            }
+          },
+          "rmse_abs_pp": 10.420523977173497,
+          "rmse_ratio_pp": 40.62401075085517,
+          "target_points": 3
+        }
+      },
+      "ratio_equal_fold_rmse_pp": 33.993903763300075,
+      "ratio_minus_abs_pp": 22.641436745149754
+    },
+    "attention-full-K128": {
+      "abs_equal_fold_rmse_pp": 13.648107738873763,
+      "folds": {
+        "12": {
+          "eligible_H": [
+            12,
+            18,
+            24,
+            30,
+            36
+          ],
+          "obs_10_to_90_pp": 3,
+          "other_train_lengths": [
+            6,
+            24
+          ],
+          "points": {
+            "12": {
+              "abs_prediction_pp": 61.458333333333336,
+              "measured_pp": 93.75,
+              "ratio_prediction_pp": 59.72222222222223,
+              "squared_error_abs": 1042.7517361111109,
+              "squared_error_ratio": 1157.8896604938268
+            },
+            "18": {
+              "abs_prediction_pp": 31.25,
+              "measured_pp": 61.111111111111114,
+              "ratio_prediction_pp": 47.14964409071179,
+              "squared_error_abs": 891.6859567901237,
+              "squared_error_ratio": 194.92256136169803
+            },
+            "24": {
+              "abs_prediction_pp": 13.194444444444445,
+              "measured_pp": 42.361111111111114,
+              "ratio_prediction_pp": 39.93055555555556,
+              "squared_error_abs": 850.6944444444447,
+              "squared_error_ratio": 5.907600308641983
+            },
+            "30": {
+              "abs_prediction_pp": 8.680555555555555,
+              "measured_pp": 12.5,
+              "ratio_prediction_pp": 27.127513616220497,
+              "squared_error_abs": 14.588155864197532,
+              "squared_error_ratio": 213.96415459271606
+            },
+            "36": {
+              "abs_prediction_pp": 3.4722222222222223,
+              "measured_pp": 4.861111111111111,
+              "ratio_prediction_pp": 16.666666666666668,
+              "squared_error_abs": 1.929012345679011,
+              "squared_error_ratio": 139.3711419753087
+            }
+          },
+          "rmse_abs_pp": 23.671287694401233,
+          "rmse_ratio_pp": 18.50435148137968,
+          "target_points": 5
+        },
+        "24": {
+          "eligible_H": [
+            24,
+            30,
+            36,
+            42,
+            48,
+            54,
+            60,
+            64,
+            66,
+            72
+          ],
+          "obs_10_to_90_pp": 2,
+          "other_train_lengths": [
+            6,
+            12
+          ],
+          "points": {
+            "24": {
+              "abs_prediction_pp": 23.611111111111114,
+              "measured_pp": 21.52777777777778,
+              "ratio_prediction_pp": 95.83333333333334,
+              "squared_error_abs": 4.3402777777777874,
+              "squared_error_ratio": 5521.315586419755
+            },
+            "30": {
+              "abs_prediction_pp": 8.680555555555555,
+              "measured_pp": 12.5,
+              "ratio_prediction_pp": 83.94579965691243,
+              "squared_error_abs": 14.588155864197532,
+              "squared_error_ratio": 5104.502288615668
+            },
+            "36": {
+              "abs_prediction_pp": 2.4305555555555554,
+              "measured_pp": 6.944444444444445,
+              "ratio_prediction_pp": 74.23297742404512,
+              "squared_error_abs": 20.37519290123457,
+              "squared_error_ratio": 4527.746670546808
+            },
+            "42": {
+              "abs_prediction_pp": 2.0833333333333335,
+              "measured_pp": 4.166666666666667,
+              "ratio_prediction_pp": 67.2017968033611,
+              "squared_error_abs": 4.340277777777779,
+              "squared_error_ratio": 3973.4276313500036
+            },
+            "48": {
+              "abs_prediction_pp": 0.6944444444444444,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 61.111111111111114,
+              "squared_error_abs": 0.48225308641975306,
+              "squared_error_ratio": 3734.567901234568
+            },
+            "54": {
+              "abs_prediction_pp": 0.3472222222222222,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 46.47234031364879,
+              "squared_error_abs": 0.12056327160493827,
+              "squared_error_ratio": 2159.678414227587
+            },
+            "60": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 33.3775136162205,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 1114.0584152009847
+            },
+            "64": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 28.322549715140035,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 802.1668223665789
+            },
+            "66": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 25.912367067706292,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 671.4507670515495
+            },
+            "72": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 19.09722222222222,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 364.7038966049382
+            }
+          },
+          "rmse_abs_pp": 2.103490448730689,
+          "rmse_ratio_pp": 52.89009207178452,
+          "target_points": 10
+        },
+        "6": {
+          "eligible_H": [
+            6,
+            12,
+            18
+          ],
+          "obs_10_to_90_pp": 2,
+          "other_train_lengths": [
+            12,
+            24
+          ],
+          "points": {
+            "12": {
+              "abs_prediction_pp": 68.40277777777777,
+              "measured_pp": 79.86111111111111,
+              "ratio_prediction_pp": 21.180555555555557,
+              "squared_error_abs": 131.293402777778,
+              "squared_error_ratio": 3443.407600308642
+            },
+            "18": {
+              "abs_prediction_pp": 45.13888888888889,
+              "measured_pp": 33.333333333333336,
+              "ratio_prediction_pp": 2.4305555555555554,
+              "squared_error_abs": 139.3711419753087,
+              "squared_error_ratio": 954.981674382716
+            },
+            "6": {
+              "abs_prediction_pp": 77.43055555555556,
+              "measured_pp": 97.91666666666667,
+              "ratio_prediction_pp": 57.638888888888886,
+              "squared_error_abs": 419.68074845679024,
+              "squared_error_ratio": 1622.29938271605
+            }
+          },
+          "rmse_abs_pp": 15.16954507348937,
+          "rmse_ratio_pp": 44.79839527411448,
+          "target_points": 3
+        }
+      },
+      "ratio_equal_fold_rmse_pp": 38.730946275759564,
+      "ratio_minus_abs_pp": 25.082838536885802
+    },
+    "attention-full-K2H": {
+      "abs_equal_fold_rmse_pp": 12.605820770374219,
+      "folds": {
+        "12": {
+          "eligible_H": [
+            12,
+            18,
+            24,
+            30,
+            36
+          ],
+          "obs_10_to_90_pp": 4,
+          "other_train_lengths": [
+            6,
+            24
+          ],
+          "points": {
+            "12": {
+              "abs_prediction_pp": 50.347222222222214,
+              "measured_pp": 83.33333333333333,
+              "ratio_prediction_pp": 53.47222222222222,
+              "squared_error_abs": 1088.0835262345681,
+              "squared_error_ratio": 891.6859567901232
+            },
+            "18": {
+              "abs_prediction_pp": 21.875,
+              "measured_pp": 47.22222222222222,
+              "ratio_prediction_pp": 41.063072905649,
+              "squared_error_abs": 642.481674382716,
+              "squared_error_ratio": 37.935120303844364
+            },
+            "24": {
+              "abs_prediction_pp": 6.25,
+              "measured_pp": 31.944444444444443,
+              "ratio_prediction_pp": 32.638888888888886,
+              "squared_error_abs": 660.2044753086419,
+              "squared_error_ratio": 0.4822530864197509
+            },
+            "30": {
+              "abs_prediction_pp": 3.8194444444444446,
+              "measured_pp": 10.416666666666666,
+              "ratio_prediction_pp": 21.173478196947045,
+              "squared_error_abs": 43.52334104938271,
+              "squared_error_ratio": 115.70899429797291
+            },
+            "36": {
+              "abs_prediction_pp": 2.0833333333333335,
+              "measured_pp": 4.166666666666667,
+              "ratio_prediction_pp": 11.805555555555555,
+              "squared_error_abs": 4.340277777777779,
+              "squared_error_ratio": 58.35262345679011
+            }
+          },
+          "rmse_abs_pp": 22.084534383831084,
+          "rmse_ratio_pp": 14.860450517633376,
+          "target_points": 5
+        },
+        "24": {
+          "eligible_H": [
+            24,
+            30,
+            36,
+            42,
+            48,
+            54,
+            60,
+            64,
+            66,
+            72
+          ],
+          "obs_10_to_90_pp": 1,
+          "other_train_lengths": [
+            6,
+            12
+          ],
+          "points": {
+            "24": {
+              "abs_prediction_pp": 16.666666666666664,
+              "measured_pp": 11.11111111111111,
+              "ratio_prediction_pp": 89.58333333333333,
+              "squared_error_abs": 30.864197530864175,
+              "squared_error_ratio": 6157.889660493826
+            },
+            "30": {
+              "abs_prediction_pp": 5.555555555555555,
+              "measured_pp": 6.944444444444445,
+              "ratio_prediction_pp": 74.72829817287125,
+              "squared_error_abs": 1.9290123456790134,
+              "squared_error_ratio": 4594.65082627676
+            },
+            "36": {
+              "abs_prediction_pp": 2.0833333333333335,
+              "measured_pp": 4.166666666666667,
+              "ratio_prediction_pp": 62.59085068342678,
+              "squared_error_abs": 4.340277777777779,
+              "squared_error_ratio": 3413.3852780242482
+            },
+            "42": {
+              "abs_prediction_pp": 1.7361111111111112,
+              "measured_pp": 2.0833333333333335,
+              "ratio_prediction_pp": 55.09998988520416,
+              "squared_error_abs": 0.12056327160493834,
+              "squared_error_ratio": 2810.7658719390274
+            },
+            "48": {
+              "abs_prediction_pp": 0.6944444444444444,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 48.61111111111111,
+              "squared_error_abs": 0.48225308641975306,
+              "squared_error_ratio": 2363.04012345679
+            },
+            "54": {
+              "abs_prediction_pp": 0.3472222222222222,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 36.87770286460228,
+              "squared_error_abs": 0.12056327160493827,
+              "squared_error_ratio": 1359.964968569895
+            },
+            "60": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 26.381811530280377,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 695.9999796192346
+            },
+            "64": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 21.959543718730956,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 482.2215603348562
+            },
+            "66": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 19.851027545267677,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 394.06329460297604
+            },
+            "72": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 13.88888888888889,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 192.90123456790124
+            }
+          },
+          "rmse_abs_pp": 1.945684128628041,
+          "rmse_ratio_pp": 47.397133666378515,
+          "target_points": 10
+        },
+        "6": {
+          "eligible_H": [
+            6,
+            12,
+            18
+          ],
+          "obs_10_to_90_pp": 2,
+          "other_train_lengths": [
+            12,
+            24
+          ],
+          "points": {
+            "12": {
+              "abs_prediction_pp": 59.375,
+              "measured_pp": 65.27777777777777,
+              "ratio_prediction_pp": 15.972222222222221,
+              "squared_error_abs": 34.84278549382709,
+              "squared_error_ratio": 2431.0378086419746
+            },
+            "18": {
+              "abs_prediction_pp": 33.68055555555556,
+              "measured_pp": 23.61111111111111,
+              "ratio_prediction_pp": 2.0833333333333335,
+              "squared_error_abs": 101.39371141975313,
+              "squared_error_ratio": 463.44521604938274
+            },
+            "6": {
+              "abs_prediction_pp": 75.0,
+              "measured_pp": 95.83333333333333,
+              "ratio_prediction_pp": 47.22222222222222,
+              "squared_error_abs": 434.0277777777776,
+              "squared_error_ratio": 2363.04012345679
+            }
+          },
+          "rmse_abs_pp": 13.78724379866353,
+          "rmse_ratio_pp": 41.86296353639315,
+          "target_points": 3
+        }
+      },
+      "ratio_equal_fold_rmse_pp": 34.706849240135014,
+      "ratio_minus_abs_pp": 22.101028469760795
+    },
+    "pairs-far-K128": {
+      "abs_equal_fold_rmse_pp": 5.375449922035375,
+      "folds": {
+        "12": {
+          "eligible_H": [
+            12,
+            18,
+            24,
+            30,
+            36
+          ],
+          "obs_10_to_90_pp": 2,
+          "other_train_lengths": [
+            6,
+            24
+          ],
+          "points": {
+            "12": {
+              "abs_prediction_pp": 89.93055555555554,
+              "measured_pp": 96.52777777777777,
+              "ratio_prediction_pp": 53.47222222222222,
+              "squared_error_abs": 43.5233410493828,
+              "squared_error_ratio": 1853.7808641975305
+            },
+            "18": {
+              "abs_prediction_pp": 27.77777777777778,
+              "measured_pp": 53.47222222222222,
+              "ratio_prediction_pp": 49.12855034571981,
+              "squared_error_abs": 660.2044753086419,
+              "squared_error_ratio": 18.86748537071799
+            },
+            "24": {
+              "abs_prediction_pp": 7.291666666666667,
+              "measured_pp": 10.416666666666666,
+              "ratio_prediction_pp": 47.916666666666664,
+              "squared_error_abs": 9.765624999999995,
+              "squared_error_ratio": 1406.25
+            },
+            "30": {
+              "abs_prediction_pp": 1.0416666666666667,
+              "measured_pp": 2.0833333333333335,
+              "ratio_prediction_pp": 31.674001519749055,
+              "squared_error_abs": 1.0850694444444446,
+              "squared_error_ratio": 875.6076437185556
+            },
+            "36": {
+              "abs_prediction_pp": 0.3472222222222222,
+              "measured_pp": 0.6944444444444444,
+              "ratio_prediction_pp": 18.40277777777778,
+              "squared_error_abs": 0.12056327160493827,
+              "squared_error_ratio": 313.5850694444445
+            }
+          },
+          "rmse_abs_pp": 11.95574400925408,
+          "rmse_ratio_pp": 29.893447652391146,
+          "target_points": 5
+        },
+        "24": {
+          "eligible_H": [
+            24,
+            30,
+            36,
+            42,
+            48,
+            54,
+            60,
+            64,
+            66,
+            72
+          ],
+          "obs_10_to_90_pp": 0,
+          "other_train_lengths": [
+            6,
+            12
+          ],
+          "points": {
+            "24": {
+              "abs_prediction_pp": 9.027777777777779,
+              "measured_pp": 6.944444444444445,
+              "ratio_prediction_pp": 98.26388888888889,
+              "squared_error_abs": 4.34027777777778,
+              "squared_error_ratio": 8339.240933641975
+            },
+            "30": {
+              "abs_prediction_pp": 2.0833333333333335,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 85.74561430953364,
+              "squared_error_abs": 4.340277777777779,
+              "squared_error_ratio": 7352.310373319299
+            },
+            "36": {
+              "abs_prediction_pp": 0.3472222222222222,
+              "measured_pp": 0.6944444444444444,
+              "ratio_prediction_pp": 75.5174392346087,
+              "squared_error_abs": 0.12056327160493827,
+              "squared_error_ratio": 5598.480549368948
+            },
+            "42": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 63.51874323806179,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 4034.63074254282
+            },
+            "48": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 53.125,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 2822.265625
+            },
+            "54": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 42.352234923148416,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 1793.7118029855524
+            },
+            "60": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 32.71566818641572,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 1070.3149448836537
+            },
+            "64": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 27.77207518897385,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 771.288160302017
+            },
+            "66": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 25.414993656529546,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 645.921902561437
+            },
+            "72": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 18.75,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 351.5625
+            }
+          },
+          "rmse_abs_pp": 0.9381427837573818,
+          "rmse_ratio_pp": 57.25358288754138,
+          "target_points": 10
+        },
+        "6": {
+          "eligible_H": [
+            6,
+            12,
+            18
+          ],
+          "obs_10_to_90_pp": 1,
+          "other_train_lengths": [
+            12,
+            24
+          ],
+          "points": {
+            "12": {
+              "abs_prediction_pp": 90.27777777777777,
+              "measured_pp": 95.83333333333333,
+              "ratio_prediction_pp": 5.208333333333333,
+              "squared_error_abs": 30.864197530864214,
+              "squared_error_ratio": 8212.890625
+            },
+            "18": {
+              "abs_prediction_pp": 36.111111111111114,
+              "measured_pp": 36.80555555555556,
+              "ratio_prediction_pp": 0.3472222222222222,
+              "squared_error_abs": 0.4822530864197509,
+              "squared_error_ratio": 1329.2100694444446
+            },
+            "6": {
+              "abs_prediction_pp": 100.0,
+              "measured_pp": 100.0,
+              "ratio_prediction_pp": 51.73611111111111,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 2329.402970679013
+            }
+          },
+          "rmse_abs_pp": 3.232462973094663,
+          "rmse_ratio_pp": 62.90602426138919,
+          "target_points": 3
+        }
+      },
+      "ratio_equal_fold_rmse_pp": 50.01768493377391,
+      "ratio_minus_abs_pp": 44.642235011738535
+    },
+    "pairs-far-K2H": {
+      "abs_equal_fold_rmse_pp": 1.4864201036224542,
+      "folds": {
+        "12": {
+          "eligible_H": [
+            12,
+            18,
+            24,
+            30,
+            36
+          ],
+          "obs_10_to_90_pp": 1,
+          "other_train_lengths": [
+            6,
+            24
+          ],
+          "points": {
+            "12": {
+              "abs_prediction_pp": 26.041666666666668,
+              "measured_pp": 25.694444444444443,
+              "ratio_prediction_pp": 49.65277777777778,
+              "squared_error_abs": 0.1205632716049402,
+              "squared_error_ratio": 574.0017361111112
+            },
+            "18": {
+              "abs_prediction_pp": 2.7777777777777777,
+              "measured_pp": 4.166666666666667,
+              "ratio_prediction_pp": 27.310460041900285,
+              "squared_error_abs": 1.9290123456790134,
+              "squared_error_ratio": 535.6351717955075
+            },
+            "24": {
+              "abs_prediction_pp": 0.6944444444444444,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 11.458333333333334,
+              "squared_error_abs": 0.48225308641975306,
+              "squared_error_ratio": 131.2934027777778
+            },
+            "30": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.6944444444444444,
+              "ratio_prediction_pp": 5.3434476309643495,
+              "squared_error_abs": 0.48225308641975306,
+              "squared_error_ratio": 21.61323062827223
+            },
+            "36": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 0.3472222222222222,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 0.12056327160493827
+            }
+          },
+          "rmse_abs_pp": 0.7764124921874274,
+          "rmse_ratio_pp": 15.89128128619133,
+          "target_points": 5
+        },
+        "24": {
+          "eligible_H": [
+            24,
+            30,
+            36,
+            42,
+            48,
+            54,
+            60,
+            64,
+            66,
+            72
+          ],
+          "obs_10_to_90_pp": 0,
+          "other_train_lengths": [
+            6,
+            12
+          ],
+          "points": {
+            "24": {
+              "abs_prediction_pp": 0.6944444444444444,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 62.5,
+              "squared_error_abs": 0.48225308641975306,
+              "squared_error_ratio": 3906.25
+            },
+            "30": {
+              "abs_prediction_pp": 0.3472222222222222,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 44.28033974054885,
+              "squared_error_abs": 0.12056327160493827,
+              "squared_error_ratio": 1960.7484875384296
+            },
+            "36": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 29.393793375233617,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 863.9950889859276
+            },
+            "42": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 19.78331144665615,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 391.37941179539627
+            },
+            "48": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 11.458333333333334,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 131.2934027777778
+            },
+            "54": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 8.413957148876298,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 70.79467490312656
+            },
+            "60": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 5.690669853186572,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 32.383723377966476
+            },
+            "64": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 3.799186399761324,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 14.433817300131413
+            },
+            "66": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 2.897336122179883,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 8.394556604888361
+            },
+            "72": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 0.3472222222222222,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 0.12056327160493827
+            }
+          },
+          "rmse_abs_pp": 0.24552318791199565,
+          "rmse_ratio_pp": 27.165775760237825,
+          "target_points": 10
+        },
+        "6": {
+          "eligible_H": [
+            6,
+            12,
+            18
+          ],
+          "obs_10_to_90_pp": 1,
+          "other_train_lengths": [
+            12,
+            24
+          ],
+          "points": {
+            "12": {
+              "abs_prediction_pp": 27.430555555555557,
+              "measured_pp": 22.916666666666668,
+              "ratio_prediction_pp": 0.0,
+              "squared_error_abs": 20.37519290123457,
+              "squared_error_ratio": 525.1736111111112
+            },
+            "18": {
+              "abs_prediction_pp": 4.513888888888889,
+              "measured_pp": 0.6944444444444444,
+              "ratio_prediction_pp": 0.0,
+              "squared_error_abs": 14.588155864197532,
+              "squared_error_ratio": 0.48225308641975306
+            },
+            "6": {
+              "abs_prediction_pp": 100.0,
+              "measured_pp": 99.30555555555556,
+              "ratio_prediction_pp": 12.847222222222221,
+              "squared_error_abs": 0.4822530864197509,
+              "squared_error_ratio": 7475.043402777779
+            }
+          },
+          "rmse_abs_pp": 3.4373246307679395,
+          "rmse_ratio_pp": 51.64203477457522,
+          "target_points": 3
+        }
+      },
+      "ratio_equal_fold_rmse_pp": 31.566363940334792,
+      "ratio_minus_abs_pp": 30.07994383671234
+    },
+    "pairs-full-K128": {
+      "abs_equal_fold_rmse_pp": 5.247402799486491,
+      "folds": {
+        "12": {
+          "eligible_H": [
+            12,
+            18,
+            24,
+            30,
+            36
+          ],
+          "obs_10_to_90_pp": 1,
+          "other_train_lengths": [
+            6,
+            24
+          ],
+          "points": {
+            "12": {
+              "abs_prediction_pp": 89.58333333333333,
+              "measured_pp": 96.52777777777777,
+              "ratio_prediction_pp": 52.083333333333336,
+              "squared_error_abs": 48.22530864197529,
+              "squared_error_ratio": 1975.3086419753079
+            },
+            "18": {
+              "abs_prediction_pp": 25.0,
+              "measured_pp": 49.30555555555556,
+              "ratio_prediction_pp": 48.78132812349759,
+              "squared_error_abs": 590.7600308641976,
+              "squared_error_ratio": 0.27481440052209316
+            },
+            "24": {
+              "abs_prediction_pp": 4.513888888888889,
+              "measured_pp": 6.25,
+              "ratio_prediction_pp": 47.916666666666664,
+              "squared_error_abs": 3.0140817901234556,
+              "squared_error_ratio": 1736.1111111111109
+            },
+            "30": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.6944444444444444,
+              "ratio_prediction_pp": 31.291821163350992,
+              "squared_error_abs": 0.48225308641975306,
+              "squared_error_ratio": 936.1994620786845
+            },
+            "36": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 17.708333333333332,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 313.5850694444444
+            }
+          },
+          "rmse_abs_pp": 11.335622385936434,
+          "rmse_ratio_pp": 31.500727290048623,
+          "target_points": 5
+        },
+        "24": {
+          "eligible_H": [
+            24,
+            30,
+            36,
+            42,
+            48,
+            54,
+            60,
+            64,
+            66,
+            72
+          ],
+          "obs_10_to_90_pp": 0,
+          "other_train_lengths": [
+            6,
+            12
+          ],
+          "points": {
+            "24": {
+              "abs_prediction_pp": 5.555555555555555,
+              "measured_pp": 4.166666666666667,
+              "ratio_prediction_pp": 98.26388888888889,
+              "squared_error_abs": 1.929012345679011,
+              "squared_error_ratio": 8854.28722993827
+            },
+            "30": {
+              "abs_prediction_pp": 0.3472222222222222,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 84.59907324033946,
+              "squared_error_abs": 0.12056327160493827,
+              "squared_error_ratio": 7157.003193124321
+            },
+            "36": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 73.43410590127536,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 5392.567909519725
+            },
+            "42": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 61.43540990472846,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 3774.3095901620077
+            },
+            "48": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 51.041666666666664,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 2605.251736111111
+            },
+            "54": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 40.80027785536079,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 1664.662673074644
+            },
+            "60": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 31.639043385573213,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 1001.0290663541841
+            },
+            "64": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 26.707824932980074,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 713.3079126507121
+            },
+            "66": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 24.356643524423486,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 593.2460837758406
+            },
+            "72": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 17.708333333333332,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 313.5850694444444
+            }
+          },
+          "rmse_abs_pp": 0.45272238925018377,
+          "rmse_ratio_pp": 56.62971875628137,
+          "target_points": 10
+        },
+        "6": {
+          "eligible_H": [
+            6,
+            12,
+            18
+          ],
+          "obs_10_to_90_pp": 1,
+          "other_train_lengths": [
+            12,
+            24
+          ],
+          "points": {
+            "12": {
+              "abs_prediction_pp": 89.93055555555554,
+              "measured_pp": 95.83333333333333,
+              "ratio_prediction_pp": 3.125,
+              "squared_error_abs": 34.84278549382725,
+              "squared_error_ratio": 8594.835069444443
+            },
+            "18": {
+              "abs_prediction_pp": 31.944444444444446,
+              "measured_pp": 35.416666666666664,
+              "ratio_prediction_pp": 0.0,
+              "squared_error_abs": 12.056327160493797,
+              "squared_error_ratio": 1254.3402777777776
+            },
+            "6": {
+              "abs_prediction_pp": 100.0,
+              "measured_pp": 100.0,
+              "ratio_prediction_pp": 50.34722222222222,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 2465.398341049383
+            }
+          },
+          "rmse_abs_pp": 3.9538636232728552,
+          "rmse_ratio_pp": 64.06916493985648,
+          "target_points": 3
+        }
+      },
+      "ratio_equal_fold_rmse_pp": 50.73320366206216,
+      "ratio_minus_abs_pp": 45.485800862575665
+    },
+    "pairs-full-K2H": {
+      "abs_equal_fold_rmse_pp": 1.280897004488391,
+      "folds": {
+        "12": {
+          "eligible_H": [
+            12,
+            18,
+            24,
+            30,
+            36
+          ],
+          "obs_10_to_90_pp": 1,
+          "other_train_lengths": [
+            6,
+            24
+          ],
+          "points": {
+            "12": {
+              "abs_prediction_pp": 25.34722222222222,
+              "measured_pp": 25.694444444444443,
+              "ratio_prediction_pp": 49.65277777777778,
+              "squared_error_abs": 0.12056327160493772,
+              "squared_error_ratio": 574.0017361111112
+            },
+            "18": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 2.0833333333333335,
+              "ratio_prediction_pp": 27.107348062483215,
+              "squared_error_abs": 4.340277777777779,
+              "squared_error_ratio": 626.2013131647103
+            },
+            "24": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 11.11111111111111,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 123.45679012345678
+            },
+            "30": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 4.996225408742127,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 24.962268334960434
+            },
+            "36": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 0.0,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 0.0
+            }
+          },
+          "rmse_abs_pp": 0.944546563106628,
+          "rmse_ratio_pp": 16.423288999066166,
+          "target_points": 5
+        },
+        "24": {
+          "eligible_H": [
+            24,
+            30,
+            36,
+            42,
+            48,
+            54,
+            60,
+            64,
+            66,
+            72
+          ],
+          "obs_10_to_90_pp": 0,
+          "other_train_lengths": [
+            6,
+            12
+          ],
+          "points": {
+            "24": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 62.5,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 3906.25
+            },
+            "30": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 43.59528861744919,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 1900.549189638695
+            },
+            "36": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 28.149014729149883,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 792.367030221897
+            },
+            "42": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 19.019476683319102,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 361.74049330731896
+            },
+            "48": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 11.11111111111111,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 123.45679012345678
+            },
+            "54": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 7.883458792793942,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 62.148922537680114
+            },
+            "60": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 4.996225408742127,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 24.962268334960434
+            },
+            "64": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 3.2276523183171717,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 10.417739487938213
+            },
+            "66": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 2.3844051148407246,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 5.685387751678609
+            },
+            "72": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 0.0,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 0.0
+            }
+          },
+          "rmse_abs_pp": 0.0,
+          "rmse_ratio_pp": 26.80965837418229,
+          "target_points": 10
+        },
+        "6": {
+          "eligible_H": [
+            6,
+            12,
+            18
+          ],
+          "obs_10_to_90_pp": 1,
+          "other_train_lengths": [
+            12,
+            24
+          ],
+          "points": {
+            "12": {
+              "abs_prediction_pp": 27.083333333333332,
+              "measured_pp": 22.22222222222222,
+              "ratio_prediction_pp": 0.0,
+              "squared_error_abs": 23.6304012345679,
+              "squared_error_ratio": 493.82716049382714
+            },
+            "18": {
+              "abs_prediction_pp": 1.0416666666666667,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 0.0,
+              "squared_error_abs": 1.0850694444444446,
+              "squared_error_ratio": 0.0
+            },
+            "6": {
+              "abs_prediction_pp": 100.0,
+              "measured_pp": 99.30555555555556,
+              "ratio_prediction_pp": 12.847222222222221,
+              "squared_error_abs": 0.4822530864197509,
+              "squared_error_ratio": 7475.043402777779
+            }
+          },
+          "rmse_abs_pp": 2.898144450358545,
+          "rmse_ratio_pp": 51.539210197258576,
+          "target_points": 3
+        }
+      },
+      "ratio_equal_fold_rmse_pp": 31.59071919016901,
+      "ratio_minus_abs_pp": 30.30982218568062
+    },
+    "strm-far-K128": {
+      "abs_equal_fold_rmse_pp": 34.17195612793308,
+      "folds": {
+        "12": {
+          "eligible_H": [
+            12,
+            18,
+            24,
+            30,
+            36
+          ],
+          "obs_10_to_90_pp": 3,
+          "other_train_lengths": [
+            6,
+            24
+          ],
+          "points": {
+            "12": {
+              "abs_prediction_pp": 49.30555555555556,
+              "measured_pp": 95.13888888888889,
+              "ratio_prediction_pp": 57.638888888888886,
+              "squared_error_abs": 2100.694444444444,
+              "squared_error_ratio": 1406.25
+            },
+            "18": {
+              "abs_prediction_pp": 24.305555555555554,
+              "measured_pp": 90.27777777777777,
+              "ratio_prediction_pp": 44.68619356812564,
+              "squared_error_abs": 4352.334104938271,
+              "squared_error_ratio": 2078.592550745802
+            },
+            "24": {
+              "abs_prediction_pp": 8.333333333333334,
+              "measured_pp": 81.94444444444444,
+              "ratio_prediction_pp": 38.888888888888886,
+              "squared_error_abs": 5418.595679012346,
+              "squared_error_ratio": 1853.780864197531
+            },
+            "30": {
+              "abs_prediction_pp": 3.4722222222222223,
+              "measured_pp": 68.75,
+              "ratio_prediction_pp": 26.65911748415092,
+              "squared_error_abs": 4261.188271604938,
+              "squared_error_ratio": 1771.6423909630098
+            },
+            "36": {
+              "abs_prediction_pp": 1.3888888888888888,
+              "measured_pp": 54.861111111111114,
+              "ratio_prediction_pp": 16.319444444444443,
+              "squared_error_abs": 2859.278549382717,
+              "squared_error_ratio": 1485.4600694444448
+            }
+          },
+          "rmse_abs_pp": 61.63130868216692,
+          "rmse_ratio_pp": 41.46257559619467,
+          "target_points": 5
+        },
+        "24": {
+          "eligible_H": [
+            24,
+            30,
+            36,
+            42,
+            48,
+            54,
+            60,
+            64,
+            66,
+            72
+          ],
+          "obs_10_to_90_pp": 1,
+          "other_train_lengths": [
+            6,
+            12
+          ],
+          "points": {
+            "24": {
+              "abs_prediction_pp": 41.666666666666664,
+              "measured_pp": 15.277777777777779,
+              "ratio_prediction_pp": 97.56944444444444,
+              "squared_error_abs": 696.3734567901233,
+              "squared_error_ratio": 6771.9184027777765
+            },
+            "30": {
+              "abs_prediction_pp": 34.72222222222222,
+              "measured_pp": 6.25,
+              "ratio_prediction_pp": 92.54305377646686,
+              "squared_error_abs": 810.6674382716049,
+              "squared_error_ratio": 7446.4911300682015
+            },
+            "36": {
+              "abs_prediction_pp": 27.430555555555557,
+              "measured_pp": 2.7777777777777777,
+              "ratio_prediction_pp": 88.43619356812565,
+              "squared_error_abs": 607.7594521604939,
+              "squared_error_ratio": 7337.364195712118
+            },
+            "42": {
+              "abs_prediction_pp": 19.791666666666668,
+              "measured_pp": 0.6944444444444444,
+              "ratio_prediction_pp": 83.65529317969145,
+              "squared_error_abs": 364.7038966049384,
+              "squared_error_ratio": 6882.502422872536
+            },
+            "48": {
+              "abs_prediction_pp": 10.069444444444445,
+              "measured_pp": 0.6944444444444444,
+              "ratio_prediction_pp": 79.51388888888889,
+              "squared_error_abs": 87.890625,
+              "squared_error_ratio": 6212.504822530864
+            },
+            "54": {
+              "abs_prediction_pp": 5.902777777777778,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 69.576337708912,
+              "squared_error_abs": 34.84278549382716,
+              "squared_error_ratio": 4840.866768984571
+            },
+            "60": {
+              "abs_prediction_pp": 1.3888888888888888,
+              "measured_pp": 0.6944444444444444,
+              "ratio_prediction_pp": 60.6868952619287,
+              "squared_error_abs": 0.48225308641975306,
+              "squared_error_ratio": 3599.094155088267
+            },
+            "64": {
+              "abs_prediction_pp": 0.3472222222222222,
+              "measured_pp": 1.3888888888888888,
+              "ratio_prediction_pp": 54.69154182107295,
+              "squared_error_abs": 1.0850694444444442,
+              "squared_error_ratio": 2841.172809608871
+            },
+            "66": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 1.3888888888888888,
+              "ratio_prediction_pp": 51.832985932020186,
+              "squared_error_abs": 1.9290123456790123,
+              "squared_error_ratio": 2544.606926496848
+            },
+            "72": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 43.75,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 1914.0625
+            }
+          },
+          "rmse_abs_pp": 16.14228604999159,
+          "rmse_ratio_pp": 70.98632553819084,
+          "target_points": 10
+        },
+        "6": {
+          "eligible_H": [
+            6,
+            12,
+            18
+          ],
+          "obs_10_to_90_pp": 2,
+          "other_train_lengths": [
+            12,
+            24
+          ],
+          "points": {
+            "12": {
+              "abs_prediction_pp": 58.33333333333333,
+              "measured_pp": 77.08333333333333,
+              "ratio_prediction_pp": 41.31944444444444,
+              "squared_error_abs": 351.5625,
+              "squared_error_ratio": 1279.0557484567898
+            },
+            "18": {
+              "abs_prediction_pp": 53.125,
+              "measured_pp": 32.638888888888886,
+              "ratio_prediction_pp": 27.430555555555557,
+              "squared_error_abs": 419.68074845679024,
+              "squared_error_ratio": 27.12673611111106
+            },
+            "6": {
+              "abs_prediction_pp": 67.36111111111111,
+              "measured_pp": 100.0,
+              "ratio_prediction_pp": 55.20833333333333,
+              "squared_error_abs": 1065.2970679012344,
+              "squared_error_ratio": 2006.2934027777783
+            }
+          },
+          "rmse_abs_pp": 24.742273651640726,
+          "rmse_ratio_pp": 33.22888245360091,
+          "target_points": 3
+        }
+      },
+      "ratio_equal_fold_rmse_pp": 48.559261195995475,
+      "ratio_minus_abs_pp": 14.387305068062396
+    },
+    "strm-far-K2H": {
+      "abs_equal_fold_rmse_pp": 31.1548121488723,
+      "folds": {
+        "12": {
+          "eligible_H": [
+            12,
+            18,
+            24,
+            30,
+            36
+          ],
+          "obs_10_to_90_pp": 3,
+          "other_train_lengths": [
+            6,
+            24
+          ],
+          "points": {
+            "12": {
+              "abs_prediction_pp": 69.44444444444444,
+              "measured_pp": 99.30555555555556,
+              "ratio_prediction_pp": 61.111111111111114,
+              "squared_error_abs": 891.6859567901237,
+              "squared_error_ratio": 1458.815586419753
+            },
+            "18": {
+              "abs_prediction_pp": 35.763888888888886,
+              "measured_pp": 95.13888888888889,
+              "ratio_prediction_pp": 45.924184016760115,
+              "squared_error_abs": 3525.390625,
+              "squared_error_ratio": 2422.0871756507354
+            },
+            "24": {
+              "abs_prediction_pp": 11.805555555555555,
+              "measured_pp": 86.11111111111111,
+              "ratio_prediction_pp": 36.80555555555556,
+              "squared_error_abs": 5521.315586419753,
+              "squared_error_ratio": 2431.0378086419755
+            },
+            "30": {
+              "abs_prediction_pp": 7.986111111111112,
+              "measured_pp": 72.91666666666667,
+              "ratio_prediction_pp": 25.132755178094843,
+              "squared_error_abs": 4215.977044753086,
+              "squared_error_ratio": 2283.302197147667
+            },
+            "36": {
+              "abs_prediction_pp": 5.208333333333333,
+              "measured_pp": 60.416666666666664,
+              "ratio_prediction_pp": 16.319444444444443,
+              "squared_error_abs": 3047.960069444444,
+              "squared_error_ratio": 1944.5650077160494
+            }
+          },
+          "rmse_abs_pp": 58.65548445355712,
+          "rmse_ratio_pp": 45.91254245971613,
+          "target_points": 5
+        },
+        "24": {
+          "eligible_H": [
+            24,
+            30,
+            36,
+            42,
+            48,
+            54,
+            60,
+            64,
+            66,
+            72
+          ],
+          "obs_10_to_90_pp": 4,
+          "other_train_lengths": [
+            6,
+            12
+          ],
+          "points": {
+            "24": {
+              "abs_prediction_pp": 43.40277777777778,
+              "measured_pp": 22.916666666666668,
+              "ratio_prediction_pp": 99.30555555555556,
+              "squared_error_abs": 419.6807484567901,
+              "squared_error_ratio": 5835.262345679012
+            },
+            "30": {
+              "abs_prediction_pp": 36.80555555555556,
+              "measured_pp": 15.277777777777779,
+              "ratio_prediction_pp": 93.24066859224888,
+              "squared_error_abs": 463.44521604938274,
+              "squared_error_ratio": 6078.212344149144
+            },
+            "36": {
+              "abs_prediction_pp": 30.208333333333332,
+              "measured_pp": 10.416666666666666,
+              "ratio_prediction_pp": 88.28529512787122,
+              "squared_error_abs": 391.71006944444434,
+              "squared_error_ratio": 6063.523298429115
+            },
+            "42": {
+              "abs_prediction_pp": 17.708333333333332,
+              "measured_pp": 11.11111111111111,
+              "ratio_prediction_pp": 82.46892475011416,
+              "squared_error_abs": 43.52334104938271,
+              "squared_error_ratio": 5091.9375673386885
+            },
+            "48": {
+              "abs_prediction_pp": 4.166666666666667,
+              "measured_pp": 4.861111111111111,
+              "ratio_prediction_pp": 77.43055555555556,
+              "squared_error_abs": 0.4822530864197521,
+              "squared_error_ratio": 5266.324266975308
+            },
+            "54": {
+              "abs_prediction_pp": 1.3888888888888888,
+              "measured_pp": 1.3888888888888888,
+              "ratio_prediction_pp": 68.70337399494761,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 4531.239905093802
+            },
+            "60": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 1.3888888888888888,
+              "ratio_prediction_pp": 60.89664406698374,
+              "squared_error_abs": 1.9290123456790123,
+              "squared_error_ratio": 3541.172926336075
+            },
+            "64": {
+              "abs_prediction_pp": 0.3472222222222222,
+              "measured_pp": 1.3888888888888888,
+              "ratio_prediction_pp": 55.81032626103793,
+              "squared_error_abs": 1.0850694444444442,
+              "squared_error_ratio": 2961.6928456507408
+            },
+            "66": {
+              "abs_prediction_pp": 0.3472222222222222,
+              "measured_pp": 1.3888888888888888,
+              "ratio_prediction_pp": 53.38519422149882,
+              "squared_error_abs": 1.0850694444444442,
+              "squared_error_ratio": 2703.6157682420003
+            },
+            "72": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 46.52777777777777,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 2164.834104938271
+            }
+          },
+          "rmse_abs_pp": 11.5019162721739,
+          "rmse_ratio_pp": 66.51151432107989,
+          "target_points": 10
+        },
+        "6": {
+          "eligible_H": [
+            6,
+            12,
+            18
+          ],
+          "obs_10_to_90_pp": 2,
+          "other_train_lengths": [
+            12,
+            24
+          ],
+          "points": {
+            "12": {
+              "abs_prediction_pp": 84.72222222222223,
+              "measured_pp": 68.75,
+              "ratio_prediction_pp": 45.486111111111114,
+              "squared_error_abs": 255.1118827160496,
+              "squared_error_ratio": 541.2085262345678
+            },
+            "18": {
+              "abs_prediction_pp": 67.01388888888889,
+              "measured_pp": 32.638888888888886,
+              "ratio_prediction_pp": 30.208333333333332,
+              "squared_error_abs": 1181.640625,
+              "squared_error_ratio": 5.907600308641966
+            },
+            "6": {
+              "abs_prediction_pp": 85.41666666666666,
+              "measured_pp": 99.30555555555556,
+              "ratio_prediction_pp": 61.111111111111114,
+              "squared_error_abs": 192.90123456790155,
+              "squared_error_ratio": 1458.815586419753
+            }
+          },
+          "rmse_abs_pp": 23.307035720885878,
+          "rmse_ratio_pp": 25.85814966932065,
+          "target_points": 3
+        }
+      },
+      "ratio_equal_fold_rmse_pp": 46.09406881670556,
+      "ratio_minus_abs_pp": 14.93925666783326
+    },
+    "strm-full-K128": {
+      "abs_equal_fold_rmse_pp": 26.692205769362154,
+      "folds": {
+        "12": {
+          "eligible_H": [
+            12,
+            18,
+            24,
+            30,
+            36
+          ],
+          "obs_10_to_90_pp": 5,
+          "other_train_lengths": [
+            6,
+            24
+          ],
+          "points": {
+            "12": {
+              "abs_prediction_pp": 39.93055555555555,
+              "measured_pp": 63.888888888888886,
+              "ratio_prediction_pp": 50.0,
+              "squared_error_abs": 574.0017361111112,
+              "squared_error_ratio": 192.90123456790116
+            },
+            "18": {
+              "abs_prediction_pp": 17.013888888888886,
+              "measured_pp": 56.25,
+              "ratio_prediction_pp": 43.29730467923675,
+              "squared_error_abs": 1539.472415123457,
+              "squared_error_ratio": 167.77231607252213
+            },
+            "24": {
+              "abs_prediction_pp": 0.6944444444444444,
+              "measured_pp": 44.44444444444444,
+              "ratio_prediction_pp": 38.541666666666664,
+              "squared_error_abs": 1914.0625,
+              "squared_error_ratio": 34.84278549382717
+            },
+            "30": {
+              "abs_prediction_pp": 0.3472222222222222,
+              "measured_pp": 34.02777777777778,
+              "ratio_prediction_pp": 26.311895261928697,
+              "squared_error_abs": 1134.3798225308642,
+              "squared_error_ratio": 59.53484299838555
+            },
+            "36": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 20.833333333333332,
+              "ratio_prediction_pp": 16.319444444444443,
+              "squared_error_abs": 434.0277777777777,
+              "squared_error_ratio": 20.37519290123457
+            }
+          },
+          "rmse_abs_pp": 33.45427999985416,
+          "rmse_ratio_pp": 9.751167848354068,
+          "target_points": 5
+        },
+        "24": {
+          "eligible_H": [
+            24,
+            30,
+            36,
+            42,
+            48,
+            54,
+            60,
+            64,
+            66,
+            72
+          ],
+          "obs_10_to_90_pp": 0,
+          "other_train_lengths": [
+            6,
+            12
+          ],
+          "points": {
+            "24": {
+              "abs_prediction_pp": 22.916666666666664,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 81.94444444444444,
+              "squared_error_abs": 525.173611111111,
+              "squared_error_ratio": 6714.891975308642
+            },
+            "30": {
+              "abs_prediction_pp": 17.36111111111111,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 76.15369306367074,
+              "squared_error_abs": 301.40817901234567,
+              "squared_error_ratio": 5799.384967235774
+            },
+            "36": {
+              "abs_prediction_pp": 10.416666666666666,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 71.42230467923676,
+              "squared_error_abs": 108.50694444444443,
+              "squared_error_ratio": 5101.145605693725
+            },
+            "42": {
+              "abs_prediction_pp": 6.597222222222222,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 65.71113183498836,
+              "squared_error_abs": 43.523341049382715,
+              "squared_error_ratio": 4317.952847035222
+            },
+            "48": {
+              "abs_prediction_pp": 3.8194444444444446,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 60.763888888888886,
+              "squared_error_abs": 14.588155864197532,
+              "squared_error_ratio": 3692.250192901234
+            },
+            "54": {
+              "abs_prediction_pp": 1.0416666666666667,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 51.559442244352546,
+              "squared_error_abs": 1.0850694444444446,
+              "squared_error_ratio": 2658.376084548726
+            },
+            "60": {
+              "abs_prediction_pp": 0.6944444444444444,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 43.32578415081758,
+              "squared_error_abs": 0.48225308641975306,
+              "squared_error_ratio": 1877.1235722832362
+            },
+            "64": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 37.45334107296213,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 1402.7527575276322
+            },
+            "66": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 34.65338825801436,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 1200.8573177606875
+            },
+            "72": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 26.736111111111107,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 714.8196373456788
+            }
+          },
+          "rmse_abs_pp": 9.973803457118782,
+          "rmse_ratio_pp": 57.861519991822334,
+          "target_points": 10
+        },
+        "6": {
+          "eligible_H": [
+            6,
+            12,
+            18
+          ],
+          "obs_10_to_90_pp": 2,
+          "other_train_lengths": [
+            12,
+            24
+          ],
+          "points": {
+            "12": {
+              "abs_prediction_pp": 33.33333333333333,
+              "measured_pp": 77.08333333333333,
+              "ratio_prediction_pp": 22.22222222222222,
+              "squared_error_abs": 1914.0625,
+              "squared_error_ratio": 3009.7415123456785
+            },
+            "18": {
+              "abs_prediction_pp": 28.819444444444443,
+              "measured_pp": 32.638888888888886,
+              "ratio_prediction_pp": 10.416666666666666,
+              "squared_error_abs": 14.58815586419752,
+              "squared_error_ratio": 493.82716049382714
+            },
+            "6": {
+              "abs_prediction_pp": 54.16666666666667,
+              "measured_pp": 100.0,
+              "ratio_prediction_pp": 31.944444444444443,
+              "squared_error_abs": 2100.694444444444,
+              "squared_error_ratio": 4631.558641975309
+            }
+          },
+          "rmse_abs_pp": 36.64853385111352,
+          "rmse_ratio_pp": 52.074073250882456,
+          "target_points": 3
+        }
+      },
+      "ratio_equal_fold_rmse_pp": 39.89558703035296,
+      "ratio_minus_abs_pp": 13.203381260990803
+    },
+    "strm-full-K2H": {
+      "abs_equal_fold_rmse_pp": 34.76969442731742,
+      "folds": {
+        "12": {
+          "eligible_H": [
+            12,
+            18,
+            24,
+            30,
+            36
+          ],
+          "obs_10_to_90_pp": 3,
+          "other_train_lengths": [
+            6,
+            24
+          ],
+          "points": {
+            "12": {
+              "abs_prediction_pp": 51.388888888888886,
+              "measured_pp": 99.30555555555556,
+              "ratio_prediction_pp": 50.34722222222222,
+              "squared_error_abs": 2296.006944444445,
+              "squared_error_ratio": 2396.918402777778
+            },
+            "18": {
+              "abs_prediction_pp": 20.48611111111111,
+              "measured_pp": 95.13888888888889,
+              "ratio_prediction_pp": 40.71585068342678,
+              "squared_error_abs": 5573.037229938271,
+              "squared_error_ratio": 2961.867087513188
+            },
+            "24": {
+              "abs_prediction_pp": 1.0416666666666665,
+              "measured_pp": 84.72222222222223,
+              "ratio_prediction_pp": 34.375,
+              "squared_error_abs": 7002.43537808642,
+              "squared_error_ratio": 2534.8427854938277
+            },
+            "30": {
+              "abs_prediction_pp": 0.6944444444444444,
+              "measured_pp": 68.05555555555556,
+              "ratio_prediction_pp": 23.673950020854278,
+              "squared_error_abs": 4537.519290123457,
+              "squared_error_ratio": 1969.7269098378272
+            },
+            "36": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 52.083333333333336,
+              "ratio_prediction_pp": 14.930555555555555,
+              "squared_error_abs": 2712.6736111111113,
+              "squared_error_ratio": 1380.3288966049383
+            }
+          },
+          "rmse_abs_pp": 66.51567101624053,
+          "rmse_ratio_pp": 47.42084790939015,
+          "target_points": 5
+        },
+        "24": {
+          "eligible_H": [
+            24,
+            30,
+            36,
+            42,
+            48,
+            54,
+            60,
+            64,
+            66,
+            72
+          ],
+          "obs_10_to_90_pp": 0,
+          "other_train_lengths": [
+            6,
+            12
+          ],
+          "points": {
+            "24": {
+              "abs_prediction_pp": 42.708333333333336,
+              "measured_pp": 1.3888888888888888,
+              "ratio_prediction_pp": 99.30555555555556,
+              "squared_error_abs": 1707.2964891975314,
+              "squared_error_ratio": 9587.673611111111
+            },
+            "30": {
+              "abs_prediction_pp": 34.375,
+              "measured_pp": 0.6944444444444444,
+              "ratio_prediction_pp": 93.24066859224888,
+              "squared_error_abs": 1134.3798225308642,
+              "squared_error_ratio": 8564.80360401566
+            },
+            "36": {
+              "abs_prediction_pp": 26.041666666666668,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 88.28529512787122,
+              "squared_error_abs": 678.1684027777778,
+              "squared_error_ratio": 7794.293335815322
+            },
+            "42": {
+              "abs_prediction_pp": 10.069444444444445,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 82.09681576778848,
+              "squared_error_abs": 101.39371141975309,
+              "squared_error_ratio": 6739.887159210204
+            },
+            "48": {
+              "abs_prediction_pp": 2.0833333333333335,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 76.73611111111111,
+              "squared_error_abs": 4.340277777777779,
+              "squared_error_ratio": 5888.430748456791
+            },
+            "54": {
+              "abs_prediction_pp": 0.3472222222222222,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 66.68909234141286,
+              "squared_error_abs": 0.12056327160493827,
+              "squared_error_ratio": 4447.435037321491
+            },
+            "60": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 57.70172779863206,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 3329.4893909474276
+            },
+            "64": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 51.77978654138167,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 2681.14629427105
+            },
+            "66": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 48.95623323088304,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 2396.712772156617
+            },
+            "72": {
+              "abs_prediction_pp": 0.0,
+              "measured_pp": 0.0,
+              "ratio_prediction_pp": 40.97222222222222,
+              "squared_error_abs": 0.0,
+              "squared_error_ratio": 1678.7229938271605
+            }
+          },
+          "rmse_abs_pp": 19.04126904115193,
+          "rmse_ratio_pp": 72.87564404321435,
+          "target_points": 10
+        },
+        "6": {
+          "eligible_H": [
+            6,
+            12,
+            18
+          ],
+          "obs_10_to_90_pp": 2,
+          "other_train_lengths": [
+            12,
+            24
+          ],
+          "points": {
+            "12": {
+              "abs_prediction_pp": 66.66666666666667,
+              "measured_pp": 68.75,
+              "ratio_prediction_pp": 42.361111111111114,
+              "squared_error_abs": 4.340277777777758,
+              "squared_error_ratio": 696.3734567901233
+            },
+            "18": {
+              "abs_prediction_pp": 53.125,
+              "measured_pp": 29.86111111111111,
+              "ratio_prediction_pp": 26.041666666666668,
+              "squared_error_abs": 541.2085262345679,
+              "squared_error_ratio": 14.58815586419752
+            },
+            "6": {
+              "abs_prediction_pp": 76.73611111111111,
+              "measured_pp": 99.30555555555556,
+              "ratio_prediction_pp": 50.34722222222222,
+              "squared_error_abs": 509.37982253086415,
+              "squared_error_ratio": 2396.918402777778
+            }
+          },
+          "rmse_abs_pp": 18.75214322455978,
+          "rmse_ratio_pp": 32.18633258300847,
+          "target_points": 3
+        }
+      },
+      "ratio_equal_fold_rmse_pp": 50.82760817853766,
+      "ratio_minus_abs_pp": 16.05791375122024
+    }
+  },
+  "scope": "Descriptive; predicts only held train-length folds from the other two curves on the same supported measured test Hs. No fitted parametric law or external extrapolation.",
+  "source_sha": "c6caabf2fdf41ecb8d4d00ae6a319df9731c803535ee611c7abc9850414b7b04",
+  "target": "seed-pooled percentage, equal case count and equal weight of the three folds"
+}
