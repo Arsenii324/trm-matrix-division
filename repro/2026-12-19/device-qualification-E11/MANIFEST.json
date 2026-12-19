@@ -1,0 +1,69 @@
+{
+  "exact_files": {
+    "repro/2026-12-19/device-qualification-E11/evidence/cuda-r12-r24-capture-v3.json": {
+      "bytes": 10757,
+      "role": "archived separate T4 CPU/CUDA result, not a Metal run",
+      "sha256": "7322a96761f36551ee5ce2e9d7fccff1069fe52e468cb038cd8856cc6207545a"
+    },
+    "repro/2026-12-19/device-qualification-E11/evidence/cuda-r12-r24-forensics-v3.json": {
+      "bytes": 51567,
+      "role": "archived separate T4 CPU/CUDA result, not a Metal run",
+      "sha256": "3609be6c86ce62c8bf3eee9445c737249959848f1d93c329055203040ac6935a"
+    },
+    "repro/2026-12-19/device-qualification-E11/evidence/mac-fp32-bridge.json": {
+      "bytes": 17438,
+      "role": "frozen previously verified public-source CPU reference metadata",
+      "sha256": "e6b45d70cc1f184d63177fdac11037110ff604e55b3ac77e0c9604e9b73424e1"
+    },
+    "repro/2026-12-19/device-qualification-E11/evidence/mac-jax-apple-cpu-v2.json": {
+      "bytes": 3391,
+      "role": "archived checked device timing and numerical diagnostics",
+      "sha256": "51189ceafea0f9da6656adf2b42c2bd034a063bff3f042d6cea7eb138281a6e6"
+    },
+    "repro/2026-12-19/device-qualification-E11/evidence/mac-jax-apple-metal-fp32.json": {
+      "bytes": 3346,
+      "role": "archived checked device timing and numerical diagnostics",
+      "sha256": "8d45fb193197d7e41cca5becdf2ee1a6cd217cd7ef929cdb35c097bfae639412"
+    },
+    "repro/2026-12-19/device-qualification-E11/evidence/mac-native-mps.json": {
+      "bytes": 7199,
+      "role": "archived checked device timing and numerical diagnostics",
+      "sha256": "f4646d3f46e62185cfa4ad7369a85edff13137bcd92f86d5acfcd9d9db522fe2"
+    },
+    "repro/2026-12-19/device-qualification-E11/evidence/mac-public-attention-forced-cpu.json": {
+      "bytes": 8306,
+      "role": "archived checked device timing and numerical diagnostics",
+      "sha256": "5e1940d577d4bebda20855841fe3db95a220738098ee038699f33e3ff504c98c"
+    },
+    "repro/2026-12-19/device-qualification-E11/source/capture_audit_v3.py": {
+      "bytes": 15789,
+      "role": "recorded public E11 operator or fixed-fixture comparison checker",
+      "sha256": "21aefa123b4ff60a3fcfc9c54177572fd1f686c4a3ebcfb563109252cdd0bba5"
+    },
+    "repro/2026-12-19/device-qualification-E11/source/device_bridge.py": {
+      "bytes": 27525,
+      "role": "recorded public E11 operator or fixed-fixture comparison checker",
+      "sha256": "02eb28e8bd2d144ba188d5ff7426a736ee4aa28d9d508f92b3bd1a891b9950f2"
+    },
+    "repro/2026-12-19/device-qualification-E11/source/force_metal_probe.py": {
+      "bytes": 20469,
+      "role": "measured strict public fixture operator and one-step derivative checks",
+      "sha256": "bcfe84a45c2ab0ed653acc71078226a086465b4093ea6f46a4db532e147ee3b4"
+    },
+    "repro/2026-12-19/device-qualification-E11/source/jax_public_probe_v2.py": {
+      "bytes": 9433,
+      "role": "measured strict public fixture operator and one-step derivative checks",
+      "sha256": "3b221e8121ecbeb230ff35123287dd7f5b7bc1fe1eccf98da6e96a148fb25ca9"
+    }
+  },
+  "no_release": [
+    "native venv and package dependencies",
+    "GPU/CPU raw transfer arrays (hashes in receipts)",
+    "model weights mirror",
+    "provider account/lease and setup details",
+    "later JAX jobs and live R25 evaluation"
+  ],
+  "original_project_summary_sha256": "b193d836dc5b78e19704a9867ebfbeadb78ca3eea7edd4607de68d816936e898",
+  "public_architecture_commit": "563b42c5b1d4eef7cc82c81f3da2c56347b115b4",
+  "scope": "Historical E11-public device fixture qualification. No later Kaggle JAX claim and no R25 material."
+}
