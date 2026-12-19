@@ -1,0 +1,30 @@
+{
+  "original_private_container_sha256": "b15c6912a4ae09c332b0c7d26499026a275e8609686419f36854bf4cc06b3d10",
+  "original_receipt_sha256": {
+    "PRELOCK.md": "43d5b6bd2fdff547179bcfd74a98d25ad94f58fb27b32f823b479b930b16957b",
+    "RESULT.json": "eff30589baceae0020c055a5b609b884f339a3a8bb6d4328266e2598a6576451",
+    "original_analysis.py": "e2c9aa5c0ec12bcb43244e5b2117deb89a5b57314b6897f490d46b4563f3c479"
+  },
+  "published_files": {
+    "PRELOCK.md": "43d5b6bd2fdff547179bcfd74a98d25ad94f58fb27b32f823b479b930b16957b",
+    "RESULT.json": "5f0c613da781216ac3a6c0c412329affec2ed713d88f42e12b62ed3d9b8ad733",
+    "original_analysis.py": "e2c9aa5c0ec12bcb43244e5b2117deb89a5b57314b6897f490d46b4563f3c479"
+  },
+  "release_scope": "already exposed fixed RESET/PARITY, no fit, no current held data; source cache is referenced not copied",
+  "shared_f38_inputs": {
+    "held/inputs.npz": "45df692dfaa303744a0e572bbb4e5e1ca9ff552be52ed4f8d6c35dab7408cb94",
+    "held/observations/29-long_endpoint_K8.json": "2dcbdd510c845711218dda2027190dfe3671790c9d3c4501b99f9bfd9b99ddfe",
+    "held/observations/29-long_endpoint_K8.npz": "79c5c678e23728841d1e63c8e73e41747e485ee8ded52439bd078a941848c8c5",
+    "held/observations/29-long_spread_K8.json": "aa68b020c13bd8a2170a07dd023036bf3e9dbdc890a947457bd953257ee7f944",
+    "held/observations/29-long_spread_K8.npz": "c1c61f08c3502943357ae107e0528a20feac7def7b105c1315669f0ddfc6b74f",
+    "held/observations/29-short_spread_K8.json": "0b7fb2f7f34ce90c1d625d1c2dce37241b55d638365b33bb7c4fc0c3a6265908",
+    "held/observations/29-short_spread_K8.npz": "2cc4352992cddad0e30aacf72bdc6f93e80b9125bb36fbdb0bf1c6da68663cab",
+    "held/observations/53-long_endpoint_K8.json": "34774f85a3df36f6c6456ebf814ffa88a4ae0485a4bf737fe1ac5583e67c628d",
+    "held/observations/53-long_endpoint_K8.npz": "03c5158862bc9248537dd735663672438719766a623501abd71d08ac58f67b1f",
+    "held/observations/53-long_spread_K8.json": "53d67ecdb670ed1391d3b1bc806af0e0cde469171c675d993fcde0bf2ff9be40",
+    "held/observations/53-long_spread_K8.npz": "f6bddcefaa084630ecfa85f41558484049d02d04d5330b021eeaeb25fc728cc9",
+    "held/observations/53-short_spread_K8.json": "0a142cb0bf11ebd8935462cb37853760383cf83a80c078085d9902566ed3d884",
+    "held/observations/53-short_spread_K8.npz": "114e0097036b2217c14df88bd331cd5945717ae74e16f012e2adc8cb6b17688e",
+    "held/observations/independent-cold-proof.json": "efa740543712b4ad39fb99f5ba673f6f9b19baa2754e037b68f854f75496abd8"
+  }
+}

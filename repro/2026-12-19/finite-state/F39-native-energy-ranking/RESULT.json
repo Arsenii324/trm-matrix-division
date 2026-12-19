@@ -1,0 +1,3928 @@
+{
+  "actual_snapshots": [
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "all": {
+    "29": {
+      "long_endpoint_K8": {
+        "early:32:PARITY:19": {
+          "AUC_case_weighted": 0.12454954954954954,
+          "AUC_pairs_weighted": 0.12248628884826325,
+          "actual_age_hist": [
+            553,
+            158,
+            40,
+            17
+          ],
+          "age_counted_other_three_folds_expected": 124.89930555555556,
+          "age_counted_other_three_folds_expected_on_mixed": 96.89930555555556,
+          "all_illegal": 0,
+          "all_input_start_variant": 768,
+          "all_legal": 28,
+          "coverage": 768,
+          "future_selected_endpoint_changes": 4,
+          "future_selected_full_validity_changes": 4,
+          "future_selected_prefix_changes": 8,
+          "future_selected_time_changes": 11,
+          "last": 768,
+          "mixed": 740,
+          "n_geometry": 96,
+          "native": 136,
+          "native_count_on_mixed": 108,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -1.9357073748553235,
+            4.895963315610534
+          ],
+          "native_minus_last_pp_CI95": [
+            -86.71875,
+            -77.60416666666666
+          ],
+          "pair_illegal_strictly_preferred": 2400,
+          "pair_legal_strictly_preferred": 335,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 454.25,
+          "uniform_expected_on_mixed": 426.25
+        },
+        "early:32:PARITY:31": {
+          "AUC_case_weighted": 0.06999125109361329,
+          "AUC_pairs_weighted": 0.07036091870215093,
+          "actual_age_hist": [
+            631,
+            112,
+            19,
+            6
+          ],
+          "age_counted_other_three_folds_expected": 18.19097222222222,
+          "age_counted_other_three_folds_expected_on_mixed": 18.19097222222222,
+          "all_illegal": 6,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 762,
+          "future_selected_endpoint_changes": 2,
+          "future_selected_full_validity_changes": 2,
+          "future_selected_prefix_changes": 6,
+          "future_selected_time_changes": 6,
+          "last": 735,
+          "mixed": 762,
+          "n_geometry": 96,
+          "native": 19,
+          "native_count_on_mixed": 19,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -1.4383895308883101,
+            2.1511727792245376
+          ],
+          "native_minus_last_pp_CI95": [
+            -96.22395833333334,
+            -89.84375
+          ],
+          "pair_illegal_strictly_preferred": 2550,
+          "pair_legal_strictly_preferred": 193,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 312.75,
+          "uniform_expected_on_mixed": 312.75
+        },
+        "early:32:RESET:19": {
+          "AUC_case_weighted": 0.18972431077694235,
+          "AUC_pairs_weighted": 0.1827290076335878,
+          "actual_age_hist": [
+            521,
+            185,
+            36,
+            26
+          ],
+          "age_counted_other_three_folds_expected": 292.1076388888889,
+          "age_counted_other_three_folds_expected_on_mixed": 189.1076388888889,
+          "all_illegal": 0,
+          "all_input_start_variant": 768,
+          "all_legal": 103,
+          "coverage": 768,
+          "future_selected_endpoint_changes": 2,
+          "future_selected_full_validity_changes": 8,
+          "future_selected_prefix_changes": 8,
+          "future_selected_time_changes": 15,
+          "last": 764,
+          "mixed": 665,
+          "n_geometry": 96,
+          "native": 294,
+          "native_count_on_mixed": 191,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -5.777847855179399,
+            6.261867947048613
+          ],
+          "native_minus_last_pp_CI95": [
+            -68.75,
+            -53.776041666666664
+          ],
+          "pair_illegal_strictly_preferred": 1713,
+          "pair_legal_strictly_preferred": 383,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 574.5,
+          "uniform_expected_on_mixed": 471.5
+        },
+        "early:32:RESET:31": {
+          "AUC_case_weighted": 0.2138671875,
+          "AUC_pairs_weighted": 0.2066999287241625,
+          "actual_age_hist": [
+            589,
+            105,
+            43,
+            31
+          ],
+          "age_counted_other_three_folds_expected": 103.17013888888889,
+          "age_counted_other_three_folds_expected_on_mixed": 103.17013888888889,
+          "all_illegal": 0,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 768,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 5,
+          "future_selected_prefix_changes": 10,
+          "future_selected_time_changes": 15,
+          "last": 768,
+          "mixed": 768,
+          "n_geometry": 96,
+          "native": 118,
+          "native_count_on_mixed": 118,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -2.893755877459491,
+            6.546009205005787
+          ],
+          "native_minus_last_pp_CI95": [
+            -89.84375,
+            -79.55729166666666
+          ],
+          "pair_illegal_strictly_preferred": 2226,
+          "pair_legal_strictly_preferred": 580,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 440.5,
+          "uniform_expected_on_mixed": 440.5
+        },
+        "early:64:PARITY:19": {
+          "AUC_case_weighted": 0.10968468468468467,
+          "AUC_pairs_weighted": 0.10751879699248121,
+          "actual_age_hist": [
+            553,
+            157,
+            38,
+            10,
+            10
+          ],
+          "age_counted_other_three_folds_expected": 125.61979166666667,
+          "age_counted_other_three_folds_expected_on_mixed": 97.61979166666667,
+          "all_illegal": 0,
+          "all_input_start_variant": 768,
+          "all_legal": 28,
+          "coverage": 768,
+          "future_selected_endpoint_changes": 4,
+          "future_selected_full_validity_changes": 4,
+          "future_selected_prefix_changes": 8,
+          "future_selected_time_changes": 11,
+          "last": 768,
+          "mixed": 740,
+          "n_geometry": 96,
+          "native": 137,
+          "native_count_on_mixed": 109,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -1.942833794487846,
+            4.957088894314237
+          ],
+          "native_minus_last_pp_CI95": [
+            -86.58854166666666,
+            -77.47395833333334
+          ],
+          "pair_illegal_strictly_preferred": 3561,
+          "pair_legal_strictly_preferred": 429,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 517.0,
+          "uniform_expected_on_mixed": 488.9999999999999
+        },
+        "early:64:PARITY:31": {
+          "AUC_case_weighted": 0.06542158147662734,
+          "AUC_pairs_weighted": 0.06338967971530249,
+          "actual_age_hist": [
+            631,
+            112,
+            19,
+            3,
+            3
+          ],
+          "age_counted_other_three_folds_expected": 18.196180555555557,
+          "age_counted_other_three_folds_expected_on_mixed": 18.196180555555557,
+          "all_illegal": 5,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 763,
+          "future_selected_endpoint_changes": 2,
+          "future_selected_full_validity_changes": 2,
+          "future_selected_prefix_changes": 6,
+          "future_selected_time_changes": 6,
+          "last": 732,
+          "mixed": 763,
+          "n_geometry": 96,
+          "native": 19,
+          "native_count_on_mixed": 19,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -1.4389490198206019,
+            2.1506132902922457
+          ],
+          "native_minus_last_pp_CI95": [
+            -96.22395833333334,
+            -88.671875
+          ],
+          "pair_illegal_strictly_preferred": 4211,
+          "pair_legal_strictly_preferred": 285,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 396.59999999999997,
+          "uniform_expected_on_mixed": 396.59999999999997
+        },
+        "early:64:RESET:19": {
+          "AUC_case_weighted": 0.1755639097744361,
+          "AUC_pairs_weighted": 0.1663172606568833,
+          "actual_age_hist": [
+            519,
+            184,
+            36,
+            20,
+            9
+          ],
+          "age_counted_other_three_folds_expected": 294.078125,
+          "age_counted_other_three_folds_expected_on_mixed": 191.078125,
+          "all_illegal": 0,
+          "all_input_start_variant": 768,
+          "all_legal": 103,
+          "coverage": 768,
+          "future_selected_endpoint_changes": 2,
+          "future_selected_full_validity_changes": 8,
+          "future_selected_prefix_changes": 8,
+          "future_selected_time_changes": 18,
+          "last": 764,
+          "mixed": 665,
+          "n_geometry": 96,
+          "native": 295,
+          "native_count_on_mixed": 192,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -5.9283277723524295,
+            6.10870361328125
+          ],
+          "native_minus_last_pp_CI95": [
+            -68.61979166666666,
+            -53.645833333333336
+          ],
+          "pair_illegal_strictly_preferred": 2386,
+          "pair_legal_strictly_preferred": 476,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 612.4,
+          "uniform_expected_on_mixed": 509.3999999999999
+        },
+        "early:64:RESET:31": {
+          "AUC_case_weighted": 0.20974392361111113,
+          "AUC_pairs_weighted": 0.20092322643343052,
+          "actual_age_hist": [
+            588,
+            104,
+            36,
+            25,
+            15
+          ],
+          "age_counted_other_three_folds_expected": 105.11458333333333,
+          "age_counted_other_three_folds_expected_on_mixed": 105.11458333333333,
+          "all_illegal": 0,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 768,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 5,
+          "future_selected_prefix_changes": 10,
+          "future_selected_time_changes": 16,
+          "last": 764,
+          "mixed": 768,
+          "n_geometry": 96,
+          "native": 119,
+          "native_count_on_mixed": 119,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -2.9961819118923603,
+            6.42669677734375
+          ],
+          "native_minus_last_pp_CI95": [
+            -89.32291666666666,
+            -78.90625
+          ],
+          "pair_illegal_strictly_preferred": 3289,
+          "pair_legal_strictly_preferred": 827,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 505.19999999999993,
+          "uniform_expected_on_mixed": 505.19999999999993
+        },
+        "late:32:PARITY:43": {
+          "AUC_case_weighted": 0.05367231638418079,
+          "AUC_pairs_weighted": 0.05188470066518847,
+          "actual_age_hist": [
+            617,
+            126,
+            22,
+            3
+          ],
+          "age_counted_other_three_folds_expected": 6.420138888888889,
+          "age_counted_other_three_folds_expected_on_mixed": 6.420138888888889,
+          "all_illegal": 60,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 708,
+          "future_selected_endpoint_changes": 1,
+          "future_selected_full_validity_changes": 1,
+          "future_selected_prefix_changes": 10,
+          "future_selected_time_changes": 10,
+          "last": 697,
+          "mixed": 708,
+          "n_geometry": 96,
+          "native": 3,
+          "native_count_on_mixed": 3,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -0.8474844473379629,
+            0.047127052589699
+          ],
+          "native_minus_last_pp_CI95": [
+            -93.75,
+            -86.58854166666666
+          ],
+          "pair_illegal_strictly_preferred": 2138,
+          "pair_legal_strictly_preferred": 117,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 209.75,
+          "uniform_expected_on_mixed": 209.75
+        },
+        "late:32:PARITY:59": {
+          "AUC_case_weighted": 0.05999999999999999,
+          "AUC_pairs_weighted": 0.0625,
+          "actual_age_hist": [
+            567,
+            144,
+            37,
+            20
+          ],
+          "age_counted_other_three_folds_expected": 0.8958333333333333,
+          "age_counted_other_three_folds_expected_on_mixed": 0.8958333333333334,
+          "all_illegal": 743,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 25,
+          "future_selected_endpoint_changes": 1,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 7,
+          "future_selected_time_changes": 7,
+          "last": 24,
+          "mixed": 25,
+          "n_geometry": 96,
+          "native": 0,
+          "native_count_on_mixed": 0,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -0.19157692238136573,
+            -0.05316275137442129
+          ],
+          "native_minus_last_pp_CI95": [
+            -4.817708333333334,
+            -1.5625
+          ],
+          "pair_illegal_strictly_preferred": 75,
+          "pair_legal_strictly_preferred": 5,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 7.5,
+          "uniform_expected_on_mixed": 7.5
+        },
+        "late:32:RESET:43": {
+          "AUC_case_weighted": 0.2317605941459152,
+          "AUC_pairs_weighted": 0.22770532252379275,
+          "actual_age_hist": [
+            559,
+            129,
+            52,
+            28
+          ],
+          "age_counted_other_three_folds_expected": 108.87326388888889,
+          "age_counted_other_three_folds_expected_on_mixed": 108.87326388888889,
+          "all_illegal": 5,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 763,
+          "future_selected_endpoint_changes": 3,
+          "future_selected_full_validity_changes": 8,
+          "future_selected_prefix_changes": 14,
+          "future_selected_time_changes": 21,
+          "last": 758,
+          "mixed": 763,
+          "n_geometry": 96,
+          "native": 112,
+          "native_count_on_mixed": 112,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -4.194002504701966,
+            5.049568458839702
+          ],
+          "native_minus_last_pp_CI95": [
+            -88.90950520833333,
+            -79.16666666666666
+          ],
+          "pair_illegal_strictly_preferred": 2191,
+          "pair_legal_strictly_preferred": 646,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 426.75,
+          "uniform_expected_on_mixed": 426.75
+        },
+        "late:32:RESET:59": {
+          "AUC_case_weighted": 0.22826086956521735,
+          "AUC_pairs_weighted": 0.23170731707317074,
+          "actual_age_hist": [
+            551,
+            161,
+            27,
+            29
+          ],
+          "age_counted_other_three_folds_expected": 1.5364583333333333,
+          "age_counted_other_three_folds_expected_on_mixed": 1.5364583333333333,
+          "all_illegal": 745,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 23,
+          "future_selected_endpoint_changes": 1,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 9,
+          "future_selected_time_changes": 9,
+          "last": 19,
+          "mixed": 23,
+          "n_geometry": 96,
+          "native": 0,
+          "native_count_on_mixed": 0,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -0.37723682544849535,
+            -0.06608751085069443
+          ],
+          "native_minus_last_pp_CI95": [
+            -4.557291666666666,
+            -0.78125
+          ],
+          "pair_illegal_strictly_preferred": 63,
+          "pair_legal_strictly_preferred": 19,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 9.5,
+          "uniform_expected_on_mixed": 9.5
+        },
+        "late:64:PARITY:43": {
+          "AUC_case_weighted": 0.05509065550906555,
+          "AUC_pairs_weighted": 0.0527555346208196,
+          "actual_age_hist": [
+            617,
+            126,
+            21,
+            3,
+            1
+          ],
+          "age_counted_other_three_folds_expected": 7.171875000000001,
+          "age_counted_other_three_folds_expected_on_mixed": 7.171875000000001,
+          "all_illegal": 51,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 717,
+          "future_selected_endpoint_changes": 2,
+          "future_selected_full_validity_changes": 2,
+          "future_selected_prefix_changes": 10,
+          "future_selected_time_changes": 10,
+          "last": 697,
+          "mixed": 717,
+          "n_geometry": 96,
+          "native": 4,
+          "native_count_on_mixed": 4,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -0.8627771448206021,
+            0.15649866174768515
+          ],
+          "native_minus_last_pp_CI95": [
+            -93.48958333333334,
+            -86.61132812499999
+          ],
+          "pair_illegal_strictly_preferred": 4022,
+          "pair_legal_strictly_preferred": 224,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 307.2,
+          "uniform_expected_on_mixed": 307.2
+        },
+        "late:64:PARITY:59": {
+          "AUC_case_weighted": 0.10555555555555556,
+          "AUC_pairs_weighted": 0.09146341463414634,
+          "actual_age_hist": [
+            567,
+            143,
+            36,
+            10,
+            12
+          ],
+          "age_counted_other_three_folds_expected": 0.96875,
+          "age_counted_other_three_folds_expected_on_mixed": 0.96875,
+          "all_illegal": 738,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 30,
+          "future_selected_endpoint_changes": 1,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 7,
+          "future_selected_time_changes": 7,
+          "last": 27,
+          "mixed": 30,
+          "n_geometry": 96,
+          "native": 0,
+          "native_count_on_mixed": 0,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -0.20686961986400462,
+            -0.05854853877314814
+          ],
+          "native_minus_last_pp_CI95": [
+            -5.598958333333334,
+            -1.6927083333333333
+          ],
+          "pair_illegal_strictly_preferred": 149,
+          "pair_legal_strictly_preferred": 15,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 11.4,
+          "uniform_expected_on_mixed": 11.4
+        },
+        "late:64:RESET:43": {
+          "AUC_case_weighted": 0.22782874617737003,
+          "AUC_pairs_weighted": 0.22381635581061693,
+          "actual_age_hist": [
+            557,
+            127,
+            48,
+            21,
+            15
+          ],
+          "age_counted_other_three_folds_expected": 112.484375,
+          "age_counted_other_three_folds_expected_on_mixed": 112.484375,
+          "all_illegal": 5,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 763,
+          "future_selected_endpoint_changes": 3,
+          "future_selected_full_validity_changes": 9,
+          "future_selected_prefix_changes": 15,
+          "future_selected_time_changes": 24,
+          "last": 759,
+          "mixed": 763,
+          "n_geometry": 96,
+          "native": 115,
+          "native_count_on_mixed": 115,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -4.268403229890047,
+            5.046776665581599
+          ],
+          "native_minus_last_pp_CI95": [
+            -88.90950520833333,
+            -78.90625
+          ],
+          "pair_illegal_strictly_preferred": 3246,
+          "pair_legal_strictly_preferred": 936,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 493.1999999999999,
+          "uniform_expected_on_mixed": 493.1999999999998
+        },
+        "late:64:RESET:59": {
+          "AUC_case_weighted": 0.24637681159420288,
+          "AUC_pairs_weighted": 0.23846153846153847,
+          "actual_age_hist": [
+            550,
+            161,
+            24,
+            24,
+            9
+          ],
+          "age_counted_other_three_folds_expected": 1.5399305555555554,
+          "age_counted_other_three_folds_expected_on_mixed": 1.5399305555555554,
+          "all_illegal": 745,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 23,
+          "future_selected_endpoint_changes": 1,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 9,
+          "future_selected_time_changes": 10,
+          "last": 18,
+          "mixed": 23,
+          "n_geometry": 96,
+          "native": 0,
+          "native_count_on_mixed": 0,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -0.375213623046875,
+            -0.06653962311921294
+          ],
+          "native_minus_last_pp_CI95": [
+            -4.166666666666666,
+            -0.78125
+          ],
+          "pair_illegal_strictly_preferred": 99,
+          "pair_legal_strictly_preferred": 31,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 11.2,
+          "uniform_expected_on_mixed": 11.199999999999998
+        }
+      },
+      "long_spread_K8": {
+        "early:32:PARITY:19": {
+          "AUC_case_weighted": 0.48551756885090214,
+          "AUC_pairs_weighted": 0.48257034859302816,
+          "actual_age_hist": [
+            281,
+            134,
+            169,
+            184
+          ],
+          "age_counted_other_three_folds_expected": 459.65451388888886,
+          "age_counted_other_three_folds_expected_on_mixed": 394.6545138888888,
+          "all_illegal": 1,
+          "all_input_start_variant": 768,
+          "all_legal": 65,
+          "coverage": 767,
+          "future_selected_endpoint_changes": 4,
+          "future_selected_full_validity_changes": 8,
+          "future_selected_prefix_changes": 9,
+          "future_selected_time_changes": 27,
+          "last": 759,
+          "mixed": 702,
+          "n_geometry": 96,
+          "native": 455,
+          "native_count_on_mixed": 390,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -5.922823305483216,
+            4.709947374131948
+          ],
+          "native_minus_last_pp_CI95": [
+            -45.96354166666667,
+            -33.22591145833333
+          ],
+          "pair_illegal_strictly_preferred": 1232,
+          "pair_legal_strictly_preferred": 1149,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 521.25,
+          "uniform_expected_on_mixed": 456.25
+        },
+        "early:32:PARITY:31": {
+          "AUC_case_weighted": 0.4931026684758028,
+          "AUC_pairs_weighted": 0.486156058971593,
+          "actual_age_hist": [
+            330,
+            126,
+            128,
+            184
+          ],
+          "age_counted_other_three_folds_expected": 301.19444444444446,
+          "age_counted_other_three_folds_expected_on_mixed": 294.19444444444446,
+          "all_illegal": 24,
+          "all_input_start_variant": 768,
+          "all_legal": 7,
+          "coverage": 744,
+          "future_selected_endpoint_changes": 6,
+          "future_selected_full_validity_changes": 10,
+          "future_selected_prefix_changes": 12,
+          "future_selected_time_changes": 27,
+          "last": 719,
+          "mixed": 737,
+          "n_geometry": 96,
+          "native": 334,
+          "native_count_on_mixed": 327,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -2.015211317274307,
+            10.569480613425927
+          ],
+          "native_minus_last_pp_CI95": [
+            -57.161458333333336,
+            -42.60091145833333
+          ],
+          "pair_illegal_strictly_preferred": 1429,
+          "pair_legal_strictly_preferred": 1352,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 375.25,
+          "uniform_expected_on_mixed": 368.25
+        },
+        "early:32:RESET:19": {
+          "AUC_case_weighted": 0.5769337785197552,
+          "AUC_pairs_weighted": 0.5702036441586281,
+          "actual_age_hist": [
+            235,
+            198,
+            208,
+            127
+          ],
+          "age_counted_other_three_folds_expected": 569.3402777777778,
+          "age_counted_other_three_folds_expected_on_mixed": 404.34027777777777,
+          "all_illegal": 4,
+          "all_input_start_variant": 768,
+          "all_legal": 165,
+          "coverage": 764,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 6,
+          "future_selected_prefix_changes": 6,
+          "future_selected_time_changes": 42,
+          "last": 752,
+          "mixed": 599,
+          "n_geometry": 96,
+          "native": 558,
+          "native_count_on_mixed": 393,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -7.856224907769096,
+            4.977614791304977
+          ],
+          "native_minus_last_pp_CI95": [
+            -31.770833333333332,
+            -18.619791666666664
+          ],
+          "pair_illegal_strictly_preferred": 802,
+          "pair_legal_strictly_preferred": 1064,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 595.5,
+          "uniform_expected_on_mixed": 430.5
+        },
+        "early:32:RESET:31": {
+          "AUC_case_weighted": 0.6035762483130903,
+          "AUC_pairs_weighted": 0.5890937019969278,
+          "actual_age_hist": [
+            276,
+            156,
+            201,
+            135
+          ],
+          "age_counted_other_three_folds_expected": 403.74652777777777,
+          "age_counted_other_three_folds_expected_on_mixed": 387.7465277777777,
+          "all_illegal": 11,
+          "all_input_start_variant": 768,
+          "all_legal": 16,
+          "coverage": 757,
+          "future_selected_endpoint_changes": 1,
+          "future_selected_full_validity_changes": 14,
+          "future_selected_prefix_changes": 15,
+          "future_selected_time_changes": 41,
+          "last": 737,
+          "mixed": 741,
+          "n_geometry": 96,
+          "native": 442,
+          "native_count_on_mixed": 426,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -1.762627495659718,
+            11.592588071469912
+          ],
+          "native_minus_last_pp_CI95": [
+            -45.703125,
+            -31.01236979166666
+          ],
+          "pair_illegal_strictly_preferred": 1070,
+          "pair_legal_strictly_preferred": 1534,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 470.0,
+          "uniform_expected_on_mixed": 454.0
+        },
+        "early:64:PARITY:19": {
+          "AUC_case_weighted": 0.495014245014245,
+          "AUC_pairs_weighted": 0.4905771495877503,
+          "actual_age_hist": [
+            270,
+            122,
+            148,
+            128,
+            100
+          ],
+          "age_counted_other_three_folds_expected": 471.53125,
+          "age_counted_other_three_folds_expected_on_mixed": 406.53125,
+          "all_illegal": 1,
+          "all_input_start_variant": 768,
+          "all_legal": 65,
+          "coverage": 767,
+          "future_selected_endpoint_changes": 4,
+          "future_selected_full_validity_changes": 5,
+          "future_selected_prefix_changes": 6,
+          "future_selected_time_changes": 28,
+          "last": 738,
+          "mixed": 702,
+          "n_geometry": 96,
+          "native": 460,
+          "native_count_on_mixed": 395,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -6.62514015480324,
+            3.636553729021995
+          ],
+          "native_minus_last_pp_CI95": [
+            -42.425130208333336,
+            -30.078125
+          ],
+          "pair_illegal_strictly_preferred": 1730,
+          "pair_legal_strictly_preferred": 1666,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 564.6,
+          "uniform_expected_on_mixed": 499.5999999999999
+        },
+        "early:64:PARITY:31": {
+          "AUC_case_weighted": 0.509572072072072,
+          "AUC_pairs_weighted": 0.4955209806694955,
+          "actual_age_hist": [
+            316,
+            111,
+            113,
+            106,
+            122
+          ],
+          "age_counted_other_three_folds_expected": 326.46180555555554,
+          "age_counted_other_three_folds_expected_on_mixed": 319.46180555555554,
+          "all_illegal": 21,
+          "all_input_start_variant": 768,
+          "all_legal": 7,
+          "coverage": 747,
+          "future_selected_endpoint_changes": 5,
+          "future_selected_full_validity_changes": 8,
+          "future_selected_prefix_changes": 9,
+          "future_selected_time_changes": 29,
+          "last": 713,
+          "mixed": 740,
+          "n_geometry": 96,
+          "native": 355,
+          "native_count_on_mixed": 348,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -2.1948185673466427,
+            9.7347570348669
+          ],
+          "native_minus_last_pp_CI95": [
+            -53.776041666666664,
+            -39.47591145833333
+          ],
+          "pair_illegal_strictly_preferred": 2140,
+          "pair_legal_strictly_preferred": 2102,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 442.79999999999995,
+          "uniform_expected_on_mixed": 435.79999999999995
+        },
+        "early:64:RESET:19": {
+          "AUC_case_weighted": 0.578881469115192,
+          "AUC_pairs_weighted": 0.569455406471981,
+          "actual_age_hist": [
+            229,
+            187,
+            180,
+            90,
+            82
+          ],
+          "age_counted_other_three_folds_expected": 574.4253472222222,
+          "age_counted_other_three_folds_expected_on_mixed": 409.4253472222222,
+          "all_illegal": 4,
+          "all_input_start_variant": 768,
+          "all_legal": 165,
+          "coverage": 764,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 7,
+          "future_selected_prefix_changes": 7,
+          "future_selected_time_changes": 48,
+          "last": 755,
+          "mixed": 599,
+          "n_geometry": 96,
+          "native": 564,
+          "native_count_on_mixed": 399,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -7.769696270978009,
+            5.1572333441840295
+          ],
+          "native_minus_last_pp_CI95": [
+            -31.510416666666668,
+            -18.098958333333336
+          ],
+          "pair_illegal_strictly_preferred": 1091,
+          "pair_legal_strictly_preferred": 1443,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 627.4,
+          "uniform_expected_on_mixed": 462.3999999999999
+        },
+        "early:64:RESET:31": {
+          "AUC_case_weighted": 0.6041387024608501,
+          "AUC_pairs_weighted": 0.5815789473684211,
+          "actual_age_hist": [
+            272,
+            147,
+            167,
+            95,
+            87
+          ],
+          "age_counted_other_three_folds_expected": 410.8298611111111,
+          "age_counted_other_three_folds_expected_on_mixed": 394.8298611111112,
+          "all_illegal": 7,
+          "all_input_start_variant": 768,
+          "all_legal": 16,
+          "coverage": 761,
+          "future_selected_endpoint_changes": 1,
+          "future_selected_full_validity_changes": 16,
+          "future_selected_prefix_changes": 17,
+          "future_selected_time_changes": 50,
+          "last": 728,
+          "mixed": 745,
+          "n_geometry": 96,
+          "native": 452,
+          "native_count_on_mixed": 436,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -1.4817866572627287,
+            11.856870298032412
+          ],
+          "native_minus_last_pp_CI95": [
+            -43.61979166666667,
+            -28.14778645833333
+          ],
+          "pair_illegal_strictly_preferred": 1590,
+          "pair_legal_strictly_preferred": 2210,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 521.5999999999999,
+          "uniform_expected_on_mixed": 505.5999999999999
+        },
+        "late:32:PARITY:43": {
+          "AUC_case_weighted": 0.5255896751223854,
+          "AUC_pairs_weighted": 0.5369178341537296,
+          "actual_age_hist": [
+            314,
+            130,
+            126,
+            198
+          ],
+          "age_counted_other_three_folds_expected": 259.4791666666667,
+          "age_counted_other_three_folds_expected_on_mixed": 258.4791666666667,
+          "all_illegal": 18,
+          "all_input_start_variant": 768,
+          "all_legal": 1,
+          "coverage": 750,
+          "future_selected_endpoint_changes": 13,
+          "future_selected_full_validity_changes": 22,
+          "future_selected_prefix_changes": 26,
+          "future_selected_time_changes": 46,
+          "last": 719,
+          "mixed": 749,
+          "n_geometry": 96,
+          "native": 306,
+          "native_count_on_mixed": 305,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            1.0212368435329864,
+            10.958184136284725
+          ],
+          "native_minus_last_pp_CI95": [
+            -60.286458333333336,
+            -47.39583333333333
+          ],
+          "pair_illegal_strictly_preferred": 1223,
+          "pair_legal_strictly_preferred": 1418,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 298.75,
+          "uniform_expected_on_mixed": 297.75
+        },
+        "late:32:PARITY:59": {
+          "AUC_case_weighted": 0.649789029535865,
+          "AUC_pairs_weighted": 0.6678571428571428,
+          "actual_age_hist": [
+            297,
+            130,
+            171,
+            170
+          ],
+          "age_counted_other_three_folds_expected": 26.86631944444445,
+          "age_counted_other_three_folds_expected_on_mixed": 26.86631944444445,
+          "all_illegal": 689,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 79,
+          "future_selected_endpoint_changes": 1,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 6,
+          "future_selected_time_changes": 8,
+          "last": 71,
+          "mixed": 79,
+          "n_geometry": 96,
+          "native": 39,
+          "native_count_on_mixed": 39,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -0.15709205910011592,
+            3.393130832248263
+          ],
+          "native_minus_last_pp_CI95": [
+            -7.161458333333333,
+            -1.6927083333333333
+          ],
+          "pair_illegal_strictly_preferred": 93,
+          "pair_legal_strictly_preferred": 187,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 30.5,
+          "uniform_expected_on_mixed": 30.5
+        },
+        "late:32:RESET:43": {
+          "AUC_case_weighted": 0.6687665782493368,
+          "AUC_pairs_weighted": 0.6571109456440805,
+          "actual_age_hist": [
+            224,
+            178,
+            205,
+            161
+          ],
+          "age_counted_other_three_folds_expected": 419.13888888888886,
+          "age_counted_other_three_folds_expected_on_mixed": 418.1388888888888,
+          "all_illegal": 13,
+          "all_input_start_variant": 768,
+          "all_legal": 1,
+          "coverage": 755,
+          "future_selected_endpoint_changes": 4,
+          "future_selected_full_validity_changes": 23,
+          "future_selected_prefix_changes": 25,
+          "future_selected_time_changes": 71,
+          "last": 715,
+          "mixed": 754,
+          "n_geometry": 96,
+          "native": 471,
+          "native_count_on_mixed": 470,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            0.6165172435619186,
+            12.63056437174479
+          ],
+          "native_minus_last_pp_CI95": [
+            -38.671875,
+            -24.739583333333336
+          ],
+          "pair_illegal_strictly_preferred": 921,
+          "pair_legal_strictly_preferred": 1765,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 447.0,
+          "uniform_expected_on_mixed": 446.0
+        },
+        "late:32:RESET:59": {
+          "AUC_case_weighted": 0.5675675675675675,
+          "AUC_pairs_weighted": 0.5737704918032787,
+          "actual_age_hist": [
+            287,
+            176,
+            204,
+            101
+          ],
+          "age_counted_other_three_folds_expected": 9.847222222222223,
+          "age_counted_other_three_folds_expected_on_mixed": 9.847222222222225,
+          "all_illegal": 731,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 37,
+          "future_selected_endpoint_changes": 1,
+          "future_selected_full_validity_changes": 1,
+          "future_selected_prefix_changes": 10,
+          "future_selected_time_changes": 12,
+          "last": 19,
+          "mixed": 37,
+          "n_geometry": 96,
+          "native": 12,
+          "native_count_on_mixed": 12,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -0.774417453342014,
+            1.5359836154513893
+          ],
+          "native_minus_last_pp_CI95": [
+            -1.8229166666666667,
+            -0.13020833333333331
+          ],
+          "pair_illegal_strictly_preferred": 52,
+          "pair_legal_strictly_preferred": 70,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 12.0,
+          "uniform_expected_on_mixed": 12.0
+        },
+        "late:64:PARITY:43": {
+          "AUC_case_weighted": 0.5336666666666666,
+          "AUC_pairs_weighted": 0.5294117647058824,
+          "actual_age_hist": [
+            299,
+            114,
+            105,
+            131,
+            119
+          ],
+          "age_counted_other_three_folds_expected": 292.08333333333337,
+          "age_counted_other_three_folds_expected_on_mixed": 291.08333333333337,
+          "all_illegal": 17,
+          "all_input_start_variant": 768,
+          "all_legal": 1,
+          "coverage": 751,
+          "future_selected_endpoint_changes": 10,
+          "future_selected_full_validity_changes": 18,
+          "future_selected_prefix_changes": 22,
+          "future_selected_time_changes": 46,
+          "last": 699,
+          "mixed": 750,
+          "n_geometry": 96,
+          "native": 327,
+          "native_count_on_mixed": 326,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -0.497888635706019,
+            9.563485604745368
+          ],
+          "native_minus_last_pp_CI95": [
+            -55.078125,
+            -41.796875
+          ],
+          "pair_illegal_strictly_preferred": 2064,
+          "pair_legal_strictly_preferred": 2322,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 378.8,
+          "uniform_expected_on_mixed": 377.79999999999995
+        },
+        "late:64:PARITY:59": {
+          "AUC_case_weighted": 0.6495983935742972,
+          "AUC_pairs_weighted": 0.6471861471861472,
+          "actual_age_hist": [
+            287,
+            119,
+            156,
+            103,
+            103
+          ],
+          "age_counted_other_three_folds_expected": 28.696180555555557,
+          "age_counted_other_three_folds_expected_on_mixed": 28.696180555555557,
+          "all_illegal": 685,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 83,
+          "future_selected_endpoint_changes": 2,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 8,
+          "future_selected_time_changes": 11,
+          "last": 67,
+          "mixed": 83,
+          "n_geometry": 96,
+          "native": 39,
+          "native_count_on_mixed": 39,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -0.32397800021701395,
+            3.0556855378327543
+          ],
+          "native_minus_last_pp_CI95": [
+            -6.617838541666667,
+            -1.3020833333333335
+          ],
+          "pair_illegal_strictly_preferred": 163,
+          "pair_legal_strictly_preferred": 299,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 37.8,
+          "uniform_expected_on_mixed": 37.80000000000001
+        },
+        "late:64:RESET:43": {
+          "AUC_case_weighted": 0.6743623570800352,
+          "AUC_pairs_weighted": 0.6559796437659033,
+          "actual_age_hist": [
+            218,
+            166,
+            181,
+            119,
+            84
+          ],
+          "age_counted_other_three_folds_expected": 428.48090277777777,
+          "age_counted_other_three_folds_expected_on_mixed": 427.48090277777777,
+          "all_illegal": 9,
+          "all_input_start_variant": 768,
+          "all_legal": 1,
+          "coverage": 759,
+          "future_selected_endpoint_changes": 4,
+          "future_selected_full_validity_changes": 25,
+          "future_selected_prefix_changes": 27,
+          "future_selected_time_changes": 84,
+          "last": 700,
+          "mixed": 758,
+          "n_geometry": 96,
+          "native": 484,
+          "native_count_on_mixed": 483,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            1.0684034559461815,
+            13.046168574580442
+          ],
+          "native_minus_last_pp_CI95": [
+            -35.80729166666667,
+            -20.595703124999993
+          ],
+          "pair_illegal_strictly_preferred": 1352,
+          "pair_legal_strictly_preferred": 2578,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 497.5999999999999,
+          "uniform_expected_on_mixed": 496.5999999999999
+        },
+        "late:64:RESET:59": {
+          "AUC_case_weighted": 0.5576923076923076,
+          "AUC_pairs_weighted": 0.5670103092783505,
+          "actual_age_hist": [
+            283,
+            168,
+            166,
+            66,
+            85
+          ],
+          "age_counted_other_three_folds_expected": 9.72048611111111,
+          "age_counted_other_three_folds_expected_on_mixed": 9.72048611111111,
+          "all_illegal": 729,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 39,
+          "future_selected_endpoint_changes": 1,
+          "future_selected_full_validity_changes": 1,
+          "future_selected_prefix_changes": 11,
+          "future_selected_time_changes": 14,
+          "last": 19,
+          "mixed": 39,
+          "n_geometry": 96,
+          "native": 13,
+          "native_count_on_mixed": 13,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -0.6003937897858795,
+            1.6508370858651626
+          ],
+          "native_minus_last_pp_CI95": [
+            -2.083333333333333,
+            0.390625
+          ],
+          "pair_illegal_strictly_preferred": 84,
+          "pair_legal_strictly_preferred": 110,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 13.4,
+          "uniform_expected_on_mixed": 13.399999999999999
+        }
+      },
+      "short_spread_K8": {
+        "early:32:PARITY:19": {
+          "AUC_case_weighted": 0.11937557392102845,
+          "AUC_pairs_weighted": 0.11601997694967345,
+          "actual_age_hist": [
+            597,
+            116,
+            34,
+            21
+          ],
+          "age_counted_other_three_folds_expected": 130.67013888888889,
+          "age_counted_other_three_folds_expected_on_mixed": 91.67013888888889,
+          "all_illegal": 3,
+          "all_input_start_variant": 768,
+          "all_legal": 39,
+          "coverage": 765,
+          "future_selected_endpoint_changes": 1,
+          "future_selected_full_validity_changes": 3,
+          "future_selected_prefix_changes": 3,
+          "future_selected_time_changes": 7,
+          "last": 762,
+          "mixed": 726,
+          "n_geometry": 96,
+          "native": 144,
+          "native_count_on_mixed": 105,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -1.8458331072771992,
+            5.493158411096645
+          ],
+          "native_minus_last_pp_CI95": [
+            -85.41666666666666,
+            -75.390625
+          ],
+          "pair_illegal_strictly_preferred": 2301,
+          "pair_legal_strictly_preferred": 302,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 475.25,
+          "uniform_expected_on_mixed": 436.25
+        },
+        "early:32:PARITY:31": {
+          "AUC_case_weighted": 0.08894343151005141,
+          "AUC_pairs_weighted": 0.0867737003058104,
+          "actual_age_hist": [
+            642,
+            86,
+            21,
+            19
+          ],
+          "age_counted_other_three_folds_expected": 46.03993055555556,
+          "age_counted_other_three_folds_expected_on_mixed": 34.03993055555556,
+          "all_illegal": 43,
+          "all_input_start_variant": 768,
+          "all_legal": 12,
+          "coverage": 725,
+          "future_selected_endpoint_changes": 2,
+          "future_selected_full_validity_changes": 1,
+          "future_selected_prefix_changes": 3,
+          "future_selected_time_changes": 4,
+          "last": 687,
+          "mixed": 713,
+          "n_geometry": 96,
+          "native": 44,
+          "native_count_on_mixed": 32,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -2.4458765100549766,
+            2.209772180627895
+          ],
+          "native_minus_last_pp_CI95": [
+            -88.93229166666666,
+            -77.86458333333334
+          ],
+          "pair_illegal_strictly_preferred": 2389,
+          "pair_legal_strictly_preferred": 227,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 324.0,
+          "uniform_expected_on_mixed": 312.0
+        },
+        "early:32:RESET:19": {
+          "AUC_case_weighted": 0.11491228070175437,
+          "AUC_pairs_weighted": 0.11021759697256386,
+          "actual_age_hist": [
+            615,
+            99,
+            32,
+            22
+          ],
+          "age_counted_other_three_folds_expected": 221.4982638888889,
+          "age_counted_other_three_folds_expected_on_mixed": 118.49826388888887,
+          "all_illegal": 0,
+          "all_input_start_variant": 768,
+          "all_legal": 103,
+          "coverage": 768,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 3,
+          "future_selected_prefix_changes": 3,
+          "future_selected_time_changes": 9,
+          "last": 768,
+          "mixed": 665,
+          "n_geometry": 96,
+          "native": 209,
+          "native_count_on_mixed": 106,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -6.97813245985243,
+            3.621967456958915
+          ],
+          "native_minus_last_pp_CI95": [
+            -80.185546875,
+            -65.49479166666666
+          ],
+          "pair_illegal_strictly_preferred": 1881,
+          "pair_legal_strictly_preferred": 233,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 572.0,
+          "uniform_expected_on_mixed": 469.0
+        },
+        "early:32:RESET:31": {
+          "AUC_case_weighted": 0.16832669322709162,
+          "AUC_pairs_weighted": 0.15814637734461198,
+          "actual_age_hist": [
+            627,
+            64,
+            51,
+            26
+          ],
+          "age_counted_other_three_folds_expected": 96.99479166666667,
+          "age_counted_other_three_folds_expected_on_mixed": 92.99479166666667,
+          "all_illegal": 11,
+          "all_input_start_variant": 768,
+          "all_legal": 4,
+          "coverage": 757,
+          "future_selected_endpoint_changes": 1,
+          "future_selected_full_validity_changes": 3,
+          "future_selected_prefix_changes": 4,
+          "future_selected_time_changes": 7,
+          "last": 738,
+          "mixed": 753,
+          "n_geometry": 96,
+          "native": 107,
+          "native_count_on_mixed": 103,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -3.7823542842158573,
+            6.653515851056141
+          ],
+          "native_minus_last_pp_CI95": [
+            -87.63020833333334,
+            -76.04166666666666
+          ],
+          "pair_illegal_strictly_preferred": 2289,
+          "pair_legal_strictly_preferred": 430,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 439.25,
+          "uniform_expected_on_mixed": 435.25
+        },
+        "early:64:PARITY:19": {
+          "AUC_case_weighted": 0.11386593204775024,
+          "AUC_pairs_weighted": 0.1110223642172524,
+          "actual_age_hist": [
+            596,
+            115,
+            29,
+            12,
+            16
+          ],
+          "age_counted_other_three_folds_expected": 132.18229166666666,
+          "age_counted_other_three_folds_expected_on_mixed": 93.18229166666667,
+          "all_illegal": 3,
+          "all_input_start_variant": 768,
+          "all_legal": 39,
+          "coverage": 765,
+          "future_selected_endpoint_changes": 2,
+          "future_selected_full_validity_changes": 3,
+          "future_selected_prefix_changes": 4,
+          "future_selected_time_changes": 9,
+          "last": 759,
+          "mixed": 726,
+          "n_geometry": 96,
+          "native": 145,
+          "native_count_on_mixed": 106,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -1.936425103081597,
+            5.414835611979168
+          ],
+          "native_minus_last_pp_CI95": [
+            -84.98046875,
+            -74.86979166666666
+          ],
+          "pair_illegal_strictly_preferred": 3339,
+          "pair_legal_strictly_preferred": 417,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 531.9999999999999,
+          "uniform_expected_on_mixed": 492.9999999999999
+        },
+        "early:64:PARITY:31": {
+          "AUC_case_weighted": 0.08777466105656849,
+          "AUC_pairs_weighted": 0.07920077034183919,
+          "actual_age_hist": [
+            642,
+            86,
+            17,
+            12,
+            11
+          ],
+          "age_counted_other_three_folds_expected": 47.11979166666667,
+          "age_counted_other_three_folds_expected_on_mixed": 35.119791666666664,
+          "all_illegal": 43,
+          "all_input_start_variant": 768,
+          "all_legal": 12,
+          "coverage": 725,
+          "future_selected_endpoint_changes": 2,
+          "future_selected_full_validity_changes": 1,
+          "future_selected_prefix_changes": 3,
+          "future_selected_time_changes": 5,
+          "last": 686,
+          "mixed": 713,
+          "n_geometry": 96,
+          "native": 43,
+          "native_count_on_mixed": 31,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -2.649010552300347,
+            1.9415000632957182
+          ],
+          "native_minus_last_pp_CI95": [
+            -89.0625,
+            -77.734375
+          ],
+          "pair_illegal_strictly_preferred": 3825,
+          "pair_legal_strictly_preferred": 329,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 396.4,
+          "uniform_expected_on_mixed": 384.4
+        },
+        "early:64:RESET:19": {
+          "AUC_case_weighted": 0.10827067669172932,
+          "AUC_pairs_weighted": 0.10179434092477571,
+          "actual_age_hist": [
+            613,
+            96,
+            25,
+            16,
+            18
+          ],
+          "age_counted_other_three_folds_expected": 223.85243055555554,
+          "age_counted_other_three_folds_expected_on_mixed": 120.85243055555556,
+          "all_illegal": 0,
+          "all_input_start_variant": 768,
+          "all_legal": 103,
+          "coverage": 768,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 3,
+          "future_selected_prefix_changes": 3,
+          "future_selected_time_changes": 11,
+          "last": 768,
+          "mixed": 665,
+          "n_geometry": 96,
+          "native": 211,
+          "native_count_on_mixed": 108,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -7.051838062427662,
+            3.686726888020833
+          ],
+          "native_minus_last_pp_CI95": [
+            -79.94791666666666,
+            -65.234375
+          ],
+          "pair_illegal_strictly_preferred": 2603,
+          "pair_legal_strictly_preferred": 295,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 611.1999999999999,
+          "uniform_expected_on_mixed": 508.19999999999993
+        },
+        "early:64:RESET:31": {
+          "AUC_case_weighted": 0.16589198760513502,
+          "AUC_pairs_weighted": 0.1505050505050505,
+          "actual_age_hist": [
+            627,
+            62,
+            45,
+            16,
+            18
+          ],
+          "age_counted_other_three_folds_expected": 98.37326388888889,
+          "age_counted_other_three_folds_expected_on_mixed": 94.37326388888889,
+          "all_illegal": 11,
+          "all_input_start_variant": 768,
+          "all_legal": 4,
+          "coverage": 757,
+          "future_selected_endpoint_changes": 1,
+          "future_selected_full_validity_changes": 5,
+          "future_selected_prefix_changes": 6,
+          "future_selected_time_changes": 10,
+          "last": 734,
+          "mixed": 753,
+          "n_geometry": 96,
+          "native": 107,
+          "native_count_on_mixed": 103,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -3.99394847728588,
+            6.494960078486692
+          ],
+          "native_minus_last_pp_CI95": [
+            -87.109375,
+            -75.52083333333334
+          ],
+          "pair_illegal_strictly_preferred": 3364,
+          "pair_legal_strictly_preferred": 596,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 498.19999999999993,
+          "uniform_expected_on_mixed": 494.19999999999993
+        },
+        "late:32:PARITY:43": {
+          "AUC_case_weighted": 0.06692913385826772,
+          "AUC_pairs_weighted": 0.06674907292954264,
+          "actual_age_hist": [
+            644,
+            86,
+            25,
+            13
+          ],
+          "age_counted_other_three_folds_expected": 7.762152777777778,
+          "age_counted_other_three_folds_expected_on_mixed": 6.762152777777778,
+          "all_illegal": 513,
+          "all_input_start_variant": 768,
+          "all_legal": 1,
+          "coverage": 255,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 1,
+          "future_selected_prefix_changes": 6,
+          "future_selected_time_changes": 9,
+          "last": 225,
+          "mixed": 254,
+          "n_geometry": 96,
+          "native": 2,
+          "native_count_on_mixed": 1,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -0.9701142487702544,
+            -0.47702930591724524
+          ],
+          "native_minus_last_pp_CI95": [
+            -33.59375,
+            -24.479166666666664
+          ],
+          "pair_illegal_strictly_preferred": 755,
+          "pair_legal_strictly_preferred": 54,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 79.25,
+          "uniform_expected_on_mixed": 78.25
+        },
+        "late:32:PARITY:59": {
+          "AUC_case_weighted": 0.09523809523809523,
+          "AUC_pairs_weighted": 0.08695652173913043,
+          "actual_age_hist": [
+            595,
+            116,
+            30,
+            27
+          ],
+          "age_counted_other_three_folds_expected": 0.3298611111111111,
+          "age_counted_other_three_folds_expected_on_mixed": 0.3298611111111111,
+          "all_illegal": 761,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 7,
+          "future_selected_endpoint_changes": 1,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 2,
+          "future_selected_time_changes": 2,
+          "last": 6,
+          "mixed": 7,
+          "n_geometry": 96,
+          "native": 0,
+          "native_count_on_mixed": 0,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -0.0860878273292824,
+            -0.008364076967592591
+          ],
+          "native_minus_last_pp_CI95": [
+            -1.6927083333333333,
+            -0.13020833333333331
+          ],
+          "pair_illegal_strictly_preferred": 21,
+          "pair_legal_strictly_preferred": 2,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 2.25,
+          "uniform_expected_on_mixed": 2.25
+        },
+        "late:32:RESET:43": {
+          "AUC_case_weighted": 0.1747448979591837,
+          "AUC_pairs_weighted": 0.16571018651362984,
+          "actual_age_hist": [
+            613,
+            79,
+            48,
+            28
+          ],
+          "age_counted_other_three_folds_expected": 44.72916666666667,
+          "age_counted_other_three_folds_expected_on_mixed": 42.72916666666667,
+          "all_illegal": 374,
+          "all_input_start_variant": 768,
+          "all_legal": 2,
+          "coverage": 394,
+          "future_selected_endpoint_changes": 3,
+          "future_selected_full_validity_changes": 1,
+          "future_selected_prefix_changes": 7,
+          "future_selected_time_changes": 11,
+          "last": 331,
+          "mixed": 392,
+          "n_geometry": 96,
+          "native": 32,
+          "native_count_on_mixed": 30,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -3.623555501302083,
+            0.4714513708043985
+          ],
+          "native_minus_last_pp_CI95": [
+            -44.66145833333333,
+            -33.33333333333333
+          ],
+          "pair_illegal_strictly_preferred": 1163,
+          "pair_legal_strictly_preferred": 231,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 189.5,
+          "uniform_expected_on_mixed": 187.5
+        },
+        "late:32:RESET:59": {
+          "AUC_case_weighted": null,
+          "AUC_pairs_weighted": null,
+          "actual_age_hist": [
+            629,
+            84,
+            35,
+            20
+          ],
+          "age_counted_other_three_folds_expected": 0.0,
+          "age_counted_other_three_folds_expected_on_mixed": 0.0,
+          "all_illegal": 768,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 0,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 5,
+          "future_selected_time_changes": 5,
+          "last": 0,
+          "mixed": 0,
+          "n_geometry": 96,
+          "native": 0,
+          "native_count_on_mixed": 0,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "native_minus_last_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "pair_illegal_strictly_preferred": 0,
+          "pair_legal_strictly_preferred": 0,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 0.0,
+          "uniform_expected_on_mixed": 0.0
+        },
+        "late:64:PARITY:43": {
+          "AUC_case_weighted": 0.08902877697841727,
+          "AUC_pairs_weighted": 0.07783641160949868,
+          "actual_age_hist": [
+            643,
+            85,
+            20,
+            8,
+            12
+          ],
+          "age_counted_other_three_folds_expected": 9.609375,
+          "age_counted_other_three_folds_expected_on_mixed": 8.609375,
+          "all_illegal": 489,
+          "all_input_start_variant": 768,
+          "all_legal": 1,
+          "coverage": 279,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 1,
+          "future_selected_prefix_changes": 8,
+          "future_selected_time_changes": 11,
+          "last": 233,
+          "mixed": 278,
+          "n_geometry": 96,
+          "native": 2,
+          "native_count_on_mixed": 1,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -1.231276900679977,
+            -0.7040574815538194
+          ],
+          "native_minus_last_pp_CI95": [
+            -34.63541666666667,
+            -25.54361979166666
+          ],
+          "pair_illegal_strictly_preferred": 1398,
+          "pair_legal_strictly_preferred": 118,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 110.0,
+          "uniform_expected_on_mixed": 109.0
+        },
+        "late:64:PARITY:59": {
+          "AUC_case_weighted": 0.17857142857142858,
+          "AUC_pairs_weighted": 0.1388888888888889,
+          "actual_age_hist": [
+            595,
+            116,
+            26,
+            16,
+            15
+          ],
+          "age_counted_other_three_folds_expected": 0.2986111111111111,
+          "age_counted_other_three_folds_expected_on_mixed": 0.2986111111111111,
+          "all_illegal": 761,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 7,
+          "future_selected_endpoint_changes": 1,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 3,
+          "future_selected_time_changes": 3,
+          "last": 4,
+          "mixed": 7,
+          "n_geometry": 96,
+          "native": 0,
+          "native_count_on_mixed": 0,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -0.07685908564814815,
+            -0.008364076967592593
+          ],
+          "native_minus_last_pp_CI95": [
+            -1.171875,
+            0.0
+          ],
+          "pair_illegal_strictly_preferred": 31,
+          "pair_legal_strictly_preferred": 5,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 2.5999999999999996,
+          "uniform_expected_on_mixed": 2.6
+        },
+        "late:64:RESET:43": {
+          "AUC_case_weighted": 0.1953382838283828,
+          "AUC_pairs_weighted": 0.18362627197039777,
+          "actual_age_hist": [
+            612,
+            78,
+            42,
+            16,
+            20
+          ],
+          "age_counted_other_three_folds_expected": 45.49305555555556,
+          "age_counted_other_three_folds_expected_on_mixed": 43.49305555555556,
+          "all_illegal": 362,
+          "all_input_start_variant": 768,
+          "all_legal": 2,
+          "coverage": 406,
+          "future_selected_endpoint_changes": 3,
+          "future_selected_full_validity_changes": 2,
+          "future_selected_prefix_changes": 10,
+          "future_selected_time_changes": 16,
+          "last": 326,
+          "mixed": 404,
+          "n_geometry": 96,
+          "native": 35,
+          "native_count_on_mixed": 33,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -3.50465562608507,
+            1.0772083423755783
+          ],
+          "native_minus_last_pp_CI95": [
+            -43.48958333333333,
+            -32.68229166666667
+          ],
+          "pair_illegal_strictly_preferred": 1765,
+          "pair_legal_strictly_preferred": 397,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 216.79999999999998,
+          "uniform_expected_on_mixed": 214.79999999999998
+        },
+        "late:64:RESET:59": {
+          "AUC_case_weighted": null,
+          "AUC_pairs_weighted": null,
+          "actual_age_hist": [
+            628,
+            80,
+            28,
+            16,
+            16
+          ],
+          "age_counted_other_three_folds_expected": 0.0,
+          "age_counted_other_three_folds_expected_on_mixed": 0.0,
+          "all_illegal": 768,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 0,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 5,
+          "future_selected_time_changes": 5,
+          "last": 0,
+          "mixed": 0,
+          "n_geometry": 96,
+          "native": 0,
+          "native_count_on_mixed": 0,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "native_minus_last_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "pair_illegal_strictly_preferred": 0,
+          "pair_legal_strictly_preferred": 0,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 0.0,
+          "uniform_expected_on_mixed": 0.0
+        }
+      }
+    },
+    "53": {
+      "long_endpoint_K8": {
+        "early:32:PARITY:19": {
+          "AUC_case_weighted": 0.9962620932277924,
+          "AUC_pairs_weighted": 0.9965541006202618,
+          "actual_age_hist": [
+            0,
+            0,
+            5,
+            763
+          ],
+          "age_counted_other_three_folds_expected": 768.0,
+          "age_counted_other_three_folds_expected_on_mixed": 758.0,
+          "all_illegal": 0,
+          "all_input_start_variant": 768,
+          "all_legal": 10,
+          "coverage": 768,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 0,
+          "future_selected_time_changes": 3,
+          "last": 768,
+          "mixed": 758,
+          "n_geometry": 96,
+          "native": 768,
+          "native_count_on_mixed": 758,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "native_minus_last_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "pair_illegal_strictly_preferred": 10,
+          "pair_legal_strictly_preferred": 2892,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 421.5,
+          "uniform_expected_on_mixed": 411.5
+        },
+        "early:32:PARITY:31": {
+          "AUC_case_weighted": 0.9988064236111112,
+          "AUC_pairs_weighted": 0.9988864142538976,
+          "actual_age_hist": [
+            0,
+            0,
+            0,
+            768
+          ],
+          "age_counted_other_three_folds_expected": 768.0,
+          "age_counted_other_three_folds_expected_on_mixed": 768.0,
+          "all_illegal": 0,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 768,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 0,
+          "future_selected_time_changes": 0,
+          "last": 768,
+          "mixed": 768,
+          "n_geometry": 96,
+          "native": 768,
+          "native_count_on_mixed": 768,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "native_minus_last_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "pair_illegal_strictly_preferred": 3,
+          "pair_legal_strictly_preferred": 2691,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 291.5,
+          "uniform_expected_on_mixed": 291.5
+        },
+        "early:32:RESET:19": {
+          "AUC_case_weighted": 1.0,
+          "AUC_pairs_weighted": 1.0,
+          "actual_age_hist": [
+            0,
+            2,
+            206,
+            560
+          ],
+          "age_counted_other_three_folds_expected": 767.5902777777778,
+          "age_counted_other_three_folds_expected_on_mixed": 653.5902777777778,
+          "all_illegal": 0,
+          "all_input_start_variant": 768,
+          "all_legal": 114,
+          "coverage": 768,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 0,
+          "future_selected_time_changes": 36,
+          "last": 768,
+          "mixed": 654,
+          "n_geometry": 96,
+          "native": 768,
+          "native_count_on_mixed": 654,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            0.03074363425925996,
+            0.07685908564814996
+          ],
+          "native_minus_last_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "pair_illegal_strictly_preferred": 0,
+          "pair_legal_strictly_preferred": 2080,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 575.0,
+          "uniform_expected_on_mixed": 461.0
+        },
+        "early:32:RESET:31": {
+          "AUC_case_weighted": 0.9948734729493891,
+          "AUC_pairs_weighted": 0.9953769559032717,
+          "actual_age_hist": [
+            0,
+            7,
+            348,
+            413
+          ],
+          "age_counted_other_three_folds_expected": 734.4236111111112,
+          "age_counted_other_three_folds_expected_on_mixed": 730.4236111111111,
+          "all_illegal": 0,
+          "all_input_start_variant": 768,
+          "all_legal": 4,
+          "coverage": 768,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 0,
+          "future_selected_time_changes": 42,
+          "last": 768,
+          "mixed": 764,
+          "n_geometry": 96,
+          "native": 764,
+          "native_count_on_mixed": 760,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            1.8623860677083321,
+            6.245772750289351
+          ],
+          "native_minus_last_pp_CI95": [
+            -1.4322916666666665,
+            0.0
+          ],
+          "pair_illegal_strictly_preferred": 13,
+          "pair_legal_strictly_preferred": 2799,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 421.0,
+          "uniform_expected_on_mixed": 417.0
+        },
+        "early:64:PARITY:19": {
+          "AUC_case_weighted": 0.9973614775725593,
+          "AUC_pairs_weighted": 0.9976679104477612,
+          "actual_age_hist": [
+            0,
+            0,
+            3,
+            419,
+            346
+          ],
+          "age_counted_other_three_folds_expected": 768.0,
+          "age_counted_other_three_folds_expected_on_mixed": 758.0,
+          "all_illegal": 0,
+          "all_input_start_variant": 768,
+          "all_legal": 10,
+          "coverage": 768,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 0,
+          "future_selected_time_changes": 35,
+          "last": 768,
+          "mixed": 758,
+          "n_geometry": 96,
+          "native": 768,
+          "native_count_on_mixed": 758,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "native_minus_last_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "pair_illegal_strictly_preferred": 10,
+          "pair_legal_strictly_preferred": 4278,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 490.7999999999999,
+          "uniform_expected_on_mixed": 480.79999999999984
+        },
+        "early:64:PARITY:31": {
+          "AUC_case_weighted": 0.9991319444444445,
+          "AUC_pairs_weighted": 0.9993478260869565,
+          "actual_age_hist": [
+            0,
+            0,
+            0,
+            425,
+            343
+          ],
+          "age_counted_other_three_folds_expected": 768.0,
+          "age_counted_other_three_folds_expected_on_mixed": 768.0,
+          "all_illegal": 0,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 768,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 0,
+          "future_selected_time_changes": 39,
+          "last": 768,
+          "mixed": 768,
+          "n_geometry": 96,
+          "native": 768,
+          "native_count_on_mixed": 768,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "native_minus_last_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "pair_illegal_strictly_preferred": 3,
+          "pair_legal_strictly_preferred": 4597,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 386.79999999999995,
+          "uniform_expected_on_mixed": 386.79999999999995
+        },
+        "early:64:RESET:19": {
+          "AUC_case_weighted": 1.0,
+          "AUC_pairs_weighted": 1.0,
+          "actual_age_hist": [
+            0,
+            1,
+            182,
+            360,
+            225
+          ],
+          "age_counted_other_three_folds_expected": 767.7951388888889,
+          "age_counted_other_three_folds_expected_on_mixed": 653.7951388888889,
+          "all_illegal": 0,
+          "all_input_start_variant": 768,
+          "all_legal": 114,
+          "coverage": 768,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 0,
+          "future_selected_time_changes": 54,
+          "last": 768,
+          "mixed": 654,
+          "n_geometry": 96,
+          "native": 768,
+          "native_count_on_mixed": 654,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            0.015371817129630067,
+            0.038429542824075166
+          ],
+          "native_minus_last_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "pair_illegal_strictly_preferred": 0,
+          "pair_legal_strictly_preferred": 2852,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 613.6,
+          "uniform_expected_on_mixed": 499.5999999999999
+        },
+        "early:64:RESET:31": {
+          "AUC_case_weighted": 0.9947643979057592,
+          "AUC_pairs_weighted": 0.9947619047619047,
+          "actual_age_hist": [
+            0,
+            7,
+            291,
+            266,
+            204
+          ],
+          "age_counted_other_three_folds_expected": 739.2083333333333,
+          "age_counted_other_three_folds_expected_on_mixed": 735.2083333333333,
+          "all_illegal": 0,
+          "all_input_start_variant": 768,
+          "all_legal": 4,
+          "coverage": 768,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 0,
+          "future_selected_time_changes": 55,
+          "last": 768,
+          "mixed": 764,
+          "n_geometry": 96,
+          "native": 764,
+          "native_count_on_mixed": 760,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            1.5937635633680576,
+            5.160092954282409
+          ],
+          "native_minus_last_pp_CI95": [
+            -1.4322916666666665,
+            0.0
+          ],
+          "pair_illegal_strictly_preferred": 22,
+          "pair_legal_strictly_preferred": 4178,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 490.3999999999999,
+          "uniform_expected_on_mixed": 486.3999999999999
+        },
+        "late:32:PARITY:43": {
+          "AUC_case_weighted": 1.0,
+          "AUC_pairs_weighted": 1.0,
+          "actual_age_hist": [
+            0,
+            0,
+            3,
+            765
+          ],
+          "age_counted_other_three_folds_expected": 765.15625,
+          "age_counted_other_three_folds_expected_on_mixed": 765.15625,
+          "all_illegal": 0,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 768,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 0,
+          "future_selected_time_changes": 3,
+          "last": 768,
+          "mixed": 768,
+          "n_geometry": 96,
+          "native": 768,
+          "native_count_on_mixed": 768,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            0.35083912037036996,
+            0.39062500000000033
+          ],
+          "native_minus_last_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "pair_illegal_strictly_preferred": 0,
+          "pair_legal_strictly_preferred": 2348,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 203.0,
+          "uniform_expected_on_mixed": 203.0
+        },
+        "late:32:PARITY:59": {
+          "AUC_case_weighted": 1.0,
+          "AUC_pairs_weighted": 1.0,
+          "actual_age_hist": [
+            0,
+            0,
+            2,
+            766
+          ],
+          "age_counted_other_three_folds_expected": 14.947916666666668,
+          "age_counted_other_three_folds_expected_on_mixed": 14.947916666666671,
+          "all_illegal": 753,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 15,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 0,
+          "future_selected_time_changes": 0,
+          "last": 15,
+          "mixed": 15,
+          "n_geometry": 96,
+          "native": 15,
+          "native_count_on_mixed": 15,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            0.002260561342592585,
+            0.01311125578703699
+          ],
+          "native_minus_last_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "pair_illegal_strictly_preferred": 0,
+          "pair_legal_strictly_preferred": 45,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 3.75,
+          "uniform_expected_on_mixed": 3.75
+        },
+        "late:32:RESET:43": {
+          "AUC_case_weighted": 0.9973958333333334,
+          "AUC_pairs_weighted": 0.9972630858706808,
+          "actual_age_hist": [
+            0,
+            9,
+            351,
+            408
+          ],
+          "age_counted_other_three_folds_expected": 751.2100694444443,
+          "age_counted_other_three_folds_expected_on_mixed": 751.2100694444443,
+          "all_illegal": 0,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 768,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 0,
+          "future_selected_time_changes": 74,
+          "last": 768,
+          "mixed": 768,
+          "n_geometry": 96,
+          "native": 768,
+          "native_count_on_mixed": 768,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            1.1146884494357618,
+            3.633586742259836
+          ],
+          "native_minus_last_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "pair_illegal_strictly_preferred": 8,
+          "pair_legal_strictly_preferred": 2915,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 412.25,
+          "uniform_expected_on_mixed": 412.25
+        },
+        "late:32:RESET:59": {
+          "AUC_case_weighted": 1.0,
+          "AUC_pairs_weighted": 1.0,
+          "actual_age_hist": [
+            0,
+            0,
+            203,
+            565
+          ],
+          "age_counted_other_three_folds_expected": 15.413194444444445,
+          "age_counted_other_three_folds_expected_on_mixed": 15.413194444444445,
+          "all_illegal": 751,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 17,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 1,
+          "future_selected_time_changes": 4,
+          "last": 17,
+          "mixed": 17,
+          "n_geometry": 96,
+          "native": 17,
+          "native_count_on_mixed": 17,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            0.0,
+            0.4747178819444444
+          ],
+          "native_minus_last_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "pair_illegal_strictly_preferred": 0,
+          "pair_legal_strictly_preferred": 62,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 7.0,
+          "uniform_expected_on_mixed": 7.0
+        },
+        "late:64:PARITY:43": {
+          "AUC_case_weighted": 0.9993489583333334,
+          "AUC_pairs_weighted": 0.9993489583333334,
+          "actual_age_hist": [
+            0,
+            0,
+            3,
+            408,
+            357
+          ],
+          "age_counted_other_three_folds_expected": 765.15625,
+          "age_counted_other_three_folds_expected_on_mixed": 765.15625,
+          "all_illegal": 0,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 768,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 0,
+          "future_selected_time_changes": 59,
+          "last": 768,
+          "mixed": 768,
+          "n_geometry": 96,
+          "native": 768,
+          "native_count_on_mixed": 768,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            0.3508391203703686,
+            0.390624999999999
+          ],
+          "native_minus_last_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "pair_illegal_strictly_preferred": 3,
+          "pair_legal_strictly_preferred": 4605,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 316.0,
+          "uniform_expected_on_mixed": 316.0
+        },
+        "late:64:PARITY:59": {
+          "AUC_case_weighted": 0.9666666666666667,
+          "AUC_pairs_weighted": 0.9767441860465116,
+          "actual_age_hist": [
+            0,
+            0,
+            0,
+            436,
+            332
+          ],
+          "age_counted_other_three_folds_expected": 14.104166666666668,
+          "age_counted_other_three_folds_expected_on_mixed": 14.104166666666668,
+          "all_illegal": 753,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 15,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 2,
+          "future_selected_time_changes": 15,
+          "last": 13,
+          "mixed": 15,
+          "n_geometry": 96,
+          "native": 13,
+          "native_count_on_mixed": 13,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -0.4313151041666667,
+            0.0
+          ],
+          "native_minus_last_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "pair_illegal_strictly_preferred": 2,
+          "pair_legal_strictly_preferred": 84,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 5.6,
+          "uniform_expected_on_mixed": 5.600000000000001
+        },
+        "late:64:RESET:43": {
+          "AUC_case_weighted": 0.996310763888889,
+          "AUC_pairs_weighted": 0.9960883571099862,
+          "actual_age_hist": [
+            0,
+            8,
+            304,
+            267,
+            189
+          ],
+          "age_counted_other_three_folds_expected": 753.3680555555555,
+          "age_counted_other_three_folds_expected_on_mixed": 753.3680555555555,
+          "all_illegal": 0,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 768,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 0,
+          "future_selected_time_changes": 95,
+          "last": 768,
+          "mixed": 768,
+          "n_geometry": 96,
+          "native": 768,
+          "native_count_on_mixed": 768,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            0.983445909288194,
+            3.1526127567997677
+          ],
+          "native_minus_last_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "pair_illegal_strictly_preferred": 17,
+          "pair_legal_strictly_preferred": 4329,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 483.3999999999999,
+          "uniform_expected_on_mixed": 483.3999999999999
+        },
+        "late:64:RESET:59": {
+          "AUC_case_weighted": 1.0,
+          "AUC_pairs_weighted": 1.0,
+          "actual_age_hist": [
+            0,
+            0,
+            169,
+            359,
+            240
+          ],
+          "age_counted_other_three_folds_expected": 15.678819444444445,
+          "age_counted_other_three_folds_expected_on_mixed": 15.678819444444446,
+          "all_illegal": 751,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 17,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 1,
+          "future_selected_time_changes": 14,
+          "last": 17,
+          "mixed": 17,
+          "n_geometry": 96,
+          "native": 17,
+          "native_count_on_mixed": 17,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            0.0,
+            0.39220739293981477
+          ],
+          "native_minus_last_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "pair_illegal_strictly_preferred": 0,
+          "pair_legal_strictly_preferred": 102,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 9.0,
+          "uniform_expected_on_mixed": 9.0
+        }
+      },
+      "long_spread_K8": {
+        "early:32:PARITY:19": {
+          "AUC_case_weighted": 0.9786125886524824,
+          "AUC_pairs_weighted": 0.9787878787878788,
+          "actual_age_hist": [
+            1,
+            23,
+            170,
+            574
+          ],
+          "age_counted_other_three_folds_expected": 743.0972222222223,
+          "age_counted_other_three_folds_expected_on_mixed": 735.0972222222223,
+          "all_illegal": 8,
+          "all_input_start_variant": 768,
+          "all_legal": 8,
+          "coverage": 760,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 0,
+          "future_selected_time_changes": 12,
+          "last": 760,
+          "mixed": 752,
+          "n_geometry": 96,
+          "native": 756,
+          "native_count_on_mixed": 748,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            0.8258282696759291,
+            2.437902379918985
+          ],
+          "native_minus_last_pp_CI95": [
+            -1.171875,
+            0.0
+          ],
+          "pair_illegal_strictly_preferred": 56,
+          "pair_legal_strictly_preferred": 2584,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 469.0,
+          "uniform_expected_on_mixed": 461.0
+        },
+        "early:32:PARITY:31": {
+          "AUC_case_weighted": 0.9849505840071878,
+          "AUC_pairs_weighted": 0.9861751152073732,
+          "actual_age_hist": [
+            3,
+            18,
+            125,
+            622
+          ],
+          "age_counted_other_three_folds_expected": 687.5572916666665,
+          "age_counted_other_three_folds_expected_on_mixed": 684.5572916666666,
+          "all_illegal": 23,
+          "all_input_start_variant": 768,
+          "all_legal": 3,
+          "coverage": 745,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 1,
+          "future_selected_prefix_changes": 2,
+          "future_selected_time_changes": 10,
+          "last": 726,
+          "mixed": 742,
+          "n_geometry": 96,
+          "native": 740,
+          "native_count_on_mixed": 737,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            4.986261438440396,
+            8.926097728587965
+          ],
+          "native_minus_last_pp_CI95": [
+            -0.13020833333333331,
+            4.036458333333334
+          ],
+          "pair_illegal_strictly_preferred": 39,
+          "pair_legal_strictly_preferred": 2782,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 346.25,
+          "uniform_expected_on_mixed": 343.25
+        },
+        "early:32:RESET:19": {
+          "AUC_case_weighted": 0.9704520697167758,
+          "AUC_pairs_weighted": 0.9695057833859095,
+          "actual_age_hist": [
+            4,
+            86,
+            256,
+            422
+          ],
+          "age_counted_other_three_folds_expected": 725.0329861111111,
+          "age_counted_other_three_folds_expected_on_mixed": 576.0329861111111,
+          "all_illegal": 7,
+          "all_input_start_variant": 768,
+          "all_legal": 149,
+          "coverage": 761,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 0,
+          "future_selected_time_changes": 52,
+          "last": 730,
+          "mixed": 612,
+          "n_geometry": 96,
+          "native": 745,
+          "native_count_on_mixed": 596,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            1.0412541142216418,
+            4.326878300419558
+          ],
+          "native_minus_last_pp_CI95": [
+            0.13020833333333331,
+            4.166666666666666
+          ],
+          "pair_illegal_strictly_preferred": 58,
+          "pair_legal_strictly_preferred": 1844,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 579.0,
+          "uniform_expected_on_mixed": 430.0
+        },
+        "early:32:RESET:31": {
+          "AUC_case_weighted": 0.9557291666666666,
+          "AUC_pairs_weighted": 0.9548065875143623,
+          "actual_age_hist": [
+            0,
+            116,
+            317,
+            335
+          ],
+          "age_counted_other_three_folds_expected": 648.1979166666666,
+          "age_counted_other_three_folds_expected_on_mixed": 636.1979166666666,
+          "all_illegal": 20,
+          "all_input_start_variant": 768,
+          "all_legal": 12,
+          "coverage": 748,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 9,
+          "future_selected_prefix_changes": 10,
+          "future_selected_time_changes": 42,
+          "last": 722,
+          "mixed": 736,
+          "n_geometry": 96,
+          "native": 712,
+          "native_count_on_mixed": 700,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            5.134610776548032,
+            11.366012008101851
+          ],
+          "native_minus_last_pp_CI95": [
+            -4.6875,
+            1.953125
+          ],
+          "pair_illegal_strictly_preferred": 118,
+          "pair_legal_strictly_preferred": 2493,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 436.75,
+          "uniform_expected_on_mixed": 424.75
+        },
+        "early:64:PARITY:19": {
+          "AUC_case_weighted": 0.9804964539007092,
+          "AUC_pairs_weighted": 0.9802839116719243,
+          "actual_age_hist": [
+            0,
+            19,
+            142,
+            292,
+            315
+          ],
+          "age_counted_other_three_folds_expected": 746.9843749999999,
+          "age_counted_other_three_folds_expected_on_mixed": 738.984375,
+          "all_illegal": 8,
+          "all_input_start_variant": 768,
+          "all_legal": 8,
+          "coverage": 760,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 0,
+          "future_selected_time_changes": 47,
+          "last": 760,
+          "mixed": 752,
+          "n_geometry": 96,
+          "native": 757,
+          "native_count_on_mixed": 749,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            0.541477909794561,
+            1.9568718804253478
+          ],
+          "native_minus_last_pp_CI95": [
+            -1.0416666666666665,
+            0.0
+          ],
+          "pair_illegal_strictly_preferred": 75,
+          "pair_legal_strictly_preferred": 3729,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 527.1999999999999,
+          "uniform_expected_on_mixed": 519.1999999999999
+        },
+        "early:64:PARITY:31": {
+          "AUC_case_weighted": 0.9851111111111112,
+          "AUC_pairs_weighted": 0.9866455409687641,
+          "actual_age_hist": [
+            3,
+            13,
+            103,
+            341,
+            308
+          ],
+          "age_counted_other_three_folds_expected": 699.0416666666667,
+          "age_counted_other_three_folds_expected_on_mixed": 696.0416666666666,
+          "all_illegal": 15,
+          "all_input_start_variant": 768,
+          "all_legal": 3,
+          "coverage": 753,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 2,
+          "future_selected_prefix_changes": 3,
+          "future_selected_time_changes": 36,
+          "last": 735,
+          "mixed": 750,
+          "n_geometry": 96,
+          "native": 750,
+          "native_count_on_mixed": 747,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            4.894629584418399,
+            8.538304081669555
+          ],
+          "native_minus_last_pp_CI95": [
+            0.26041666666666663,
+            3.90625
+          ],
+          "pair_illegal_strictly_preferred": 59,
+          "pair_legal_strictly_preferred": 4359,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 423.99999999999994,
+          "uniform_expected_on_mixed": 420.99999999999994
+        },
+        "early:64:RESET:19": {
+          "AUC_case_weighted": 0.9668820678513732,
+          "AUC_pairs_weighted": 0.9641495041952708,
+          "actual_age_hist": [
+            4,
+            71,
+            202,
+            257,
+            234
+          ],
+          "age_counted_other_three_folds_expected": 726.8350694444445,
+          "age_counted_other_three_folds_expected_on_mixed": 577.8350694444443,
+          "all_illegal": 0,
+          "all_input_start_variant": 768,
+          "all_legal": 149,
+          "coverage": 768,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 0,
+          "future_selected_time_changes": 62,
+          "last": 735,
+          "mixed": 619,
+          "n_geometry": 96,
+          "native": 746,
+          "native_count_on_mixed": 597,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            0.7634254738136563,
+            4.3192884657118045
+          ],
+          "native_minus_last_pp_CI95": [
+            -0.390625,
+            3.515625
+          ],
+          "pair_illegal_strictly_preferred": 94,
+          "pair_legal_strictly_preferred": 2528,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 610.2,
+          "uniform_expected_on_mixed": 461.19999999999993
+        },
+        "early:64:RESET:31": {
+          "AUC_case_weighted": 0.9550498188405797,
+          "AUC_pairs_weighted": 0.953231739358907,
+          "actual_age_hist": [
+            0,
+            103,
+            263,
+            212,
+            190
+          ],
+          "age_counted_other_three_folds_expected": 655.8420138888888,
+          "age_counted_other_three_folds_expected_on_mixed": 643.8420138888889,
+          "all_illegal": 20,
+          "all_input_start_variant": 768,
+          "all_legal": 12,
+          "coverage": 748,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 8,
+          "future_selected_prefix_changes": 9,
+          "future_selected_time_changes": 61,
+          "last": 715,
+          "mixed": 736,
+          "n_geometry": 96,
+          "native": 712,
+          "native_count_on_mixed": 700,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            4.598840784143519,
+            10.011523211443867
+          ],
+          "native_minus_last_pp_CI95": [
+            -3.3854166666666665,
+            2.604166666666667
+          ],
+          "pair_illegal_strictly_preferred": 178,
+          "pair_legal_strictly_preferred": 3628,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 492.3999999999999,
+          "uniform_expected_on_mixed": 480.4
+        },
+        "late:32:PARITY:43": {
+          "AUC_case_weighted": 0.9840864917395529,
+          "AUC_pairs_weighted": 0.985081175954366,
+          "actual_age_hist": [
+            3,
+            19,
+            137,
+            609
+          ],
+          "age_counted_other_three_folds_expected": 576.9357638888888,
+          "age_counted_other_three_folds_expected_on_mixed": 576.9357638888888,
+          "all_illegal": 82,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 686,
+          "future_selected_endpoint_changes": 1,
+          "future_selected_full_validity_changes": 4,
+          "future_selected_prefix_changes": 6,
+          "future_selected_time_changes": 14,
+          "last": 678,
+          "mixed": 686,
+          "n_geometry": 96,
+          "native": 659,
+          "native_count_on_mixed": 659,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            8.563916241681135,
+            12.78495506004051
+          ],
+          "native_minus_last_pp_CI95": [
+            -4.427083333333334,
+            -0.6510416666666667
+          ],
+          "pair_illegal_strictly_preferred": 34,
+          "pair_legal_strictly_preferred": 2245,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 228.75,
+          "uniform_expected_on_mixed": 228.75
+        },
+        "late:32:PARITY:59": {
+          "AUC_case_weighted": 0.9696969696969696,
+          "AUC_pairs_weighted": 0.9696969696969697,
+          "actual_age_hist": [
+            1,
+            22,
+            158,
+            587
+          ],
+          "age_counted_other_three_folds_expected": 6.774305555555555,
+          "age_counted_other_three_folds_expected_on_mixed": 6.774305555555555,
+          "all_illegal": 757,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 11,
+          "future_selected_endpoint_changes": 1,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 7,
+          "future_selected_time_changes": 8,
+          "last": 8,
+          "mixed": 11,
+          "n_geometry": 96,
+          "native": 10,
+          "native_count_on_mixed": 10,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            0.08285522460937499,
+            0.8252405237268519
+          ],
+          "native_minus_last_pp_CI95": [
+            0.0,
+            0.6510416666666667
+          ],
+          "pair_illegal_strictly_preferred": 1,
+          "pair_legal_strictly_preferred": 32,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 2.75,
+          "uniform_expected_on_mixed": 2.75
+        },
+        "late:32:RESET:43": {
+          "AUC_case_weighted": 0.9542237442922373,
+          "AUC_pairs_weighted": 0.9526137645731478,
+          "actual_age_hist": [
+            4,
+            147,
+            301,
+            316
+          ],
+          "age_counted_other_three_folds_expected": 577.9704861111111,
+          "age_counted_other_three_folds_expected_on_mixed": 576.9704861111111,
+          "all_illegal": 37,
+          "all_input_start_variant": 768,
+          "all_legal": 1,
+          "coverage": 731,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 15,
+          "future_selected_prefix_changes": 15,
+          "future_selected_time_changes": 70,
+          "last": 684,
+          "mixed": 730,
+          "n_geometry": 96,
+          "native": 685,
+          "native_count_on_mixed": 684,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            10.552017777054397,
+            17.25374575014468
+          ],
+          "native_minus_last_pp_CI95": [
+            -3.6230468749999996,
+            4.036458333333334
+          ],
+          "pair_illegal_strictly_preferred": 126,
+          "pair_legal_strictly_preferred": 2533,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 392.75,
+          "uniform_expected_on_mixed": 391.75
+        },
+        "late:32:RESET:59": {
+          "AUC_case_weighted": 0.9696969696969696,
+          "AUC_pairs_weighted": 0.9743589743589743,
+          "actual_age_hist": [
+            0,
+            55,
+            272,
+            441
+          ],
+          "age_counted_other_three_folds_expected": 8.416666666666668,
+          "age_counted_other_three_folds_expected_on_mixed": 8.416666666666666,
+          "all_illegal": 757,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 11,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 17,
+          "future_selected_time_changes": 24,
+          "last": 10,
+          "mixed": 11,
+          "n_geometry": 96,
+          "native": 10,
+          "native_count_on_mixed": 10,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -0.10381627965856481,
+            0.575527615017361
+          ],
+          "native_minus_last_pp_CI95": [
+            -0.390625,
+            0.390625
+          ],
+          "pair_illegal_strictly_preferred": 1,
+          "pair_legal_strictly_preferred": 38,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 4.25,
+          "uniform_expected_on_mixed": 4.25
+        },
+        "late:64:PARITY:43": {
+          "AUC_case_weighted": 0.9848377997179125,
+          "AUC_pairs_weighted": 0.9851318944844125,
+          "actual_age_hist": [
+            3,
+            15,
+            112,
+            314,
+            324
+          ],
+          "age_counted_other_three_folds_expected": 600.8993055555557,
+          "age_counted_other_three_folds_expected_on_mixed": 600.8993055555557,
+          "all_illegal": 59,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 709,
+          "future_selected_endpoint_changes": 2,
+          "future_selected_full_validity_changes": 3,
+          "future_selected_prefix_changes": 5,
+          "future_selected_time_changes": 67,
+          "last": 692,
+          "mixed": 709,
+          "n_geometry": 96,
+          "native": 691,
+          "native_count_on_mixed": 691,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            9.706697817201967,
+            13.734599925853585
+          ],
+          "native_minus_last_pp_CI95": [
+            -2.083333333333333,
+            1.9303385416666725
+          ],
+          "pair_illegal_strictly_preferred": 62,
+          "pair_legal_strictly_preferred": 4108,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 321.4,
+          "uniform_expected_on_mixed": 321.4
+        },
+        "late:64:PARITY:59": {
+          "AUC_case_weighted": 0.9696969696969698,
+          "AUC_pairs_weighted": 0.96875,
+          "actual_age_hist": [
+            0,
+            17,
+            133,
+            319,
+            299
+          ],
+          "age_counted_other_three_folds_expected": 7.784722222222222,
+          "age_counted_other_three_folds_expected_on_mixed": 7.784722222222222,
+          "all_illegal": 757,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 11,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 7,
+          "future_selected_time_changes": 16,
+          "last": 10,
+          "mixed": 11,
+          "n_geometry": 96,
+          "native": 11,
+          "native_count_on_mixed": 11,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            0.14693648726851855,
+            0.7694950810185185
+          ],
+          "native_minus_last_pp_CI95": [
+            0.0,
+            0.390625
+          ],
+          "pair_illegal_strictly_preferred": 2,
+          "pair_legal_strictly_preferred": 62,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 4.2,
+          "uniform_expected_on_mixed": 4.2
+        },
+        "late:64:RESET:43": {
+          "AUC_case_weighted": 0.9546803652968038,
+          "AUC_pairs_weighted": 0.9525380710659899,
+          "actual_age_hist": [
+            4,
+            132,
+            243,
+            209,
+            180
+          ],
+          "age_counted_other_three_folds_expected": 589.4027777777778,
+          "age_counted_other_three_folds_expected_on_mixed": 588.4027777777777,
+          "all_illegal": 37,
+          "all_input_start_variant": 768,
+          "all_legal": 1,
+          "coverage": 731,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 13,
+          "future_selected_prefix_changes": 13,
+          "future_selected_time_changes": 94,
+          "last": 684,
+          "mixed": 730,
+          "n_geometry": 96,
+          "native": 691,
+          "native_count_on_mixed": 690,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            10.241043655960649,
+            16.28458093713831
+          ],
+          "native_minus_last_pp_CI95": [
+            -2.734375,
+            4.557291666666666
+          ],
+          "pair_illegal_strictly_preferred": 187,
+          "pair_legal_strictly_preferred": 3753,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 450.99999999999994,
+          "uniform_expected_on_mixed": 449.99999999999994
+        },
+        "late:64:RESET:59": {
+          "AUC_case_weighted": 0.9358974358974359,
+          "AUC_pairs_weighted": 0.9411764705882353,
+          "actual_age_hist": [
+            0,
+            42,
+            222,
+            260,
+            244
+          ],
+          "age_counted_other_three_folds_expected": 8.744791666666668,
+          "age_counted_other_three_folds_expected_on_mixed": 8.744791666666666,
+          "all_illegal": 755,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 13,
+          "future_selected_endpoint_changes": 1,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 17,
+          "future_selected_time_changes": 29,
+          "last": 10,
+          "mixed": 13,
+          "n_geometry": 96,
+          "native": 10,
+          "native_count_on_mixed": 10,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            -0.2861079463252315,
+            0.7165866427951391
+          ],
+          "native_minus_last_pp_CI95": [
+            -0.390625,
+            0.390625
+          ],
+          "pair_illegal_strictly_preferred": 4,
+          "pair_legal_strictly_preferred": 64,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 5.3999999999999995,
+          "uniform_expected_on_mixed": 5.4
+        }
+      },
+      "short_spread_K8": {
+        "early:32:PARITY:19": {
+          "AUC_case_weighted": 0.9825143868968569,
+          "AUC_pairs_weighted": 0.9846491228070176,
+          "actual_age_hist": [
+            0,
+            2,
+            193,
+            573
+          ],
+          "age_counted_other_three_folds_expected": 756.2430555555557,
+          "age_counted_other_three_folds_expected_on_mixed": 742.2430555555555,
+          "all_illegal": 1,
+          "all_input_start_variant": 768,
+          "all_legal": 14,
+          "coverage": 767,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 0,
+          "future_selected_time_changes": 11,
+          "last": 755,
+          "mixed": 753,
+          "n_geometry": 96,
+          "native": 764,
+          "native_count_on_mixed": 750,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            0.21747730396411985,
+            2.0608520507812496
+          ],
+          "native_minus_last_pp_CI95": [
+            0.13020833333333331,
+            2.473958333333333
+          ],
+          "pair_illegal_strictly_preferred": 42,
+          "pair_legal_strictly_preferred": 2694,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 454.0,
+          "uniform_expected_on_mixed": 440.0
+        },
+        "early:32:PARITY:31": {
+          "AUC_case_weighted": 0.9904526166902404,
+          "AUC_pairs_weighted": 0.9918096723868954,
+          "actual_age_hist": [
+            0,
+            11,
+            164,
+            593
+          ],
+          "age_counted_other_three_folds_expected": 631.6840277777778,
+          "age_counted_other_three_folds_expected_on_mixed": 631.6840277777778,
+          "all_illegal": 61,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 707,
+          "future_selected_endpoint_changes": 1,
+          "future_selected_full_validity_changes": 1,
+          "future_selected_prefix_changes": 2,
+          "future_selected_time_changes": 10,
+          "last": 692,
+          "mixed": 707,
+          "n_geometry": 96,
+          "native": 691,
+          "native_count_on_mixed": 691,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            5.916974103009257,
+            9.621423791956019
+          ],
+          "native_minus_last_pp_CI95": [
+            -1.6927083333333333,
+            1.5625
+          ],
+          "pair_illegal_strictly_preferred": 21,
+          "pair_legal_strictly_preferred": 2543,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 295.5,
+          "uniform_expected_on_mixed": 295.5
+        },
+        "early:32:RESET:19": {
+          "AUC_case_weighted": 0.9938320209973754,
+          "AUC_pairs_weighted": 0.993103448275862,
+          "actual_age_hist": [
+            0,
+            36,
+            290,
+            442
+          ],
+          "age_counted_other_three_folds_expected": 758.7708333333333,
+          "age_counted_other_three_folds_expected_on_mixed": 625.7708333333333,
+          "all_illegal": 0,
+          "all_input_start_variant": 768,
+          "all_legal": 133,
+          "coverage": 768,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 0,
+          "future_selected_time_changes": 21,
+          "last": 764,
+          "mixed": 635,
+          "n_geometry": 96,
+          "native": 765,
+          "native_count_on_mixed": 632,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            0.35461425781249994,
+            1.225970232928241
+          ],
+          "native_minus_last_pp_CI95": [
+            0.0,
+            0.390625
+          ],
+          "pair_illegal_strictly_preferred": 14,
+          "pair_legal_strictly_preferred": 2016,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 578.0,
+          "uniform_expected_on_mixed": 445.0
+        },
+        "early:32:RESET:31": {
+          "AUC_case_weighted": 0.9814311594202899,
+          "AUC_pairs_weighted": 0.9813641446142378,
+          "actual_age_hist": [
+            0,
+            72,
+            348,
+            348
+          ],
+          "age_counted_other_three_folds_expected": 659.6527777777778,
+          "age_counted_other_three_folds_expected_on_mixed": 647.6527777777777,
+          "all_illegal": 20,
+          "all_input_start_variant": 768,
+          "all_legal": 12,
+          "coverage": 748,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 1,
+          "future_selected_prefix_changes": 1,
+          "future_selected_time_changes": 30,
+          "last": 736,
+          "mixed": 736,
+          "n_geometry": 96,
+          "native": 727,
+          "native_count_on_mixed": 715,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            5.863398799189815,
+            11.606467918113426
+          ],
+          "native_minus_last_pp_CI95": [
+            -3.7760416666666665,
+            1.3020833333333335
+          ],
+          "pair_illegal_strictly_preferred": 50,
+          "pair_legal_strictly_preferred": 2633,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 410.75,
+          "uniform_expected_on_mixed": 398.75
+        },
+        "early:64:PARITY:19": {
+          "AUC_case_weighted": 0.9832890659583887,
+          "AUC_pairs_weighted": 0.985383064516129,
+          "actual_age_hist": [
+            0,
+            2,
+            155,
+            316,
+            295
+          ],
+          "age_counted_other_three_folds_expected": 755.7621527777778,
+          "age_counted_other_three_folds_expected_on_mixed": 741.7621527777778,
+          "all_illegal": 1,
+          "all_input_start_variant": 768,
+          "all_legal": 14,
+          "coverage": 767,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 0,
+          "future_selected_time_changes": 27,
+          "last": 755,
+          "mixed": 753,
+          "n_geometry": 96,
+          "native": 764,
+          "native_count_on_mixed": 750,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            0.22945827907986308,
+            2.176756682219332
+          ],
+          "native_minus_last_pp_CI95": [
+            0.13020833333333331,
+            2.473958333333333
+          ],
+          "pair_illegal_strictly_preferred": 58,
+          "pair_legal_strictly_preferred": 3910,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 514.1999999999998,
+          "uniform_expected_on_mixed": 500.19999999999993
+        },
+        "early:64:PARITY:31": {
+          "AUC_case_weighted": 0.9908182240818225,
+          "AUC_pairs_weighted": 0.9911988582302569,
+          "actual_age_hist": [
+            0,
+            10,
+            124,
+            328,
+            306
+          ],
+          "age_counted_other_three_folds_expected": 644.390625,
+          "age_counted_other_three_folds_expected_on_mixed": 644.390625,
+          "all_illegal": 51,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 717,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 2,
+          "future_selected_prefix_changes": 2,
+          "future_selected_time_changes": 27,
+          "last": 694,
+          "mixed": 717,
+          "n_geometry": 96,
+          "native": 707,
+          "native_count_on_mixed": 707,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            6.312956633391202,
+            10.114859121817132
+          ],
+          "native_minus_last_pp_CI95": [
+            -0.26041666666666663,
+            3.7760416666666665
+          ],
+          "pair_illegal_strictly_preferred": 37,
+          "pair_legal_strictly_preferred": 4167,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 375.2,
+          "uniform_expected_on_mixed": 375.2
+        },
+        "early:64:RESET:19": {
+          "AUC_case_weighted": 0.9935695538057744,
+          "AUC_pairs_weighted": 0.9921146953405018,
+          "actual_age_hist": [
+            0,
+            34,
+            250,
+            302,
+            182
+          ],
+          "age_counted_other_three_folds_expected": 758.9097222222222,
+          "age_counted_other_three_folds_expected_on_mixed": 625.9097222222223,
+          "all_illegal": 0,
+          "all_input_start_variant": 768,
+          "all_legal": 133,
+          "coverage": 768,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 0,
+          "future_selected_time_changes": 33,
+          "last": 764,
+          "mixed": 635,
+          "n_geometry": 96,
+          "native": 765,
+          "native_count_on_mixed": 632,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            0.12440999348958368,
+            1.3744382505063664
+          ],
+          "native_minus_last_pp_CI95": [
+            -1.171875,
+            1.5625
+          ],
+          "pair_illegal_strictly_preferred": 22,
+          "pair_legal_strictly_preferred": 2768,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 615.2,
+          "uniform_expected_on_mixed": 482.19999999999993
+        },
+        "early:64:RESET:31": {
+          "AUC_case_weighted": 0.9786036036036037,
+          "AUC_pairs_weighted": 0.9776341948310139,
+          "actual_age_hist": [
+            0,
+            61,
+            308,
+            200,
+            199
+          ],
+          "age_counted_other_three_folds_expected": 670.7482638888888,
+          "age_counted_other_three_folds_expected_on_mixed": 658.7482638888889,
+          "all_illegal": 16,
+          "all_input_start_variant": 768,
+          "all_legal": 12,
+          "coverage": 752,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 1,
+          "future_selected_prefix_changes": 1,
+          "future_selected_time_changes": 50,
+          "last": 740,
+          "mixed": 740,
+          "n_geometry": 96,
+          "native": 734,
+          "native_count_on_mixed": 722,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            5.727013481987849,
+            10.774061414930557
+          ],
+          "native_minus_last_pp_CI95": [
+            -2.734375,
+            1.171875
+          ],
+          "pair_illegal_strictly_preferred": 90,
+          "pair_legal_strictly_preferred": 3934,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 476.5999999999999,
+          "uniform_expected_on_mixed": 464.5999999999999
+        },
+        "late:32:PARITY:43": {
+          "AUC_case_weighted": 0.9765027322404373,
+          "AUC_pairs_weighted": 0.9775739041794088,
+          "actual_age_hist": [
+            0,
+            4,
+            180,
+            584
+          ],
+          "age_counted_other_three_folds_expected": 241.15798611111111,
+          "age_counted_other_three_folds_expected_on_mixed": 241.1579861111111,
+          "all_illegal": 463,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 305,
+          "future_selected_endpoint_changes": 2,
+          "future_selected_full_validity_changes": 1,
+          "future_selected_prefix_changes": 10,
+          "future_selected_time_changes": 16,
+          "last": 294,
+          "mixed": 305,
+          "n_geometry": 96,
+          "native": 285,
+          "native_count_on_mixed": 285,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            4.094419126157408,
+            7.402733696831598
+          ],
+          "native_minus_last_pp_CI95": [
+            -2.864583333333333,
+            0.5208333333333333
+          ],
+          "pair_illegal_strictly_preferred": 22,
+          "pair_legal_strictly_preferred": 959,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 92.75,
+          "uniform_expected_on_mixed": 92.75
+        },
+        "late:32:PARITY:59": {
+          "AUC_case_weighted": null,
+          "AUC_pairs_weighted": null,
+          "actual_age_hist": [
+            0,
+            9,
+            177,
+            582
+          ],
+          "age_counted_other_three_folds_expected": 0.0,
+          "age_counted_other_three_folds_expected_on_mixed": 0.0,
+          "all_illegal": 768,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 0,
+          "future_selected_endpoint_changes": 0,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 3,
+          "future_selected_time_changes": 5,
+          "last": 0,
+          "mixed": 0,
+          "n_geometry": 96,
+          "native": 0,
+          "native_count_on_mixed": 0,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "native_minus_last_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "pair_illegal_strictly_preferred": 0,
+          "pair_legal_strictly_preferred": 0,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 0.0,
+          "uniform_expected_on_mixed": 0.0
+        },
+        "late:32:RESET:43": {
+          "AUC_case_weighted": 0.9290687554395127,
+          "AUC_pairs_weighted": 0.9338842975206612,
+          "actual_age_hist": [
+            0,
+            80,
+            322,
+            366
+          ],
+          "age_counted_other_three_folds_expected": 298.54166666666663,
+          "age_counted_other_three_folds_expected_on_mixed": 298.5416666666667,
+          "all_illegal": 385,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 383,
+          "future_selected_endpoint_changes": 3,
+          "future_selected_full_validity_changes": 3,
+          "future_selected_prefix_changes": 10,
+          "future_selected_time_changes": 43,
+          "last": 338,
+          "mixed": 383,
+          "n_geometry": 96,
+          "native": 332,
+          "native_count_on_mixed": 332,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            2.2595271357783564,
+            6.552440502025463
+          ],
+          "native_minus_last_pp_CI95": [
+            -3.515625,
+            1.6927083333333333
+          ],
+          "pair_illegal_strictly_preferred": 88,
+          "pair_legal_strictly_preferred": 1243,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 189.75,
+          "uniform_expected_on_mixed": 189.75
+        },
+        "late:32:RESET:59": {
+          "AUC_case_weighted": null,
+          "AUC_pairs_weighted": null,
+          "actual_age_hist": [
+            0,
+            28,
+            316,
+            424
+          ],
+          "age_counted_other_three_folds_expected": 0.0,
+          "age_counted_other_three_folds_expected_on_mixed": 0.0,
+          "all_illegal": 768,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 0,
+          "future_selected_endpoint_changes": 1,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 6,
+          "future_selected_time_changes": 8,
+          "last": 0,
+          "mixed": 0,
+          "n_geometry": 96,
+          "native": 0,
+          "native_count_on_mixed": 0,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "native_minus_last_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "pair_illegal_strictly_preferred": 0,
+          "pair_legal_strictly_preferred": 0,
+          "pair_ties": 0,
+          "proposals": 4,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 0.0,
+          "uniform_expected_on_mixed": 0.0
+        },
+        "late:64:PARITY:43": {
+          "AUC_case_weighted": 0.9644278606965175,
+          "AUC_pairs_weighted": 0.9690831556503199,
+          "actual_age_hist": [
+            0,
+            4,
+            136,
+            345,
+            283
+          ],
+          "age_counted_other_three_folds_expected": 253.83159722222223,
+          "age_counted_other_three_folds_expected_on_mixed": 253.8315972222222,
+          "all_illegal": 433,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 335,
+          "future_selected_endpoint_changes": 3,
+          "future_selected_full_validity_changes": 1,
+          "future_selected_prefix_changes": 11,
+          "future_selected_time_changes": 44,
+          "last": 295,
+          "mixed": 335,
+          "n_geometry": 96,
+          "native": 301,
+          "native_count_on_mixed": 301,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            4.211459689670138,
+            8.142835828993054
+          ],
+          "native_minus_last_pp_CI95": [
+            -1.539713541666666,
+            3.125
+          ],
+          "pair_illegal_strictly_preferred": 58,
+          "pair_legal_strictly_preferred": 1818,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 133.2,
+          "uniform_expected_on_mixed": 133.2
+        },
+        "late:64:PARITY:59": {
+          "AUC_case_weighted": null,
+          "AUC_pairs_weighted": null,
+          "actual_age_hist": [
+            0,
+            8,
+            143,
+            299,
+            318
+          ],
+          "age_counted_other_three_folds_expected": 0.0,
+          "age_counted_other_three_folds_expected_on_mixed": 0.0,
+          "all_illegal": 768,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 0,
+          "future_selected_endpoint_changes": 1,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 6,
+          "future_selected_time_changes": 10,
+          "last": 0,
+          "mixed": 0,
+          "n_geometry": 96,
+          "native": 0,
+          "native_count_on_mixed": 0,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "native_minus_last_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "pair_illegal_strictly_preferred": 0,
+          "pair_legal_strictly_preferred": 0,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 0.0,
+          "uniform_expected_on_mixed": 0.0
+        },
+        "late:64:RESET:43": {
+          "AUC_case_weighted": 0.9087893864013267,
+          "AUC_pairs_weighted": 0.9164278892072588,
+          "actual_age_hist": [
+            0,
+            71,
+            281,
+            256,
+            160
+          ],
+          "age_counted_other_three_folds_expected": 305.328125,
+          "age_counted_other_three_folds_expected_on_mixed": 305.328125,
+          "all_illegal": 366,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 402,
+          "future_selected_endpoint_changes": 3,
+          "future_selected_full_validity_changes": 6,
+          "future_selected_prefix_changes": 16,
+          "future_selected_time_changes": 64,
+          "last": 348,
+          "mixed": 402,
+          "n_geometry": 96,
+          "native": 336,
+          "native_count_on_mixed": 336,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            1.9890792281539351,
+            6.149150707103588
+          ],
+          "native_minus_last_pp_CI95": [
+            -3.90625,
+            0.6510416666666667
+          ],
+          "pair_illegal_strictly_preferred": 175,
+          "pair_legal_strictly_preferred": 1919,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 221.39999999999998,
+          "uniform_expected_on_mixed": 221.39999999999995
+        },
+        "late:64:RESET:59": {
+          "AUC_case_weighted": null,
+          "AUC_pairs_weighted": null,
+          "actual_age_hist": [
+            0,
+            24,
+            277,
+            246,
+            221
+          ],
+          "age_counted_other_three_folds_expected": 0.0,
+          "age_counted_other_three_folds_expected_on_mixed": 0.0,
+          "all_illegal": 768,
+          "all_input_start_variant": 768,
+          "all_legal": 0,
+          "coverage": 0,
+          "future_selected_endpoint_changes": 1,
+          "future_selected_full_validity_changes": 0,
+          "future_selected_prefix_changes": 10,
+          "future_selected_time_changes": 19,
+          "last": 0,
+          "mixed": 0,
+          "n_geometry": 96,
+          "native": 0,
+          "native_count_on_mixed": 0,
+          "native_minus_held_crossfold_age_only_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "native_minus_last_pp_CI95": [
+            0.0,
+            0.0
+          ],
+          "pair_illegal_strictly_preferred": 0,
+          "pair_legal_strictly_preferred": 0,
+          "pair_ties": 0,
+          "proposals": 5,
+          "pure_future_suffix_same_proposals_count": 192,
+          "uniform_expected": 0.0,
+          "uniform_expected_on_mixed": 0.0
+        }
+      }
+    }
+  },
+  "analyzer_sha": "e2c9aa5c0ec12bcb43244e5b2117deb89a5b57314b6897f490d46b4563f3c479",
+  "cpu_seconds": 0.75033768,
+  "exact_input": "b15c6912a4ae09c332b0c7d26499026a275e8609686419f36854bf4cc06b3d10",
+  "locked_diagnostic": "43d5b6bd2fdff547179bcfd74a98d25ad94f58fb27b32f823b479b930b16957b",
+  "original_cold": "efa740543712b4ad39fb99f5ba673f6f9b19baa2754e037b68f854f75496abd8",
+  "primary": 32,
+  "readback_all_identical_to_original_legacy_cold_for_last_oracle_native": true,
+  "scope": "retrospective of frozen Mac outputs; no fit or new scorer model or unseen-test claim; source full normalized whole input energy",
+  "secondary": 64,
+  "sensitivity_controls_passed_every_cell": true,
+  "test_unit": "96 geometries per task and query, each two starts times four variants; H mutually measured, training seeds fixed",
+  "wall_seconds": 0.7519672010093927,
+  "zero_W_temporary_writes": true
+}
